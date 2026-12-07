@@ -1,0 +1,22 @@
+{
+"12 CFR 1010.11":{"duty":"yes","quote":"The sale must also comply with the anti-fraud provisions of § 1010.4(b) and (c)","note":"Exemption conditioned on escrow, title and facility conditions; plus a must-comply clause."},
+"40 CFR 407.84":{"duty":"yes","quote":"must comply with 40 CFR part 403","note":"Also sets pretreatment standard (here no limitation)."},
+"40 CFR 60.2992":{"duty":"no","quote":"","note":"Defines which units are existing; applicability and transition only."},
+"46 CFR 52.05-20":{"duty":"yes","quote":"Radiographic and ultrasonic examination of welded joints must be as described in PW-11","note":""},
+"36 CFR 242.14":{"duty":"no","quote":"","note":"Adopts state law, Board powers, State petition procedure; no duty on the public."},
+"17 CFR 30.2":{"duty":"no","quote":"","note":"Applicability of other provisions only."},
+"42 CFR 493.20":{"duty":"yes","quote":"must meet the applicable requirements in subpart C or subpart D","note":""},
+"40 CFR 445.24":{"duty":"yes","quote":"Any new source subject to this subpart must achieve the following performance standards","note":"Incorporates by reference the 445.21 standards."},
+"31 CFR 1023.670":{"duty":"no","quote":"","note":"Cross-reference and reserved."},
+"40 CFR 721.1000":{"duty":"yes","quote":"Recordkeeping requirements are applicable to manufacturers, importers, and processors of this substance","note":"SNUR: reporting for significant new uses plus recordkeeping and workplace/hazard requirements."},
+"29 CFR 1926.1084":{"duty":"no","quote":"","note":"Note pointing to 1910.424; adds no duty itself."},
+"40 CFR 273.20":{"duty":"yes","quote":"A small quantity handler of universal waste who sends universal waste to a foreign destination is subject to the requirements of 40 CFR part 262, subpart H","note":"Borderline: points elsewhere, but states the handler is bound."},
+"50 CFR 217.310":{"duty":"no","quote":"","note":"Scope and region description; only 'Requirements imposed on Sunrise Wind must be implemented by those persons' is a weak duty."},
+"40 CFR 60.2991":{"duty":"no","quote":"","note":"Tells states which units to address; applicability criteria."},
+"21 CFR 117.8":{"duty":"no","quote":"","note":"Applicability statement only."},
+"49 CFR 193.2005":{"duty":"yes","quote":"the facility must comply with the applicable requirements of this part governing, siting, design, installation, and construction","note":""},
+"7 CFR 1006.77":{"duty":"no","quote":"","note":"See-reference only."},
+"40 CFR 406.86":{"duty":"yes","quote":"must comply with 40 CFR part 403","note":"Also sets pretreatment standard (here no limitation)."},
+"7 CFR 1032.85":{"duty":"no","quote":"","note":"See-reference only."},
+"18 CFR 12.2":{"duty":"yes","quote":"the licensee must comply with the relevant provision of this part","note":""}
+}

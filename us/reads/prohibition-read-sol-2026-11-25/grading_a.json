@@ -1,0 +1,112 @@
+{
+ "summary": "The random check used seed 20261125 and drew 20 of 2,678 regulations with no recorded prohibitions. Both readers found a duty in 10 sections and found none in 9. They disagreed on 21 CFR 117.8. The test required 16 sections with no duty to support counting only sections with a recorded prohibition.",
+ "both_yes": 10,
+ "both_no": 9,
+ "split": [
+  "21 CFR 117.8"
+ ],
+ "bar_no_duty": 16,
+ "rule_changed": false,
+ "rows": [
+  {
+   "cite": "12 CFR 1010.11",
+   "key_1": "yes",
+   "key_2": "yes"
+  },
+  {
+   "cite": "40 CFR 407.84",
+   "key_1": "yes",
+   "key_2": "yes"
+  },
+  {
+   "cite": "40 CFR 60.2992",
+   "key_1": "no",
+   "key_2": "no"
+  },
+  {
+   "cite": "46 CFR 52.05-20",
+   "key_1": "yes",
+   "key_2": "yes"
+  },
+  {
+   "cite": "36 CFR 242.14",
+   "key_1": "no",
+   "key_2": "no"
+  },
+  {
+   "cite": "17 CFR 30.2",
+   "key_1": "no",
+   "key_2": "no"
+  },
+  {
+   "cite": "42 CFR 493.20",
+   "key_1": "yes",
+   "key_2": "yes"
+  },
+  {
+   "cite": "40 CFR 445.24",
+   "key_1": "yes",
+   "key_2": "yes"
+  },
+  {
+   "cite": "31 CFR 1023.670",
+   "key_1": "no",
+   "key_2": "no"
+  },
+  {
+   "cite": "40 CFR 721.1000",
+   "key_1": "yes",
+   "key_2": "yes"
+  },
+  {
+   "cite": "29 CFR 1926.1084",
+   "key_1": "no",
+   "key_2": "no"
+  },
+  {
+   "cite": "40 CFR 273.20",
+   "key_1": "yes",
+   "key_2": "yes"
+  },
+  {
+   "cite": "50 CFR 217.310",
+   "key_1": "no",
+   "key_2": "no"
+  },
+  {
+   "cite": "40 CFR 60.2991",
+   "key_1": "no",
+   "key_2": "no"
+  },
+  {
+   "cite": "21 CFR 117.8",
+   "key_1": "no",
+   "key_2": "yes"
+  },
+  {
+   "cite": "49 CFR 193.2005",
+   "key_1": "yes",
+   "key_2": "yes"
+  },
+  {
+   "cite": "7 CFR 1006.77",
+   "key_1": "no",
+   "key_2": "no"
+  },
+  {
+   "cite": "40 CFR 406.86",
+   "key_1": "yes",
+   "key_2": "yes"
+  },
+  {
+   "cite": "7 CFR 1032.85",
+   "key_1": "no",
+   "key_2": "no"
+  },
+  {
+   "cite": "18 CFR 12.2",
+   "key_1": "yes",
+   "key_2": "yes"
+  }
+ ]
+}

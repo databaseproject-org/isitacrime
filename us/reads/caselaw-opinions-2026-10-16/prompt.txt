@@ -1,0 +1,60 @@
+# Reader brief: holdings extraction from court-opinion passages
+
+Project: a public map of federal regulatory crimes. Each CFR section is traced to the U.S. Code
+"penalty provision" that makes violating it a crime. For each opinion in your pack you get metadata,
+the provision(s) it was selected for (with the registry's current reading: mental state, plain penalty
+class, fine-only flag, and the statute's text), the C.F.R. sections it cites, and targeted passages
+taken from the opinion. The passages come from CourtListener bulk data (Free Law Project).
+
+Read only the supplied passages.
+
+## For each opinion, decide
+First: `is_criminal_case` = yes if the passages show a criminal prosecution or a criminal appeal or
+collateral attack on a criminal conviction (indictment, information, violation notice, conviction,
+sentence, plea). civil = civil enforcement, civil penalty, forfeiture-only, FTCA, habeas unrelated to
+the provision, immigration, etc. unclear = cannot tell.
+
+`relevance` = core (the court construes the provision or the regulation-violation clause it rests on,
+or decides a challenge to a regulation charged under it) | incidental (the provision or regulation is
+only mentioned: a string cite, background, sentencing of an unrelated count) | none.
+
+Then, ONLY for core opinions, extract holdings on these questions (one object per question the
+passages actually address; skip questions they do not address):
+- a_crime: whether violating the regulations (or this type of regulation) is a crime under the provision.
+- b_mens_rea: the mental state the court requires. Record `statute_text_mens` (the words in the statute,
+  e.g. "knowingly", "willfully", or "none stated"), `court_required` = one of: none (strict liability) |
+  knowledge of facts | knowledge of the law or the regulation | willfulness (knowledge that conduct was
+  unlawful) | recklessness | negligence | other, and `read_in` = yes if the court read a mental-state
+  requirement into a statute that states none (or a higher one than stated), with `sc_cases_cited` =
+  any of Staples, X-Citement Video, Rehaif, Ruan, Elonis, Morissette, Liparota, Freed, International
+  Minerals, Balint, Dotterweich, Park, Bryan, Ratzlaf, Cheek, Flores-Figueroa that the passages cite.
+- c_penalty: the penalty tier for a plain violation (misdemeanor/felony/petty/infraction, max term,
+  first offense vs. repeat), if the court says.
+- d_cfr_litigated: the C.F.R. section(s) the defendant was charged with violating, if the passages say.
+  Use the form "36 CFR 2.35(b)(2)".
+- e_challenge: a notice, vagueness, delegation (nondelegation, Grimaud), publication/posting, closure or
+  superintendent's-compendium challenge, with the outcome (rejected | accepted | not reached).
+
+For each holding give:
+- `quote`: a VERBATIM quote from the passages (under 60 words) that supports it. Copy exactly. If no
+  passage supports it, do not record the holding.
+- `note`: one plain-English line, neutral, no em dashes.
+- `holding_or_dicta`: holding | dicta | description of the charge (when the court only describes what
+  was charged).
+- `agrees_with_registry`: yes | no | partly | n/a, comparing with the registry reading given in
+  `selected_for` (mental state, class, fine-only). Explain any "no" or "partly" in the note.
+
+Refer to private parties in notes by procedural role, such as "the defendant".
+Citations to published opinions may retain their published captions.
+
+## Output
+Write a JSON list to the output path given, one object per opinion:
+{"op_id": "...", "provision": "<the selected_for provision; if several, one object per provision>",
+ "is_criminal_case": "yes|civil|unclear", "relevance": "core|incidental|none",
+ "holdings": [{"question": "a_crime|b_mens_rea|c_penalty|d_cfr_litigated|e_challenge",
+               "statute_text_mens": "", "court_required": "", "read_in": "", "sc_cases_cited": [],
+               "cfr_sections": [], "challenge_type": "", "outcome": "",
+               "quote": "", "note": "", "holding_or_dicta": "", "agrees_with_registry": ""}]}
+Fields that do not apply to a question stay empty. Work through the whole pack; write the file
+incrementally if needed (rewrite the complete list each time). Validate that the file parses as JSON
+before finishing. Reply with counts only: opinions read, core, criminal, holdings written.

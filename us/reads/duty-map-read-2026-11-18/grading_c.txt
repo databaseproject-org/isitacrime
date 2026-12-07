@@ -1,0 +1,4 @@
+Original source checksums for the published grading evidence.
+
+grading_d.json  1476b549045e300816d6e749335bdcc9f3aab35e7fcdb236412fe2058c9ef4ac
+grading_g.txt   da1a314333eea93d6c41cfdaac20d600814500f3b1357b48f4d9e66775cbddc2

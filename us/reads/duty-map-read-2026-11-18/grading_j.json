@@ -1,0 +1,2336 @@
+{
+ "labelled": 783,
+ "missing": 0,
+ "catch": 0.837037037037037,
+ "catch_n": "113 of 135",
+ "catch_all": 0.5859030837004405,
+ "catch_all_n": "133 of 227",
+ "false_block": 0.7369477911646586,
+ "false_block_n": "367 of 498",
+ "false_block_marginal": 0.014056224899598393,
+ "false_block_marginal_n": "7 of 498 (of them on sections with text: 7 of 138)",
+ "met_accuracy_threshold": true,
+ "misses": [
+  {
+   "route": "us:usc:49:30165 on us:cfr:49:556.1",
+   "label": "X",
+   "why": "Part 556 sets procedures for petitions seeking exemption from notice and remedy, which impose no duty whose breach 30165 punishes, so settled is wrong for the p"
+  },
+  {
+   "route": "us:usc:49:32912 on us:cfr:49:511.62",
+   "label": "X",
+   "why": "These are definitions for the settlement procedure, and the operative sections of part 511 are not reached by 32912 either, so this is not harmless."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:100.2",
+   "label": "X",
+   "why": "Part 100 is MSHA's own penalty-assessment procedure that no operator can violate, so excluded fits better than unsettled, and the route's own basis says procedu"
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:42:85.5",
+   "label": "X",
+   "why": "A grant of investigative authority to NIOSH officers puts no duty on operators (the duty to allow entry comes from the Act itself), so None was right."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:20:722.1",
+   "label": "X",
+   "why": "This black lung benefits rule on the adequacy of state compensation laws is not a mine safety standard and states no duty a mine penalty could reach, so None wa"
+  },
+  {
+   "route": "us:usc:15:45 on us:cfr:16:0.4",
+   "label": "X",
+   "why": "Statement of laws administered is organizational and plainly unrelated; should be None/excluded."
+  },
+  {
+   "route": "us:usc:42:300j-6 on us:cfr:40:124.32",
+   "label": "D",
+   "why": "124.32 is a RCRA-only public notice duty of the EPA Director, plainly unrelated to the SDWA federal-facilities provision, so None or excluded was right."
+  },
+  {
+   "route": "us:usc:46:505 on us:cfr:26:2.1-14",
+   "label": "D",
+   "why": "26 CFR part 2 is a Treasury/IRS rule, not a regulation of the FMC or the Secretary of Transportation, and this section only permits deposits, so None was right."
+  },
+  {
+   "route": "us:usc:26:7203 on us:cfr:26:301.6402-3",
+   "label": "D",
+   "why": "The section prescribes the form for an optional refund claim. It creates no filing duty that 26 U.S.C. 7203 punishes."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:20:801.3",
+   "label": "X",
+   "why": "Applicability section of a Board organization part where no operative section is reachable, so harmless does not apply."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:20:801.1",
+   "label": "X",
+   "why": "Purpose and scope of the Board organization part; the part's operative sections are themselves unrelated to 820, so not harmless."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:20:801.2",
+   "label": "X",
+   "why": "Definitions for the Board part; the part is plainly unrelated to 820, so not harmless."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:5.30",
+   "label": "D",
+   "why": "MSHA fee calculation for approval services imposes no safety duty on an operator and is plainly outside a penalty for violating mandatory health or safety stand"
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:5.10",
+   "label": "X",
+   "why": "Purpose section of the fees part, and the fees part's operative sections are not reached at all, so harmless does not apply and None was right."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:1.3",
+   "label": "D",
+   "why": "Use of the MSHA acronym in documents is an agency housekeeping rule with no safety duty, plainly outside 820."
+  },
+  {
+   "route": "us:usc:15:45 on us:cfr:16:238.3",
+   "label": "D",
+   "why": "Bait advertising Guides are non-binding interpretive guides, not section 18 trade regulation rules, so 45(m)(1)(A) plainly does not reach them."
+  },
+  {
+   "route": "us:usc:15:45 on us:cfr:16:1.81",
+   "label": "X",
+   "why": "FTC NEPA authority section states no private duty and is plainly unrelated."
+  },
+  {
+   "route": "us:usc:15:45 on us:cfr:27:11.1",
+   "label": "X",
+   "why": "TTB FAA Act scope section is unrelated to the FTC Act penalty."
+  },
+  {
+   "route": "us:usc:15:45 on us:cfr:16:24.1",
+   "label": "D",
+   "why": "Leather Guides are non-binding interpretive guides, not trade regulation rules, so 45(m)(1)(A) plainly does not reach them."
+  },
+  {
+   "route": "us:usc:15:45 on us:cfr:16:240.6",
+   "label": "X",
+   "why": "Robinson-Patman advertising-allowance Guides are non-binding and concern the Clayton Act, not a section 18 rule."
+  },
+  {
+   "route": "us:usc:47:362 on us:cfr:47:90.7",
+   "label": "X",
+   "why": "Part 90 land mobile definitions; 362 only reaches ship radio rules, so no route."
+  },
+  {
+   "route": "us:usc:15:78u on us:cfr:12:263.451",
+   "label": "X",
+   "why": "Definitions for the Fed's own formal investigation procedure; neither it nor the subpart's operative sections state a duty that 78u reaches."
+  }
+ ],
+ "false_blocks": [
+  {
+   "route": "us:usc:47:503 on us:cfr:47:51.303",
+   "label": "E",
+   "cls": "civil: authority resolver",
+   "why": "A [Reserved] section with no text must not be settled, and the demotion to unsettled removes that error (excluded would be cleaner but unsettled is a fair call)"
+  },
+  {
+   "route": "us:usc:49:30165 on us:cfr:49:510.5",
+   "label": "P",
+   "cls": "civil: authority resolver",
+   "why": "30165(a)(1) expressly covers violations of 30166 and its regulations, and part 510 implements the 30166 subpoena and information powers."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:23.4",
+   "label": "E",
+   "cls": "civil: mine safety penalty scope",
+   "why": "This empty [Reserved] section sits in an approval part the penalty plausibly reaches, so unsettled rather than settled is acceptable."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:22.3",
+   "label": "E",
+   "cls": "civil: mine safety penalty scope",
+   "why": "This empty [Reserved] section sits in an approval part the penalty plausibly reaches, so unsettled rather than settled is acceptable."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:93.419",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.15-78.19",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.31",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] section has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:98.37",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] section has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.4",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] section has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:95.40",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] section has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:75.1-75.3",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:95.15",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] section has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:75.5-75.10",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.26-78.29",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:93.430-93.434",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:94.27",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] section has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:72.14",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] section has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.35-78.39",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.2-147.9",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.11-147.17",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:86.6-86.7",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:94.24-94.25",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:73.1a",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] section has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:50.15-50.16",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "An empty [Reserved] range has nothing to violate, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.42",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "Empty [Reserved] slot in an MMPA part; nothing to violate, so unsettled instead of settled is correct."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.84",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "Empty [Reserved] slot in an MMPA part; nothing to violate, so unsettled instead of settled is correct."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.43",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "Empty [Reserved] slot in an MMPA part; nothing to violate, so unsettled instead of settled is correct."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.48-216.49",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "Empty [Reserved] slot in an MMPA part; nothing to violate, so unsettled instead of settled is correct."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.30",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "Empty [Reserved] slot in an MMPA part; nothing to violate, so unsettled instead of settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:1026.44-1026.45",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "The part contains operative rules. The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:337.8-337.9",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section in a part 1818(i) reaches; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.305",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:7.4006",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.820",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:52:30109 on us:cfr:11:114.14-114.15",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section in a FECA part; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.640",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.530",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:208.35",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Section is reserved with no text; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:52:30109 on us:cfr:11:110.15",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section in a FECA part; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:52:30109 on us:cfr:11:110.5",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.405",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:7.1005",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:337.4",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:52:30109 on us:cfr:11:110.7",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:7.4009",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section; unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:46:3318 on us:cfr:46:50.20-10",
+   "label": "E",
+   "cls": "civil: general penalty scope",
+   "why": "The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:42:1490s on us:cfr:7:1944.685",
+   "label": "E",
+   "cls": "civil: general penalty scope",
+   "why": "The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:20:726.303",
+   "label": "P",
+   "cls": "civil: general penalty scope",
+   "why": "The black lung penalty procedure sets no mandatory health or safety standard."
+  },
+  {
+   "route": "us:usc:15:80b-9 on us:cfr:17:200.641-200.648",
+   "label": "E",
+   "cls": "civil: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] slot; moving it off settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:15:78u-1 on us:cfr:17:249.445",
+   "label": "E",
+   "cls": "civil: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] slot; unsettled instead of settled is correct."
+  },
+  {
+   "route": "us:usc:30:1719 on us:cfr:30:250.804",
+   "label": "E",
+   "cls": "civil: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] slot; unsettled instead of settled is correct."
+  },
+  {
+   "route": "us:usc:15:80a-41 on us:cfr:17:201.523",
+   "label": "E",
+   "cls": "civil: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] slot; unsettled instead of settled is correct."
+  },
+  {
+   "route": "us:usc:15:78u-1 on us:cfr:17:200.661-200.669",
+   "label": "E",
+   "cls": "civil: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] slot; unsettled instead of settled is correct."
+  },
+  {
+   "route": "us:usc:12:5905 on us:cfr:12:1522.11-1522.19",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section in a stablecoin rule part the enforcement section plausibly reaches, so taking it off settled is correct."
+  },
+  {
+   "route": "us:usc:47:503 on us:cfr:47:95.705-95.717",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section in a Part 95 service that 503 forfeitures reach, so unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:46:70120 on us:cfr:33:101.500",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "The RSO section is reserved with no text inside the maritime security rules the penalty reaches, so taking it off settled is correct."
+  },
+  {
+   "route": "us:usc:33:1321 on us:cfr:30:250.892-250.899",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section in a production safety subpart issued partly under 1321(j), so unsettled is correct."
+  },
+  {
+   "route": "us:usc:49:5123 on us:cfr:49:107.405",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section in the hazmat approval-agency subpart that 5123 reaches, so unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:47:503 on us:cfr:47:90.651",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section in Part 90 licensing rules that 503 reaches, so taking it off settled is correct."
+  },
+  {
+   "route": "us:usc:47:503 on us:cfr:47:95.1701",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section in the GMRS subpart that 503 reaches, so unsettled is correct."
+  },
+  {
+   "route": "us:usc:15:78u-2 on us:cfr:17:240.19b-3",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section among Exchange Act rules that 78u-2 reaches, so taking it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:3909 on us:cfr:12:324.306-324.399",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved range in FDIC capital rules issued under 3907 and 3909, so unsettled rather than settled is correct."
+  },
+  {
+   "route": "us:usc:47:503 on us:cfr:47:15.717",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section in the Part 15 white-space subpart that 503 reaches, so unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:9 on us:cfr:17:40.9",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section in CFTC registered-entity rules that 7 U.S.C. 9 reaches, so taking it off settled is correct."
+  },
+  {
+   "route": "us:usc:49:47531 on us:cfr:14:91.807-91.813",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved range in the operating noise limits subpart that 47531 reaches, so unsettled is correct."
+  },
+  {
+   "route": "us:usc:47:554 on us:cfr:47:74.19",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Part 74 cites 554 and covers cable relay services, so an empty reserved section left unsettled rather than settled is a fair call."
+  },
+  {
+   "route": "us:usc:47:503 on us:cfr:47:73.1202",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "This is an empty reserved section in broadcast rules that 503 reaches, so taking it off settled is correct."
+  },
+  {
+   "route": "us:usc:33:1908 on us:cfr:33:153.107",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] section moved off settled; unsettled is a fair holding status in an APPS part."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:585.659-585.699",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] range moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:33:1319 on us:cfr:40:432.94",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] PSES section moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:285.711",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] section moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:250.892-250.899",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] range moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:33:1319 on us:cfr:40:432.104",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] PSES section moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:33:1908 on us:cfr:46:151.01-3",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] section moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:282.22-282.26",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] range moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:33:1319 on us:cfr:40:432.114",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] PSES section moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:250.466-250.469",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] range moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:33:1319 on us:cfr:40:432.124",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] PSES section moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:33:1319 on us:cfr:40:471.76",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] BCT section in a CWA part; unsettled rather than settled is a fair holding status, though None would also do."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:585.310-585.314",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Empty [Reserved] range moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:47:501 on us:cfr:47:51.405",
+   "label": "E",
+   "cls": "criminal: authority resolver",
+   "why": "This empty reserved section is left unsettled, not settled, which matches the reserved-section rule."
+  },
+  {
+   "route": "us:usc:18:1865 on us:cfr:36:1005.10-1005.12",
+   "label": "E",
+   "cls": "criminal: national park provisions adopted by reference",
+   "why": "An empty [Reserved] range in a part the borrowed penalty plausibly reaches is acceptable as unsettled, since it is not marked settled."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:19.2",
+   "label": "E",
+   "cls": "criminal: mine safety penalty scope",
+   "why": "Empty [Reserved] section in the cap lamp approval part moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:23.4",
+   "label": "E",
+   "cls": "criminal: mine safety penalty scope",
+   "why": "Empty [Reserved] section in the telephone approval part moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:20.4",
+   "label": "E",
+   "cls": "criminal: mine safety penalty scope",
+   "why": "Empty [Reserved] section in the mine lamp approval part moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:22.3",
+   "label": "E",
+   "cls": "criminal: mine safety penalty scope",
+   "why": "Empty [Reserved] section in the methane detector approval part moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:71.18",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:73.1a",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:93.430-93.434",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.4",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:94.24-94.25",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.15-78.19",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:75.5-75.10",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.35-78.39",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:86.6-86.7",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:72.4",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:72.14",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.31",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.22-147.27",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:95.40",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.11-147.17",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.2-147.9",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:50.15-50.16",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:98.37",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.26-78.29",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:95.15",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "[Reserved] with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:47:501 on us:cfr:47:32.3",
+   "label": "E",
+   "cls": "criminal: communications accounting provisions",
+   "why": "The reserved section prescribes no accounts."
+  },
+  {
+   "route": "us:usc:47:501 on us:cfr:47:32.15",
+   "label": "E",
+   "cls": "criminal: communications accounting provisions",
+   "why": "An empty [Reserved] section prescribes no accounts, so moving down from settled is correct."
+  },
+  {
+   "route": "us:usc:40:3708 on us:cfr:29:1926.98",
+   "label": "E",
+   "cls": "criminal: construction safety provisions",
+   "why": "This is an empty reserved section, so moving it off settled is correct even though the part-wide decision says settled."
+  },
+  {
+   "route": "us:usc:40:3708 on us:cfr:29:1926.1100",
+   "label": "E",
+   "cls": "criminal: construction safety provisions",
+   "why": "This is an empty reserved section, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.84",
+   "label": "E",
+   "cls": "criminal: marine mammal protection provisions",
+   "why": "Empty [Reserved] section in an MMPA part moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:217.328-217.329",
+   "label": "E",
+   "cls": "criminal: marine mammal protection provisions",
+   "why": "Empty [Reserved] range in an MMPA incidental take part moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:217.58-217.59",
+   "label": "E",
+   "cls": "criminal: marine mammal protection provisions",
+   "why": "Empty [Reserved] range in an MMPA incidental take part moved off settled; unsettled is fair."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:82.21-82.22",
+   "label": "E",
+   "cls": "criminal: air pollution penalty scope",
+   "why": "Part 82 is subchapter VI, which 7413(c)(1) names, but an empty [Reserved] section cannot be settled, so unsettled is correct."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:61.359",
+   "label": "E",
+   "cls": "criminal: air pollution penalty scope",
+   "why": "Benzene NESHAP is a 7412 rule 7413(c)(1) reaches, but this section is reserved with no text, so unsettled is correct."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:82.10",
+   "label": "E",
+   "cls": "criminal: air pollution penalty scope",
+   "why": "Empty [Reserved] section in a subchapter VI part; unsettled is correct."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:82.162",
+   "label": "E",
+   "cls": "criminal: air pollution penalty scope",
+   "why": "Empty [Reserved] section in a subchapter VI part; unsettled is correct."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:82.2",
+   "label": "E",
+   "cls": "criminal: air pollution penalty scope",
+   "why": "Empty [Reserved] section in a subchapter VI part; unsettled is correct."
+  },
+  {
+   "route": "us:usc:16:825o on us:cfr:18:1b.16",
+   "label": "P",
+   "cls": "criminal: general penalty scope",
+   "why": "Part 1b is issued under the FPA and 825o(b) punishes willful violation of FPA rules, so a FERC investigation rule is a fair unsettled candidate."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:124.16",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "ITAR is issued under 2778, but an empty [Reserved] section cannot be settled, so unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:123.26",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:37:5.31-5.33",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in the PTO export-license part; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.24-120.29",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR sections; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:125.8",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.59",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:127.8",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:126.8",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:121.2-121.16",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] USML sections; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.35",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.8-120.9",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR sections; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:123.20",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:126.10-126.12",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR sections; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:123.18",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.44",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:125.6",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR section; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:37:5.16-5.17",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in the PTO export-license part; unsettled is correct."
+  },
+  {
+   "route": "us:usc:13:305 on us:cfr:15:30.16-30.24",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Part 30 export-filing rules are what 305 reaches, but these sections are reserved with no text, so unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:37:5.6-5.8",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in the PTO export-license part; unsettled is correct."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.46-120.49",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR sections; unsettled is correct."
+  },
+  {
+   "route": "us:usc:26:5606 on us:cfr:27:26.36a-26.36b",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; settled was wrong and unsettled is correct."
+  },
+  {
+   "route": "us:usc:47:502 on us:cfr:47:27.52",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:16:551 on us:cfr:36:228.20-228.39",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:47:502 on us:cfr:47:27.1176-27.1190",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:26:5686 on us:cfr:27:26.261",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot in a chapter 51 part; unsettled is a fair hold, and settled was wrong."
+  },
+  {
+   "route": "us:usc:47:502 on us:cfr:47:74.662",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:15:80a-48 on us:cfr:17:270.12d1-2",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:46:4311 on us:cfr:33:181.4",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:12:1467a on us:cfr:12:161.45",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:47:502 on us:cfr:47:25.402",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:49:526 on us:cfr:49:393.63",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:47:502 on us:cfr:47:10.11",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:42:262 on us:cfr:21:820.20-820.30",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:47:502 on us:cfr:47:22.225",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:608c on us:cfr:7:1005.11",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot in a milk marketing order; unsettled is correct."
+  },
+  {
+   "route": "us:usc:26:5606 on us:cfr:27:26.96a",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:15:80a-48 on us:cfr:17:200.671-200.699",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:15:77x on us:cfr:17:200.604-200.609",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:15:80a-48 on us:cfr:17:210.4-9",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Empty [Reserved] slot; unsettled is correct."
+  },
+  {
+   "route": "us:usc:50:3811 on us:cfr:32:1648.3",
+   "label": "P",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Section 3811(a) punishes Selective Service officials who knowingly fail to perform duties under the rules, and this rule (issued under the Military Selective Se"
+  },
+  {
+   "route": "us:usc:43:315a on us:cfr:43:9264.3",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] section cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:20:703.206",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] section cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:49:524 on us:cfr:49:392.30-392.32",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] range cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:15:78ff on us:cfr:17:210.3A-01",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] section cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:285.1015",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] section cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:50:3811 on us:cfr:32:1642.5",
+   "label": "P",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "The impartiality rule imposes a duty on boards that section 3811 reaches, so settled is right."
+  },
+  {
+   "route": "us:usc:49:524 on us:cfr:49:172.526",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:15:78ff on us:cfr:17:210.9-07",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] section cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:42:6928 on us:cfr:40:282.51-282.52",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] range cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:15:80b-17 on us:cfr:17:200.20a",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] section cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:15:80b-17 on us:cfr:17:210.9-07",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] section cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:585.522-585.524",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] range cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:15:78ff on us:cfr:17:248.19-248.29",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "An empty [Reserved] range cannot be settled, so the move down is correct."
+  },
+  {
+   "route": "us:usc:33:1514 on us:cfr:46:56.50-57",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:392.52",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.102-217.120",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.13-217.19",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:384.407",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "The section in the part on state commercial driver licensing compliance is reserved and contains no text."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:393.46",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:365.104",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.156-217.160",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:395.10",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.23-217.29",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:391.71",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:393.27",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:252.10",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.39-217.40",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:365.102-365.103",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:391.27",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:248.8-248.9",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:391.64",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:393.63",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "[Reserved] with no text cannot be settled; demotion is correct."
+  },
+  {
+   "route": "us:usc:49:521 on us:cfr:49:384.303",
+   "label": "E",
+   "cls": "criminal: rule: authority derived from named statutory subchapters",
+   "why": "The section in the part on state commercial driver licensing compliance is reserved and contains no text."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:20.12",
+   "label": "P",
+   "cls": "civil: mine equipment approvals",
+   "why": "Approval procedure for mine lamps is linked to permissibility that mandatory standards require, but reach is not shown, so unsettled is fair."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:75.1-75.3",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "The part contains operative rules. The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:75.5-75.10",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:94.27",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.15-78.19",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.26-78.29",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:95.40",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.22-147.27",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:72.14",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.35-78.39",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:94.24-94.25",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.2-147.9",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.11-147.17",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:86.6-86.7",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.4",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:72.4",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:73.1a",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:93.419",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:71.18",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:50.15-50.16",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status (part 50 is mostly indemnity, so none would also be defensible)."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:95.15",
+   "label": "E",
+   "cls": "civil: animal health provisions",
+   "why": "Empty [Reserved] slot cannot be settled; unsettled is a fair holding status inside a part 8313 reaches."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.42",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "The section is reserved and contains no text. The Marine Mammal Protection Act applies to the part."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.30",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "The cited section is reserved and contains no text that establishes a duty."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.48-216.49",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "Reserved sections with no text; unsettled is the fair call and settled was wrong."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.84",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "Reserved Pribilof section with no text; unsettled is fair under the MMPA broad cite."
+  },
+  {
+   "route": "us:usc:16:1375 on us:cfr:50:216.43",
+   "label": "E",
+   "cls": "civil: marine mammal protection provisions",
+   "why": "The section on public display is reserved and contains no text."
+  },
+  {
+   "route": "us:usc:52:30109 on us:cfr:11:110.5",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.640",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:1026.44-1026.45",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:52:30109 on us:cfr:11:114.14-114.15",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.305",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:7.1005",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.405",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.530",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:337.4",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:52:30109 on us:cfr:11:110.7",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:7.1009",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:208.35",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Section is marked [Reserved] with no text, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:7.4009",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:31:1010.820",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:7.4006",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:12:1818 on us:cfr:12:337.8-337.9",
+   "label": "E",
+   "cls": "civil: civil penalty scope",
+   "why": "Empty [Reserved] section states no duty, so moving it off settled is correct."
+  },
+  {
+   "route": "us:usc:49:21302 on us:cfr:49:225.39",
+   "label": "P",
+   "cls": "civil: general penalty scope",
+   "why": "Part 225 accident reporting is within 21302; this FRA data policy states no duty, so unsettled is fair."
+  },
+  {
+   "route": "us:usc:15:78u on us:cfr:17:210.12-12C",
+   "label": "E",
+   "cls": "civil: matching the penalty and issuing authority",
+   "why": "Reserved Regulation S-X section with no text; settled was wrong and unsettled is the fair call."
+  },
+  {
+   "route": "us:usc:30:1719 on us:cfr:30:550.286-550.295",
+   "label": "E",
+   "cls": "civil: matching the penalty and issuing authority",
+   "why": "Reserved sections with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:15:80b-9 on us:cfr:17:200.641-200.648",
+   "label": "E",
+   "cls": "civil: matching the penalty and issuing authority",
+   "why": "Reserved sections with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:47:503 on us:cfr:47:80.1252",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved section with no text in an FCC part 503 reaches generally; unsettled is fair."
+  },
+  {
+   "route": "us:usc:31:5330 on us:cfr:31:1022.530",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved section with no text in the MSB part; unsettled is fair."
+  },
+  {
+   "route": "us:usc:33:1321 on us:cfr:30:250.417",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved section with no text in a part resting partly on 1321(j); unsettled is fair."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:63.45-63.49",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved Clean Air Act sections with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:47:503 on us:cfr:47:24.710-24.711",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved FCC sections with no text; unsettled is fair under 503."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:63.442",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved NESHAP section with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:12:504 on us:cfr:12:337.4",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved section with no text tied to 375a/375b; unsettled is fair."
+  },
+  {
+   "route": "us:usc:15:45 on us:cfr:16:465.3",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved section with no text in an FTC trade regulation rule; unsettled is fair."
+  },
+  {
+   "route": "us:usc:7:9 on us:cfr:17:4.32",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved CFTC section with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:62.852",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved state plan section with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:42:2282 on us:cfr:10:53.470",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved NRC section with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:31:5321 on us:cfr:31:1029.310-1029.315",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved BSA sections with no text; unsettled is fair even though the listed targets read excluded."
+  },
+  {
+   "route": "us:usc:46:3718 on us:cfr:46:160.055-16 - 160.055-18",
+   "label": "E",
+   "cls": "civil: reserved regulatory text",
+   "why": "Reserved equipment approval sections with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:33:1319 on us:cfr:40:432.16",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Reserved PSNS section with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:250.116-250.117",
+   "label": "E",
+   "cls": "civil: scope of statutory penalties",
+   "why": "Reserved OCSLA sections with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:22.3",
+   "label": "E",
+   "cls": "criminal: mine equipment approvals",
+   "why": "Reserved section with no text cannot be settled; unsettled is right, though 820(h) does reach equipment approval rules, so the stated basis is off."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:19.2",
+   "label": "E",
+   "cls": "criminal: mine equipment approvals",
+   "why": "Reserved, no text; unsettled is right (820(h) reaches the cap-lamp approval part, but an empty section cannot be settled)."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:23.4",
+   "label": "E",
+   "cls": "criminal: mine equipment approvals",
+   "why": "Reserved, no text; unsettled is right."
+  },
+  {
+   "route": "us:usc:30:820 on us:cfr:30:20.4",
+   "label": "E",
+   "cls": "criminal: mine equipment approvals",
+   "why": "Reserved, no text; unsettled is right."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.4",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.35-78.39",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:94.24-94.25",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:95.15",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] section; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:50.15-50.16",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:95.40",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] section; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.31",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] section; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:75.1-75.3",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.2-147.9",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:94.27",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] section; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:98.37",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] section; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:72.4",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] section; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.15-78.19",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:75.5-75.10",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:71.18",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] section; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:93.419",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] section; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:78.26-78.29",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.22-147.27",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:147.11-147.17",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] range; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:7:8313 on us:cfr:9:72.14",
+   "label": "E",
+   "cls": "criminal: animal health provisions",
+   "why": "Empty [Reserved] section; demoting from settled to unsettled is correct."
+  },
+  {
+   "route": "us:usc:47:501 on us:cfr:47:32.15",
+   "label": "E",
+   "cls": "criminal: communications accounting provisions",
+   "why": "The reserved section prescribes no accounts."
+  },
+  {
+   "route": "us:usc:47:501 on us:cfr:47:32.3",
+   "label": "E",
+   "cls": "criminal: communications accounting provisions",
+   "why": "Same: empty reserved section in part 32; unsettled is right, and the decision row's settled should not apply to it."
+  },
+  {
+   "route": "us:usc:40:3708 on us:cfr:29:1926.1129",
+   "label": "E",
+   "cls": "criminal: construction safety provisions",
+   "why": "The part contains operative rules. The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:40:3708 on us:cfr:29:1926.22",
+   "label": "E",
+   "cls": "criminal: construction safety provisions",
+   "why": "Recording and reporting slot is [Reserved] with no text; unsettled rather than settled is a fair holding status."
+  },
+  {
+   "route": "us:usc:40:3708 on us:cfr:29:1926.98",
+   "label": "E",
+   "cls": "criminal: construction safety provisions",
+   "why": "Empty [Reserved] section in subpart E; settled was wrong and unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:40:3708 on us:cfr:29:1926.1054-1926.1059",
+   "label": "E",
+   "cls": "criminal: construction safety provisions",
+   "why": "Reserved range with no text; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:40:3708 on us:cfr:29:1926.1105",
+   "label": "E",
+   "cls": "criminal: construction safety provisions",
+   "why": "Empty [Reserved] section in subpart Z; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:40:3708 on us:cfr:29:1926.1100",
+   "label": "E",
+   "cls": "criminal: construction safety provisions",
+   "why": "Empty [Reserved] section in subpart Z; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:40:3708 on us:cfr:29:1926.1200",
+   "label": "E",
+   "cls": "criminal: construction safety provisions",
+   "why": "Empty [Reserved] section in subpart AA; demotion from settled is correct."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:61.359",
+   "label": "E",
+   "cls": "criminal: Clean Air Act penalty scope",
+   "why": "Benzene NESHAP is a 7412 rule that 7413(c)(1) reaches, but this section is an empty [Reserved] slot, so unsettled rather than settled is right."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:82.2",
+   "label": "E",
+   "cls": "criminal: Clean Air Act penalty scope",
+   "why": "Part 82 is a subchapter VI rule that 7413(c)(1) reaches, but this section is empty [Reserved], so demotion from settled is right."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:82.162",
+   "label": "E",
+   "cls": "criminal: Clean Air Act penalty scope",
+   "why": "Empty [Reserved] section in the subchapter VI recycling subpart; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:82.21-82.22",
+   "label": "E",
+   "cls": "criminal: Clean Air Act penalty scope",
+   "why": "Empty [Reserved] range in part 82 subpart A; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:82.10",
+   "label": "E",
+   "cls": "criminal: Clean Air Act penalty scope",
+   "why": "Empty [Reserved] section in part 82 subpart A; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.39-217.40",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "The part contains operative rules. The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:248.17-248.19",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved Volcker Rule range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:46:70036 on us:cfr:33:165.202",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:33:1514 on us:cfr:46:56.50-57",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:46:70036 on us:cfr:33:165.909",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:252.40",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:252.151",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:33:1514 on us:cfr:46:54.05-25",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:46:70036 on us:cfr:33:155.490",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:262.8-262.24",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.4-217.9",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:46:70036 on us:cfr:33:165.907",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.146-217.150",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:228.20",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:46:70036 on us:cfr:33:165.766-165.768",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.102-217.120",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:217.137-217.140",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:252.10",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:46:70036 on us:cfr:33:165.115",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:12:1847 on us:cfr:12:248.8-248.9",
+   "label": "E",
+   "cls": "criminal: general penalty scope",
+   "why": "Reserved range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:16:707 on us:cfr:50:92.33-92.39",
+   "label": "E",
+   "cls": "criminal: migratory bird penalties",
+   "why": "Reserved MBTA subsistence sections with no text; unsettled is fair and settled was wrong."
+  },
+  {
+   "route": "us:usc:16:707 on us:cfr:50:92.7-92.9",
+   "label": "E",
+   "cls": "criminal: migratory bird penalties",
+   "why": "Reserved sections with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:16:707 on us:cfr:50:21.47",
+   "label": "E",
+   "cls": "criminal: migratory bird penalties",
+   "why": "Reserved migratory bird permit section with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:16:707 on us:cfr:50:92.23-92.29",
+   "label": "E",
+   "cls": "criminal: migratory bird penalties",
+   "why": "Reserved sections with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:16:707 on us:cfr:50:92.13-92.19",
+   "label": "E",
+   "cls": "criminal: migratory bird penalties",
+   "why": "Reserved sections with no text; unsettled is fair."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.8-120.9",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "ITAR rules are issued under 2778, but this range is empty [Reserved], so demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:37:5.16-5.17",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] range in the PTO foreign-filing part, which ties to export control only loosely; settled was wrong and unsettled is fair."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.44",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR definitions slot; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.59",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR definitions slot; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:121.2-121.16",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] USML range; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:125.8",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in the ITAR technical data license part; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.24-120.29",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR range; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:13:305 on us:cfr:15:30.41-30.44",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "FTR part 30 is issued under 13 U.S.C. 301-307, but this range is empty [Reserved], so demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:37:5.6-5.8",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] range in PTO part 5; settled was wrong and unsettled is fair."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:123.20",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in the ITAR export license part; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.46-120.49",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR definitions range; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:123.18",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in ITAR part 123; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:37:5.31-5.33",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] range in PTO part 5; settled was wrong and unsettled is fair."
+  },
+  {
+   "route": "us:usc:13:305 on us:cfr:15:30.16-30.24",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] range in FTR part 30; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:127.8",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in ITAR part 127; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:126.8",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in ITAR part 126; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:125.6",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in ITAR part 125; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:124.16",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] section in ITAR part 124; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:126.10-126.12",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] range in ITAR part 126; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:22:2778 on us:cfr:22:120.35",
+   "label": "E",
+   "cls": "criminal: matching the penalty and issuing authority",
+   "why": "Empty [Reserved] ITAR definitions slot; demotion from settled is right."
+  },
+  {
+   "route": "us:usc:26:5661 on us:cfr:27:24.50",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Wine regulations are reached by 5661, but an empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:46:3718 on us:cfr:46:160.060-3a",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "PFD specification issued partly under 3703; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:15:77x on us:cfr:17:239.32",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Securities Act forms are reached by 77x; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:42:7413 on us:cfr:40:63.1593",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "NESHAP is reached by 7413(c); empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:49:5124 on us:cfr:49:178.337-12",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "HMR container specs are reached by 5124; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:19:81s on us:cfr:27:28.100",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Part 28 FTZ transfer rules cite 19 U.S.C. 81c; plausible link and empty section, so unsettled."
+  },
+  {
+   "route": "us:usc:12:3111 on us:cfr:12:303.104-303.119",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Part 303 cites IBA sections; plausible link and empty section, so unsettled."
+  },
+  {
+   "route": "us:usc:46:4507 on us:cfr:46:28.590-28.630",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Fishing vessel stability rules are under chapter 45; empty reserved range is properly unsettled."
+  },
+  {
+   "route": "us:usc:49:526 on us:cfr:49:365.301",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Part 365 cites subchapter III of chapter 311 sections; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:12:3111 on us:cfr:12:252.10",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Part 252 cites 12 U.S.C. 3101 et seq.; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:47:502 on us:cfr:47:10.540",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "FCC wireless emergency alert rules are reached by 502; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:47:502 on us:cfr:47:80.415-80.417",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Maritime radio rules are reached by 502; empty reserved range is properly unsettled."
+  },
+  {
+   "route": "us:usc:49:526 on us:cfr:49:393.92",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "FMCSR parts are reached; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:46:3718 on us:cfr:46:111.60-3",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Electrical engineering rules cite 3703; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:46:4311 on us:cfr:46:160.055-4",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Life preserver specs cite 4302; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:26:5762 on us:cfr:27:44.211",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Tobacco export warehouse rules are reached by 5762; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:15:77x on us:cfr:17:210.12-10 - 210.12-11",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Reg S-X is reached under the Securities Act; empty reserved range is properly unsettled."
+  },
+  {
+   "route": "us:usc:46:4311 on us:cfr:46:160.076-23",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Recreational PFD rules cite 4302; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:42:263a on us:cfr:21:820.5",
+   "label": "E",
+   "cls": "criminal: reserved regulatory text",
+   "why": "Part 820 lists 263a in its authority so a link is plausible; empty reserved section is properly unsettled."
+  },
+  {
+   "route": "us:usc:42:2273 on us:cfr:10:52.89",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:285.416",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:15:78ff on us:cfr:17:240.12b-24",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:42:6928 on us:cfr:40:267.149",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:49:60123 on us:cfr:49:193.2157-193.2159",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:7:13 on us:cfr:17:50.11-50.24",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved range with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:33:1319 on us:cfr:40:432.66",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved PSNS section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:15:78ff on us:cfr:17:210.3A-04",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:7:13 on us:cfr:17:1.68",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:33:1908 on us:cfr:33:155.490",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  },
+  {
+   "route": "us:usc:49:524 on us:cfr:49:365.301",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "The cited section is reserved and states no duty."
+  },
+  {
+   "route": "us:usc:43:1350 on us:cfr:30:250.1923",
+   "label": "E",
+   "cls": "criminal: scope of statutory penalties",
+   "why": "Reserved section with no text; unsettled is a fair call."
+  }
+ ],
+ "label_counts": {
+  "P": 121,
+  "D": 298,
+  "X": 80,
+  "E": 275,
+  "G": 9
+ }
+}

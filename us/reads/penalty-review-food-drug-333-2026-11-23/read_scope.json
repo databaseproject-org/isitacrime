@@ -1,0 +1,108 @@
+{
+  "penalty": {
+    "statute": "us:usc:21:333",
+    "targets": [
+      "us:usc:21:333!offense:1#1"
+    ]
+  },
+  "links_reviewed": [
+    {
+      "cfr_section_id": "us:cfr:21:251.13",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "disputed",
+      "reason": "The listed civil penalties cover devices and tobacco products."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:251.14",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "disputed",
+      "reason": "The cited civil penalties cover device and tobacco requirements."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:4.100",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section describes reporting scope and how the subpart relates to other rules."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:4.100",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "no duty",
+      "reason": "The section describes reporting scope and how the subpart relates to other rules."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:4.101",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section only defines terms."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:4.101",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "no duty",
+      "reason": "The section only defines terms."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:810.12",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "no duty",
+      "reason": "The filing and content conditions govern access to optional agency review."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:810.12",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The filing and content conditions govern access to optional agency review."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:810.17",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "no duty",
+      "reason": "The section sets conditions for obtaining termination of a device order."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:810.17",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The certification and attachments are conditions for obtaining termination of the order."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:822.12",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "no duty",
+      "reason": "The section describes voluntary guidance and acknowledges existing legal requirements."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:822.15",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "no duty",
+      "reason": "The section describes FDA ordering authority, consent, and dispute resolution."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:822.6",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "no duty",
+      "reason": "Only FDA must give notice."
+    },
+    {
+      "cfr_section_id": "us:cfr:21:822.7",
+      "statute_id": "us:usc:21:333",
+      "penalty_kind": "civil",
+      "link_check": "no duty",
+      "reason": "All listed review options are voluntary."
+    }
+  ]
+}

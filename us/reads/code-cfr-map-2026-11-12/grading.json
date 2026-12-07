@@ -1,0 +1,570 @@
+{
+ "input_groups_by_kind": {
+  "title": 5,
+  "cfr": 15,
+  "usc": 40
+ },
+ "errors": [],
+ "general penalty sections (vs database broad-target penalty sections)": {
+  "tp": 4,
+  "fp": 6,
+  "fn": 36,
+  "named but not a penalty section": 2
+ },
+ "general penalty rows": [
+  [
+   "10 U.S.C. chapter 1607",
+   [],
+   []
+  ],
+  [
+   "14 U.S.C. chapter 41",
+   [
+    "4102"
+   ],
+   []
+  ],
+  [
+   "10 U.S.C. chapter 757",
+   [],
+   []
+  ],
+  [
+   "15 U.S.C. chapter 6",
+   [],
+   []
+  ],
+  [
+   "16 U.S.C. chapter 1C",
+   [],
+   [
+    "470aaa-5"
+   ]
+  ],
+  [
+   "17 U.S.C. chapter 6",
+   [],
+   []
+  ],
+  [
+   "18 U.S.C. chapter 1",
+   [],
+   [
+    "13",
+    "3"
+   ]
+  ],
+  [
+   "18 U.S.C. chapter 317",
+   [],
+   []
+  ],
+  [
+   "18 U.S.C. chapter 44",
+   [
+    "924"
+   ],
+   [
+    "924"
+   ]
+  ],
+  [
+   "18 U.S.C. chapter 47",
+   [],
+   [
+    "1004",
+    "1016",
+    "1019",
+    "1028",
+    "1030",
+    "1039"
+   ]
+  ],
+  [
+   "18 U.S.C. chapter 63",
+   [],
+   [
+    "1349"
+   ]
+  ],
+  [
+   "18 U.S.C. chapter 95",
+   [],
+   [
+    "1956",
+    "1958",
+    "1959",
+    "1960"
+   ]
+  ],
+  [
+   "1 U.S.C. chapter 3",
+   [],
+   []
+  ],
+  [
+   "21 U.S.C. chapter 13",
+   [],
+   [
+    "841",
+    "842",
+    "843",
+    "844",
+    "846",
+    "848",
+    "854",
+    "856",
+    "858",
+    "861",
+    "864",
+    "960",
+    "963"
+   ]
+  ],
+  [
+   "21 U.S.C. chapter 9",
+   [
+    "333"
+   ],
+   []
+  ],
+  [
+   "24 U.S.C. chapter 4",
+   [],
+   []
+  ],
+  [
+   "22 U.S.C. chapter 10",
+   [],
+   []
+  ],
+  [
+   "25 U.S.C. chapter 29",
+   [
+    "2713"
+   ],
+   []
+  ],
+  [
+   "29 U.S.C. chapter 20",
+   [
+    "1851"
+   ],
+   [
+    "1851"
+   ]
+  ],
+  [
+   "29 U.S.C. chapter 8",
+   [
+    "216"
+   ],
+   []
+  ],
+  [
+   "30 U.S.C. chapter 22",
+   [
+    "820"
+   ],
+   [
+    "820"
+   ]
+  ],
+  [
+   "34 U.S.C. chapter 407",
+   [],
+   []
+  ],
+  [
+   "34 U.S.C. chapter 101",
+   [],
+   [
+    "10231"
+   ]
+  ],
+  [
+   "36 U.S.C. chapter 1541",
+   [],
+   []
+  ],
+  [
+   "36 U.S.C. chapter 202",
+   [],
+   []
+  ],
+  [
+   "42 U.S.C. chapter 102",
+   [],
+   []
+  ],
+  [
+   "42 U.S.C. chapter 108",
+   [],
+   []
+  ],
+  [
+   "42 U.S.C. chapter 152",
+   [],
+   []
+  ],
+  [
+   "43 U.S.C. chapter 15",
+   [],
+   []
+  ],
+  [
+   "46 U.S.C. chapter 109",
+   [],
+   []
+  ],
+  [
+   "42 U.S.C. chapter 6A",
+   [],
+   [
+    "262",
+    "263a",
+    "271"
+   ]
+  ],
+  [
+   "49 U.S.C. chapter 105",
+   [],
+   []
+  ],
+  [
+   "49 U.S.C. chapter 11",
+   [
+    "1155"
+   ],
+   []
+  ],
+  [
+   "54 U.S.C. chapter 2001",
+   [],
+   []
+  ],
+  [
+   "50 U.S.C. chapter 33",
+   [],
+   []
+  ],
+  [
+   "50 U.S.C. chapter 57",
+   [],
+   []
+  ],
+  [
+   "7 U.S.C. chapter 10",
+   [
+    "254"
+   ],
+   []
+  ],
+  [
+   "7 U.S.C. chapter 54",
+   [
+    "2149"
+   ],
+   [
+    "2149"
+   ]
+  ],
+  [
+   "7 U.S.C. chapter 83",
+   [],
+   []
+  ],
+  [
+   "8 U.S.C. chapter 12",
+   [],
+   [
+    "1253",
+    "1306",
+    "1324",
+    "1325",
+    "1326"
+   ]
+  ]
+ ],
+ "shapes": {
+  "benefits, grants or spending": 4,
+  "government organization or personnel": 6,
+  "other: measurement and time standards": 1,
+  "agency rules program": 13,
+  "trade, customs or export control": 2,
+  "criminal code": 6,
+  "other: treatment of women prisoners": 1,
+  "national security or emergency powers": 2,
+  "ceremonial or charters": 2,
+  "repealed or empty": 1,
+  "federal lands, waters or places": 1,
+  "courts, procedure or remedies": 1
+ },
+ "status terms": {
+  "10 U.S.C. chapter 1607": [],
+  "14 U.S.C. chapter 41": [],
+  "10 U.S.C. chapter 757": [],
+  "15 U.S.C. chapter 6": [],
+  "16 U.S.C. chapter 1C": [],
+  "17 U.S.C. chapter 6": [],
+  "18 U.S.C. chapter 1": [],
+  "18 U.S.C. chapter 317": [],
+  "18 U.S.C. chapter 44": [
+   "restricted ammunition"
+  ],
+  "18 U.S.C. chapter 47": [],
+  "18 U.S.C. chapter 63": [],
+  "18 U.S.C. chapter 95": [],
+  "1 U.S.C. chapter 3": [],
+  "21 U.S.C. chapter 13": [
+   "controlled substances",
+   "controlled substance analogues",
+   "listed chemicals"
+  ],
+  "21 U.S.C. chapter 9": [
+   "adulterated",
+   "misbranded",
+   "banned"
+  ],
+  "24 U.S.C. chapter 4": [],
+  "22 U.S.C. chapter 10": [],
+  "25 U.S.C. chapter 29": [],
+  "29 U.S.C. chapter 20": [],
+  "29 U.S.C. chapter 8": [],
+  "30 U.S.C. chapter 22": [],
+  "34 U.S.C. chapter 407": [],
+  "34 U.S.C. chapter 101": [],
+  "36 U.S.C. chapter 1541": [],
+  "36 U.S.C. chapter 202": [],
+  "42 U.S.C. chapter 102": [],
+  "42 U.S.C. chapter 108": [],
+  "42 U.S.C. chapter 152": [],
+  "43 U.S.C. chapter 15": [],
+  "46 U.S.C. chapter 109": [],
+  "42 U.S.C. chapter 6A": [],
+  "49 U.S.C. chapter 105": [],
+  "49 U.S.C. chapter 11": [],
+  "54 U.S.C. chapter 2001": [],
+  "50 U.S.C. chapter 33": [],
+  "50 U.S.C. chapter 57": [],
+  "7 U.S.C. chapter 10": [],
+  "7 U.S.C. chapter 54": [],
+  "7 U.S.C. chapter 83": [],
+  "8 U.S.C. chapter 12": [
+   "inadmissible",
+   "deportable"
+  ]
+ },
+ "administered_by": {
+  "10 U.S.C. chapter 1607": [],
+  "14 U.S.C. chapter 41": [
+   "Coast Guard"
+  ],
+  "10 U.S.C. chapter 757": [],
+  "15 U.S.C. chapter 6": [
+   "United States Metric Board",
+   "Secretary of Commerce",
+   "Secretary of Transportation",
+   "United States attorneys"
+  ],
+  "16 U.S.C. chapter 1C": [],
+  "17 U.S.C. chapter 6": [],
+  "18 U.S.C. chapter 1": [],
+  "18 U.S.C. chapter 317": [
+   "Board of Advisers"
+  ],
+  "18 U.S.C. chapter 44": [],
+  "18 U.S.C. chapter 47": [],
+  "18 U.S.C. chapter 63": [],
+  "18 U.S.C. chapter 95": [],
+  "1 U.S.C. chapter 3": [
+   "House Committee on the Judiciary",
+   "Joint Committee on Printing"
+  ],
+  "21 U.S.C. chapter 13": [
+   "Attorney General",
+   "Secretary of the Treasury"
+  ],
+  "21 U.S.C. chapter 9": [
+   "Food and Drug Administration",
+   "U.S. Customs and Border Protection",
+   "Federal Trade Commission",
+   "Secretary, whose department is unclear from the headings"
+  ],
+  "24 U.S.C. chapter 4": [],
+  "22 U.S.C. chapter 10": [
+   "Chairman of the National Munitions Control Board"
+  ],
+  "25 U.S.C. chapter 29": [
+   "National Indian Gaming Commission",
+   "Chairman of the National Indian Gaming Commission"
+  ],
+  "29 U.S.C. chapter 20": [],
+  "29 U.S.C. chapter 8": [],
+  "30 U.S.C. chapter 22": [
+   "Interim Compliance Panel",
+   "Federal Mine Safety and Health Review Commission",
+   "Solicitor of Labor"
+  ],
+  "34 U.S.C. chapter 407": [],
+  "34 U.S.C. chapter 101": [
+   "Office of Justice Programs",
+   "Assistant Attorney General",
+   "National Institute of Justice",
+   "Bureau of Justice Statistics",
+   "Bureau of Justice Assistance",
+   "Federal Bureau of Investigation",
+   "Office on Violence Against Women"
+  ],
+  "36 U.S.C. chapter 1541": [],
+  "36 U.S.C. chapter 202": [],
+  "42 U.S.C. chapter 102": [],
+  "42 U.S.C. chapter 108": [
+   "Office of Civilian Radioactive Waste Management",
+   "Nuclear Waste Negotiator",
+   "Monitored Retrievable Storage Commission",
+   "Nuclear Waste Technical Review Board"
+  ],
+  "42 U.S.C. chapter 152": [
+   "Federal Trade Commission",
+   "Office of Management and Budget",
+   "United States International Development Finance Corporation",
+   "United States Trade and Development Agency",
+   "International Clean Energy Foundation",
+   "Department of State"
+  ],
+  "43 U.S.C. chapter 15": [],
+  "46 U.S.C. chapter 109": [],
+  "42 U.S.C. chapter 6A": [
+   "Department of Health and Human Services",
+   "Public Health Service",
+   "Surgeon General",
+   "Centers for Disease Control and Prevention",
+   "Health Resources and Services Administration",
+   "National Institutes of Health and its institutes and centers",
+   "Substance Abuse and Mental Health Services Administration",
+   "Biomedical Advanced Research and Development Authority",
+   "Advanced Research Projects Agency–Health",
+   "Environmental Protection Agency",
+   "Office of the National Coordinator for Health Information Technology",
+   "Office of Pandemic Preparedness and Response Policy"
+  ],
+  "49 U.S.C. chapter 105": [],
+  "49 U.S.C. chapter 11": [
+   "National Transportation Safety Board"
+  ],
+  "54 U.S.C. chapter 2001": [
+   "Secretary, whose department is unclear from the headings",
+   "Federal interagency council on outdoor recreation"
+  ],
+  "50 U.S.C. chapter 33": [
+   "Congress"
+  ],
+  "50 U.S.C. chapter 57": [
+   "Administrator of the War Shipping Administration"
+  ],
+  "7 U.S.C. chapter 10": [
+   "Secretary"
+  ],
+  "7 U.S.C. chapter 54": [
+   "Secretary of Agriculture"
+  ],
+  "7 U.S.C. chapter 83": [
+   "Foreign Agricultural Service"
+  ],
+  "8 U.S.C. chapter 12": [
+   "Department of Homeland Security",
+   "Attorney General",
+   "Secretary of State",
+   "Immigration officers",
+   "Office of Refugee Resettlement"
+  ]
+ },
+ "part label x keyed duty call": {
+  "private / duty yes": 76,
+  "internal / duty no": 6,
+  "mixed / duty no": 6,
+  "private / duty no": 12,
+  "unclear / duty no": 2,
+  "unclear / duty yes": 2,
+  "mixed / duty yes": 3
+ },
+ "keyed duty sections in parts labelled internal": [],
+ "parts labelled vs listed": [
+  [
+   "10 CFR chapter X",
+   27,
+   27
+  ],
+  [
+   "10 CFR chapter I",
+   56,
+   56
+  ],
+  [
+   "14 CFR chapter I",
+   92,
+   92
+  ],
+  [
+   "27 CFR chapter I",
+   38,
+   38
+  ],
+  [
+   "29 CFR chapter XVII",
+   49,
+   49
+  ],
+  [
+   "31 CFR chapter V",
+   48,
+   48
+  ],
+  [
+   "30 CFR chapter I",
+   44,
+   44
+  ],
+  [
+   "21 CFR chapter I",
+   250,
+   250
+  ],
+  [
+   "33 CFR chapter I",
+   109,
+   110
+  ],
+  [
+   "42 CFR chapter IV",
+   69,
+   69
+  ],
+  [
+   "49 CFR chapter I",
+   29,
+   29
+  ],
+  [
+   "47 CFR chapter I",
+   60,
+   60
+  ],
+  [
+   "7 CFR chapter IX",
+   34,
+   34
+  ],
+  [
+   "46 CFR chapter I",
+   175,
+   161
+  ],
+  [
+   "40 CFR chapter I",
+   353,
+   353
+  ]
+ ]
+}

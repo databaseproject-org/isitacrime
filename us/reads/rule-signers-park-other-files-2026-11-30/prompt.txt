@@ -1,0 +1,14 @@
+You help find who signed a National Park Service superintendent's compendium. For each park unit in the JSON list at the end, the compendium itself (its URL is given) prints no signer's name. The "window" holds excerpts of OTHER files fetched from the same park's website: its laws-and-policies page, documents linked from it or from the compendium (PDF copies, signature pages, appendices, older editions), each headed "=== FILE <url> ===". Lines near words like "approved", "signed", "superintendent" are kept; "[...]" marks skipped text; "[image: ...]" is an image's alt text.
+
+Decide whether any of these files names the official who signed or approved THIS compendium (the same compendium, the same edition, e.g. a signed PDF copy or a signature page of it, or a laws page saying "the compendium was approved by Superintendent X on <date>"). Do NOT use:
+- an older or different edition (another year), a different document (a closure order, a permit, a fire plan, a general management plan), or a different park's compendium, unless the text ties that signature to this compendium edition;
+- a person named only as a contact, author, or the person comments go to; a "Superintendent" with no name.
+If the only signed document is another edition, report status "not printed" and describe it in note (its year and signer, so the old edition is visible).
+
+Report names, titles and dates exactly as printed.
+
+Answer with JSON only, in this shape:
+{"docs": [{"doc_id": "...", "status": "named" | "not printed", "signers": [{"official_name_printed": "...", "official_title_printed": "..." or null, "signed_date_printed": "..." or null, "where_found": "approval line" | "signature block" | "digital signature stamp" | "/s/ signature line" | "image alt text" | "statement in text", "found_in_url": "<the FILE url>", "quote": "under 30 words"}], "note": "short"}]}
+One entry per unit, in the order given; "signers" is [] when status is "not printed".
+
+Units:

@@ -1,0 +1,34 @@
+{
+ "exact": 0.915,
+ "exact_n": "183 of 200",
+ "block_decision": 0.95,
+ "confusion": {
+  "P->P": 39,
+  "D->D": 84,
+  "X->X": 33,
+  "P->D": 3,
+  "D->X": 5,
+  "E->E": 12,
+  "G->G": 15,
+  "X->D": 1,
+  "G->P": 1,
+  "P->X": 3,
+  "G->D": 2,
+  "D->P": 2
+ },
+ "wrong_blocks": [
+  "us:cfr:48:52.247-50",
+  "us:cfr:4:82.2"
+ ],
+ "missed_blocks": [
+  "us:cfr:10:770.6",
+  "us:cfr:33:174.125",
+  "us:cfr:42:136.507",
+  "us:cfr:47:1.42",
+  "us:cfr:48:1515.404-473",
+  "us:cfr:48:1819.7204",
+  "us:cfr:48:3024.102-70",
+  "us:cfr:48:48.105"
+ ],
+ "met_accuracy_threshold": true
+}

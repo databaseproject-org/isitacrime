@@ -1,0 +1,789 @@
+[
+ {
+  "def_id": "7 U.S.C. 8401(g)(1)(A)(ii)(I)",
+  "term": "overlap agents and toxins",
+  "section": "7 U.S.C. 8401",
+  "par": "(g)(1)(A)(ii)(I)",
+  "anc": [
+   "[(g)(1)(A)(ii)] For purposes of this section:"
+  ],
+  "head": "[(g)(1)(A)(ii)(I)] (I) The term \"overlap agents and toxins\" means biological agents and toxins that—\n[(g)(1)(A)(ii)(I)(aa)] (aa) are listed pursuant to subsection (a)(1); and\n[(g)(1)(A)(ii)(I)(bb)] (bb) are listed pursuant to section 262a(a)(1) of title 42.",
+  "pointers": [
+   "[(g)(1)(A)(ii)(I)(aa)] (aa) are listed pursuant to subsection (a)(1); and",
+   "[(g)(1)(A)(ii)(I)(bb)] (bb) are listed pursuant to section 262a(a)(1) of title 42."
+  ],
+  "uses": [
+   [
+    "18 U.S.C. 175b(b)(2)",
+    "transfers a biological agent or toxin listed pursuant to section 212(a)(1) of the Agricult",
+    "7 U.S.C. 8401(e)(2)(C)(i)",
+    "(C)(i) in the case of listed agents and toxins that are not overlap agents and toxins (as defined in subsection (g)(1)(A)(ii)), limit or deny access to such age"
+   ],
+   [
+    "18 U.S.C. 175b(b)(2)",
+    "transfers a biological agent or toxin listed pursuant to section 212(a)(1) of the Agricult",
+    "7 U.S.C. 8401(g)(1)(A)(i)",
+    "In the case of overlap agents and toxins, exemptions from the applicability of provisions of regulations under subsection (b) or (c) may be granted only to the "
+   ],
+   [
+    "18 U.S.C. 175b(b)(2)",
+    "transfers a biological agent or toxin listed pursuant to section 212(a)(1) of the Agricult",
+    "7 U.S.C. 8401(l)(4)",
+    "(4) The terms \"overlap agents and toxins\" and \"overlap agent or toxin\" have the meaning given such terms in subsection (g)(1)(A)(ii)."
+   ]
+  ],
+  "answer": {
+   "dtu": "no",
+   "why": "The listed uses concern agency action to \"limit or deny access\", when exemptions \"may be granted\", and a definition cross-reference, rather than the transfers punished by the tier.",
+   "inc": [
+    [
+     "(g)(1)(A)(ii)(I)(aa)",
+     "agency list or designation",
+     "7 U.S.C. 8401(a)(1)"
+    ],
+    [
+     "(g)(1)(A)(ii)(I)(bb)",
+     "agency list or designation",
+     "42 U.S.C. 262a(a)(1)"
+    ]
+   ]
+  }
+ },
+ {
+  "def_id": "29 U.S.C. 1023(a)(3)(D)",
+  "term": "qualified public accountant",
+  "section": "29 U.S.C. 1023",
+  "par": "(a)(3)(D)",
+  "anc": [],
+  "head": "[(a)(3)(D)] (D) For purposes of this subchapter, the term \"qualified public accountant\" means—\n[(a)(3)(D)(i)] (i) a person who is a certified public accountant, certified by a regulatory authority of a State;\n[(a)(3)(D)(ii)] (ii) a person who is a licensed public accountant licensed by a regulatory authority of a State; or\n[(a)(3)(D)(iii)] (iii) a ",
+  "pointers": [
+   "[(a)(3)(D)(iii)] (iii) a person certified by the Secretary as a qualified public accountant in accordance with regulations published by him for a person who practices in States where there is no certification or licensing procedure for accountants."
+  ],
+  "uses": [
+   [
+    "29 U.S.C. 1131(a)",
+    "willfully violates any provision of part 1 of this subtitle, or any regulation or order is",
+    "29 U.S.C. 1023(a)(3)(A)",
+    "(3)(A) Except as provided in subparagraph (C), the administrator of an employee benefit plan shall engage, on behalf of all plan participants, an independent qu"
+   ],
+   [
+    "29 U.S.C. 1131(a)",
+    "willfully violates any provision of part 1 of this subtitle, or any regulation or order is",
+    "29 U.S.C. 1029(b)",
+    "The financial statement and opinion required to be prepared by an independent qualified public accountant pursuant to section 1023(a)(3)(A) of this title, the a"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The definition applies \"For purposes of this subchapter\" and identifies the accountant whom the administrator \"shall engage\" under the listed reporting duty.",
+   "inc": [
+    [
+     "(a)(3)(D)(iii)",
+     "regulation",
+     "not stated"
+    ]
+   ]
+  }
+ },
+ {
+  "def_id": "18 U.S.C. 113(b)(1)",
+  "term": "substantial bodily injury",
+  "section": "18 U.S.C. 113",
+  "par": "(b)(1)",
+  "anc": [
+   "[(b)] (b) Definitions.—In this section—"
+  ],
+  "head": "[(b)(1)] (1) the term \"substantial bodily injury\" means bodily injury which involves—\n[(b)(1)(A)] (A) a temporary but substantial disfigurement; or\n[(b)(1)(B)] (B) a temporary but substantial loss or impairment of the function of any bodily member, organ, or mental faculty;",
+  "pointers": [],
+  "uses": [
+   [
+    "18 U.S.C. 113(a)(7)",
+    "Assault resulting in substantial bodily injury to a spouse or intimate partner, a dating p",
+    "18 U.S.C. 113(a)(7)",
+    "(7) Assault resulting in substantial bodily injury to a spouse or intimate partner, a dating partner, or an individual who has not attained the age of 16 years,"
+   ],
+   [
+    "18 U.S.C. 113(a)(7)",
+    "Assault resulting in substantial bodily injury to a spouse or intimate partner, a dating p",
+    "18 U.S.C. 113",
+    "(a) Whoever, within the special maritime and territorial jurisdiction of the United States, is guilty of an assault shall be punished as follows:\n(1) Assault wi"
+   ],
+   [
+    "18 U.S.C. 1153(a) clause 7",
+    "Assault with intent to commit murder or a violation of section 2241 or 2242",
+    "18 U.S.C. 113(a)(7)",
+    "(7) Assault resulting in substantial bodily injury to a spouse or intimate partner, a dating partner, or an individual who has not attained the age of 16 years,"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The text defines \"substantial bodily injury\" as bodily injury involving specified temporary harms \"In this section\", covering the assault punished by 18 U.S.C. 113(a)(7).",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "18 U.S.C. 2332a(c)(3)",
+  "term": "property",
+  "section": "18 U.S.C. 2332a",
+  "par": "(c)(3)",
+  "anc": [
+   "[(c)] (c) Definitions.—For purposes of this section—"
+  ],
+  "head": "[(c)(3)] (3) the term \"property\" includes all real and personal property.",
+  "pointers": [],
+  "uses": [
+   [
+    "18 U.S.C. 2332a(a)",
+    "without lawful authority, uses, threatens, or attempts or conspires to use, a weapon of ma",
+    "18 U.S.C. 2332a(a)(3)",
+    "(3) against any property that is owned, leased or used by the United States or by any department or agency of the United States, whether the property is within "
+   ],
+   [
+    "18 U.S.C. 2332a(a)",
+    "without lawful authority, uses, threatens, or attempts or conspires to use, a weapon of ma",
+    "18 U.S.C. 2332a(a)(4)",
+    "(4) against any property within the United States that is owned, leased, or used by a foreign government,"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The text says \"property\" includes \"all real and personal property\" \"For purposes of this section\", covering the property targeted by the punished weapon use.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "42 U.S.C. 300j-21(1)",
+  "term": "drinking water cooler",
+  "section": "42 U.S.C. 300j-21",
+  "par": "(1)",
+  "anc": [],
+  "head": "[(1)] The term \"drinking water cooler\" means any mechanical device affixed to drinking water supply plumbing which actively cools water for human consumption.",
+  "pointers": [],
+  "uses": [
+   [
+    "42 U.S.C. 300j-23(b)",
+    "sell in interstate commerce, or manufacture for sale in interstate commerce, any drinking ",
+    "42 U.S.C. 300j-23(b)",
+    "No person may sell in interstate commerce, or manufacture for sale in interstate commerce, any drinking water cooler listed under subsection (a) or any other dr"
+   ],
+   [
+    "42 U.S.C. 300j-23(b)",
+    "sell in interstate commerce, or manufacture for sale in interstate commerce, any drinking ",
+    "42 U.S.C. 300j-23",
+    "The Administrator shall, after notice and opportunity for public comment, identify each brand and model of drinking water cooler which is not lead free, includi"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "\"Any mechanical device affixed to drinking water supply plumbing which actively cools water for human consumption\" defines the drinking water coolers whose sale or manufacture the listed prohibition punishes.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "40 U.S.C. 5104(a)(3)",
+  "term": "explosives",
+  "section": "40 U.S.C. 5104",
+  "par": "(a)(3)",
+  "anc": [
+   "[(a)] (a) Definitions.—In this section—"
+  ],
+  "head": "[(a)(3)] (3) Explosives.—The term \"explosives\" has the meaning given that term in section 841(d) of title 18.",
+  "pointers": [],
+  "uses": [
+   [
+    "40 U.S.C. 5109(a) clause 1",
+    "violating section 5104(e)(1) ... or attempting: may not carry on or have readily accessibl",
+    "40 U.S.C. 5104(e)(1)",
+    "(1) Firearms, dangerous weapons, explosives, or incendiary devices.—An individual or group of individuals—"
+   ],
+   [
+    "40 U.S.C. 5109(a) clause 1",
+    "violating section 5104(e)(1) ... or attempting: may not carry on or have readily accessibl",
+    "40 U.S.C. 5104(e)(1)(A)(i)",
+    "(i) may not carry on or have readily accessible to any individual on the Grounds or in any of the Capitol Buildings a firearm, a dangerous weapon, explosives, o"
+   ],
+   [
+    "40 U.S.C. 5109(a) clause 1",
+    "violating section 5104(e)(1) ... or attempting: may not carry on or have readily accessibl",
+    "40 U.S.C. 5104(e)(1)(A)(ii)",
+    "(ii) may not discharge a firearm or explosives, use a dangerous weapon, or ignite an incendiary device, on the Grounds or in any of the Capitol Buildings; or"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The words \"In this section\" and \"has the meaning given that term in section 841(d) of title 18\" define explosives for the listed carrying and discharge prohibitions in section 5104.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "10 U.S.C. 101(a)(3)",
+  "term": "possessions",
+  "section": "10 U.S.C. 101",
+  "par": "(a)(3)",
+  "anc": [
+   "[(a)] (a) In General.—The following definitions apply in this title:"
+  ],
+  "head": "[(a)(3)] (3) The term \"possessions\" includes the Virgin Islands, Guam, American Samoa, and the Guano Islands, so long as they remain possessions, but does not include any Commonwealth.",
+  "pointers": [],
+  "uses": [
+   [
+    "10 U.S.C. 847(a)(1)",
+    "willfully neglects or refuses to appear; or willfully refuses to qualify as a witness or t",
+    "10 U.S.C. 847(b)",
+    "(b) Any person who commits an offense named in subsection (a) shall be tried on indictment or information in a United States district court or in a court of ori"
+   ]
+  ],
+  "answer": {
+   "dtu": "no",
+   "why": "The term appears only in the court jurisdiction clause, \"in any of the Commonwealths or possessions of the United States,\" rather than in the punished refusal to appear, testify, or produce evidence.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "15 U.S.C. 78lll(5)",
+  "term": "debtor",
+  "section": "15 U.S.C. 78lll",
+  "par": "(5)",
+  "anc": [],
+  "head": "[(5)] The term \"debtor\" means a member of SIPC with respect to whom an application for a protective decree has been filed under section 78eee(a)(3) of this title or a direct payment procedure has been instituted under section 78fff–4(b) of this title.",
+  "pointers": [],
+  "uses": [
+   [
+    "15 U.S.C. 78jjj(c)(1)(C)",
+    "fraudulently or with intent to defeat this chapter",
+    "15 U.S.C. 78jjj(c)(1)(C)(i)",
+    "(i) conceals or transfers any property belonging to the estate of a debtor;"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The definition of \"debtor\" as \"a member of SIPC\" subject to the specified proceedings supplies the meaning used in concealing or transferring \"property belonging to the estate of a debtor\".",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "18 U.S.C. 832(d)(3)",
+  "term": "foreign terrorist power",
+  "section": "18 U.S.C. 832",
+  "par": "(d)(3)",
+  "anc": [
+   "[(d)] (d) As used in this section—"
+  ],
+  "head": "[(d)(3)] (3) \"foreign terrorist power\" means a terrorist organization designated under section 219 of the Immigration and Nationality Act, or a state sponsor of terrorism designated under section 6(j) of the Export Administration Act of 1979 or section 620A of the Foreign Assistance Act of 1961; and",
+  "pointers": [
+   "[(d)(3)] (3) \"foreign terrorist power\" means a terrorist organization designated under section 219 of the Immigration and Nationality Act, or a state sponsor of terrorism designated under section 6(j) of the Export Administration Act of 1979 or section 620A of"
+  ],
+  "uses": [
+   [
+    "18 U.S.C. 832(a) clause 1",
+    "willfully participates in ... a nuclear weapons program or other weapons of mass destructi",
+    "18 U.S.C. 832(a)",
+    "(a) Whoever, within the United States or subject to the jurisdiction of the United States, willfully participates in or knowingly provides material support or r"
+   ],
+   [
+    "18 U.S.C. 832(a) clause 1",
+    "willfully participates in ... a nuclear weapons program or other weapons of mass destructi",
+    "18 U.S.C. 832",
+    "(a) Whoever, within the United States or subject to the jurisdiction of the United States, willfully participates in or knowingly provides material support or r"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The text defines \"foreign terrorist power\" through designated organizations or states and applies \"in this section\", including the participation offense in subsection (a).",
+   "inc": [
+    [
+     "(d)(3)",
+     "agency list or designation",
+     "Immigration and Nationality Act, section 219"
+    ]
+   ]
+  }
+ },
+ {
+  "def_id": "15 U.S.C. 78c(a)(56)",
+  "term": "security futures product",
+  "section": "15 U.S.C. 78c",
+  "par": "(a)(56)",
+  "anc": [
+   "[(a)] When used in this chapter, unless the context otherwise requires—"
+  ],
+  "head": "[(a)(56)] (56) The term \"security futures product\" means a security future or any put, call, straddle, option, or privilege on any security future.",
+  "pointers": [],
+  "uses": [
+   [
+    "15 U.S.C. 78ff(a)",
+    "willfully violates any provision of this chapter (other than section 78dd-1 ...), or any r",
+    "15 U.S.C. 78o(b)(11)(A)(i)",
+    "(i) Contents of notice.—Notwithstanding paragraphs (1) and (2), a broker or dealer required to register only because it effects transactions in security futures"
+   ],
+   [
+    "15 U.S.C. 78ff(a)",
+    "willfully violates any provision of this chapter (other than section 78dd-1 ...), or any r",
+    "15 U.S.C. 78o(b)(11)(B)",
+    "(B) Exemptions for registered brokers and dealers.—A broker or dealer registered pursuant to the requirements of subparagraph (A) shall be exempt from the follo"
+   ],
+   [
+    "15 U.S.C. 78ff(a)",
+    "willfully violates any provision of this chapter (other than section 78dd-1 ...), or any r",
+    "15 U.S.C. 78o(b)(12)(A)(iii)",
+    "(iii) does not directly accept or solicit orders from public customers or provide advice to public customers in connection with the trading of security futures "
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The chapter-wide definition identifies the products determining eligibility for the registration route in 15 U.S.C. 78o(b)(11)(A)(i), under which a dealer \"may not register\" unless the membership requirement is met.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "12 U.S.C. 25a(c)(3)",
+  "term": "lottery ticket",
+  "section": "12 U.S.C. 25a",
+  "par": "(c)(3)",
+  "anc": [
+   "[(c)] As used in this section—"
+  ],
+  "head": "[(c)(3)] (3) The term \"lottery ticket\" includes any right, privilege, or possibility (and any ticket, receipt, record, or other evidence of any such right, privilege, or possibility) of becoming a winner in a lottery.",
+  "pointers": [],
+  "uses": [
+   [
+    "18 U.S.C. 1306",
+    "Whoever knowingly violates section 5136A of the Revised Statutes of the United States, sec",
+    "12 U.S.C. 25a(a)(1)",
+    "(1) deal in lottery tickets;"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The definition includes a \"right, privilege, or possibility\" of becoming a lottery winner, and \"As used in this section\" reaches the listed prohibition on dealing in lottery tickets.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "8 U.S.C. 1375a(e)(6)(A)",
+  "term": "personal contact information",
+  "section": "8 U.S.C. 1375a",
+  "par": "(e)(6)(A)",
+  "anc": [
+   "[(e)] In this section:"
+  ],
+  "head": "[(e)(6)(A)] The term \"personal contact information\" means information, or a forum to obtain such information, that would permit individuals to contact each other, including—\n[(e)(6)(A)(i)] (i) the name or residential, postal, electronic mail, or instant message address of an individual;\n[(e)(6)(A)(ii)] (ii) the telephone, pager, cellphone, or fax n",
+  "pointers": [],
+  "uses": [
+   [
+    "8 U.S.C. 1375a(d)(5)(B)(i)(I)",
+    "an international marriage broker that, in circumstances in or affecting interstate or fore",
+    "8 U.S.C. 1375a(d)(2)(A)(ii)",
+    "Each international marriage broker shall also collect the background information listed in subparagraph (B) about the United States client to whom the personal "
+   ],
+   [
+    "8 U.S.C. 1375a(d)(5)(B)(i)(I)",
+    "an international marriage broker that, in circumstances in or affecting interstate or fore",
+    "8 U.S.C. 1375a(d)(3)(A)",
+    "An international marriage broker shall not provide any United States client or representative with the personal contact information of any foreign national clie"
+   ],
+   [
+    "8 U.S.C. 1375a(d)(5)(B)(i)(I)",
+    "an international marriage broker that, in circumstances in or affecting interstate or fore",
+    "8 U.S.C. 1375a(d)(3)(A)(iv)",
+    "(iv) received from the foreign national client a signed, written consent, in the foreign national client's primary language, to release the foreign national cli"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "\"In this section\" defines \"personal contact information\" covered by the broker's punished collection, disclosure, and consent duties.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "18 U.S.C. 1169(c)(4)",
+  "term": "local law enforcement agency",
+  "section": "18 U.S.C. 1169",
+  "par": "(c)(4)",
+  "anc": [
+   "[(c)] (c) For purposes of this section, the term—"
+  ],
+  "head": "[(c)(4)] (4) \"local law enforcement agency\" means that Federal, tribal, or State law enforcement agency that has the primary responsibility for the investigation of an instance of alleged child abuse within the portion of Indian country involved.",
+  "pointers": [],
+  "uses": [
+   [
+    "18 U.S.C. 1169(a)",
+    "fails to immediately report such abuse or actions described in paragraph (2) to the local ",
+    "18 U.S.C. 1169(a)(3)",
+    "(3) fails to immediately report such abuse or actions described in paragraph (2) to the local child protective services agency or local law enforcement agency,"
+   ],
+   [
+    "18 U.S.C. 1169(a)",
+    "fails to immediately report such abuse or actions described in paragraph (2) to the local ",
+    "18 U.S.C. 1169",
+    "(a) Any person who—\n(1) is a—\n(A) physician, surgeon, dentist, podiatrist, chiropractor, nurse, dental hygienist, optometrist, medical examiner, emergency medic"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The text identifies the agency with \"primary responsibility for the investigation of an instance of alleged child abuse\" for this section, defining a recipient of the report whose omission is punished.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "18 U.S.C. 1029(e)(3)",
+  "term": "unauthorized access device",
+  "section": "18 U.S.C. 1029",
+  "par": "(e)(3)",
+  "anc": [
+   "[(e)] (e) As used in this section—"
+  ],
+  "head": "[(e)(3)] (3) the term \"unauthorized access device\" means any access device that is lost, stolen, expired, revoked, canceled, or obtained with intent to defraud;",
+  "pointers": [],
+  "uses": [
+   [
+    "18 U.S.C. 1029(a)(1)",
+    "produces, uses, or traffics in ... counterfeit access devices; possesses fifteen or more d",
+    "18 U.S.C. 1029(a)(2)",
+    "(2) knowingly and with intent to defraud traffics in or uses one or more unauthorized access devices during any one-year period, and by such conduct obtains any"
+   ],
+   [
+    "18 U.S.C. 1029(a)(1)",
+    "produces, uses, or traffics in ... counterfeit access devices; possesses fifteen or more d",
+    "18 U.S.C. 1029(a)(3)",
+    "(3) knowingly and with intent to defraud possesses fifteen or more devices which are counterfeit or unauthorized access devices;"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The definition covers devices that are \"lost, stolen, expired, revoked, canceled, or obtained with intent to defraud\" and applies \"As used in this section\" to the punished possession of fifteen or more unauthorized acces",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "42 U.S.C. 5195a(a)(3)",
+  "term": "emergency preparedness",
+  "section": "42 U.S.C. 5195a",
+  "par": "(a)(3)",
+  "anc": [
+   "[(a)] For purposes of this subchapter only:"
+  ],
+  "head": "[(a)(3)] The term \"emergency preparedness\" means all those activities and measures designed or undertaken to prepare for or minimize the effects of a hazard upon the civilian population, to deal with the immediate emergency conditions which would be created by the hazard, and to effectuate emergency repairs to, or the emergency restoration of, vita",
+  "pointers": [
+   "[(a)(3)(B)] (B) Measures to be undertaken during a hazard (including the enforcement of passive defense regulations prescribed by duly established military or civil authorities, the evacuation of personnel to shelter areas, the control of traffic and panic, an"
+  ],
+  "uses": [
+   [
+    "42 U.S.C. 5197a(d)",
+    "having falsely taken such oath",
+    "42 U.S.C. 5197a(d)",
+    "Each Federal employee of the Federal Emergency Management Agency acting under the authority of this subchapter, except the subjects of the United Kingdom and ci"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The definition applies \"For purposes of this subchapter only\" and identifies the organizations whose appointees must take the oath that the listed tier punishes taking falsely.",
+   "inc": [
+    [
+     "(a)(3)(B)",
+     "regulation",
+     "not stated"
+    ]
+   ]
+  }
+ },
+ {
+  "def_id": "42 U.S.C. 3537a(e)(3)",
+  "term": "covered selection information",
+  "section": "42 U.S.C. 3537a",
+  "par": "(e)(3)",
+  "anc": [
+   "[(e)] For purposes of this section:"
+  ],
+  "head": "[(e)(3)] The term \"covered selection information\" means—\n[(e)(3)(A)] (A) any information that is contained in any application or request for assistance, or any information regarding the decision of the Secretary to make available assistance or other information that is determined by the Secretary to be information that is not generally available to",
+  "pointers": [
+   "[(e)(3)(A)] (A) any information that is contained in any application or request for assistance, or any information regarding the decision of the Secretary to make available assistance or other information that is determined by the Secretary to be information t",
+   "[(e)(3)(B)] (B) any information that is required by statute, regulation, or order to be confidential."
+  ],
+  "uses": [
+   [
+    "42 U.S.C. 3537a(d)",
+    "making a disclosure prohibited by subsection (a) to any applicant, or any officer, employe",
+    "42 U.S.C. 3537a(a)",
+    "During any selection process, no officer or employee of the Department of Housing and Urban Development shall knowingly disclose any covered selection informati"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "\"For purposes of this section\" applies the definition of \"covered selection information\" to the disclosures prohibited by subsection (a) and punished under subsection (d).",
+   "inc": [
+    [
+     "(e)(3)(B)",
+     "regulation",
+     "not stated"
+    ]
+   ]
+  }
+ },
+ {
+  "def_id": "18 U.S.C. 1093(3)",
+  "term": "incites",
+  "section": "18 U.S.C. 1093",
+  "par": "(3)",
+  "anc": [],
+  "head": "[(3)] (3) the term \"incites\" means urges another to engage imminently in conduct in circumstances under which there is a substantial likelihood of imminently causing such conduct;",
+  "pointers": [],
+  "uses": [
+   [
+    "18 U.S.C. 1091(c)",
+    "directly and publicly incites another to violate subsection (a)",
+    "18 U.S.C. 1091(c)",
+    "(c) Incitement Offense.—Whoever directly and publicly incites another to violate subsection (a) shall be fined not more than $500,000 or imprisoned not more tha"
+   ],
+   [
+    "18 U.S.C. 1091(c)",
+    "directly and publicly incites another to violate subsection (a)",
+    "18 U.S.C. 1091",
+    "(a) Basic Offense.—Whoever, whether in time of peace or in time of war and with the specific intent to destroy, in whole or in substantial part, a national, eth"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The text defines \"incites\" as \"urges another to engage imminently in conduct,\" matching the prohibition on conduct that \"directly and publicly incites another to violate subsection (a).\"",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "18 U.S.C. 1030(e)(11)",
+  "term": "loss",
+  "section": "18 U.S.C. 1030",
+  "par": "(e)(11)",
+  "anc": [
+   "[(e)] (e) As used in this section—"
+  ],
+  "head": "[(e)(11)] (11) the term \"loss\" means any reasonable cost to any victim, including the cost of responding to an offense, conducting a damage assessment, and restoring the data, program, system, or information to its condition prior to the offense, and any revenue lost, cost incurred, or other consequential damages incurred because of interruption of",
+  "pointers": [],
+  "uses": [
+   [
+    "18 U.S.C. 1030(a)(2)",
+    "intentionally accesses a computer without authorization or exceeds authorized access, and ",
+    "18 U.S.C. 1030(a)(5)(C)",
+    "(C) intentionally accesses a protected computer without authorization, and as a result of such conduct, causes damage and loss."
+   ],
+   [
+    "18 U.S.C. 1030(a)(2)",
+    "intentionally accesses a computer without authorization or exceeds authorized access, and ",
+    "18 U.S.C. 1030",
+    "(a) Whoever—\n(1) having knowingly accessed a computer without authorization or exceeding authorized access, and by means of such conduct having obtained informa"
+   ],
+   [
+    "18 U.S.C. 1030(a)(5)(B)",
+    "intentionally accesses a protected computer without authorization, and as a result of such",
+    "18 U.S.C. 1030(c)(4)(A)(i)(I)",
+    "(I) loss to 1 or more persons during any 1-year period (and, for purposes of an investigation, prosecution, or other proceeding brought by the United States onl"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The definition of loss as \"any reasonable cost to any victim\" applies \"in this section\" to the punished conduct that \"causes damage and loss.\"",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "33 U.S.C. 1362(21)(A)",
+  "term": "coastal recreation waters",
+  "section": "33 U.S.C. 1362",
+  "par": "(21)(A)",
+  "anc": [
+   "[(21)] (21) Coastal recreation waters.—"
+  ],
+  "head": "[(21)(A)] (A) In general.—The term \"coastal recreation waters\" means—\n[(21)(A)(i)] (i) the Great Lakes; and\n[(21)(A)(ii)] (ii) marine coastal waters (including coastal estuaries) that are designated under section 1313(c) of this title by a State for use for swimming, bathing, surfing, or similar water contact activities.",
+  "pointers": [
+   "[(21)(A)(ii)] (ii) marine coastal waters (including coastal estuaries) that are designated under section 1313(c) of this title by a State for use for swimming, bathing, surfing, or similar water contact activities."
+  ],
+  "uses": [
+   [
+    "33 U.S.C. 1319(c)(3)(A)",
+    "knowingly violates section 1311, 1312, 1313, ... or 1345 ... and who knows at that time th",
+    "33 U.S.C. 1313(i)(1)(A)",
+    "Not later than 42 months after October 10, 2000, each State having coastal recreation waters shall adopt and submit to the Administrator water quality criteria "
+   ],
+   [
+    "33 U.S.C. 1319(c)(3)(A)",
+    "knowingly violates section 1311, 1312, 1313, ... or 1345 ... and who knows at that time th",
+    "33 U.S.C. 1313(i)(1)(B)",
+    "Not later than 36 months after the date of publication by the Administrator of new or revised water quality criteria under section 1314(a)(9) of this title, eac"
+   ],
+   [
+    "33 U.S.C. 1319(c)(3)(A)",
+    "knowingly violates section 1311, 1312, 1313, ... or 1345 ... and who knows at that time th",
+    "33 U.S.C. 1313(i)(2)(A)",
+    "If a State fails to adopt water quality criteria and standards in accordance with paragraph (1)(A) that are as protective of human health as the criteria for pa"
+   ]
+  ],
+  "answer": {
+   "dtu": "no",
+   "why": "The listed uses concern governmental duties, \"each State having coastal recreation waters shall adopt and submit\" standards and \"the Administrator shall promptly propose regulations,\" rather than punished conduct.",
+   "inc": [
+    [
+     "(21)(A)(ii)",
+     "agency list or designation",
+     "33 U.S.C. 1313(c)"
+    ]
+   ]
+  }
+ },
+ {
+  "def_id": "42 U.S.C. 5402(16)",
+  "term": "consensus standards development process",
+  "section": "42 U.S.C. 5402",
+  "par": "(16)",
+  "anc": [],
+  "head": "[(16)] (16) \"consensus standards development process\" means the process by which additions, revisions, and interpretations to the Federal manufactured home construction and safety standards and enforcement regulations shall be developed and recommended to the Secretary by the consensus committee;",
+  "pointers": [
+   "[(16)] (16) \"consensus standards development process\" means the process by which additions, revisions, and interpretations to the Federal manufactured home construction and safety standards and enforcement regulations shall be developed and recommended to the "
+  ],
+  "uses": [
+   [
+    "42 U.S.C. 5420",
+    "who knowingly and willfully fails to report a violation of any construction or safety stan",
+    "42 U.S.C. 5403(a)(1)(B)",
+    "(B) except as provided in subsection (b), shall be established in accordance with the consensus standards development process."
+   ],
+   [
+    "42 U.S.C. 5420",
+    "who knowingly and willfully fails to report a violation of any construction or safety stan",
+    "42 U.S.C. 5403(a)(2)(A)(ii)(II)",
+    "(II) administer the consensus standards development process until the termination of that agreement; and"
+   ]
+  ],
+  "answer": {
+   "dtu": "no",
+   "why": "The listed uses require standards to be \"established in accordance with the consensus standards development process\" and administration of that process, rather than the punished failure to report a standards violation.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "42 U.S.C. 9601(26)",
+  "term": "transport",
+  "section": "42 U.S.C. 9601",
+  "par": "(26)",
+  "anc": [],
+  "head": "[(26)] (26) The terms \"transport\" or \"transportation\" means 2 the movement of a hazardous substance by any mode, including a hazardous liquid pipeline facility (as defined in section 60101(a) of title 49), and in the case of a hazardous substance which has been accepted for transportation by a common or contract carrier, the term \"transport\" or \"tr",
+  "pointers": [],
+  "uses": [
+   [
+    "42 U.S.C. 9603(c)",
+    "Any person who knowingly fails to notify the Administrator of the existence of any such fa",
+    "42 U.S.C. 9603(c)",
+    "Within one hundred and eighty days after December 11, 1980, any person who owns or operates or who at the time of disposal owned or operated, or who accepted ha"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The definition's \"movement of a hazardous substance by any mode\" defines transport in the provision punishing failure to notify after accepting hazardous substances for transport and selecting a facility.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "42 U.S.C. 3537a(e)(5)",
+  "term": "selection",
+  "section": "42 U.S.C. 3537a",
+  "par": "(e)(5)",
+  "anc": [
+   "[(e)] For purposes of this section:"
+  ],
+  "head": "[(e)(5)] The term \"selection\" means the determination of which applicants for assistance are to receive assistance under the program.",
+  "pointers": [
+   "[(e)(5)] The term \"selection\" means the determination of which applicants for assistance are to receive assistance under the program."
+  ],
+  "uses": [
+   [
+    "42 U.S.C. 3537a(d)",
+    "making a disclosure prohibited by subsection (a) to any applicant, or any officer, employe",
+    "42 U.S.C. 3537a(a)",
+    "During any selection process, no officer or employee of the Department of Housing and Urban Development shall knowingly disclose any covered selection informati"
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The definition applies \"For purposes of this section\" and defines the \"selection\" about which subsection (a) prohibits disclosure.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "42 U.S.C. 262a(l)(8)",
+  "term": "restricted person",
+  "section": "42 U.S.C. 262a",
+  "par": "(l)(8)",
+  "anc": [
+   "[(l)] For purposes of this section:"
+  ],
+  "head": "[(l)(8)] (8) The term \"restricted person\" has the meaning given such term in section 175b of title 18.",
+  "pointers": [],
+  "uses": [
+   [
+    "18 U.S.C. 175b(b)(1)",
+    "transfers a select agent to a person who the transferor knows or has reasonable cause to b",
+    "42 U.S.C. 262a(e)(2)(C)",
+    "(C) deny access to such agents and toxins by individuals whom the Attorney General has identified as restricted persons; and"
+   ],
+   [
+    "18 U.S.C. 175b(b)(1)",
+    "transfers a select agent to a person who the transferor knows or has reasonable cause to b",
+    "42 U.S.C. 262a(e)(3)(B)(i)",
+    "(i) the individual is a restricted person; or"
+   ],
+   [
+    "18 U.S.C. 175b(b)(1)",
+    "transfers a select agent to a person who the transferor knows or has reasonable cause to b",
+    "42 U.S.C. 262a(e)(6)(B)",
+    "Regulations under subsections (b) and (c) shall provide that, in determining whether to deny or revoke registration by a person other than an individual, the Se"
+   ]
+  ],
+  "answer": {
+   "dtu": "no",
+   "why": "The listed uses concern decisions to \"deny access\" or \"deny or revoke registration\" based on restricted status, rather than the transfer to an unregistered person punished by the tier.",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "33 U.S.C. 3801(3)",
+  "term": "Convention",
+  "section": "33 U.S.C. 3801",
+  "par": "(3)",
+  "anc": [],
+  "head": "[(3)] The term \"Convention\" means the International Convention on the Control of Harmful Anti-Fouling Systems on Ships, 2001, including its annexes, and including any amendments to the Convention or annexes which have entered into force for the United States.",
+  "pointers": [],
+  "uses": [
+   [
+    "33 U.S.C. 3851",
+    "knowingly violates paragraph (2), (3), (4), or (5) of section 3841(a) of this title or sec",
+    "33 U.S.C. 3841(a)(5)",
+    "(5) after the Convention enters into force for the United States, to apply or otherwise use in a manner inconsistent with the Convention, an antifouling system "
+   ]
+  ],
+  "answer": {
+   "dtu": "yes",
+   "why": "The definition identifies the Convention and amendments \"which have entered into force for the United States,\" matching the prohibition on use \"in a manner inconsistent with the Convention.\"",
+   "inc": []
+  }
+ },
+ {
+  "def_id": "7 U.S.C. 3402(e)",
+  "term": "processor",
+  "section": "7 U.S.C. 3402",
+  "par": "(e)",
+  "anc": [],
+  "head": "[(e)] (e) The term \"processor\" means any person who commercially produces processed wheat within the United States.",
+  "pointers": [],
+  "uses": [
+   [
+    "7 U.S.C. 3404(c)",
+    "Any such officer or employee of the Department, the Council, or a contracting agency viola",
+    "7 U.S.C. 3404(c)",
+    "providing that processors, distributors of processed wheat, and end product manufacturers shall maintain and make available for inspection by the Secretary or t"
+   ]
+  ],
+  "answer": {
+   "dtu": "no",
+   "why": "The term identifies those who must keep records, but the tier punishes only an \"officer or employee\" for violating the confidentiality clause.",
+   "inc": []
+  }
+ }
+]

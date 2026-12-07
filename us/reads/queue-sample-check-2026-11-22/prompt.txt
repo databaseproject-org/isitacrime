@@ -1,0 +1,44 @@
+# Checking penalty links
+
+
+Assess each listed link between a federal rule and a penalty. Work independently from the supplied material.
+
+## The question, for every item
+
+For each question in the view's `questions` list: **do this penalty's words punish a violation of this CFR section?**
+
+Decide from three things, all in the view:
+1. **The statute's text:** `statute_text_whole` is the penalty section, whole. `provisions_named_text` holds the provisions its words name (for example, the sections under which the regulations it punishes are "prescribed", or the contents of "this chapter"). Read what the penalty punishes and, where it punishes violations of regulations issued under other provisions, what those provisions authorize the agency to regulate.
+2. **The part's authority line:** `authority` lists the statutes the rule says it was issued under. A long list means the part was issued under many grants at once; it does not by itself show that every section of the part was issued under each listed statute.
+3. **The section's own text:** `section_text` (with `heading` and `part_heading`). What duty or prohibition does it impose, on whom, about what? `text_note`, when present, says where the text came from (for example, the last text in force of a section since removed).
+
+Each question has a `kind`. For a **civil** question only the statute's civil-penalty provisions count; for a **criminal** question only its criminal provisions count. A criminal paragraph never makes a civil question yes, and the reverse.
+
+`route_says_penalty_punishes`, `penalty_text_shown`, `scope_phrases` and `excludes` are what the database's route says the penalty reaches. They are a summary, not the law; check them against the statute text.
+
+Answer:
+- **yes**: the penalty's words reach this section's conduct. For a penalty on violating regulations "prescribed under" a grant, that means the section is a regulation the named grant authorizes: its subject is within what that grant lets the agency regulate, and the authority line cites the grant. For a penalty on violating "this chapter" or "this Act, or any regulation issued under it", the section must be a rule issued under that unit. A section that restates or implements a duty the statute itself imposes counts.
+- **no**: the penalty's words do not reach it. For example: the section regulates a subject the named grant does not cover (the authority for its duties is another statute on the line), the penalty is limited to a subject, place, person or kind of rule this section is not, or the section imposes no duty a person could violate.
+- **unclear**: the view does not let you decide either way. Say exactly what is missing.
+
+Also answer, for every question, **`section_has_duty`**: "yes" if the section's text imposes any duty or prohibition on a person outside the government (a regulated party, the public, a licensee, a carrier, an employer) that the person could violate; "no" if it only defines terms, states purpose or scope, describes agency procedure or organization, sets grant or program criteria, or is reserved or empty. Answer this from the section's text alone, whatever the penalty.
+
+Read every section in full. A long authority line proves the part cites the statute. Check whether the statute authorizes rules on the subject of the specific section.
+
+## Output
+
+Write one JSON file (the path you are given), a list with one object per question, in the view's order:
+
+```json
+[{"qid": "<qid from the view>",
+  "answer": "yes" | "no" | "unclear",
+  "section_has_duty": "yes" | "no",
+  "reason": "<one or two plain sentences: why>",
+  "statute_quote": "<the words of statute_text_whole or provisions_named_text your answer rests on, copied exactly>",
+  "section_quote": "<the words of section_text, heading, part_heading or authority your answer rests on, copied exactly>"}]
+```
+
+Copy quotes exactly, in no more than 300 characters each. Include one object per question.
+
+Return only the JSON list. Use the complete input below.
+VIEW:

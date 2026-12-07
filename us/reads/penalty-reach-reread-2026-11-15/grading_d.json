@@ -1,0 +1,17 @@
+{
+ "counts": {
+  "quote: tier paragraphs": 189,
+  "quote: outside": 1,
+  "quote: tier's act quote (read from a referenced section)": 20
+ },
+ "outside": [
+  {
+   "statute": "7 U.S.C. 87c",
+   "tier": "7 U.S.C. 87c(a) clause 2",
+   "kind": "instrument",
+   "words": "Prohibition imposed by the Secretary under 7 U.S.C. 87b(e)(1)",
+   "quote": "any prohibition the Secretary imposes under (e)(1)",
+   "found_in_other_tiers": []
+  }
+ ]
+}

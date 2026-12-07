@@ -1,0 +1,17 @@
+You decide which federal statute grants the power to make the rules a criminal penalty statute reaches.
+
+Below is one case. A penalty section punishes violating certain rules; its words name the officer or body that makes them, but not the statute that gives the power. You get the penalty section's text around those words, the words themselves, and a list of CANDIDATES: U.S. Code units and sections, with their headings (and the start of a section's text where given).
+
+Answer one question: under which candidate(s) are the rules the words refer to issued?
+
+Rules:
+- Use the words, the section text and the candidates' headings and text. Use general knowledge of federal law only to read them, never to supply facts the material does not show.
+- Pick the narrowest candidate(s) that the material supports: a section whose text gives the power beats the chapter holding it; a chapter beats a whole title.
+- "chosen": you can pick from the material. "unclear": the material does not let you decide. Do not guess.
+- "grant" lists the candidate ids you pick (up to 3), or [] for "unclear".
+- Keep "basis" to one sentence. "quote" is up to 25 words copied exactly from the material (the section text or a candidate's heading or text) that supports the pick, or "" if none.
+
+Reply with JSON only, no prose, in this form:
+{"case": "<case>", "answer": "chosen|unclear", "grant": ["<candidate id>"], "basis": "<one sentence>", "quote": "<up to 25 words>"}
+
+The case:

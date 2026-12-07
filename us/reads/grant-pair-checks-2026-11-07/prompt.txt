@@ -1,0 +1,19 @@
+You check which regulations were issued under one federal statute section.
+
+Below is one U.S. Code section (the GRANT: its cite, heading and text) and a list of CFR parts. Each part's authority line cites the grant only through a broad cite, such as "16 U.S.C. 1 et seq.", a range of sections, or a whole chapter, so it is not yet known whether the part was actually issued under this particular section.
+
+For each CFR part, answer one question: was this part (or a substantial share of its rules) issued under the GRANT section, meaning the part's rules carry out a power or duty that this section confers or regulate the subject this section governs?
+
+Rules:
+- Use the grant's text and heading, the part's heading, agency, authority line and section headings. Use general knowledge of federal law only to read them, never to supply facts the material does not show.
+- "yes": the grant section confers rulemaking power, or sets the duty, program or prohibition, that the part's rules carry out, and the part's subject matches it.
+- "no": the grant section deals with a different subject, a different agency's power, or is only a definitions, findings, appropriations, reporting or other provision that no rules carry out; or the part plainly rests on other sections of the Act.
+- "unclear": the material does not let you decide. Do not guess.
+- A broad "et seq." or chapter cite is not evidence by itself either way.
+- Keep "basis" to one sentence. "quote" is up to 20 words copied exactly from the material that best supports the answer (from the grant text or the part's headings or authority line), or "" if none.
+
+Reply with JSON only, no prose, in this form:
+{"grant": "<grant id>", "parts": [{"part": "<part id>", "issued_under": "yes|no|unclear", "basis": "<one sentence>", "quote": "<up to 20 words>"}]}
+Answer every part in the list, in the same order.
+
+The pack:

@@ -1,0 +1,133 @@
+{
+ "scores": {
+  "pages": {
+   "n": 65,
+   "unanswered": 0,
+   "nc_precision": [
+    44,
+    45,
+    97.8,
+    [
+     88.4,
+     99.6
+    ]
+   ],
+   "nc_miss": [
+    0,
+    15,
+    0.0,
+    [
+     -0.0,
+     20.4
+    ]
+   ],
+   "relation": [
+    62,
+    65,
+    95.4,
+    [
+     87.3,
+     98.4
+    ]
+   ],
+   "binds": [
+    65,
+    65,
+    100.0,
+    [
+     94.4,
+     100.0
+    ]
+   ],
+   "reference_nc": 44,
+   "weighted": {
+    "nc_precision": 97.8,
+    "nc_miss": 0.0,
+    "relation": 91.7,
+    "binds": 100.0
+   }
+  },
+  "all": {
+   "n": 65,
+   "unanswered": 0,
+   "nc_precision": [
+    44,
+    45,
+    97.8,
+    [
+     88.4,
+     99.6
+    ]
+   ],
+   "nc_miss": [
+    0,
+    15,
+    0.0,
+    [
+     -0.0,
+     20.4
+    ]
+   ],
+   "relation": [
+    62,
+    65,
+    95.4,
+    [
+     87.3,
+     98.4
+    ]
+   ],
+   "binds": [
+    65,
+    65,
+    100.0,
+    [
+     94.4,
+     100.0
+    ]
+   ],
+   "reference_nc": 44,
+   "weighted": {
+    "nc_precision": 97.8,
+    "nc_miss": 0.0,
+    "relation": 91.7,
+    "binds": 100.0
+   }
+  }
+ },
+ "disagreements": [
+  {
+   "id": "fwsdoc:b320ffbfee7d:0022",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:eef2c5fb06ec:0027",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Using remote controlled devices other than aircraft or vehicles",
+   "nc_check": "50 CFR 27.34 and 27.31 cover aircraft and vehicles. The ban also covers devices outside those classes.",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:0f70ac1f0f3f:0016",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  }
+ ]
+}

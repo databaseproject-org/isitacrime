@@ -1,0 +1,18 @@
+{
+ "sections": 40,
+ "tiers before": 70,
+ "tiers after": 85,
+ "steps before": 18,
+ "steps after": 30,
+ "\"as provided in\" tiers before": 26,
+ "\"as provided in\" tiers after": 0,
+ "\"as provided in\" steps before": 3,
+ "\"as provided in\" steps after": 0,
+ "can't tell before": 26,
+ "can't tell after": 1,
+ "crosswalk: same crime": 41,
+ "crosswalk: same crime, corrected": 25,
+ "crosswalk: old tiers retired": 28,
+ "crosswalk: regrouped": 44,
+ "crosswalk: same crime, unchanged": 16
+}

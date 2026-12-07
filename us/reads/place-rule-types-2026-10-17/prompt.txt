@@ -1,0 +1,105 @@
+# Classifying restrictions on federal land
+
+You are reading place-level rules from federal land agencies: National Park Service superintendent's compendium lines (NPS), Forest Service closure and restriction orders (FS), BLM closure and supplementary-rule notices (BLM), national wildlife refuge regulations (FWS) and Corps of Engineers danger-zone, canal and lock regulations (Corps). Breaking these rules is a federal crime. Identify the acts each entry restricts using the supplied catalogue.
+
+Read each entry and apply the catalogue to the exact words of the rule.
+
+The catalogue's inclusion rule, its "Not:" note and its examples decide. Where these instructions and the catalogue seem to differ, follow the catalogue.
+
+## For each entry
+
+Each pack line is JSON with: `id`; `ag` (agency); `unit` (park, forest, refuge or notice code); `cite` (the CFR section the agency cites); `place` (place or order title, may be blank); `cfr` (for Forest Service orders, the text of the CFR paragraph the order applies, may be blank); `text` (the rule text; park texts are cut at 300 characters, so judge only what you can see).
+
+1. **Is there a restriction?** A restriction is any prohibition, closure, limit, requirement or condition on what members of the public do (or on their vehicles, boats, animals or property). Answer NONE when the text restricts nothing, with one reason word:
+   - `permission` (it only allows something, with no limit stated);
+   - `definition` or `rationale` (explains or defines, restricts nothing);
+   - `fragment` (a heading, list debris, map reference or broken text with no act you can identify);
+   - `agency` (it limits the agency, military or government vessels, not the public; or it only describes what agency staff do, signals they show, boundaries or enforcement).
+
+   Text that only explains, gives history or predicts is NONE even when it mentions a closure or an act ("In 1986 the area was closed to target shooting through the plan", "habitat which is closed to camping is expected to recover"). Information with no limit ("campsites are reservable up to 14 days in advance") is NONE. Text that only says where or how to apply for a permit, or when applications are due, is NONE (`definition`).
+
+   A permission or a schedule that carries a limit IS a restriction: "We allow fishing only from May 15 to September 30" restricts the season; "Pets allowed on leash only" restricts leashes; "Park headquarters is open 8:00 a.m. to 4:00 p.m., closed weekends" is `hours`. "X requires a permit" is a restriction on X, given X's act.
+
+   A lead-in with no act ("The following acts are prohibited:") is `fragment`, unless the `cfr` field, the order title, or the lead-in itself names the act. A lead-in inside a set of lock or canal rules that names the subject ("The precedence of vessels shall be as follows:") takes that subject's act (lock-vessel).
+
+2. **Split it into separate restrictions.** One restriction per distinct act from the catalogue. Most entries have one.
+   - Several acts listed together are separate restrictions: "Pets, bicycles and horses are prohibited on the trail" is three (pets-barred, bike, stock-where). "Generators and audio devices may not be used" is two (generator, noise).
+   - Several conditions on the same act stay one restriction: "Drones may not be launched, landed or operated" is one. Several places closed for the same act are one.
+   - Different conditions that the catalogue treats as different acts are separate: "Camping only in designated sites, with a permit, for no more than 14 nights" is three (camp-where, camp-permit, camp-stay).
+   - Exceptions, exemptions, permit carve-outs and penalties are not restrictions of their own. A restriction the text only mentions as already existing ("adds an alcohol ban to the existing prohibitions on camping, fires and parking") is not a new restriction: give only the one the entry imposes (alcohol).
+   - Do not invent restrictions the visible text does not state. Do not add a second act for a detail that is part of the first ("Hunters may use archery only during the youth season" is the act the rule is about; add hunt-weapon only when the weapon limit is a rule of its own).
+   - **Lists.** For "the following are prohibited: A; B; C" check every item, including a last item cut off mid-word if its act is clear from the visible words ("kite f" is kite). Give one restriction per item whose act differs; items with the same act are one.
+   - **Area closures.** A closure of an area (to all entry, or for fire, safety, an event) that covers the area's lands, roads and trails is ONE restriction (the closed-* or event act). Do not add vehicle-road or trail-closed for roads and trails inside a closed area. A road closed to all traffic (vehicles, people, bicycles) is ONE restriction, vehicle-road: do not add bike or trail-closed. Add other acts only when the text names a separate activity ban (camping, fires, shooting).
+
+3. **Pick the act for each restriction.** Choose the catalogue act whose inclusion rule fits the conduct being restricted, the most specific one that fits.
+   - **Closed to an activity vs closed to everyone.** "The beach is closed to dogs" restricts pets (pets-barred), not a closure. Use a `closed-*` act only when the place is closed to all public entry or use. Pick the `closed-*` act by the kind of place or the stated reason; use `closed-area` only if neither is stated.
+   - **Hours.** Open or closing hours, day-use only, gate closing times and seasonal open dates for an area are `hours`. Hunting or fishing hours are `hunt-fish-hours`. Day-use-only or time-limited parking is `park-vehicle`.
+   - **Permits.** A permit or registration rule for an activity that has its own act goes to that act (camping: camp-permit; filming; special-event; commercial; research; boat permits: boat-conditions; horse groups: stock-where). Otherwise `permit-required`. Timed-entry tickets and quotas are `reservation`.
+   - **Park CFR cite.** For NPS entries the cited section hints at the subject (2.15 pets, 2.13 fires, 2.16 horses, 2.35 alcohol, 2.21 smoking, 4.30 bicycles, 2.10 camping, 2.62 memorials, 4.11 vehicle load limits), but the text decides. Parks often cite 1.5 for anything.
+   - **Forest Service orders.** The text may be only the order's preamble ("the following acts are prohibited ..."). Then decide from the `cfr` paragraph text and the order title in `place`. Example: preamble plus cfr "(j) Being publicly nude." is nudity. Road and trail orders under 261.54 or 261.55 ("Using any type of vehicle prohibited by the order", "Use by any type of traffic prohibited by the order", "Being on the road") are `vehicle-road` when roads are named (roads named first in a "road and trail" order: vehicle-road alone), and `trail-closed` when only trails are named. A closure order titled for a trail ("Deer Hollow Trail Closure") is trail-closed; one titled for a fire is closed-fire; "closed for public health and safety" with no other reason is closed-hazard. Use vehicle-class or road-limits only when the text names a vehicle type or size.
+   - **Corps.** See section 5.
+   - **Refuges.** Use the hunting and fishing acts (hunt-*, fish-*, take-limits). A refuge zone or area closed to hunting or fishing is hunt-where or fish-where; a refuge area closed to all entry is a closed-* act.
+   - **new: is a last resort.** Before writing `new:`, scan the whole catalogue group for an act whose inclusion fits even loosely, and use it. Give `new:<short plain name>` only when nothing fits.
+
+4. **Quote and confidence.** For each restriction give the shortest exact words from `text` (or from `cfr` when the text is only a preamble) that decide the act: copied character for character, 3 to 15 words. Confidence: `h` (clear), `m` (some doubt between two acts, or about splitting), `l` (a guess).
+
+## 5. Classification boundaries and examples
+
+Apply the catalogue rules in the examples below.
+
+**Motor vehicles.** Closed roads, areas or campgrounds closed to motor vehicles, driving off designated roads, driving on beaches, "only the roads listed below are open to motor vehicles": all `vehicle-road`. Named off-road vehicle types (ATV, UTV, OHV, dirt bike, pocket or mini motorcycle) are `orv`, including "managed as ORV travel limited to existing roads and trails".
+- "Vehicles are prohibited within walk-in or hike-in campgrounds." -> vehicle-road
+- "Driving motorized vehicles on the beach is prohibited." -> vehicle-road
+- "Travel by OHV is limited to existing roads and trails." -> orv
+
+**Bicycles and personal devices.** Speed limits for bicycles are `bike` (e-bikes: `ebike`), never `speed` (speed is motor vehicles only). "The use of an e-bike is governed by State law, which is adopted" is `ebike`. Segways, scooters, one-wheels, skateboards, road luges, mobility devices and OPDMDs are `skate`.
+
+**Blinds, decoys and personal property (refuges).** If the rule names blinds, tree stands or decoys, it is `hunt-stand-blind`, even when boats or other gear are listed with them. Removal rules that name no blinds, stands or decoys are `unattended-property` (including boats and rafts). A removal deadline does not add hunt-fish-hours.
+- "You must remove temporary blinds, boats, and decoys from the refuge following each day's hunt." -> hunt-stand-blind
+- "You must remove boats, motor vehicles, fishing equipment, and other personal property by the end of each day's fishing activity." -> unattended-property
+- "Storing or leaving a boat or raft." -> unattended-property
+
+**Camping fees and reservations.** Paying a camping fee, registering for or reserving a campsite before occupying it, and "reservations are required for camping" are all `camp-permit` (its inclusion covers "the permit, reservation, registration or fee required"). `fee` is for entrance fees and fees for things other than camping (tours, day-use sites, facilities). "Occupying a campsite before 3 pm of the first day of the reservation" or holding a site for others is `camp-checkout`.
+- "Failure to pay any required recreational fee" (in a list of campground rules) -> camp-permit
+- "All campers must obtain a valid reservation, pay associated fees, and camp within the site" -> camp-permit, camp-where
+- "Entry onto all lands within the monument requires an entrance fee." -> fee
+
+**Group size.** A size threshold for an activity that has its own act takes that act: horse or stock parties -> stock-where; demonstrations -> demonstration; printed matter -> printed-matter; filming -> filming; weddings or events -> special-event. `group-limit` is for general group or party sizes (hiking parties, backcountry groups, tours, buildings). Campsite people or tent limits are camp-occupancy.
+- "Horseback riding in groups of more than 5" (permit list) -> stock-where
+- "Demonstrations involving 26 or more persons" -> demonstration
+- "Group sizes may not exceed 12 individuals in backcountry units" -> group-limit
+
+**Horses and stock.** Where horses may go and the conditions on them (weed-free feed, tying, grazing, manure, number of animals) are all `stock-where`. Cattle and other livestock grazing is `livestock-grazing`. "Pets, to include horses" is two acts: pets-barred and stock-where.
+
+**Motors, saws, generators.** Operating power saws, chainsaws, mowers, portable motors or engines in developed areas, or as an audio disturbance, is `noise`. Generators are `generator`. An engine or chainsaw without a spark arrester, or barred by a fire order, is `spark-arrester`.
+- "Audio disturbance permits are required for a power saw in developed areas, any type of portable motor or engine" -> noise (one act)
+
+**Permit lists.** In a list of "activities that require a permit", give each item the act of the activity named: "Commercial operations, 5.3" or "Business operations" is commercial; "ORV use" is orv; "Specimen collection" is research; "Removal of downed aircraft" is collect; "Stock use" is stock-where; "Unmanned aircraft use" is drone. Use `permit-required` only when no activity act fits.
+
+**Fire.** Where or when a fire, grill, stove or lantern may be used at all is `fire-where`; unattended fires, extinguishing, fire size and fuel are `fire-conduct`. Smoking materials (disposing of butts, extinguishing cigarettes) are `smoking`, not trash.
+
+**Fish and wildlife details.** Nets or traps barred under 2.1 or 2.3 are `fish-gear`. Keeping harvested fish within a set distance of the angler, or whole for measuring, is `take-limits`. Possessing, releasing or displaying animals, carcasses or bait (live baitfish) is `animal-possession`; add fish-gear only when a separate gear or bait-use rule is stated.
+
+**Waste.** Disposing of human body waste is `human-waste`; wash water or grey water is `trash`. A rule that covers both is two acts.
+
+**Corps navigation rules (33 CFR 207 and similar).**
+- Rules for vessels at locks, dams, canals and drawbridges (signals to request passage, whistle blasts for a bridge, order of passage, precedence, mooring and lines in a lock) are `lock-vessel`.
+- Obeying the lockmaster or lock staff, a signal light, or a "do not proceed" sign at a lock is `lock-direction`. A vessel stopping at a lock sign and waiting for the lockmaster is lock-vessel plus lock-direction.
+- Speed limits, "reasonable speed" and running-time rules are `boat-speed`.
+- An obstruction, sunk or grounded vessel in the channel, and the duty to report or mark it, is `navigation-obstruction`.
+- Entering danger zones or restricted areas is zone-entry; anchoring is anchor; other vessel equipment and operating rules away from a lock are boat-conditions.
+- Text that only describes what the lockmaster or the agency does, or that radio messages "augment" signals, restricts no one: NONE (`agency`).
+- "All vessels desiring passage through the bridge shall signal by one long and two short blasts." -> lock-vessel
+- "Vessels of less than 500 gross tons shall operate at reasonable speed." -> boat-speed
+
+## Output
+
+One JSON line per entry, in pack order, every entry answered exactly once:
+
+```
+{"id":"n00012","r":[{"a":"drone","q":"launching, landing or operating unmanned aircraft","c":"h"}]}
+{"id":"o01234","r":[{"a":"pets-barred","q":"Pets","c":"h"},{"a":"bike","q":"bicycles","c":"h"}]}
+{"id":"n00077","r":[],"none":"permission"}
+```
+
+Keys: `a` act id, `q` quote, `c` confidence. Use only act ids from the supplied catalogue, `new:<name>`, or an empty list with `none`.

@@ -1,0 +1,18 @@
+{
+ "counts": {
+  "quote: tier paragraphs": 757,
+  "quote: a definition the tier uses": 4,
+  "quote: tier's act quote (read from a referenced section)": 1,
+  "quote: outside": 1
+ },
+ "outside": [
+  {
+   "statute": "21 U.S.C. 333",
+   "tier": "21 U.S.C. 333(a)(2) clause 4",
+   "kind": "usc_section",
+   "words": "21 U.S.C. 350f",
+   "quote": "knowing and willful failure to comply with 350f(h) notification",
+   "found_in_other_tiers": []
+  }
+ ]
+}

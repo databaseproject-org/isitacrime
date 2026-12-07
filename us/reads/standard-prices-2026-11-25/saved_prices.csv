@@ -1,0 +1,51 @@
+standard_id,read_status,price_usd,price_kind,edition_priced,is_incorporated_edition,format,source_url,read_date
+us:ibr:30a14b55a847,price_read,530,list,2024,False,PDF (physical $570),https://aarpublications.com/section-c-part-iii-specifications-for-tank-cars-m-1002-2024g.html,2026-11-25
+us:ibr:bf0454ee997b,not_sold,,,,False,,https://www.asme.org/codes-standards/find-codes-standards/boiler-and-pressure-vessel-code-bundle,2026-11-25
+us:ibr:5bc4a1d7412c,price_read,96,list,1981,True,PDF (print also $96),https://www.asme.org/codes-standards/find-codes-standards/flue-and-exhaust-gas-analyses-part-10,2026-11-25
+us:ibr:af2616631f00,price_read,775,list,2019 (BPVC VIII-1),,print book (only format listed),https://www.asme.org/codes-standards/find-codes-standards/bpvc-viii-1-bpvc-section-viii-rules-construction-pressure-vessels-division-1,2026-11-25
+us:ibr:d644abf22db9,price_read,96,list,1981,True,PDF (print also $96),https://www.asme.org/codes-standards/find-codes-standards/flue-and-exhaust-gas-analyses-part-10,2026-11-25
+us:ibr:a9414239c751,price_read,125,list,D7520-16,True,"single price shown, format not stated on page",https://store.astm.org/d7520-16.html,2026-11-25
+us:ibr:2e0b4d8fda27,price_read,775,list,2019 (BPVC VIII-1),True,print book (only format listed),https://www.asme.org/codes-standards/find-codes-standards/bpvc-viii-1-bpvc-section-viii-rules-construction-pressure-vessels-division-1,2026-11-25
+us:ibr:61ab459ab4a9,price_read,72,list,D6420-18,True,"single price shown, format not stated on page",https://store.astm.org/d6420-18.html,2026-11-25
+us:ibr:dcc98e0e5f85,price_read,675,list,2025 (BPVC I),False,print book (only format listed),https://www.asme.org/codes-standards/find-codes-standards/bpvc-i-bpvc-section-i-rules-construction-power-boilers,2026-11-25
+us:ibr:846152516f26,price_read,675,list,2025 (BPVC I),False,print book (only format listed),https://www.asme.org/codes-standards/find-codes-standards/bpvc-i-bpvc-section-i-rules-construction-power-boilers,2026-11-25
+us:ibr:ae76c7887c50,price_read,312,list,2016,True,PDF,https://www.asme.org/codes-standards/find-codes-standards/b31-1-power-piping,2026-11-25
+us:ibr:414007a43343,free_from_publisher,,,September 1997,True,PDF,https://www.epa.gov/system/files/documents/2025-01/fabric-filter-bag-leak-detection-guidance-9-1997.pdf,2026-11-25
+us:ibr:bc1893e2ce58,login_required,,,2022 (inc. Amend. 41-22),True,,https://shop.imo.org/b2b_shop/b2b/init.do,2026-11-25
+us:ibr:a8d3b5d2e353,price_read,459,non_member,11th edition (2016),True,"print or E-Pub, both $459 non-member",https://legacy.cganet.com/Publication/Details.aspx?id=C-1-DOT,2026-11-25
+us:ibr:72d92b036252,no_price_shown,,,,,,https://www.nfpa.org/product/nfpa-70-national-electrical-code-nec/p0070code,2026-11-25
+us:ibr:0f00494ca2fa,price_read,80,list,D6348-12 (R2020),True,"single price shown, format not stated on page",https://store.astm.org/d6348-12r20.html,2026-11-25
+us:ibr:2fd1c818bf60,site_refused,,,,,,https://shop.un.org/books/manual-tests-and-criteria-8-25058,2026-11-25
+us:ibr:3c74b46c5bbd,no_price_shown,,,,,,https://ww2.eagle.org/en/rules-and-resources/rules-and-guides.html,2026-11-25
+us:ibr:33e8cc2f68d0,free_from_publisher,,,current consolidation,,HTML/XML/PDF,https://laws-lois.justice.gc.ca/eng/regulations/sor-2001-286/FullText.html,2026-11-25
+us:ibr:727391a4dad7,site_refused,,,,,,https://www.apiwebstore.org/standards/14C,2026-11-25
+us:ibr:b7649416e833,price_read,275,list,2018,True,PDF,https://www.asme.org/codes-standards/find-codes-standards/b31-8-gas-transmission-distribution-piping-systems,2026-11-25
+us:ibr:394942d16e66,site_refused,,,,,,https://shop.un.org/books/rec-transp-dang-goods-22-23904,2026-11-25
+us:ibr:60c600a32a72,price_read,86,list,D1946-90 (R2006),False,"single price shown, format not stated on page",https://store.astm.org/d1946-90r06.html,2026-11-25
+us:ibr:7719c7142fe0,price_read,86,list,D2369-10 (R2015)e1,True,"single price shown, format not stated on page",https://store.astm.org/d2369-10r15e01.html,2026-11-25
+us:ibr:b07021280f3b,price_read,96,list,D1945-03 (R2010),True,"single price shown, format not stated on page",https://store.astm.org/d1945-03r10.html,2026-11-25
+us:ibr:f53a767e142b,price_read,125,list,E8-99,True,"single price shown, format not stated on page",https://store.astm.org/e0008-99.html,2026-11-25
+us:ibr:fd9fc1e8a0a5,login_required,,,,,,https://shop.imo.org/b2b_shop/b2b/init.do,2026-11-25
+us:ibr:620d543ff142,no_price_shown,,,,,,https://ww2.eagle.org/en/rules-and-resources/rules-and-guides.html,2026-11-25
+us:ibr:8a97c33959a9,price_read,96,list,D6348-03,True,"single price shown, format not stated on page",https://store.astm.org/d6348-03.html,2026-11-25
+us:ibr:7b213dc665e3,price_read,240,list,2018,True,PDF,https://www.asme.org/codes-standards/find-codes-standards/b31-8s-managing-system-integrity-gas-pipelines,2026-11-25
+us:ibr:a464d0d91631,price_read,77,list,D6093-97 (R2016),True,"single price shown, format not stated on page",https://store.astm.org/d6093-97r16.html,2026-11-25
+us:ibr:a97a4ae1686b,price_read,96,list,E260-96,True,"single price shown, format not stated on page",https://store.astm.org/e0260-96.html,2026-11-25
+us:ibr:d1f5faf7c4fb,price_read,295,list,2027-2028,False,digital single-user and print offered,https://store.icao.int/en/technical-instructions-for-the-safe-transport-of-dangerous-goods-by-air-doc-9284,2026-11-25
+us:ibr:45431654f8da,price_read,310,non_member,"7th edition (Jan 2005, reaffirmed Jan 2011)",True,"print or E-Pub, both $310 non-member",https://legacy.cganet.com/Publication/Details.aspx?id=C-3-DOT,2026-11-25
+us:ibr:dc75a57fd171,no_price_shown,,,,,,https://www.nfpa.org/product/nfpa-70-national-electrical-code-nec/p0070code,2026-11-25
+us:ibr:2595558df403,price_read,785,list,2025 (BPVC IX),False,print book (only format listed),https://www.asme.org/codes-standards/find-codes-standards/bpvc-ix-bpvc-section-ix-welding-brazing-fusing-qualifications,2026-11-25
+us:ibr:15e26eb5000a,free_from_publisher,,,"Method 3535A, Feb 2007",True,PDF,https://www.epa.gov/hw-sw846/sw-846-test-method-3535a-solid-phase-extraction-spe,2026-11-25
+us:ibr:3fe162989a98,price_read,77,list,D1475-13,True,"single price shown, format not stated on page",https://store.astm.org/d1475-13.html,2026-11-25
+us:ibr:acd85754f758,login_required,,,,,,https://shop.imo.org/b2b_shop/b2b/init.do,2026-11-25
+us:ibr:c4fa377fa9bd,price_read,690,list,2025 (BPVC IV),False,print book (only format listed),https://www.asme.org/codes-standards/find-codes-standards/bpvc-iv-bpvc-section-iv-rules-construction-heating-boilers,2026-11-25
+us:ibr:e495c232c778,no_price_shown,,,,,,https://www.nfpa.org/product/nfpa-59a-standard/p0059acode/nfpa-59a-standard-for-the-production-storage-and-handling-of-liquefied-natural-gas-lng-2001/59a01pdf,2026-11-25
+us:ibr:f621d2da0cab,login_required,,,,,,https://shop.imo.org/b2b_shop/b2b/init.do,2026-11-25
+us:ibr:fc59a63e6509,price_read,690,list,2025 (BPVC IV),False,print book (only format listed),https://www.asme.org/codes-standards/find-codes-standards/bpvc-iv-bpvc-section-iv-rules-construction-heating-boilers,2026-11-25
+us:ibr:25bea334d5ce,free_from_publisher,,,"Method 3510C, Dec 1996",True,PDF,https://www.epa.gov/hw-sw846/sw-846-test-method-3510c-separatory-funnel-liquid-liquid-extraction,2026-11-25
+us:ibr:5e323c4da1fb,price_read,1050,list,2025 (BPVC VIII-1),False,print book (only format listed),https://www.asme.org/codes-standards/find-codes-standards/bpvc-viii-1-bpvc-section-viii-rules-construction-pressure-vessels-division-1,2026-11-25
+us:ibr:a385466165af,no_price_shown,,,2001,True,PDF product page,https://www.nfpa.org/product/nfpa-59a-standard/p0059acode/nfpa-59a-standard-for-the-production-storage-and-handling-of-liquefied-natural-gas-lng-2001/59a01pdf,2026-11-25
+us:ibr:a7cc3464de09,price_read,86,list,D3588-98 (R2003),True,"single price shown, format not stated on page",https://store.astm.org/d3588-98r03.html,2026-11-25
+us:ibr:aaf095f0f2fc,price_read,86,list,D5373-08,True,"single price shown, format not stated on page",https://store.astm.org/d5373-08.html,2026-11-25
+us:ibr:be32f6092536,free_from_publisher,,,"Method 3541, Sep 1994",True,PDF,https://www.epa.gov/hw-sw846/sw-846-test-method-3541-automated-soxhlet-extraction,2026-11-25
+us:ibr:ec77bb6ad6b4,price_read,96,list,A240/A240M-99b,True,"single price shown, format not stated on page",https://store.astm.org/a0240_a0240m-99b.html,2026-11-25

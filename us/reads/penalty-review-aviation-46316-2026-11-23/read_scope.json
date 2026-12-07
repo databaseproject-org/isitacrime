@@ -1,0 +1,214 @@
+{
+  "penalty": {
+    "statute": "us:usc:49:46316",
+    "targets": [
+      "us:usc:49:46316#1",
+      "us:usc:49:46316#2"
+    ]
+  },
+  "links_reviewed": [
+    {
+      "cfr_section_id": "us:cfr:14:03",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section defines accounting and reporting terms without imposing a separate duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:04",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section describes agency group assignments and permits carriers to request reconsideration or waivers."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:1",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Chapter 417 qualifies, but the source extract gives only the specific reporting penalty's heading."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:1-1",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Chapter 417 qualifies, but the source extract gives only the specific reporting penalty's heading."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:1-2",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The required showing is a condition for obtaining a waiver."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:1-3",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310's heading suggests overlap, but its operative text is absent."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:1-5",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310's text is absent, leaving the specific recordkeeping penalty's reach unresolved."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:1-8",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310's text is absent, leaving the specific reporting penalty's reach unresolved."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:10",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Chapter 417 authority qualifies, but section 46310's heading leaves its specific penalty scope uncertain."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:11",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Chapter 417 applies, but the source extract lacks the specific recordkeeping penalty's terms."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:19-5",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310 addresses reporting and recordkeeping, but its exact coverage is unspecified."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:19-8.4",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310 may provide another criminal penalty, but its operative text is absent."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:19-8.5",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310 may provide another criminal penalty, but its operative text is absent."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:19-8.9",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310’s title suggests overlap, but its text is needed to determine coverage."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:21",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310’s title suggests overlap, but its text is needed to determine coverage."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:217.11",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section restates penalties for conduct governed elsewhere."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:217.8",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Appendix A is absent, so coverage beyond specific reporting offenses cannot be determined."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:217.9",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The required showing is a condition for obtaining a waiver."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:22",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310’s title suggests overlap, but its text is needed to determine coverage."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:234.4",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310 supplies the specific criminal penalty for these flight reporting duties."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:234.5",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310 supplies the specific criminal penalty for required reports."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:234.7",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310 specifically covers the required reports after voluntary filing begins."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:248.2",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310 specifically covers the required audit report or no-audit statement."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:248.4",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 46310 specifically covers failure to make the required audit report."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:291.23",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 41709 is covered, but the source extract omits section 46310's specific offense."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:291.41",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 41708 is covered, but the source extract omits section 46310's specific offense."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:291.42",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Section 41708 is covered, but the source extract omits section 46310's specific offense."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:291.45",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "The grants are covered, but the source extract omits section 46310's specific offense."
+    },
+    {
+      "cfr_section_id": "us:cfr:14:382.113",
+      "statute_id": "us:usc:49:46316",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section creates no carrier duty that can be violated."
+    }
+  ]
+}

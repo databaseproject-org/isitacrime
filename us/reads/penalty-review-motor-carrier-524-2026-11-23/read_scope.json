@@ -1,0 +1,210 @@
+{
+  "penalty": {
+    "statute": "us:usc:49:524"
+  },
+  "links_reviewed": [
+    {
+      "cfr_section_id": "us:cfr:49:382.101",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The purpose statement creates no duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.103",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "The testing duties can be violated without attempting to evade motor carrier regulation."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.109",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section addresses conflicting State and local laws."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.111",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section provides a rule of construction."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.121",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section sets exemption conditions without imposing a separate duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.123",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Omitting required form information alone does not establish attempted evasion of motor carrier regulation."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.201",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "The statute requires attempted evasion of regulation. These duties prohibit alcohol-related conduct."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.205",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "The alcohol and work bans do not require attempted evasion of regulation."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.207",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Working or permitting work after drinking does not itself constitute attempted evasion."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.209",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Drinking before a required post-accident test does not itself constitute attempted evasion."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.217",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Allowing ineligible drivers to operate does not itself establish attempted regulatory evasion."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.311",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "The statute requires attempted evasion. A testing violation alone does not establish evasion."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.405",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Access and disclosure violations alone do not establish attempted evasion of regulation."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.407",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Failure to report results to employers does not itself establish attempted evasion."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.409",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Retention and confidentiality violations alone do not establish attempted evasion of regulation."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.411",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Missing testing notifications alone do not establish attempted evasion of motor carrier regulation."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.415",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Failure to notify an employer does not itself establish attempted evasion of regulation."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.505",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Violating post-test work or employer action restrictions does not itself establish attempted evasion."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.507",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section only restates penalties for duties imposed elsewhere."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.701",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Skipping required screening alone does not establish attempted evasion of motor carrier regulation."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.703",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Consent and work restrictions do not themselves require attempted evasion of regulation."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.707",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section directs FMCSA to provide notices and imposes no motor carrier duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.709",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "Registration here governs optional access to one's own records."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.713",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "Registration cancellation and revocation provisions create no independent evasion duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.717",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "Petition and review conditions create no enforceable motor carrier duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.719",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "This section sets information availability conditions and imposes no independent reporting duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.721",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The fee provision creates no independent duty for regulated parties."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.725",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "State licensing officials' record duties do not regulate motor carrier evasion."
+    },
+    {
+      "cfr_section_id": "us:cfr:49:382.727",
+      "statute_id": "us:usc:49:524",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section contains no independent conduct requirement."
+    }
+  ]
+}

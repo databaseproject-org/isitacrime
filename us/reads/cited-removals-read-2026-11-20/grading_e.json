@@ -1,0 +1,458 @@
+[
+ {
+  "item": 1,
+  "answer": "removed",
+  "to": [],
+  "reason": "Sections 80.801 through 80.806 are removed by range; no destination named.",
+  "quote": "Sec. Sec.  80.801 through 80.806  [Removed]"
+ },
+ {
+  "item": 2,
+  "answer": "cant_tell",
+  "to": [],
+  "reason": "The document removes only subpart I (172.801-172.807) of part 172; 172.446 is not mentioned.",
+  "quote": "In part 172, subpart I consisting of Secs. 172.801 through"
+ },
+ {
+  "item": 3,
+  "answer": "removed",
+  "to": [],
+  "reason": "172.804 falls in subpart I, which is removed; the rule withdraws the requirement with no destination.",
+  "quote": "In part 172, subpart I consisting of Secs. 172.801 through"
+ },
+ {
+  "item": 4,
+  "answer": "removed",
+  "to": [],
+  "reason": "Section removed and reserved; the preamble gives a rationale (separate silica standard in part 60) but does not say 71.101's content moved there.",
+  "quote": "MSHA is removing Sec.  71.101 in its entirety and reserving the"
+ },
+ {
+  "item": 5,
+  "answer": "removed",
+  "to": [],
+  "reason": "Section 159.205 (33 CFR part 159 portion) removed; no destination named.",
+  "quote": "Sec. 159.205  [Removed]"
+ },
+ {
+  "item": 6,
+  "answer": "removed",
+  "to": [],
+  "reason": "Subpart F, consisting only of 226.36, is removed and the preamble says it is deleted; no destination.",
+  "quote": "12. Subpart F, consisting of Sec.  226.36, is removed."
+ },
+ {
+  "item": 7,
+  "answer": "moved",
+  "to": [
+   "46 CFR part 199"
+  ],
+  "reason": "Part 192 is removed; the rule says it consolidates lifesaving requirements of the vessel subchapters into new subchapter W (part 199); document does not tie 192.15-20 individually (judgment call).",
+  "quote": "Subchapter W replaces most of the lifesaving"
+ },
+ {
+  "item": 8,
+  "answer": "cant_tell",
+  "to": [],
+  "reason": "Number 80.01 does not appear in the document; the document removes 80.1 through 80.3, so the item may mean 80.1, but that is not confirmable from the text.",
+  "quote": "Sec. Sec.  80.1  through 80.3 [Removed and Reserved]"
+ },
+ {
+  "item": 9,
+  "answer": "cant_tell",
+  "to": [],
+  "reason": "172.316 appears only in a civil penalty appendix list of cited provisions; the document does not remove or move it.",
+  "quote": "Sec.  172.316"
+ },
+ {
+  "item": 10,
+  "answer": "moved",
+  "to": [
+   "46 CFR 160.264",
+   "46 CFR 160.276"
+  ],
+  "reason": "Subpart 160.077 is removed and the preamble says new subparts 160.264 and 160.276 supersede its requirements.",
+  "quote": "New subparts 160.264 and 160.276 supersede the requirements for"
+ },
+ {
+  "item": 11,
+  "answer": "removed",
+  "to": [],
+  "reason": "Section removed and reserved because it no longer serves a purpose.",
+  "quote": "10. Section 744.15 is removed and reserved."
+ },
+ {
+  "item": 12,
+  "answer": "removed",
+  "to": [],
+  "reason": "Removed and reserved by list; no destination named.",
+  "quote": "86. Remove and reserve Sec. Sec.  111.105-5, 111.105-7, and 111.105-9."
+ },
+ {
+  "item": 13,
+  "answer": "removed",
+  "to": [],
+  "reason": "Section 202.16 is removed (202.17 is redesignated as 202.16, a reuse of the number, not a destination).",
+  "quote": "4. Section 202.16 is removed."
+ },
+ {
+  "item": 14,
+  "answer": "removed",
+  "to": [],
+  "reason": "Removed in a list; no destination named.",
+  "quote": "215. Sections 161.002-5, 161.002-6, and 161.002-7 are removed."
+ },
+ {
+  "item": 15,
+  "answer": "removed",
+  "to": [],
+  "reason": "Section removed; preamble only generally says provisions are superseded or replaced by the final rule without naming a destination for 640.61 (informed-consent discussion names no section for it).",
+  "quote": "41. Remove Sec.  640.61."
+ },
+ {
+  "item": 16,
+  "answer": "removed",
+  "to": [],
+  "reason": "70.205 is removed; the same-number 70.205T is then redesignated as 70.205 (reuse of the number for different text).",
+  "quote": "25. Effective April 14, 2025, remove Sec.  70.205."
+ },
+ {
+  "item": 17,
+  "answer": "removed",
+  "to": [],
+  "reason": "Deleted as it pertained to the eliminated notice of investigation.",
+  "quote": "19. Remove Sec.  386.23."
+ },
+ {
+  "item": 18,
+  "answer": "removed",
+  "to": [],
+  "reason": "Distribution table lists ETS 75.1502(c)(4) as deleted; the preamble says it is no longer necessary.",
+  "quote": "75.1502(c)(4)..............................  DELETED."
+ },
+ {
+  "item": 19,
+  "answer": "removed",
+  "to": [],
+  "reason": "Distribution table maps reserved 100.7(b)(19) to Removed.",
+  "quote": "100.7(b)(19) reserved.....................  Removed"
+ },
+ {
+  "item": 20,
+  "answer": "removed",
+  "to": [],
+  "reason": "Table maps old 274.3(b) to Removed (new 274.3(b) is different text from 274.12(g)(4)(ii)).",
+  "quote": "274.3(b)...............................  Removed."
+ },
+ {
+  "item": 21,
+  "answer": "removed",
+  "to": [],
+  "reason": "Section removed as it contained only source identification.",
+  "quote": "12. Section 1910.39 is removed."
+ },
+ {
+  "item": 22,
+  "answer": "removed",
+  "to": [],
+  "reason": "Part 820 is revised so that only 820.1-820.10, 820.35 and 820.45 remain; 820.186 (old subpart M) is gone, and the preamble says QSR record types are not retained.",
+  "quote": "4. Revise part 820 to read as follows:"
+ },
+ {
+  "item": 23,
+  "answer": "moved",
+  "to": [
+   "31 CFR chapter X"
+  ],
+  "reason": "Part 103 is removed and its provisions are redistributed to chapter X (31 CFR parts 1000-1099); 103.181 is not listed in the distribution table, so no specific section is named.",
+  "quote": "distribution of the 31 CFR Part 103 provisions to the final layout of"
+ },
+ {
+  "item": 24,
+  "answer": "removed",
+  "to": [],
+  "reason": "Part 400 is removed in its entirety (statute invalidated); no destination.",
+  "quote": "PART 400--[REMOVED]"
+ },
+ {
+  "item": 25,
+  "answer": "moved",
+  "to": [
+   "46 CFR part 199"
+  ],
+  "reason": "Part 94 is removed; the rule consolidates lifesaving requirements of vessel subchapters into new subchapter W (part 199); document does not tie 94.60-1 individually (judgment call).",
+  "quote": "Subchapter W replaces most of the lifesaving"
+ },
+ {
+  "item": 26,
+  "answer": "removed",
+  "to": [],
+  "reason": "Existing 160.216 is removed, then 160.215 is redesignated as 160.216 (reuse of the number for different text).",
+  "quote": "4. Remove Sec.  160.216."
+ },
+ {
+  "item": 27,
+  "answer": "removed",
+  "to": [],
+  "reason": "Part 820 is revised and 820.20-820.30 become [Reserved]; no destination in the CFR named.",
+  "quote": "820.20-820.30 [Reserved]"
+ },
+ {
+  "item": 28,
+  "answer": "moved",
+  "to": [
+   "30 CFR part 62"
+  ],
+  "reason": "Subpart F of part 70 is removed; the preamble says the existing coal and metal/nonmetal noise standards are consolidated into the single new part 62 standard.",
+  "quote": "The final rule establishes a single uniform noise standard"
+ },
+ {
+  "item": 29,
+  "answer": "removed",
+  "to": [],
+  "reason": "Whole part 595 removed because the executive order was terminated.",
+  "quote": "amends 31 CFR chapter V by removing part 595."
+ },
+ {
+  "item": 30,
+  "answer": "moved",
+  "to": [
+   "30 CFR part 62"
+  ],
+  "reason": "Subpart I of part 71 is removed; the preamble says the existing noise standards are consolidated into the single new part 62 standard.",
+  "quote": "The final rule establishes a single uniform noise standard"
+ },
+ {
+  "item": 31,
+  "answer": "removed",
+  "to": [],
+  "reason": "Part 280 is removed as obsolete; the replacement named is a statute (Maritime Security Act), not a CFR provision.",
+  "quote": "PART 280--[REMOVED]"
+ },
+ {
+  "item": 32,
+  "answer": "moved",
+  "to": [
+   "12 CFR part 22"
+  ],
+  "reason": "Part 172 is removed and the OCC integrates its flood insurance rules for national banks and Federal savings associations into part 22.",
+  "quote": "integrates the OCC's flood insurance regulations for national banks and"
+ },
+ {
+  "item": 33,
+  "answer": "cant_tell",
+  "to": [],
+  "reason": "1208.16 appears only as the destination of 208.16 in the distribution table; the document does not remove or move 1208.16.",
+  "quote": "Sec.   208.16.................  Withholding of removal  Sec.   1208.16"
+ },
+ {
+  "item": 34,
+  "answer": "removed",
+  "to": [],
+  "reason": "Removed and reserved with 2.6 and 2.7; no destination named.",
+  "quote": "8. Sections 2.6 through 2.8 are removed and reserved."
+ },
+ {
+  "item": 35,
+  "answer": "removed",
+  "to": [],
+  "reason": "Removed and reserved by list; no destination named.",
+  "quote": "86. Remove and reserve Sec. Sec.  111.105-5, 111.105-7, and 111.105-9."
+ },
+ {
+  "item": 36,
+  "answer": "removed",
+  "to": [],
+  "reason": "Distribution table shows 103.175(g) as Deleted.",
+  "quote": "103.175(g).............................  Deleted."
+ },
+ {
+  "item": 37,
+  "answer": "removed",
+  "to": [],
+  "reason": "Whole part 541 removed after the emergency ended.",
+  "quote": "PART 541--[REMOVED]"
+ },
+ {
+  "item": 38,
+  "answer": "moved",
+  "to": [
+   "7 CFR part 3555"
+  ],
+  "reason": "Subpart D of part 1980 is removed and reserved as the single-family guaranteed program regulation is reissued as new part 3555; preamble ties 1980.309 lender eligibility to the new 3555 lender eligibility discussion (inferred, not an explicit table).",
+  "quote": "participate, as has been the case in the past under 7 CFR 1980.309(h)."
+ },
+ {
+  "item": 39,
+  "answer": "removed",
+  "to": [],
+  "reason": "Whole part 595 removed because the executive order was terminated.",
+  "quote": "amends 31 CFR chapter V by removing part 595."
+ },
+ {
+  "item": 40,
+  "answer": "moved",
+  "to": [
+   "11 CFR 109.10"
+  ],
+  "reason": "109.2 is removed and reserved and the preamble says its reporting requirements move to new 109.10.",
+  "quote": "The NPRM proposed to move the reporting requirements for persons"
+ },
+ {
+  "item": 41,
+  "answer": "removed",
+  "to": [],
+  "reason": "Part 165 is removed; 165.7 was already reserved and the doc names no destination for it (only 165.8 and 165.9 go to part 19).",
+  "quote": "16. Part 165 is removed."
+ },
+ {
+  "item": 42,
+  "answer": "moved",
+  "to": [
+   "49 CFR 173.201"
+  ],
+  "reason": "173.324 is removed and its packaging reference is replaced by 173.201 in the HMT.",
+  "quote": "``Sec. 173.201'' for non-bulk packaging authorizations and is removing"
+ },
+ {
+  "item": 43,
+  "answer": "removed",
+  "to": [],
+  "reason": "Sections 165.1-165.7 are removed and reserved; only a cross-reference in 165.9 is swapped to subpart B of part 6, not a stated move.",
+  "quote": "24. Sections 165.1 through 165.7 are removed and reserved."
+ },
+ {
+  "item": 44,
+  "answer": "removed",
+  "to": [],
+  "reason": "Subpart 91.37 is removed; no destination named.",
+  "quote": "221. Remove subpart 91.37 consisting of Secs. 91.37-1 through"
+ },
+ {
+  "item": 45,
+  "answer": "removed",
+  "to": [],
+  "reason": "Part 151 is removed and reserved because it was vacated; no destination named.",
+  "quote": "PART 151 [REMOVED AND RESERVED]"
+ },
+ {
+  "item": 46,
+  "answer": "removed",
+  "to": [],
+  "reason": "Section removed and reserved as duplicative scope text.",
+  "quote": "126. Remove and reserve Sec.  80.11."
+ },
+ {
+  "item": 47,
+  "answer": "cant_tell",
+  "to": [],
+  "reason": "Only paragraph (h) of 202.9 is removed; the section keeps its number.",
+  "quote": "3. Section 202.9 is amended by removing paragraph (h)."
+ },
+ {
+  "item": 48,
+  "answer": "moved",
+  "to": [
+   "12 CFR part 1024"
+  ],
+  "reason": "HUD removes part 3500 because CFPB's own RESPA regulations (12 CFR part 1024) now apply.",
+  "quote": "must now comply with the regulations issued by the CFPB."
+ },
+ {
+  "item": 49,
+  "answer": "removed",
+  "to": [],
+  "reason": "Sections 16.02 and 16.03 removed and reserved; no destination.",
+  "quote": "4. Sections 16.02 and 16.03 are removed and reserved."
+ },
+ {
+  "item": 50,
+  "answer": "removed",
+  "to": [],
+  "reason": "Whole part 538 removed.",
+  "quote": "1. Remove part 538."
+ },
+ {
+  "item": 51,
+  "answer": "removed",
+  "to": [],
+  "reason": "Whole part 538 removed.",
+  "quote": "1. Remove part 538."
+ },
+ {
+  "item": 52,
+  "answer": "moved",
+  "to": [
+   "43 CFR part 423"
+  ],
+  "reason": "Part 421 is removed and Hoover Dam public conduct becomes subject to part 423.",
+  "quote": "subject to 43 CFR part 423 (Public Conduct on Bureau of Reclamation"
+ },
+ {
+  "item": 53,
+  "answer": "moved",
+  "to": [
+   "21 CFR 630.10",
+   "21 CFR 630.15"
+  ],
+  "reason": "640.3 is removed and the preamble says the subject is now addressed in part 630 (630.10, 630.15 substituted for references).",
+  "quote": "subject is now addressed in part 630."
+ },
+ {
+  "item": 54,
+  "answer": "removed",
+  "to": [],
+  "reason": "Old subpart A (3.1-3.4) is removed; new 3.2 reuses the number for different text.",
+  "quote": "Remove subpart A, consisting of Sec. Sec.  3.1 through 3.4."
+ },
+ {
+  "item": 55,
+  "answer": "moved",
+  "to": [
+   "36 CFR part 214"
+  ],
+  "reason": "Subpart C of part 251 is removed and reserved; the 251 Appeal Rule is relocated to new part 214.",
+  "quote": "This final rule relocates the 251 Appeal Rule to"
+ },
+ {
+  "item": 56,
+  "answer": "moved",
+  "to": [
+   "12 CFR 5.51(e)(2)"
+  ],
+  "reason": "Subpart H of part 163 is rescinded; language from 163.570(a)(3) and (b) is added to 5.51(e)(2).",
+  "quote": "currently included in Sec.  163.570(a)(3) and (b)."
+ },
+ {
+  "item": 57,
+  "answer": "moved",
+  "to": [
+   "12 CFR part 1003"
+  ],
+  "reason": "Part 203 is removed and the Bureau's Regulation C at part 1003 superseded it.",
+  "quote": "HMDA, which superseded the Board's Regulation C."
+ },
+ {
+  "item": 58,
+  "answer": "removed",
+  "to": [],
+  "reason": "Part 329 removed and reserved; only 329.1(c) definition and 329.103 are imported into part 330, not 329.7.",
+  "quote": "1. Part 329 is removed and reserved."
+ },
+ {
+  "item": 59,
+  "answer": "removed",
+  "to": [],
+  "reason": "Subpart D (153.401-153.417) removed because statutory authority was repealed.",
+  "quote": "6. Subpart D, consisting of Sec. Sec.  153.401 through 153.417, is"
+ },
+ {
+  "item": 60,
+  "answer": "moved",
+  "to": [
+   "46 CFR 111.81-1"
+  ],
+  "reason": "111.81-9 is consolidated into 111.81-1.",
+  "quote": "consolidated into Sec. 111.81-1."
+ }
+]

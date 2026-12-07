@@ -1,0 +1,741 @@
+tier_id,applies_to
+us:usc:12:1464!tier:1,"[""persons: directors, officers, employees, or agents of current or qualifying former savings associations""]"
+us:usc:12:1785!tier:1,"[""when: affiliation with or participation in the affairs of an insured credit union""]"
+us:usc:12:1467a!tier:2,"[""persons: companies as defined in this section"", ""persons: excludes bank holding companies subject to the 1956 Act and companies they control""]"
+us:usc:12:1786!tier:1,"[""persons: persons suspended, removed, or barred under this chapter from covered credit union affairs""]"
+us:usc:12:1709-2!tier:1,"[""persons: purchasers, beneficial owners through businesses or trusts, and purchasers' officers, directors, or agents"", ""persons: excludes purchasers of only one qualifying dwelling"", ""lands: one- to four-family dwellings, including condominiums and cooperatives"", ""when: loans are in default at purchase or within one year afterward"", ""when: loans are HUD-insured, HUD-held, VA-guaranteed, or VA-made""]"
+us:usc:12:1713!tier:1,"[""persons: mortgagors or purchasers making the required certification"", ""lands: property covered by a mortgage insured under this section""]"
+us:usc:12:1715z-19!tier:1,"[""persons: owners, agents, managers, or others with custody, control, or possession of qualifying property"", ""lands: multifamily projects or one- to four-family residences securing qualifying mortgage notes"", ""when: mortgage notes meet subsection (b)'s federal insurance, ownership, or loan program requirements"", ""when: mortgage default, nonsurplus project cash, or noncompliance with other Secretary-imposed regulatory controls""]"
+us:usc:12:1738!tier:1,"[""persons: mortgagors or purchasers making the required certification"", ""lands: property covered by a mortgage insured under section 1743""]"
+us:usc:12:1750b!tier:1,"[""persons: mortgagors or purchasers making the required certification"", ""lands: property covered by a mortgage insured under this subchapter"", ""lands: areas the President determined to be critical defense housing areas""]"
+us:usc:10:2672!tier:1,"[""lands: property under the Department of Defense's jurisdiction, custody, or control""]"
+us:usc:10:2674!tier:1,"[""lands: Pentagon Reservation, including Pentagon, Mark Center Campus, and Raven Rock Mountain Complex""]"
+us:usc:10:2783!tier:1,"[""persons: civilian Department of Defense employees paid from nonappropriated funds""]"
+us:usc:10:2783!tier:2,"[""persons: persons subject to the Uniform Code of Military Justice""]"
+us:usc:10:2784a!tier:1,"[""persons: Department of Defense personnel subject to the Uniform Code of Military Justice"", ""persons: excluding the Coast Guard""]"
+us:usc:10:4754!tier:1,"[""persons: persons subject to the Uniform Code of Military Justice""]"
+us:usc:10:4818!tier:1,"[""persons: excluding the United States, other governments, political subdivisions, and government agencies""]"
+us:usc:10:4882!tier:1,"[""persons: persons or industries receiving orders under subsection (a), or their responsible heads"", ""when: in time of war or when war is imminent""]"
+us:usc:10:847!tier:1,"[""persons: persons not subject to the Uniform Code of Military Justice""]"
+us:usc:10:848!tier:2,"[""when: proceedings under this chapter"", ""when: excluding military commissions established under chapter 47A""]"
+us:usc:10:884!tier:1,"[""persons: persons subject to the Uniform Code of Military Justice""]"
+us:usc:10:887b!tier:2,"[""persons: persons subject to the Uniform Code of Military Justice""]"
+us:usc:10:890!tier:1,"[""persons: persons subject to the Uniform Code of Military Justice""]"
+us:usc:10:891!tier:2,"[""persons: warrant officers or enlisted members""]"
+us:usc:10:892!tier:1,"[""persons: persons subject to the Uniform Code of Military Justice""]"
+us:usc:10:892!tier:2,"[""persons: persons subject to the Uniform Code of Military Justice""]"
+us:usc:10:894!tier:1,"[""persons: persons subject to the Uniform Code of Military Justice""]"
+us:usc:10:898!tier:1,"[""persons: persons subject to the Uniform Code of Military Justice"", ""when: in enemy hands in time of war""]"
+us:usc:10:904b!tier:1,"[""persons: persons subject to the Uniform Code of Military Justice""]"
+us:usc:10:907a!tier:1,"[""persons: persons subject to the Uniform Code of Military Justice"", ""persons: parolees previously imprisoned following a court-martial conviction or other criminal proceeding""]"
+us:usc:10:928b!tier:2,[]
+us:usc:10:928b!tier:3,[]
+us:usc:10:931d!tier:1,"[""persons: persons subject to the Uniform Code of Military Justice"", ""when: before a listed United States military tribunal, preliminary hearing, or deposition officer""]"
+us:usc:10:987!tier:1,"[""persons: creditors, including qualifying consumer lenders and their assignees"", ""when: consumer credit is extended to covered service members or their dependents""]"
+us:usc:12:1141j!tier:2,"[""persons: specified associations, corporations, committees, and their directors, officers, employees, or members"", ""when: the Farm Credit Administration imparted the information to them in confidence""]"
+us:usc:12:1457!tier:1,[]
+us:usc:12:1457!tier:2,[]
+us:usc:12:1818!tier:1,"[""persons: those subject to an effective order under subsection (e) or (g)"", ""when: participating in insured depositories, equivalent banks, insured credit unions, or Farm Credit institutions""]"
+us:usc:12:1818!tier:2,"[""when: section 1818 proceedings, insured deposit claims, or section 1820(c) examinations or investigations"", ""persons: those able to comply with the subpoena""]"
+us:usc:15:78dd-2!tier:3,"[""persons: persons who resist or refuse to obey an investigative subpoena"", ""when: a civil investigation is necessary and proper to enforce this section""]"
+us:usc:15:78dd-3!tier:3,"[""persons: persons who resist or refuse to obey an investigative subpoena"", ""when: a civil investigation is necessary and proper to enforce this section""]"
+us:usc:15:78ff!tier:1,[]
+us:usc:15:78m-2!tier:1,"[""persons: issuers operating coal or other mines directly or through subsidiaries"", ""when: the mine is subject to the Federal Mine Safety and Health Act""]"
+us:usc:13:305!tier:1,[]
+us:usc:14:542!tier:1,"[""persons: persons, public bodies, or instrumentalities, excluding armed services"", ""waters: U.S., territorial, possession, or Trust Territory jurisdictional waters, adjacent areas, or high seas""]"
+us:usc:14:544!tier:1,"[""persons: owners or operators of fixed or floating structures, excluding U.S. agencies"", ""waters: in or over waters under U.S. jurisdiction, or on the high seas""]"
+us:usc:14:934!tier:1,"[""persons: individuals, associations, partnerships, or corporations""]"
+us:usc:15:1314!tier:1,[]
+us:usc:15:1611!tier:1,[]
+us:usc:15:1693n!tier:1,[]
+us:usc:15:1717!tier:1,[]
+us:usc:15:1824a!tier:1,"[""when: exporting horses by sea from the United States or its territories or possessions""]"
+us:usc:15:2610!tier:1,[]
+us:usc:15:2625!tier:1,"[""persons: officers or employees of EPA or the Department of Health and Human Services"", ""when: performing a function or duty under this chapter"", ""when: holding known financial interests in persons described in paragraph (1)(B)""]"
+us:usc:15:330d!tier:1,[]
+us:usc:15:3414!tier:2,[]
+us:usc:15:3414!tier:3,[]
+us:usc:15:50!tier:1,[]
+us:usc:15:50!tier:3,"[""persons: officers or employees of the Commission""]"
+us:usc:15:5408!tier:1,[]
+us:usc:15:5408!tier:2,[]
+us:usc:15:5408!tier:3,[]
+us:usc:15:5408!tier:4,[]
+us:usc:12:1829!tier:1,"[""when: involving insured depository institutions or entities expressly treated as insured depository institutions""]"
+us:usc:12:1833a!tier:1,"[""when: enforcing subpoenas for civil investigations contemplating proceedings under this section"", ""persons: witnesses and record holders summoned from places within the United States""]"
+us:usc:12:1844!tier:1,"[""when: connected with an application, examination, investigation, or other proceeding under this chapter"", ""persons: witnesses and record holders summoned from places subject to United States jurisdiction""]"
+us:usc:12:1847!tier:2,"[""persons: companies""]"
+us:usc:12:1956!tier:1,[]
+us:usc:12:1957!tier:1,[]
+us:usc:12:2269!tier:1,"[""persons: those served with outstanding, effective notices or final orders under sections 2264 or 2265""]"
+us:usc:12:2273!tier:1,"[""when: connected with proceedings under this part or examinations or investigations under this chapter"", ""persons: witnesses and record holders summoned from places subject to United States jurisdiction""]"
+us:usc:12:3108!tier:1,"[""when: connected with an application, examination, investigation, or other proceeding under this chapter"", ""persons: witnesses and record holders summoned from places subject to United States jurisdiction""]"
+us:usc:12:3111!tier:1,[]
+us:usc:12:4636b!tier:1,"[""persons: those subject to an effective order under section 4636a"", ""when: participating in the affairs of a regulated entity""]"
+us:usc:12:4641!tier:1,"[""when: connected with a proceeding, examination, or investigation under this chapter"", ""persons: witnesses and record holders summoned from places subject to United States jurisdiction""]"
+us:usc:12:630!tier:1,"[""persons: covered corporations' officers, directors, clerks, employees, agents, receivers, receivers' staff, and aiders or abettors""]"
+us:usc:12:95!tier:1,[]
+us:usc:13:221!tier:1,"[""persons: individuals over eighteen years old""]"
+us:usc:13:223!tier:1,"[""persons: building owners, proprietors, managers, superintendents, or agents""]"
+us:usc:13:224!tier:1,"[""persons: organizational owners, officials, agents, persons in charge, or their assistants""]"
+us:usc:13:224!tier:2,"[""persons: organizational owners, officials, agents, persons in charge, or their assistants""]"
+us:usc:16:1246!tier:1,"[""lands: on and along trails located within federally administered areas""]"
+us:usc:16:127!tier:2,"[""lands: the park referred to in this Act""]"
+us:usc:16:1338!tier:1,[]
+us:usc:16:1338!tier:2,[]
+us:usc:16:1375!tier:1,[]
+us:usc:16:1387!tier:1,"[""persons: vessel owners and masters in fisheries listed under subsection (c)(1)(A)(i) or (ii)"", ""persons: users of United States vessels or vessels with valid section 1824(b) fishing permits""]"
+us:usc:16:146!tier:1,[]
+us:usc:16:152!tier:1,"[""lands: reservation established at the village of Sulphur, including its springs and creeks""]"
+us:usc:16:1540!tier:1,"[""when: enforcing subpoenas in civil penalty assessment proceedings""]"
+us:usc:16:1540!tier:2,[]
+us:usc:16:1540!tier:3,[]
+us:usc:16:170!tier:2,"[""lands: said park and its property, wildlife, streams, and lakes""]"
+us:usc:15:57b-1!tier:1,[]
+us:usc:15:715e!tier:1,[]
+us:usc:15:717m!tier:1,"[""when: an investigation or other proceeding under this chapter""]"
+us:usc:15:717m!tier:2,"[""when: an investigation or other proceeding under this chapter"", ""when: compliance is within the person's power""]"
+us:usc:15:717t!tier:2,[]
+us:usc:15:7202!tier:1,[]
+us:usc:15:76!tier:1,"[""when: during a war in which the United States is not engaged"", ""when: importing into the United States"", ""when: the foreign prohibition or restriction remains in force""]"
+us:usc:15:77!tier:1,"[""when: during a war in which the United States is not engaged"", ""when: furnishing facilities or privileges in the United States or its possessions"", ""when: furnishing facilities or privileges to vessels or citizens of the named belligerent""]"
+us:usc:15:77!tier:2,"[""persons: owners, masters, or persons having charge or command of the detained vessel"", ""when: vessels detained under this subchapter depart or attempt departure from United States jurisdiction""]"
+us:usc:15:7704!tier:1,"[""when: transmission is in or affecting interstate commerce"", ""when: transmission is to a protected computer"", ""when: the recipient has not given prior affirmative consent""]"
+us:usc:15:771!tier:1,"[""persons: facility or business premises owners or operators in energy supply or major consumption""]"
+us:usc:15:772!tier:1,[]
+us:usc:15:772!tier:2,[]
+us:usc:15:77x!tier:1,[]
+us:usc:15:77yyy!tier:1,[]
+us:usc:15:78u!tier:1,"[""when: Commission investigations or other proceedings under this chapter"", ""when: attendance or records are required from the United States or any State""]"
+us:usc:15:78u!tier:2,"[""when: Commission investigations or other proceedings under this chapter"", ""when: attendance or records are required from the United States or any State""]"
+us:usc:15:796!tier:1,[]
+us:usc:15:797!tier:1,[]
+us:usc:15:797!tier:2,"[""when: coal is offered for sale or distributed in commerce""]"
+us:usc:15:80a-41!tier:1,"[""when: Commission investigations or other proceedings under this subchapter"", ""when: attendance or records originate in a State, Territory, or other United States jurisdiction""]"
+us:usc:15:80a-41!tier:2,"[""when: Commission investigations or other proceedings under this subchapter"", ""when: attendance or records originate in a State, Territory, or other United States jurisdiction""]"
+us:usc:15:80a-48!tier:1,[]
+us:usc:15:80b-17!tier:1,[]
+us:usc:15:80b-9!tier:1,"[""when: Commission investigations or proceedings under this subchapter"", ""when: attendance or records originate in a State, Territory, or other United States jurisdiction""]"
+us:usc:15:80b-9!tier:2,"[""when: Commission investigations or proceedings under this subchapter"", ""when: attendance or records originate in a State, Territory, or other United States jurisdiction""]"
+us:usc:16:1174!tier:1,[]
+us:usc:16:1174!tier:2,"[""when: hearings concern assessment of civil penalties under this subsection""]"
+us:usc:16:117c!tier:2,[]
+us:usc:16:117c!tier:3,"[""lands: said park""]"
+us:usc:16:123!tier:1,"[""lands: Crater Lake National Park""]"
+us:usc:16:198c!tier:2,"[""lands: the park""]"
+us:usc:16:204c!tier:2,"[""lands: the park""]"
+us:usc:16:256b!tier:1,"[""when: the wildlife received for transportation was taken or killed in the park""]"
+us:usc:16:256b!tier:2,"[""lands: the park""]"
+us:usc:16:26!tier:1,"[""lands: the park""]"
+us:usc:16:3373!tier:1,"[""when: enforcing testimony or document orders in this section's civil penalty proceedings""]"
+us:usc:16:3606!tier:2,"[""persons: persons or vessels subject to United States jurisdiction""]"
+us:usc:16:364!tier:1,"[""when: investigating bathhouse leases or hot water contracts concerning Hot Springs National Park""]"
+us:usc:16:374!tier:1,"[""lands: the described tract, including springs located on it""]"
+us:usc:16:374!tier:2,"[""lands: the described tract, including springs located on it""]"
+us:usc:16:395c!tier:2,"[""lands: the park""]"
+us:usc:16:403c-3!tier:2,"[""lands: the park""]"
+us:usc:16:403h-3!tier:1,"[""when: the wildlife received for transportation was taken or killed in the park""]"
+us:usc:16:403h-3!tier:2,"[""lands: the park""]"
+us:usc:16:404c-3!tier:1,"[""when: the wildlife received for transportation was taken or killed in the park""]"
+us:usc:16:404c-3!tier:2,"[""lands: the park""]"
+us:usc:16:408k!tier:1,"[""when: the wildlife received for transportation was taken or killed in the park""]"
+us:usc:16:408k!tier:2,"[""lands: the park""]"
+us:usc:16:426i!tier:1,"[""lands: the battlefield and its approaches""]"
+us:usc:16:428i!tier:2,"[""lands: the battlefield""]"
+us:usc:16:4306!tier:1,"[""persons: excluding anyone lawfully possessing a significant cave resource before November 18, 1988""]"
+us:usc:16:4306!tier:2,"[""persons: excluding anyone lawfully possessing a significant cave resource before November 18, 1988""]"
+us:usc:16:430v!tier:1,"[""lands: the national battlefield park""]"
+us:usc:16:45e!tier:1,"[""lands: the park""]"
+us:usc:16:460d!tier:1,"[""lands: water resource development projects under Department of the Army control, including their waters""]"
+us:usc:16:460ddd!tier:1,"[""lands: Gila Box Riparian National Conservation Area, including lands incorporated through authorized boundary adjustments""]"
+us:usc:16:460k-3!tier:1,"[""lands: refuges, game ranges, hatcheries, and other Interior areas administered for fish and wildlife""]"
+us:usc:16:460n-5!tier:1,"[""lands: the national recreation area""]"
+us:usc:16:460xx-1!tier:1,"[""lands: San Pedro Riparian National Conservation Area""]"
+us:usc:16:470aaa-5!tier:1,"[""lands: Federal land, as the resource's location or source""]"
+us:usc:16:470ee!tier:1,[]
+us:usc:16:4912!tier:1,[]
+us:usc:16:4912!tier:2,"[""persons: persons engaged in business as importers of exotic birds""]"
+us:usc:16:551!tier:1,"[""lands: public and national forests set aside under section 471 and continued""]"
+us:usc:16:552d!tier:1,[]
+us:usc:16:606!tier:1,[]
+us:usc:16:63!tier:3,"[""lands: the parks referred to in the statute""]"
+us:usc:16:666a!tier:1,[]
+us:usc:16:668!tier:2,[]
+us:usc:16:668dd!tier:1,"[""lands: areas within the National Wildlife Refuge System"", ""waters: areas within the National Wildlife Refuge System""]"
+us:usc:16:668dd!tier:2,"[""lands: areas within the National Wildlife Refuge System"", ""waters: areas within the National Wildlife Refuge System""]"
+us:usc:16:670j!tier:1,"[""lands: public land subject to a conservation and rehabilitation program implemented under this subchapter"", ""when: possession of a public land management area stamp is required""]"
+us:usc:16:670j!tier:2,[]
+us:usc:16:690g!tier:1,[]
+us:usc:16:693a!tier:1,"[""lands: game sanctuaries and refuges referred to in sections 693 and 693a""]"
+us:usc:16:7009!tier:1,[]
+us:usc:16:707!tier:1,[]
+us:usc:16:707!tier:2,[]
+us:usc:16:718g!tier:1,[]
+us:usc:16:730!tier:1,[]
+us:usc:16:811!tier:1,"[""persons: licensees under this chapter"", ""when: navigation facilities connect to dams or diversion structures built under this chapter""]"
+us:usc:16:825f!tier:1,"[""persons: persons defying a Commission subpoena"", ""when: an investigation or proceeding occurs under this chapter""]"
+us:usc:16:825f!tier:2,"[""when: an investigation or proceeding occurs under this chapter"", ""when: compliance is within the person's power""]"
+us:usc:16:825o!tier:2,[]
+us:usc:16:916f!tier:1,"[""when: the violation is not defined in section 916c(a)(3)""]"
+us:usc:16:957!tier:1,"[""persons: masters or other persons in charge of United States fishing vessels""]"
+us:usc:16:957!tier:2,[]
+us:usc:16:957!tier:3,"[""persons: masters, persons in charge, or persons aboard United States fishing vessels""]"
+us:usc:16:957!tier:4,"[""when: the fish have been denied entry under section 955""]"
+us:usc:16:98!tier:2,"[""lands: said park""]"
+us:usc:18:1016!tier:1,"[""persons: officers authorized to administer oaths or take and certify acknowledgments"", ""when: matters involve the United States or its departments or agencies""]"
+us:usc:18:1073!tier:3,"[""when: movement or travel occurs in interstate or foreign commerce"", ""when: process concerns a State agency empowered to investigate alleged criminal activities""]"
+us:usc:18:1122!tier:1,"[""persons: those testing positive for HIV and receiving actual notice of that result""]"
+us:usc:18:1158!tier:1,[]
+us:usc:18:1262!tier:1,"[""when: liquor enters a jurisdiction prohibiting sales at the stated alcohol thresholds"", ""when: transportation is not continuous interstate passage through that jurisdiction""]"
+us:usc:18:1264!tier:1,"[""persons: officers, agents, or employees of railroad companies, express companies, or other common carriers"", ""when: the liquor has been shipped into a place within the United States""]"
+us:usc:18:1301!tier:3,"[""persons: businesses procuring lottery interests for someone in one State from another State's lottery"", ""when: information is transmitted in interstate or foreign commerce""]"
+us:usc:18:1381!tier:1,"[""persons: the persons induced, assisted, concealed, or withheld are Armed Forces members or recruits""]"
+us:usc:18:1382!tier:1,"[""lands: military, naval, or Coast Guard reservations, posts, forts, arsenals, yards, stations, or installations"", ""when: within United States jurisdiction""]"
+us:usc:18:1382!tier:2,"[""lands: military, naval, or Coast Guard reservations, posts, forts, arsenals, yards, stations, or installations"", ""persons: those previously removed from the site or ordered not to reenter""]"
+us:usc:18:1386!tier:1,[]
+us:usc:18:1428!tier:1,"[""persons: those possessing or controlling a legally canceled naturalization or citizenship certificate or copy"", ""when: at least sixty days have passed after notice from a specified authority""]"
+us:usc:18:1429!tier:1,"[""persons: those subpoenaed under Immigration and Nationality Act section 336(d) for final naturalization hearings"", ""when: appearing and testifying are within the person's power""]"
+us:usc:18:1505!tier:1,"[""when: the civil investigative demand is duly made under the Antitrust Civil Process Act""]"
+us:usc:18:1509!tier:1,"[""when: rights or duties arise under a United States court's order, judgment, or decree""]"
+us:usc:18:1512!tier:13,"[""when: legal process summons someone to testify or produce material in an official proceeding""]"
+us:usc:18:1512!tier:14,"[""when: someone has been summoned by legal process to an official proceeding""]"
+us:usc:18:1512!tier:7,"[""when: legal process summons someone to testify or produce material in an official proceeding""]"
+us:usc:18:1512!tier:8,"[""when: someone has been summoned by legal process to an official proceeding""]"
+us:usc:18:1514!tier:1,"[""when: the order is issued by a United States district court under this section""]"
+us:usc:18:1520!tier:1,"[""when: audits or reviews involve accountants auditing issuers covered by 15 U.S.C. 78j-1(a)""]"
+us:usc:18:154!tier:1,"[""persons: custodians, trustees, marshals, or other court officers responsible for the estate""]"
+us:usc:18:1542!tier:1,"[""when: the application seeks a passport issued under United States authority""]"
+us:usc:18:1542!tier:2,"[""when: the application seeks a passport issued under United States authority""]"
+us:usc:18:1542!tier:3,"[""when: the application seeks a passport issued under United States authority""]"
+us:usc:18:1544!tier:1,[]
+us:usc:18:1544!tier:2,[]
+us:usc:18:1544!tier:3,[]
+us:usc:18:1545!tier:1,"[""when: the safe conduct or passport was duly obtained and issued under United States authority""]"
+us:usc:18:1546!tier:1,"[""when: outside lawfully authorized investigative, protective, or intelligence activities of the specified government agencies"", ""when: outside activities authorized under Organized Crime Control Act of 1970 title V""]"
+us:usc:18:1546!tier:3,"[""when: outside lawfully authorized investigative, protective, or intelligence activities of the specified government agencies"", ""when: outside activities authorized under Organized Crime Control Act of 1970 title V""]"
+us:usc:18:1546!tier:5,"[""when: outside lawfully authorized investigative, protective, or intelligence activities of the specified government agencies"", ""when: outside activities authorized under Organized Crime Control Act of 1970 title V""]"
+us:usc:18:156!tier:1,"[""persons: paid bankruptcy document preparers, excluding the debtor's attorney and that attorney's employees"", ""when: the preparer's attempt causes dismissal of a bankruptcy case or related proceeding""]"
+us:usc:18:1653!tier:1,"[""persons: citizens or subjects of a foreign state"", ""waters: the sea, where the offender is found and taken"", ""when: a treaty with the offender's state declares the acts piracy""]"
+us:usc:18:1704!tier:4,"[""persons: contractors or others engaged in manufacturing the covered mail locks or keys""]"
+us:usc:18:1711!tier:1,"[""persons: Postal Service officers, employees, or others advising or participating in their embezzlement"", ""when: property comes under postal officers' or employees' control through their office or service""]"
+us:usc:18:1712!tier:1,"[""persons: Postal Service officers or employees""]"
+us:usc:18:1716!tier:1,"[""when: matter is deposited for mailing or delivery, or caused to be delivered by mail""]"
+us:usc:18:1716B!tier:1,"[""when: matter is deposited for mailing or delivery, or caused to be delivered by mail""]"
+us:usc:18:1721!tier:1,"[""persons: Postal Service officers or employees""]"
+us:usc:18:1729!tier:1,[]
+us:usc:18:1735!tier:1,[]
+us:usc:18:1737!tier:1,[]
+us:usc:18:175b!tier:2,"[""when: outside duly authorized United States governmental activities""]"
+us:usc:18:175b!tier:3,"[""when: outside duly authorized United States governmental activities""]"
+us:usc:18:175b!tier:4,"[""when: outside duly authorized United States governmental activities""]"
+us:usc:18:175b!tier:5,"[""when: outside duly authorized United States governmental activities""]"
+us:usc:18:1791!tier:1,"[""when: objects are supplied to or handled by inmates of federally defined prisons""]"
+us:usc:18:1793!tier:1,"[""lands: reservations, land, or facilities of the Bureau of Prisons""]"
+us:usc:18:1863!tier:1,"[""lands: national-forest land closed to the public by lawful Agriculture Department regulation""]"
+us:usc:18:1865!tier:1,[]
+us:usc:18:1865!tier:2,"[""persons: Interior Department officers or employees subject to 54 U.S.C. 100737""]"
+us:usc:18:1866!tier:1,[]
+us:usc:18:1866!tier:2,"[""lands: land owned or controlled by the Federal Government""]"
+us:usc:18:1902!tier:1,"[""persons: federal officers, employees, or people acting for the United States or its agencies"", ""when: information was acquired through that office, employment, or position"", ""when: information could affect the market value of products grown within the United States""]"
+us:usc:18:1902!tier:2,"[""persons: federal officers, employees, or people acting for the United States or its agencies"", ""when: information was acquired through that office, employment, or position"", ""when: speculation concerns products grown within the United States"", ""when: the information has not been made public through regular official channels""]"
+us:usc:18:1906!tier:1,"[""persons: public or private examiners, or GAO employees accessing reports under 31 U.S.C. 714""]"
+us:usc:18:1907!tier:1,"[""persons: farm credit examiners or other public or private examiners""]"
+us:usc:18:1917!tier:1,"[""persons: Office of Personnel Management members or employees, or individuals in public service""]"
+us:usc:18:1922!tier:1,"[""persons: federal officers or employees responsible for immediate-superior reports under 5 U.S.C. 8120""]"
+us:usc:18:1960!tier:1,"[""when: the money transmitting business affects interstate or foreign commerce""]"
+us:usc:18:2075!tier:1,"[""persons: officers""]"
+us:usc:18:2152!tier:2,"[""waters: defensive sea areas established by presidential executive order""]"
+us:usc:18:2192!tier:1,"[""persons: crew members of a vessel of the United States"", ""waters: high seas or other waters within United States admiralty and maritime jurisdiction""]"
+us:usc:18:2232!tier:2,"[""when: property is under a United States court's jurisdiction for federal civil forfeiture""]"
+us:usc:18:2234!tier:1,"[""when: executing a search warrant""]"
+us:usc:18:2236!tier:1,"[""persons: federal officers, agents, or employees enforcing federal law"", ""persons: excluding those serving arrest warrants"", ""persons: excluding those arresting people committing or attempting offenses in their presence"", ""persons: excluding those arresting actual felons or people reasonably suspected of felonies"", ""persons: excluding those searching at an occupant's request, invitation, or consent""]"
+us:usc:18:2237!tier:1,"[""persons: vessel masters, operators, persons in charge, or persons aboard"", ""when: the vessel is a United States vessel or subject to United States jurisdiction""]"
+us:usc:18:2237!tier:2,"[""persons: vessel masters, operators, persons in charge, or persons aboard"", ""when: the vessel is a United States vessel or subject to United States jurisdiction""]"
+us:usc:18:2257!tier:1,"[""persons: producers covered by subsection (a), excluding activities listed in subsection (h)(2)(B)"", ""when: visual depictions were made after November 1, 1990"", ""when: matter or production materials have the specified interstate or foreign commerce connection"", ""when: matter falls outside section 2257A(h)'s commercial and broadcast exemptions""]"
+us:usc:18:2257!tier:2,"[""when: matter or production materials have the specified interstate or foreign commerce connection"", ""when: matter falls outside section 2257A(h)'s commercial and broadcast exemptions""]"
+us:usc:18:2257A!tier:1,"[""persons: producers covered by subsection (a), excluding activities listed in section 2257(h)(2)(B)"", ""when: matter or production materials have the specified interstate or foreign commerce connection"", ""when: matter and images were produced entirely on or after the section's effective date"", ""when: matter falls outside subsection (h)'s commercial and broadcast exemptions""]"
+us:usc:18:2257A!tier:2,"[""persons: producers covered by subsection (a), excluding activities listed in section 2257(h)(2)(B)"", ""when: matter or production materials have the specified interstate or foreign commerce connection"", ""when: matter and images were produced entirely on or after the section's effective date"", ""when: matter falls outside subsection (h)'s commercial and broadcast exemptions""]"
+us:usc:18:2257A!tier:3,"[""persons: producers covered by subsection (a), excluding activities listed in section 2257(h)(2)(B)"", ""when: matter or production materials have the specified interstate or foreign commerce connection"", ""when: matter and images were produced entirely on or after the section's effective date"", ""when: matter falls outside subsection (h)'s commercial and broadcast exemptions""]"
+us:usc:18:2257A!tier:4,"[""persons: producers covered by subsection (a), excluding activities listed in section 2257(h)(2)(B)"", ""when: matter or production materials have the specified interstate or foreign commerce connection"", ""when: matter and images were produced entirely on or after the section's effective date"", ""when: matter falls outside subsection (h)'s commercial and broadcast exemptions""]"
+us:usc:18:2262!tier:1,"[""when: interstate or foreign travel, Indian-country entry or exit, or presence within special federal jurisdiction""]"
+us:usc:18:2262!tier:2,"[""when: another person is caused to travel interstate, internationally, or into or out of Indian country""]"
+us:usc:18:2277!tier:1,"[""when: aboard vessels covered by subsection (a)'s documentation, acquisition, control, forfeiture, or guard categories"", ""persons: excluding authorized military personnel and government officers or employees performing their duties""]"
+us:usc:18:228!tier:1,"[""when: the child resides in another State"", ""when: support is due under a court or administrative order pursuant to state or tribal law""]"
+us:usc:18:228!tier:2,"[""when: the offender travels in interstate or foreign commerce"", ""when: support is due under a court or administrative order pursuant to state or tribal law""]"
+us:usc:18:2319B!tier:1,"[""when: recording or transmission comes from a performance in a motion picture exhibition facility"", ""persons: excluding government personnel or contractors conducting lawfully authorized investigative, protective, or intelligence activities""]"
+us:usc:18:2332d!tier:1,"[""persons: U.S. citizens, nationals, permanent residents, U.S.-organized entities, or anyone in the United States"", ""when: transactions involve the government of a country designated as supporting international terrorism""]"
+us:usc:18:2344!tier:2,[]
+us:usc:19:1590!tier:1,[]
+us:usc:19:1590!tier:2,"[""waters: the high seas or the customs waters of the United States""]"
+us:usc:19:3907!tier:1,[]
+us:usc:19:507!tier:1,"[""when: necessary assistance is demanded for arrests, searches, or seizures under customs officers' authority""]"
+us:usc:19:81s!tier:1,"[""persons: officers, agents, or employees of a grantee that violates the chapter or regulations""]"
+us:usc:20:1072!tier:1,"[""persons: guaranty agencies and their officers or directors""]"
+us:usc:21:1906!tier:1,[]
+us:usc:21:2313!tier:1,"[""when: outside activities subject to National Security Act title V reporting requirements"", ""when: outside authorized United States intelligence or law enforcement activities""]"
+us:usc:21:2354!tier:1,"[""when: outside activities subject to National Security Act title V reporting requirements"", ""when: outside authorized United States intelligence activities""]"
+us:usc:21:333!tier:6,"[""when: human growth hormone is for use in humans""]"
+us:usc:21:333!tier:7,"[""when: human growth hormone is for use in humans""]"
+us:usc:21:676!tier:1,"[""when: this chapter provides no other criminal penalty for the violation""]"
+us:usc:21:676!tier:2,"[""when: this chapter provides no other criminal penalty for the violation""]"
+us:usc:21:841!tier:13,"[""when: involving Internet delivery, distribution, or dispensing of controlled substances""]"
+us:usc:21:841!tier:8,[]
+us:usc:18:593!tier:1,"[""persons: officers or members of the United States Armed Forces""]"
+us:usc:18:649!tier:1,"[""persons: people possessing or controlling United States money"", ""persons: people charged with public money's safekeeping, transfer, or disbursement""]"
+us:usc:18:701!tier:1,[]
+us:usc:18:704!tier:1,[]
+us:usc:18:705!tier:1,[]
+us:usc:18:709!tier:3,[]
+us:usc:18:710!tier:1,[]
+us:usc:18:713!tier:2,[]
+us:usc:18:756!tier:1,"[""when: acting within United States jurisdiction"", ""when: assisting belligerent armed forces members interned in the United States under international law""]"
+us:usc:18:793!tier:3,"[""persons: people lawfully possessing, accessing, controlling, or entrusted with national defense material or information""]"
+us:usc:18:795!tier:1,"[""when: the President has designated military or naval installations or equipment as requiring protection""]"
+us:usc:18:797!tier:1,"[""when: at least thirty days have passed since presidential designation under section 795""]"
+us:usc:18:799!tier:1,"[""when: protected property is in NASA custody or its contractors' or subcontractors' custody""]"
+us:usc:18:844!tier:11,"[""lands: federally regulated airports or buildings federally owned, possessed, used, or leased, including partially""]"
+us:usc:18:844!tier:5,[]
+us:usc:18:951!tier:1,"[""persons: statutorily defined foreign government agents, excluding diplomatic or consular officers or attachés"", ""when: acting in the United States""]"
+us:usc:18:966!tier:1,"[""when: a vessel appears ineligible for clearance or required additional sworn statements appear false""]"
+us:usc:18:967!tier:1,"[""when: during a war in which the United States is neutral""]"
+us:usc:18:970!tier:2,"[""lands: building or premises portions within the United States"", ""lands: portions used for official business or diplomatic, consular, or residential purposes"", ""lands: portions used or occupied by foreign governments, international organizations, foreign officials, or official guests""]"
+us:usc:19:1436!tier:1,"[""persons: vessel masters, people in charge of vehicles, or aircraft pilots""]"
+us:usc:19:1438!tier:1,"[""persons: foreign consuls""]"
+us:usc:19:1459!tier:1,"[""persons: individuals arriving in the United States, including those awaiting customs release""]"
+us:usc:19:1464!tier:1,"[""persons: masters of such vessels or people in charge of such vehicles""]"
+us:usc:18:2386!tier:1,[]
+us:usc:18:2441!tier:1,"[""when: domestic offense, qualifying victim or offender, or offender present in the United States""]"
+us:usc:18:2441!tier:2,"[""when: domestic offense, qualifying victim or offender, or offender present in the United States"", ""when: conduct relates to an armed conflict"", ""when: the United States is a party to the specified Protocol"", ""persons: civilian victims""]"
+us:usc:18:2441!tier:3,"[""when: domestic offense, qualifying victim or offender, or offender present in the United States"", ""when: conduct occurs in the context of and associated with a noninternational armed conflict"", ""persons: victims within the offender's custody or physical control""]"
+us:usc:18:2441!tier:4,"[""when: domestic offense, qualifying victim or offender, or offender present in the United States"", ""when: conduct occurs in the context of and associated with a noninternational armed conflict"", ""persons: victims within the offender's custody or control""]"
+us:usc:18:2441!tier:5,"[""when: domestic offense, qualifying victim or offender, or offender present in the United States"", ""when: conduct occurs in the context of and associated with a noninternational armed conflict""]"
+us:usc:18:2441!tier:6,"[""when: domestic offense, qualifying victim or offender, or offender present in the United States"", ""when: conduct occurs in the context of and associated with a noninternational armed conflict""]"
+us:usc:18:2441!tier:7,"[""when: domestic offense, qualifying victim or offender, or offender present in the United States"", ""when: conduct occurs in the context of and associated with a noninternational armed conflict"", ""persons: victims seized or detained by the offender"", ""when: the conduct is not a wartime prisoner exchange""]"
+us:usc:18:292!tier:1,"[""when: concerning compensation cases, claims, or awards under title 5, chapter 81, subchapter I""]"
+us:usc:18:3061!tier:1,"[""lands: property owned, occupied, or under the charge and control of the Postal Service""]"
+us:usc:18:3121!tier:1,[]
+us:usc:18:3146!tier:1,"[""persons: persons released under this chapter""]"
+us:usc:18:3521!tier:1,"[""when: information was received from the Attorney General under paragraph (1)(G)""]"
+us:usc:18:3615!tier:1,"[""persons: persons sentenced to pay a fine""]"
+us:usc:18:39B!tier:1,"[""persons: operators of unmanned aircraft""]"
+us:usc:18:40!tier:1,"[""persons: drivers of commercial motor vehicles as defined in 49 U.S.C. 31132"", ""when: at or near an inspection site""]"
+us:usc:18:401!tier:1,"[""when: contempt concerns the authority of a court of the United States""]"
+us:usc:18:402!tier:1,"[""when: disobeying specified federal courts or courts of the District of Columbia"", ""when: the forbidden act also constitutes a federal or applicable state crime"", ""when: contempt occurs outside the court's presence and is not nearby obstruction of justice"", ""when: the violated directive was not entered in litigation brought by or for the United States""]"
+us:usc:18:4082!tier:1,"[""persons: prisoners in the custody of the Attorney General""]"
+us:usc:18:41!tier:1,"[""lands: lands or waters federally reserved as wildlife sanctuaries, refuges, or breeding grounds""]"
+us:usc:18:41!tier:2,"[""lands: lands or waters federally reserved as wildlife sanctuaries, refuges, or breeding grounds"", ""when: the affected property belongs to the United States""]"
+us:usc:18:42!tier:1,"[""when: importing into listed United States jurisdictions or shipping between listed United States jurisdictions""]"
+us:usc:18:42!tier:2,"[""when: transportation is to the United States or any United States territory or district""]"
+us:usc:18:474!tier:1,"[""persons: custodians or possessors of items used or Treasury-prepared for printing United States securities""]"
+us:usc:18:474!tier:2,"[""when: the designated printing plate concerns obligations or securities of the United States""]"
+us:usc:18:474!tier:4,"[""when: the printing items concern obligations or securities of the United States""]"
+us:usc:18:474!tier:6,"[""when: the imitation concerns obligations or securities issued under United States authority""]"
+us:usc:18:474A!tier:1,"[""when: Treasury has adopted the paper or counterfeit deterrent for United States securities""]"
+us:usc:18:489!tier:1,"[""lands: within the United States""]"
+us:usc:18:489!tier:2,"[""lands: within the United States""]"
+us:usc:18:492!tier:1,"[""persons: persons having custody or control of the forfeitable items described in this section""]"
+us:usc:18:501!tier:1,[]
+us:usc:18:501!tier:2,"[""when: the specified postal item has been printed""]"
+us:usc:18:554!tier:1,"[""when: exporting or sending, or attempting to export or send, from the United States""]"
+us:usc:21:842!tier:1,[]
+us:usc:21:842!tier:4,"[""persons: regulated sellers or distributors required to report under section 830(b)(3)""]"
+us:usc:21:843!tier:1,[]
+us:usc:21:844!tier:1,[]
+us:usc:21:853!tier:1,"[""when: forfeiture concerns subchapter or subchapter II violations punishable by over one year's imprisonment""]"
+us:usc:22:10102!tier:1,"[""when: foreign persons' property is within U.S. territory or U.S. persons' possession or control""]"
+us:usc:22:1623!tier:1,"[""persons: persons who disobey a Commission subpoena""]"
+us:usc:22:1631n!tier:1,[]
+us:usc:22:1631n!tier:2,"[""persons: officers, directors, or agents of corporations""]"
+us:usc:22:1741d!tier:1,"[""when: transactions concern property of a foreign person described in subsection (a)"", ""when: property is in the United States or United States persons' possession or control"", ""when: excluding title V reportable activities and authorized United States intelligence activities""]"
+us:usc:22:1978!tier:1,"[""persons: persons subject to the jurisdiction of the United States"", ""when: products are brought or imported into the United States""]"
+us:usc:22:2712!tier:1,"[""when: services are provided within the United States or by United States persons anywhere""]"
+us:usc:22:2778!tier:1,[]
+us:usc:22:2797a!tier:1,"[""persons: United States persons""]"
+us:usc:30:825!tier:1,"[""persons: operators of coal or other mines""]"
+us:usc:31:3733!tier:1,"[""when: final court orders concern civil investigative demand proceedings under this section""]"
+us:usc:31:3804!tier:1,"[""when: court orders enforce subpoenas for investigations under section 3803(a)(1) or hearings under section 3803(f)""]"
+us:usc:31:5111!tier:1,[]
+us:usc:31:5322!tier:1,[]
+us:usc:31:5322!tier:2,"[""persons: financial institutions or agencies""]"
+us:usc:31:5324!tier:1,"[""when: conduct involves domestic financial institutions""]"
+us:usc:31:5324!tier:2,"[""when: conduct involves nonfinancial trades or businesses""]"
+us:usc:31:5335!tier:1,"[""when: concealment or misrepresentation is from or to a financial institution"", ""when: asset owners or controllers are senior foreign political figures, immediate family, or close associates"", ""when: assets in one or more monetary transactions total at least $1,000,000""]"
+us:usc:28:1866!tier:1,"[""persons: persons summoned for jury service""]"
+us:usc:28:1867!tier:1,"[""when: before jury wheel renewal and completion of service by previously selected jurors""]"
+us:usc:28:2521!tier:1,"[""when: contempt concerns the authority of the United States Court of Federal Claims""]"
+us:usc:28:636!tier:1,"[""when: contempt authority is exercised within the magistrate judge's appointed territorial jurisdiction""]"
+us:usc:29:1131!tier:1,[]
+us:usc:29:1851!tier:1,[]
+us:usc:29:660!tier:1,"[""when: contempt proceedings enforce court of appeals decrees entered under subsection (a) or (b)""]"
+us:usc:29:666!tier:1,"[""persons: employers""]"
+us:usc:29:666!tier:2,"[""when: inspections are to be conducted under this chapter""]"
+us:usc:2:192!tier:1,"[""persons: witnesses summoned by authority of either House of Congress""]"
+us:usc:2:192!tier:2,"[""persons: witnesses appearing before either House of Congress or a congressional committee""]"
+us:usc:2:390!tier:1,"[""persons: witnesses subpoenaed under this chapter to testify or produce documents""]"
+us:usc:30:1268!tier:1,[]
+us:usc:30:1268!tier:2,"[""persons: directors, officers, or agents of a corporate permittee""]"
+us:usc:30:1268!tier:3,"[""when: documents fall under federal programs, federal lands programs, or the Secretary's chapter orders""]"
+us:usc:30:195!tier:1,[]
+us:usc:30:820!tier:1,"[""persons: directors, officers, or agents of a corporate mine operator"", ""when: outside subchapter IV of this chapter""]"
+us:usc:30:820!tier:2,"[""persons: mine operators"", ""when: outside subchapter IV of this chapter""]"
+us:usc:30:820!tier:3,"[""persons: mine operators"", ""when: outside subchapter IV of this chapter""]"
+us:usc:30:820!tier:6,"[""when: equipment for use in a coal or other mine is in commerce"", ""when: outside subchapter IV of this chapter""]"
+us:usc:22:9423!tier:1,[]
+us:usc:22:9525!tier:1,[]
+us:usc:24:154!tier:1,[]
+us:usc:26:5601!tier:1,[]
+us:usc:26:5601!tier:7,"[""when: after the suspension time fixed in the section 5221(a) notice"", ""lands: premises covered by the suspension notice, as the intended distillation site""]"
+us:usc:26:5603!tier:1,"[""persons: required document keepers or filers, excluding duties under subchapters F and G""]"
+us:usc:26:5603!tier:2,"[""persons: required document keepers or filers, excluding duties under subchapters F and G""]"
+us:usc:26:5605!tier:1,[]
+us:usc:26:5605!tier:2,"[""persons: officers, directors, or agents of the person committing the underlying violation""]"
+us:usc:26:5606!tier:1,[]
+us:usc:26:5606!tier:2,"[""persons: officers, directors, or agents of a corporation""]"
+us:usc:26:5661!tier:1,[]
+us:usc:26:5661!tier:2,[]
+us:usc:26:5662!tier:1,"[""when: wine markings are required upon removal from subchapter F premises or customs custody""]"
+us:usc:26:5671!tier:2,[]
+us:usc:26:5672!tier:1,"[""persons: brewers""]"
+us:usc:26:5674!tier:1,[]
+us:usc:26:5686!tier:1,[]
+us:usc:26:5687!tier:1,"[""when: this chapter prescribes no specific criminal penalty for the violation""]"
+us:usc:26:5762!tier:1,[]
+us:usc:26:5762!tier:2,[]
+us:usc:26:7203!tier:1,"[""persons: required under this title or its regulations to pay, file, keep records, or report""]"
+us:usc:26:7204!tier:1,"[""persons: required by section 6051 to furnish a statement""]"
+us:usc:26:7206!tier:2,[]
+us:usc:26:7209!tier:1,[]
+us:usc:26:7210!tier:1,"[""persons: duly summoned under sections 6420(e)(2), 6421(g)(2), 6427(j)(2), 7602, 7603, or 7604(b)""]"
+us:usc:26:7231!tier:1,"[""persons: required by section 7001 to obtain a license""]"
+us:usc:26:7456!tier:1,"[""when: contempt concerns the authority of the Tax Court or one of its divisions""]"
+us:usc:26:9012!tier:4,[]
+us:usc:26:9042!tier:3,"[""when: information concerns Commission functions under this chapter""]"
+us:usc:26:999!tier:1,"[""persons: persons within section 6671(b) required to report under this section""]"
+us:usc:27:206!tier:1,[]
+us:usc:27:208!tier:1,"[""persons: individuals holding multiple officer or director positions in distilled spirits companies or their affiliates"", ""persons: excludes positions in state or local government agencies"", ""when: taking office after August 29, 1935""]"
+us:usc:28:1864!tier:1,"[""persons: summoned for failing to return a completed juror qualification form, then ordered to appear""]"
+us:usc:28:1864!tier:2,[]
+us:usc:31:5336!tier:1,"[""persons: employees or officers of requesting agencies under subsection (c)(2)(B)""]"
+us:usc:31:783!tier:1,"[""lands: the General Accounting Office Building""]"
+us:usc:33:1!tier:1,"[""waters: navigable waters of the United States""]"
+us:usc:33:1319!tier:1,[]
+us:usc:33:1319!tier:2,[]
+us:usc:33:1319!tier:3,[]
+us:usc:33:1319!tier:5,"[""when: enforcing subpoenas connected with administrative penalty hearings under subsection (g)""]"
+us:usc:33:1321!tier:2,"[""persons: subpoena recipients in administrative penalty hearings under subsection (b)(6)""]"
+us:usc:33:1322!tier:1,"[""persons: subpoena recipients, excluding individuals on board public vessels"", ""when: proceedings to restrain violations of subsection (g)(1) or subsections (h)(1) through (3)""]"
+us:usc:42:1320a-7b!tier:11,"[""when: services are provided under a State plan approved under subchapter XIX""]"
+us:usc:42:1320a-7b!tier:12,"[""persons: those accepting specified assignments or agreeing to be participating physicians or suppliers""]"
+us:usc:42:1320c-9!tier:1,"[""when: disclosing information acquired by organizations performing duties under contracts under this part""]"
+us:usc:42:1320d-9!tier:1,"[""persons: covered group health plans, health insurance issuers, or Medicare supplemental policy issuers""]"
+us:usc:42:1395ss!tier:1,[]
+us:usc:42:1395ss!tier:7,"[""when: mailing in or into a State where the policy lacks State insurance approval""]"
+us:usc:42:1490s!tier:1,"[""persons: owners, agents, employees, managers, or others with custody, control, or possession"", ""when: property secures a loan made or guaranteed under this subchapter""]"
+us:usc:42:1714!tier:1,"[""when: services or employment concern a claim or award for compensation under subchapter I""]"
+us:usc:22:286f!tier:1,"[""persons: individuals, partnerships, corporations, or associations"", ""when: enforcing information demands for Fund requests under article VIII, section 5""]"
+us:usc:22:287c!tier:1,"[""when: implementing Security Council measures decided under article 41"", ""when: dealings connect foreign and U.S. parties or involve property under U.S. jurisdiction""]"
+us:usc:22:3104!tier:1,"[""when: information or reports were collected under this chapter""]"
+us:usc:22:3105!tier:1,[]
+us:usc:22:3105!tier:2,"[""persons: officers, directors, employees, or agents of a corporation""]"
+us:usc:22:4199!tier:2,"[""persons: consular officers""]"
+us:usc:22:4217!tier:2,"[""persons: consular officers""]"
+us:usc:22:447!tier:1,"[""persons: persons within the United States"", ""when: a section 441(a) proclamation applies to the relevant state"", ""when: the United States is not at war"", ""when: transactions are not renewals or adjustments of indebtedness existing on the proclamation date""]"
+us:usc:22:455!tier:1,"[""when: the subchapter provides no specific penalty""]"
+us:usc:22:618!tier:1,[]
+us:usc:22:618!tier:2,[]
+us:usc:22:703!tier:1,"[""when: a friendly foreign force's service court requests evidence or testimony"", ""when: witness fees and mileage are prepaid or tendered using friendly foreign force funds""]"
+us:usc:22:7108!tier:1,"[""when: sanctions target the specified foreign persons, excluding foreign states""]"
+us:usc:22:8565!tier:1,"[""when: conduct falls outside authorized U.S. intelligence, law enforcement, or national security activities""]"
+us:usc:22:8907!tier:1,"[""when: property belongs to a person determined subject to subsection (a)"", ""when: property is in the United States or possessed or controlled by U.S. persons"", ""when: sanctions do not concern the importation of goods""]"
+us:usc:22:8908!tier:1,"[""when: property belongs to a person determined subject to subsection (a)"", ""when: property is in the United States or possessed or controlled by U.S. persons"", ""when: sanctions do not concern the importation of goods""]"
+us:usc:22:8909!tier:1,"[""when: property belongs to a foreign person determined subject to subsection (a)"", ""when: property is in the United States or possessed or controlled by U.S. persons""]"
+us:usc:22:8910!tier:1,"[""when: property belongs to a foreign person determined subject to subsection (a)"", ""when: property is in the United States or possessed or controlled by U.S. persons""]"
+us:usc:22:9221b!tier:1,"[""when: sanctions concern a foreign financial institution determined subject to subsection (a)"", ""when: sanctions do not concern the importation of goods""]"
+us:usc:22:9403!tier:1,"[""when: property belongs to a person subject to subsection (b)"", ""when: property is in the United States or possessed or controlled by U.S. persons""]"
+us:usc:22:9405!tier:1,"[""when: property belongs to a person on the list required by subsection (a)"", ""when: property is in the United States or possessed or controlled by U.S. persons""]"
+us:usc:22:9406!tier:1,"[""when: property belongs to a person subject to subsection (a)"", ""when: property is in the United States or possessed or controlled by U.S. persons""]"
+us:usc:34:10231!tier:1,[]
+us:usc:34:12611!tier:1,"[""persons: vehicle rental or leasing businesses transferring vehicles bearing program decals or devices""]"
+us:usc:34:20142!tier:1,"[""when: trial venue moves outside the original State and over 350 miles"", ""when: cases were filed after January 1, 1995"", ""when: replacement Judicial Conference rules have not taken effect""]"
+us:usc:35:186!tier:1,[]
+us:usc:35:24!tier:1,"[""persons: subpoenaed witnesses residing or present within the issuing court's district"", ""when: testimony is for a contested case in the Patent and Trademark Office"", ""when: witness fees and travel expenses are paid or tendered at subpoena service""]"
+us:usc:36:509!tier:1,[]
+us:usc:38:2413!tier:1,"[""lands: cemetery property controlled by the National Cemetery Administration or Arlington National Cemetery property""]"
+us:usc:38:2413!tier:3,"[""lands: within 500 feet of National Cemetery Administration or Arlington National Cemetery boundaries"", ""when: within 120 minutes before through 120 minutes after a funeral, memorial service, or ceremony""]"
+us:usc:38:7265!tier:1,[]
+us:usc:38:7332!tier:1,"[""when: records concern programs or activities carried out by or for the Department under this title""]"
+us:usc:38:901!tier:1,"[""lands: Department land and buildings outside the Administrator of General Services' control""]"
+us:usc:39:3008!tier:1,"[""persons: senders and their agents or assigns subject to the mailing prohibition""]"
+us:usc:39:5603!tier:1,"[""persons: common carriers by water"", ""when: a water route lacks competition and charges are excessive, or no proposal is received""]"
+us:usc:40:1315!tier:1,"[""lands: property owned or occupied by the Federal Government""]"
+us:usc:40:6137!tier:1,[]
+us:usc:40:6307!tier:2,[]
+us:usc:42:11045!tier:3,"[""persons: persons served with subpoenas concerning hearings under this section""]"
+us:usc:42:1306!tier:1,[]
+us:usc:42:1307!tier:1,[]
+us:usc:33:1415!tier:1,[]
+us:usc:33:1481!tier:1,[]
+us:usc:33:1514!tier:1,[]
+us:usc:33:1908!tier:1,[]
+us:usc:33:2!tier:1,"[""waters: South and Southwest Passes of the Mississippi River, within the defined channel boundaries."", ""persons: Owners, agents, masters, or pilots of the offending vessel.""]"
+us:usc:33:3!tier:1,"[""waters: Navigable waters of the United States or waters under United States jurisdiction.""]"
+us:usc:33:406!tier:1,[]
+us:usc:33:410!tier:1,"[""waters: U.S. navigable waterways where floating loose timber, logs, and sack rafts predominates.""]"
+us:usc:33:412!tier:1,"[""persons: Masters, pilots, engineers, or persons acting in those capacities aboard boats or vessels."", ""waters: Any harbor or navigable water.""]"
+us:usc:33:419!tier:1,"[""waters: Navigable waters or adjacent waters."", ""waters: Excludes state oyster cultivation waters, except federally improved or officially designated navigable channels.""]"
+us:usc:33:441!tier:1,"[""waters: Harbors subject to this subchapter, within limits prescribed by the harbor supervisor.""]"
+us:usc:33:442!tier:1,"[""persons: Masters, engineers, or persons acting in those capacities aboard boats or vessels.""]"
+us:usc:33:443!tier:1,"[""persons: Owners, masters, or acting equivalents of scows, boats, tugs, or towboats.""]"
+us:usc:33:449!tier:1,"[""waters: Harbors subject to this subchapter."", ""persons: Owners of affected slips, basins, or shoals; those excavating them or removing material."", ""when: Excavated material is loaded aboard craft for transport upon that harbor's waters.""]"
+us:usc:33:495!tier:1,[]
+us:usc:33:499!tier:1,"[""waters: Navigable rivers and other waters of the United States crossed by drawbridges.""]"
+us:usc:33:502!tier:1,"[""persons: Persons, corporations, or associations owning or controlling railroad or other bridges."", ""waters: Navigable waterways of the United States crossed by the bridge."", ""when: Required notice has been received and the prescribed compliance time has expired.""]"
+us:usc:33:519!tier:1,"[""persons: Bridge owners.""]"
+us:usc:33:533!tier:1,[]
+us:usc:33:554!tier:1,"[""persons: Vessel owners, agents, masters, and clerks."", ""when: Vessels arrive at or depart from localities where river and harbor improvements are underway.""]"
+us:usc:33:555!tier:1,"[""persons: Vessel owners, agents, masters, clerks, and individuals or corporations transporting their own goods."", ""waters: Navigable waters of the United States."", ""persons: Excludes log rafters unless the owner directly receives a request for specific information.""]"
+us:usc:33:601!tier:1,"[""waters: Reservoirs at the headwaters of the Mississippi River.""]"
+us:usc:33:937!tier:1,"[""when: A vessel or hull owner employs a stevedoring firm in a compensation district.""]"
+us:usc:33:941!tier:2,"[""persons: Employers and corporate officers who permit employer violations."", ""when: Employment is covered by this chapter."", ""when: Excludes mineral exploration, production, or pipeline transportation employment upon U.S. navigable waters."", ""when: Excludes employment under the Act of August 7, 1953."", ""when: Excludes employment involving statutory submerged lands, except filled, made, or reclaimed lands."", ""when: Excludes employment compensated under the Acts of May 17, 1928, or August 16, 1941."", ""when: Excludes application under title 5, chapter 81, subchapter I.""]"
+us:usc:42:1758!tier:1,"[""persons: program personnel, Comptroller General, law enforcement officials, and contractors specified in subsection (b)(6)(A)"", ""when: disclosing information obtained under subsection (b)""]"
+us:usc:42:263a!tier:1,[]
+us:usc:42:271!tier:1,[]
+us:usc:42:274k!tier:1,"[""when: disclosing patient or donor records of qualified cord blood banks or Program participants""]"
+us:usc:42:2000e-10!tier:1,"[""persons: employers, employment agencies, and labor organizations"", ""lands: their premises where employee, applicant, and member notices are customarily posted""]"
+us:usc:42:2273!tier:1,[]
+us:usc:42:2273!tier:2,[]
+us:usc:42:2273!tier:3,"[""persons: directors, officers, or employees of utilization facility builders or component suppliers"", ""when: the facility requires licensing under section 2133 or 2134(b)"", ""when: acts or omissions concern that construction or component supply"", ""when: violations cause, or could cause if undetected, significant impairment of a basic component""]"
+us:usc:42:2273!tier:4,"[""persons: directors, officers, or employees of section 2210(d) indemnitees, their subcontractors, or suppliers"", ""when: violations cause, or would cause if undetected, a section 2014(q) nuclear incident""]"
+us:usc:42:2277!tier:1,[]
+us:usc:42:2278a!tier:1,"[""lands: facilities, installations, or property under Commission jurisdiction, administration, custody, licensing authority, or certification""]"
+us:usc:42:2278b!tier:1,"[""lands: property under Commission jurisdiction, administration, or custody"", ""when: installations or equipment are designated by the President as requiring protection against information dissemination""]"
+us:usc:42:2278b!tier:2,"[""when: installations or equipment are designated by the President as requiring protection against information dissemination""]"
+us:usc:42:262!tier:1,[]
+us:usc:42:300gg-15!tier:1,"[""persons: issuers offering U.S. health coverage, or self-insured group plans' sponsors or designated administrators""]"
+us:usc:42:300h-2!tier:1,[]
+us:usc:42:300h-3!tier:1,"[""lands: areas designated under subsection (a)"", ""when: from area designation until the applicable underground injection control program takes effect"", ""when: well operation lacked appropriate State and Federal approval before December 16, 1974""]"
+us:usc:42:300j!tier:1,"[""persons: manufacturers, producers, processors, distributors, and repackagers selected by the President or delegate"", ""persons: excluding manufacturers, producers, or processors making the substance solely for their own use""]"
+us:usc:42:3611!tier:1,"[""when: investigations and hearings under this subchapter"", ""when: compliance is within the person's power""]"
+us:usc:42:3611!tier:2,"[""when: investigations and hearings under this subchapter""]"
+us:usc:42:7412!tier:1,"[""persons: covered persons as defined in subsection (r)(7)(H)(i)(I)""]"
+us:usc:42:405!tier:3,"[""when: proceedings under this subchapter or other matters within the Commissioner's jurisdiction under it""]"
+us:usc:42:405!tier:5,"[""persons: current or former officers or employees of States or State contractors""]"
+us:usc:42:406!tier:2,"[""when: services concern claims before the Commissioner of Social Security under this subchapter""]"
+us:usc:42:406!tier:3,"[""persons: attorneys"", ""when: court representation produces a favorable judgment for a claimant under this subchapter""]"
+us:usc:42:408!tier:5,[]
+us:usc:42:5197a!tier:1,"[""persons: FEMA employees under this subchapter or nonfederal state or local emergency preparedness appointees""]"
+us:usc:42:5420!tier:1,"[""persons: excludes United States officers, employees, and inspectors under section 5422 State plans""]"
+us:usc:42:6299!tier:1,"[""persons: persons subject to this part served with a subpoena""]"
+us:usc:42:6382!tier:1,"[""when: information was obtained by the Comptroller General or GAO staff under this section""]"
+us:usc:42:6928!tier:1,[]
+us:usc:42:6928!tier:2,[]
+us:usc:42:6992d!tier:1,[]
+us:usc:42:6992d!tier:2,[]
+us:usc:42:7270b!tier:1,"[""lands: Strategic Petroleum Reserve, related facilities, or Secretary-controlled property under 42 U.S.C. 6231–6247""]"
+us:usc:42:9622!tier:1,"[""when: the matter does not concern releases from a vessel""]"
+us:usc:43:104!tier:1,"[""when: witness fees have been paid if demanded""]"
+us:usc:43:105!tier:1,"[""persons: witnesses residing outside the county where the hearing occurs"", ""when: witness fees have been paid if demanded""]"
+us:usc:43:1350!tier:1,[]
+us:usc:43:1733!tier:1,"[""lands: public lands, including property located thereon""]"
+us:usc:43:315a!tier:1,"[""lands: grazing districts created under section 315""]"
+us:usc:43:316k!tier:1,"[""lands: lands in the established district"", ""when: after the date specified in the Secretary's published notice""]"
+us:usc:43:373b!tier:1,"[""lands: within Reclamation projects and on Reclamation lands""]"
+us:usc:43:942-6!tier:1,"[""lands: wagon roads in Alaska""]"
+us:usc:45:152!tier:1,"[""persons: carriers, their officers or agents""]"
+us:usc:45:231l!tier:1,[]
+us:usc:45:355!tier:1,"[""when: charging fees concerning benefit claims or representation in related proceedings""]"
+us:usc:45:359!tier:1,[]
+us:usc:45:359!tier:2,[]
+us:usc:46:11501!tier:1,"[""persons: lawfully engaged seamen"", ""waters: at sea""]"
+us:usc:46:11501!tier:2,"[""persons: lawfully engaged seamen"", ""waters: at sea""]"
+us:usc:46:12133!tier:1,"[""persons: owners or individuals in charge of vessels required to carry documentation certificates""]"
+us:usc:46:12309!tier:1,[]
+us:usc:46:2302!tier:2,"[""persons: individuals operating vessels""]"
+us:usc:46:2303!tier:1,"[""persons: masters or individuals in charge of vessels involved in marine casualties""]"
+us:usc:46:3102!tier:1,"[""persons: vessel owners, charterers, managing operators, agents, masters, or individuals in charge"", ""when: vessels designated by the Secretary"", ""waters: Atlantic beyond 32 degrees north/south; other waters beyond 35 degrees north/south""]"
+us:usc:46:3318!tier:2,"[""when: involving vessel boilers or vessel machinery indicating boiler conditions or approaching danger""]"
+us:usc:46:3501!tier:1,"[""persons: vessel owners, charterers, managing operators, agents, masters, or individuals in charge""]"
+us:usc:46:3503!tier:1,"[""persons: owners or managing operators of exempted vessels"", ""when: United States passenger vessels with sleeping accommodations for at least 50 passengers"", ""when: vessels operating before January 1, 1968"", ""waters: only within the Boundary Line"", ""when: before December 1, 2028""]"
+us:usc:42:7413!tier:1,"[""persons: excludes employees doing normal work under employer orders, unless knowing and willful""]"
+us:usc:42:7413!tier:2,"[""persons: excludes employees doing normal work under employer orders, unless knowing and willful""]"
+us:usc:42:7413!tier:5,"[""persons: excludes employees doing normal work under employer orders, unless knowing and willful""]"
+us:usc:42:8432!tier:1,[]
+us:usc:42:9603!tier:2,"[""persons: current owners or operators, those at disposal, or transporters selecting the facility""]"
+us:usc:42:9609!tier:1,"[""persons: subpoena recipients subject to a court order compelling testimony or document production"", ""when: civil penalty hearings under subsection (a)""]"
+us:usc:42:9612!tier:1,"[""when: claims against the Fund under section 9611(a)""]"
+us:usc:46:3507!tier:1,"[""when: passenger vessels are authorized to carry at least 250 passengers"", ""when: those vessels have overnight accommodations for at least 250 passengers"", ""when: voyages embark or disembark passengers in the United States"", ""when: vessels exclude federally operated U.S. vessels and vessels owned and operated by states""]"
+us:usc:46:3718!tier:1,[]
+us:usc:46:4311!tier:1,"[""persons: persons operating recreational vessels""]"
+us:usc:46:4311!tier:2,"[""when: the Secretary finds a safety defect or regulatory noncompliance and directs manufacturer notifications""]"
+us:usc:46:4311!tier:3,"[""persons: directors, officers, or executive employees of the corporation committing the violation""]"
+us:usc:46:4507!tier:1,[]
+us:usc:46:505!tier:1,"[""when: no penalty is expressly provided for the violation""]"
+us:usc:46:5116!tier:1,[]
+us:usc:46:56101!tier:1,"[""when: transfers involve U.S. citizen-owned documented vessels or vessels last documented under U.S. law"", ""persons: recipients of transfers are not U.S. citizens"", ""when: vessels have not operated exclusively for pleasure or exclusively in the listed fishing roles""]"
+us:usc:46:56102!tier:1,"[""when: during war or a national emergency declared by Presidential proclamation""]"
+us:usc:46:56103!tier:1,"[""when: approval concerns an act or transaction under section 56101 or 56102""]"
+us:usc:46:56103!tier:2,"[""when: approval concerns an act or transaction under section 56101 or 56102""]"
+us:usc:46:60101!tier:1,"[""when: a vessel is arriving at a U.S. port before inspection and securing""]"
+us:usc:46:60506!tier:1,"[""when: entry concerns British North American vessels, their masters or crews, or products"", ""waters: waters, ports, or places of the United States""]"
+us:usc:46:70036!tier:1,[]
+us:usc:46:70052!tier:1,"[""persons: owners, agents, masters, officers, persons in charge, or crew of covered vessels""]"
+us:usc:46:70052!tier:2,"[""persons: persons other than the vessel owners, agents, masters, officers, persons in charge, or crew""]"
+us:usc:46:8503!tier:1,"[""when: self-propelled vessels are engaged in foreign commerce"", ""when: State law does not require a pilot"", ""waters: U.S. internal waters or within three nautical miles of U.S. territorial sea baselines""]"
+us:usc:47:13!tier:1,"[""persons: officers or agents of the referenced companies or companies operating their railroads and telegraphs""]"
+us:usc:47:220!tier:1,"[""when: conduct concerns accounts, records, or memoranda of carriers subject to this chapter""]"
+us:usc:47:24!tier:1,"[""persons: masters of vessels""]"
+us:usc:47:409!tier:1,"[""when: enforcing a Commission subpoena after contumacy or refusal to obey""]"
+us:usc:47:409!tier:2,[]
+us:usc:47:502!tier:1,[]
+us:usc:47:553!tier:1,"[""when: the communications service is offered over a cable system""]"
+us:usc:47:553!tier:2,"[""when: the communications service is offered over a cable system""]"
+us:usc:47:605!tier:1,[]
+us:usc:47:605!tier:2,[]
+us:usc:47:606!tier:1,[]
+us:usc:47:606!tier:2,[]
+us:usc:49:11903!tier:1,"[""persons: those with reporting or recordkeeping duties under chapter 111, subchapter III"", ""when: transportation is subject to the Board's jurisdiction under this part""]"
+us:usc:49:11904!tier:3,"[""persons: Board employees delegated to inspect or examine under section 11144""]"
+us:usc:49:11905!tier:1,[]
+us:usc:49:11906!tier:1,"[""persons: covered rail carriers and specified representatives of corporate carriers"", ""when: no other criminal penalty is provided under this chapter""]"
+us:usc:49:13508!tier:2,"[""persons: cooperative associations or federations with required reports, answers, or records, and their officers, agents, employees""]"
+us:usc:49:14903!tier:1,"[""persons: chapter 135 carriers or covered corporations' officers, directors, receivers, trustees, lessees, agents, employees""]"
+us:usc:49:14909!tier:1,[]
+us:usc:49:14915!tier:1,"[""when: a household goods shipment is subject to chapter 135, subchapter I or III"", ""when: the transporting motor carrier has estimated charges"", ""when: the shipper has tendered payment described in section 13707(b)(3)(A)(i), (ii), or (iii)""]"
+us:usc:49:16102!tier:1,"[""persons: those with reporting or recordkeeping duties under chapter 157"", ""when: transportation is subject to this part""]"
+us:usc:49:16103!tier:1,"[""persons: Board employees delegated to inspect or examine under section 15722""]"
+us:usc:49:16104!tier:1,[]
+us:usc:49:16105!tier:1,"[""persons: covered pipeline carriers and specified representatives of corporate carriers"", ""when: no other criminal penalty is provided under this chapter""]"
+us:usc:49:21311!tier:1,[]
+us:usc:49:30166!tier:1,[]
+us:usc:5:552a!tier:1,"[""persons: agency officers and employees, including contractors and their employees covered by subsection (m)(1)"", ""when: employment or official position provides possession of, or access to, agency records""]"
+us:usc:7:1011!tier:1,"[""lands: property acquired by, or transferred to, the Secretary for this subchapter's purposes""]"
+us:usc:49:31310!tier:1,"[""persons: employers""]"
+us:usc:49:32709!tier:1,[]
+us:usc:49:46306!tier:1,"[""when: aircraft are not used to provide air transportation""]"
+us:usc:49:46306!tier:2,"[""when: aircraft are not used to provide air transportation""]"
+us:usc:49:46307!tier:1,[]
+us:usc:49:46308!tier:2,"[""when: after a warning from the Federal Aviation Administration Administrator""]"
+us:usc:49:46312!tier:1,"[""when: property is delivered for transportation, or transported, in air commerce""]"
+us:usc:49:46313!tier:1,[]
+us:usc:49:46314!tier:1,"[""when: entering aircraft or airport areas serving air carriers or foreign air carriers""]"
+us:usc:49:46314!tier:2,"[""when: entering aircraft or airport areas serving air carriers or foreign air carriers""]"
+us:usc:49:46315!tier:1,"[""when: aircraft are not used to provide air transportation"", ""when: transporting, aiding, or facilitating qualifying serious controlled substance activity""]"
+us:usc:49:46316!tier:1,"[""when: another criminal penalty is not provided under this chapter""]"
+us:usc:49:46317!tier:1,"[""persons: individuals"", ""when: aircraft are operated in air transportation""]"
+us:usc:49:5124!tier:2,[]
+us:usc:49:521!tier:1,[]
+us:usc:49:521!tier:2,[]
+us:usc:49:522!tier:1,"[""persons: required to report or keep rail transportation records under section 504""]"
+us:usc:49:523!tier:1,"[""persons: Transportation Secretary employees delegated to conduct inspections under section 504"", ""when: disclosed information was acquired during that inspection""]"
+us:usc:49:524!tier:1,[]
+us:usc:49:525!tier:1,"[""persons: motor carriers, motor carriers of migrant workers, or motor private carriers""]"
+us:usc:49:526!tier:1,"[""when: another criminal penalty is not provided under the listed provisions"", ""when: related to transportation by motor carriers, migrant worker carriers, or motor private carriers""]"
+us:usc:49:60123!tier:1,[]
+us:usc:49:60123!tier:5,"[""when: excavation subsequently damages a pipeline facility""]"
+us:usc:49:60123!tier:6,"[""when: excavation subsequently damages a pipeline facility""]"
+us:usc:49:6313!tier:1,"[""persons: freight entity owners, officials, agents, persons in charge, or their assistants"", ""when: the entity receives federal freight program funds and has consented to fines""]"
+us:usc:50:167k!tier:1,[]
+us:usc:50:167k!tier:2,[]
+us:usc:50:1705!tier:1,[]
+us:usc:50:4555!tier:1,"[""persons: persons served with a subpoena under this section who resist or refuse compliance""]"
+us:usc:50:4555!tier:2,[]
+us:usc:50:4819!tier:1,[]
+us:usc:50:4819!tier:2,"[""when: involving items exported or to be exported from the United States, or otherwise EAR-covered""]"
+us:usc:50:4819!tier:3,[]
+us:usc:50:783!tier:1,"[""persons: federal officers or employees, including personnel of wholly or majority government-owned corporations""]"
+us:usc:50:783!tier:2,"[""persons: agents or representatives of foreign governments""]"
+us:usc:50:797!tier:1,"[""lands: property under Defense Department or NASA jurisdiction, administration, or custody, including their personnel""]"
+us:usc:50:855!tier:1,[]
+us:usc:7:499m!tier:1,"[""persons: persons who disobey a subpoena""]"
+us:usc:7:6005!tier:1,[]
+us:usc:7:13!tier:2,"[""when: statements concern required filings, registration undertakings, or documents required for membership, participation, or association""]"
+us:usc:7:13!tier:3,[]
+us:usc:7:13!tier:4,[]
+us:usc:7:13!tier:6,"[""persons: employees, governing board members, or committee members of specified trading entities, repositories, or associations""]"
+us:usc:7:13!tier:7,"[""persons: employees, governing board members, or committee members of specified trading entities, repositories, or associations""]"
+us:usc:7:1373!tier:1,"[""persons: corn, wheat, cotton, or rice warehousemen, processors, carriers, producer purchasers; cotton ginners""]"
+us:usc:7:1379i!tier:1,"[""persons: anyone except a producer acting in that capacity""]"
+us:usc:7:13a!tier:1,"[""persons: registered entities and their directors, officers, agents, or employees"", ""when: the order's appeal period has expired or the order has been affirmed""]"
+us:usc:7:13b!tier:1,"[""persons: anyone other than a registered entity"", ""when: the order's appeal period has expired or the order has been affirmed""]"
+us:usc:7:1471j!tier:1,"[""when: disposing of feed made available to a livestock producer under this subchapter""]"
+us:usc:7:1596!tier:1,[]
+us:usc:7:15b!tier:1,"[""persons: those engaged in the business of dealing in cotton"", ""when: the act or failure occurs on or after the section's effective date""]"
+us:usc:7:15b!tier:2,"[""when: the act or failure occurs on or after the section's effective date""]"
+us:usc:7:1642!tier:1,"[""persons: wheat or wheat-flour exporters, importers, or sellers for export""]"
+us:usc:7:1642!tier:2,[]
+us:usc:7:1907!tier:1,"[""persons: stockyards, market agencies, and dealers""]"
+us:usc:7:195!tier:1,"[""persons: packers, swine contractors, and their officers, directors, agents, or employees"", ""when: applicable review deadlines expire without review sought, or courts finally sustain the order""]"
+us:usc:7:2018!tier:1,"[""when: disclosing information obtained under subsection (c)""]"
+us:usc:50:1709!tier:1,"[""when: activities fall outside covered intelligence reporting activities and authorized United States intelligence activities"", ""when: before January 5, 2030""]"
+us:usc:50:210!tier:1,[]
+us:usc:50:210!tier:2,"[""when: transporting or disposing of goods destined for States declared in insurrection"", ""when: acting under a presidential license or authority""]"
+us:usc:50:3073a!tier:1,"[""persons: former covered intelligence employees subject to subsection (a) or (b)""]"
+us:usc:50:3811!tier:1,[]
+us:usc:50:3811!tier:6,[]
+us:usc:50:3816!tier:1,"[""persons: recipients of subsection (a) procurement orders, or their officers"", ""persons: order recipients operate facilities capable of producing the ordered articles or materials""]"
+us:usc:50:3816!tier:2,"[""persons: steel producers in the United States, or their responsible heads""]"
+us:usc:50:3951!tier:1,"[""lands: premises occupied or intended primarily as a residence"", ""when: monthly rent does not exceed $2,400, adjusted as provided for years after 2003"", ""when: eviction or distress affects servicemembers or their dependents during the servicemember's military service""]"
+us:usc:50:3953!tier:1,"[""when: property belongs to a servicemember still obligated on a debt originating before military service"", ""when: the obligation is secured by a mortgage, trust deed, or similar security"", ""when: during military service or within one year afterward""]"
+us:usc:50:3957!tier:1,"[""persons: life insurance policy assignees, excluding insurers acting in connection with policy loans"", ""when: a servicemember's life insurance policy was assigned before military service to secure an obligation"", ""when: during military service or within one year afterward""]"
+us:usc:50:3958!tier:1,"[""persons: holders of liens on servicemembers' property or effects"", ""when: during military service or within 90 days afterward""]"
+us:usc:50:3996!tier:1,"[""persons: servicemembers during military service"", ""when: affidavits concern rights initiated or acquired before military service"", ""when: affidavits are made before authorized military notaries or superior commissioned officers""]"
+us:usc:50:4101!tier:1,"[""persons: people subject to court orders enforcing Commission subpoenas"", ""when: the hearing, examination, or investigation arises under this subchapter""]"
+us:usc:50:4108!tier:1,"[""when: services concern claims filed with the administering agency under this subchapter""]"
+us:usc:50:4144!tier:1,"[""when: services concern claims filed with the Commission under this subchapter""]"
+us:usc:50:4303!tier:1,"[""when: during the present war"", ""when: communications cross specified international routes or use international transport touching United States territory""]"
+us:usc:50:4303!tier:2,"[""when: during the present war"", ""when: communications cross specified international routes or use international transport touching United States territory""]"
+us:usc:50:4315!tier:1,[]
+us:usc:50:4513!tier:1,[]
+us:usc:7:2024!tier:1,[]
+us:usc:7:2024!tier:2,[]
+us:usc:7:207!tier:1,"[""persons: stockyard owners and market agencies at stockyards publicly designated under section 202""]"
+us:usc:7:2204g!tier:1,"[""persons: people over 18 years of age"", ""when: answering a question connected with a census under this section""]"
+us:usc:7:2204g!tier:2,"[""persons: people over 18 years of age"", ""when: a question concerns a census under this section""]"
+us:usc:7:221!tier:1,"[""persons: packers, swine contractors, live poultry dealers, stockyard owners, market agencies, and dealers"", ""when: the Secretary has found that business records fail to disclose all transactions correctly""]"
+us:usc:7:228b-4!tier:1,"[""persons: live poultry dealers and their officers, directors, agents, or employees"", ""when: review ends with the order sustained, or applicable review deadlines expire without filings""]"
+us:usc:7:2354!tier:1,"[""persons: subpoenaed witnesses within the district or 100 miles of the stated place"", ""when: testimony concerns a contested case in the Plant Variety Protection Office"", ""when: fees and travel expenses for one day's attendance are paid or tendered at service""]"
+us:usc:7:2568!tier:1,"[""when: selling, offering, or advertising sexually or asexually reproducible plant material, tubers, or tuber parts""]"
+us:usc:7:282!tier:1,[]
+us:usc:7:2904!tier:1,[]
+us:usc:7:3604!tier:1,[]
+us:usc:7:3806!tier:1,[]
+us:usc:7:3806!tier:2,"[""when: review ends with the order sustained, or applicable review deadlines expire without filings""]"
+us:usc:7:4307!tier:1,[]
+us:usc:7:4504!tier:1,[]
+us:usc:7:472!tier:1,"[""persons: employees of the Department of Agriculture"", ""when: information came into their possession through employment under this chapter""]"
+us:usc:7:473!tier:1,"[""persons: cotton storage establishment owners, officers, agents; cotton owners, holders, agents, or representatives""]"
+us:usc:7:473!tier:2,"[""persons: cotton storage establishment owners, officers, agents; cotton owners, holders, agents, or representatives""]"
+us:usc:7:4810!tier:1,[]
+us:usc:7:6407!tier:1,[]
+us:usc:7:6810!tier:1,[]
+us:usc:7:7414!tier:1,[]
+us:usc:7:7444!tier:1,[]
+us:usc:7:7734!tier:1,[]
+us:usc:7:7809!tier:1,[]
+us:usc:7:87f!tier:1,"[""when: enforcing a Secretary's subpoena following contumacy or refusal to obey""]"
+us:usc:7:87f!tier:2,[]
+us:usc:7:953!tier:1,"[""persons: required reporters and their officers, agents, or employees""]"
+us:usc:8:1253!tier:1,"[""persons: aliens with outstanding final removal orders based on 8 U.S.C. 1227(a)""]"
+us:usc:8:1253!tier:2,"[""persons: aliens with outstanding final removal orders based on 8 U.S.C. 1227(a)""]"
+us:usc:8:1253!tier:3,"[""persons: aliens""]"
+us:usc:8:1253!tier:4,"[""persons: aliens""]"
+us:usc:8:1282!tier:1,"[""persons: alien crewmen"", ""when: remaining in the United States""]"
+us:usc:8:1306!tier:5,[]
+us:usc:7:610!tier:1,"[""lands: United States and possessions, excluding Virgin Islands, American Samoa, Canal Zone, and Guam""]"
+us:usc:7:610!tier:3,"[""lands: United States and possessions, excluding Virgin Islands, American Samoa, Canal Zone, and Guam"", ""persons: Persons subject to this chapter, whether or not corporations""]"
+us:usc:7:610!tier:4,"[""lands: United States and possessions, excluding Virgin Islands, American Samoa, Canal Zone, and Guam"", ""persons: Persons subject to this chapter, whether or not corporations""]"
+us:usc:7:610!tier:6,"[""lands: United States and possessions, excluding Virgin Islands, American Samoa, Canal Zone, and Guam"", ""persons: Persons subject to this chapter, whether or not corporations""]"
+us:usc:7:6104!tier:1,[]
+us:usc:7:6304!tier:1,[]
+us:usc:7:608c!tier:1,"[""persons: handlers subject to an order, or their officers, directors, agents, or employees"", ""persons: within industrial or commercial classes specified in a marketing agreement heard before issuance"", ""persons: excludes producers acting in their capacity as producers"", ""when: handling is in, or directly burdens, obstructs, or affects, interstate or foreign commerce""]"
+us:usc:7:608d!tier:2,[]
+us:usc:8:1375a!tier:1,"[""persons: international marriage brokers as defined in this section"", ""when: in/affecting interstate or foreign commerce, or within U.S. special maritime and territorial jurisdiction""]"
+us:usc:8:1375a!tier:2,"[""persons: international marriage brokers as defined in this section"", ""when: in/affecting interstate or foreign commerce, or within U.S. special maritime and territorial jurisdiction""]"
+us:usc:8:1535!tier:1,"[""persons: aliens to whom section 1537(b)(1) applies""]"
+us:usc:8:1324a!tier:1,[]
+us:usc:8:1324c!tier:1,[]
+us:usc:8:1325!tier:1,"[""persons: aliens"", ""when: entering or attempting to enter the United States""]"
+us:usc:8:1326!tier:1,"[""persons: aliens denied admission, excluded, deported, removed, or departed under outstanding exclusion/deportation/removal orders"", ""when: entering, attempting entry, or found in the United States""]"
+us:usc:8:1326!tier:2,"[""persons: aliens excluded under section 1225(c) for section 1182(a)(3)(B) grounds, or removed under subchapter V"", ""when: subsequently entering or attempting to enter the United States""]"
+us:usc:8:1326!tier:3,"[""persons: aliens removed under section 1231(a)(4)(B)"", ""when: subsequently entering, attempting entry, or found in the United States""]"
+us:usc:8:1326!tier:4,"[""persons: aliens deported under section 1252(h)(2)"", ""when: entering, attempting entry, or found in the United States""]"

@@ -1,0 +1,1442 @@
+[
+  {
+    "item": 1,
+    "cfr_successor_id": 55312,
+    "old_cfr_section_id": "us:cfr:47:80.803",
+    "old_paragraph": null,
+    "document": "03-19687",
+    "citation": "68 FR 46957",
+    "date": "2003-10-06",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 2,
+    "cfr_successor_id": 62897,
+    "old_cfr_section_id": "us:cfr:49:172.446",
+    "old_paragraph": null,
+    "document": "98-24343",
+    "citation": "63 FR 48566",
+    "date": "1998-09-10",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "cant_tell",
+    "key_to": [],
+    "first_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    }
+  },
+  {
+    "item": 3,
+    "cfr_successor_id": 62962,
+    "old_cfr_section_id": "us:cfr:49:172.804",
+    "old_paragraph": null,
+    "document": "98-24343",
+    "citation": "63 FR 48566",
+    "date": "1998-09-10",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 4,
+    "cfr_successor_id": 25080,
+    "old_cfr_section_id": "us:cfr:30:71.101",
+    "old_paragraph": null,
+    "document": "2024-06920",
+    "citation": "89 FR 28218",
+    "date": "2025-04-14",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:30:part:60"
+      ]
+    ],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "30 CFR part 60"
+      ]
+    }
+  },
+  {
+    "item": 5,
+    "cfr_successor_id": 30778,
+    "old_cfr_section_id": "us:cfr:33:159.205",
+    "old_paragraph": null,
+    "document": "97-25572",
+    "citation": "62 FR 51188",
+    "date": "1997-10-30",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 6,
+    "cfr_successor_id": 2271,
+    "old_cfr_section_id": "us:cfr:12:226.36",
+    "old_paragraph": null,
+    "document": "E7-21700",
+    "citation": "72 FR 63462",
+    "date": "2007-12-10",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 7,
+    "cfr_successor_id": 51971,
+    "old_cfr_section_id": "us:cfr:46:192.15-20",
+    "old_paragraph": null,
+    "document": "96-11777",
+    "citation": "61 FR 25272",
+    "date": "1996-10-01",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:46:part:199"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "46 CFR part 199"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "46 CFR part 199"
+      ]
+    }
+  },
+  {
+    "item": 8,
+    "cfr_successor_id": 55234,
+    "old_cfr_section_id": "us:cfr:47:80.01",
+    "old_paragraph": null,
+    "document": "2025-22633",
+    "citation": "90 FR 57698",
+    "date": "2026-02-10",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "cant_tell",
+    "key_to": [],
+    "first_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    }
+  },
+  {
+    "item": 9,
+    "cfr_successor_id": 62849,
+    "old_cfr_section_id": "us:cfr:49:172.316",
+    "old_paragraph": null,
+    "document": "2022-26960",
+    "citation": "87 FR 79752",
+    "date": "2023-01-26",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "cant_tell",
+    "key_to": [],
+    "first_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    }
+  },
+  {
+    "item": 10,
+    "cfr_successor_id": 51175,
+    "old_cfr_section_id": "us:cfr:46:160.077-13",
+    "old_paragraph": null,
+    "document": "2024-28264",
+    "citation": "89 FR 97356",
+    "date": "2025-01-06",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:46:part:160"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "46 CFR 160.264",
+        "46 CFR 160.276"
+      ]
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 11,
+    "cfr_successor_id": 8869,
+    "old_cfr_section_id": "us:cfr:15:744.15",
+    "old_paragraph": null,
+    "document": "2010-13243",
+    "citation": "75 FR 31678",
+    "date": "2010-06-04",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 12,
+    "cfr_successor_id": 50584,
+    "old_cfr_section_id": "us:cfr:46:111.105-7",
+    "old_paragraph": null,
+    "document": "2023-04370",
+    "citation": "88 FR 16310",
+    "date": "2023-04-17",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "section",
+        "us:cfr:46:111.105-3"
+      ]
+    ],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "46 CFR 111.105-3"
+      ]
+    }
+  },
+  {
+    "item": 13,
+    "cfr_successor_id": 2057,
+    "old_cfr_section_id": "us:cfr:12:202.16",
+    "old_paragraph": null,
+    "document": "E7-21697",
+    "citation": "72 FR 63445",
+    "date": "2007-12-10",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 14,
+    "cfr_successor_id": 51236,
+    "old_cfr_section_id": "us:cfr:46:161.002-6",
+    "old_paragraph": null,
+    "document": "96-13416",
+    "citation": "61 FR 28260",
+    "date": "1996-09-30",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 15,
+    "cfr_successor_id": 13512,
+    "old_cfr_section_id": "us:cfr:21:640.61",
+    "old_paragraph": null,
+    "document": "2015-12228",
+    "citation": "80 FR 29842",
+    "date": "2016-05-23",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "section",
+        "us:cfr:21:630.15"
+      ]
+    ],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "21 CFR 630.10(g)(2)"
+      ]
+    }
+  },
+  {
+    "item": 16,
+    "cfr_successor_id": 25050,
+    "old_cfr_section_id": "us:cfr:30:70.205",
+    "old_paragraph": null,
+    "document": "2024-06920",
+    "citation": "89 FR 28218",
+    "date": "2025-04-14",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 17,
+    "cfr_successor_id": 63874,
+    "old_cfr_section_id": "us:cfr:49:386.23",
+    "old_paragraph": null,
+    "document": "05-9898",
+    "citation": "70 FR 28467",
+    "date": "2005-11-14",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 18,
+    "cfr_successor_id": 25120,
+    "old_cfr_section_id": "us:cfr:30:75.1502",
+    "old_paragraph": "(c)(4)",
+    "document": "06-9608",
+    "citation": "71 FR 71430",
+    "date": "2006-12-08",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 19,
+    "cfr_successor_id": 1273,
+    "old_cfr_section_id": "us:cfr:11:100.7",
+    "old_paragraph": "(b)(19)",
+    "document": "02-19339",
+    "citation": "67 FR 50582",
+    "date": "2002-08-05",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 20,
+    "cfr_successor_id": 71540,
+    "old_cfr_section_id": "us:cfr:7:274.3",
+    "old_paragraph": "(b)",
+    "document": "2010-8200",
+    "citation": "75 FR 18377",
+    "date": "2010-06-11",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 21,
+    "cfr_successor_id": 22378,
+    "old_cfr_section_id": "us:cfr:29:1910.39",
+    "old_paragraph": null,
+    "document": "96-5282",
+    "citation": "61 FR 9228",
+    "date": "1996-03-07",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 22,
+    "cfr_successor_id": 13622,
+    "old_cfr_section_id": "us:cfr:21:820.186",
+    "old_paragraph": null,
+    "document": "2024-01709",
+    "citation": "89 FR 7496",
+    "date": "2026-02-04",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 23,
+    "cfr_successor_id": 25539,
+    "old_cfr_section_id": "us:cfr:31:103.181",
+    "old_paragraph": null,
+    "document": "2010-25914",
+    "citation": "75 FR 65806",
+    "date": "2011-03-01",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "cant_tell",
+    "key_to": [],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "31 CFR chapter X"
+      ]
+    },
+    "second_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    }
+  },
+  {
+    "item": 24,
+    "cfr_successor_id": 1426,
+    "old_cfr_section_id": "us:cfr:11:400.21",
+    "old_paragraph": null,
+    "document": "E8-31032",
+    "citation": "73 FR 79597",
+    "date": "2009-02-01",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 25,
+    "cfr_successor_id": 52864,
+    "old_cfr_section_id": "us:cfr:46:94.60-1",
+    "old_paragraph": null,
+    "document": "96-11777",
+    "citation": "61 FR 25272",
+    "date": "1996-10-01",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:46:part:199"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "46 CFR part 199"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "46 CFR part 199"
+      ]
+    }
+  },
+  {
+    "item": 26,
+    "cfr_successor_id": 30791,
+    "old_cfr_section_id": "us:cfr:33:160.216",
+    "old_paragraph": null,
+    "document": "2016-20678",
+    "citation": "81 FR 59136",
+    "date": "2016-08-29",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 27,
+    "cfr_successor_id": 13626,
+    "old_cfr_section_id": "us:cfr:21:820.22",
+    "old_paragraph": null,
+    "document": "2024-01709",
+    "citation": "89 FR 7496",
+    "date": "2026-02-04",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 28,
+    "cfr_successor_id": 25076,
+    "old_cfr_section_id": "us:cfr:30:70.508",
+    "old_paragraph": null,
+    "document": "99-22964",
+    "citation": "64 FR 49548",
+    "date": "2000-09-13",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:30:part:62"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "30 CFR part 62"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "30 CFR part 62"
+      ]
+    }
+  },
+  {
+    "item": 29,
+    "cfr_successor_id": 27463,
+    "old_cfr_section_id": "us:cfr:31:595.304",
+    "old_paragraph": null,
+    "document": "2020-04851",
+    "citation": "85 FR 13746",
+    "date": "2020-03-10",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 30,
+    "cfr_successor_id": 25096,
+    "old_cfr_section_id": "us:cfr:30:71.802",
+    "old_paragraph": null,
+    "document": "99-22964",
+    "citation": "64 FR 49548",
+    "date": "2000-09-13",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:30:part:62"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "30 CFR part 62"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "30 CFR part 62"
+      ]
+    }
+  },
+  {
+    "item": 31,
+    "cfr_successor_id": 52081,
+    "old_cfr_section_id": "us:cfr:46:280.71",
+    "old_paragraph": null,
+    "document": "2012-2256",
+    "citation": "77 FR 5193",
+    "date": "2012-02-02",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 32,
+    "cfr_successor_id": 1952,
+    "old_cfr_section_id": "us:cfr:12:172.7",
+    "old_paragraph": null,
+    "document": "2015-15956",
+    "citation": "80 FR 43216",
+    "date": "2015-10-01",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:12:part:22"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "12 CFR part 22"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "12 CFR part 22"
+      ]
+    }
+  },
+  {
+    "item": 33,
+    "cfr_successor_id": 75983,
+    "old_cfr_section_id": "us:cfr:8:1208.16",
+    "old_paragraph": null,
+    "document": "03-4935",
+    "citation": "68 FR 9824",
+    "date": "2003-02-28",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "cant_tell",
+    "key_to": [],
+    "first_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    }
+  },
+  {
+    "item": 34,
+    "cfr_successor_id": 76386,
+    "old_cfr_section_id": "us:cfr:9:2.8",
+    "old_paragraph": null,
+    "document": "2020-07837",
+    "citation": "85 FR 28772",
+    "date": "2020-11-09",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 35,
+    "cfr_successor_id": 50583,
+    "old_cfr_section_id": "us:cfr:46:111.105-5",
+    "old_paragraph": null,
+    "document": "2023-04370",
+    "citation": "88 FR 16310",
+    "date": "2023-04-17",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "section",
+        "us:cfr:46:111.105-3"
+      ]
+    ],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "46 CFR 111.105-3"
+      ]
+    }
+  },
+  {
+    "item": 36,
+    "cfr_successor_id": 25520,
+    "old_cfr_section_id": "us:cfr:31:103.175",
+    "old_paragraph": "(g)",
+    "document": "2010-25914",
+    "citation": "75 FR 65806",
+    "date": "2011-03-01",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 37,
+    "cfr_successor_id": 26523,
+    "old_cfr_section_id": "us:cfr:31:541.201",
+    "old_paragraph": null,
+    "document": "2024-08144",
+    "citation": "89 FR 27386",
+    "date": "2024-04-17",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 38,
+    "cfr_successor_id": 71173,
+    "old_cfr_section_id": "us:cfr:7:1980.309",
+    "old_paragraph": null,
+    "document": "2013-29084",
+    "citation": "78 FR 73928",
+    "date": "2014-09-01",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "7 CFR part 3555"
+      ]
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 39,
+    "cfr_successor_id": 27469,
+    "old_cfr_section_id": "us:cfr:31:595.310",
+    "old_paragraph": null,
+    "document": "2020-04851",
+    "citation": "85 FR 13746",
+    "date": "2020-03-10",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 40,
+    "cfr_successor_id": 1400,
+    "old_cfr_section_id": "us:cfr:11:109.2",
+    "old_paragraph": null,
+    "document": "03-91",
+    "citation": "68 FR 404",
+    "date": "2003-01-03",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "section",
+        "us:cfr:11:109.10"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "11 CFR 109.10"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "11 CFR 109.10"
+      ]
+    }
+  },
+  {
+    "item": 41,
+    "cfr_successor_id": 1858,
+    "old_cfr_section_id": "us:cfr:12:165.7",
+    "old_paragraph": null,
+    "document": "2023-25646",
+    "citation": "88 FR 89820",
+    "date": "2024-04-01",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 42,
+    "cfr_successor_id": 62981,
+    "old_cfr_section_id": "us:cfr:49:173.324",
+    "old_paragraph": null,
+    "document": "96-9555",
+    "citation": "61 FR 18926",
+    "date": "1996-10-01",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "section",
+        "us:cfr:49:173.201"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "49 CFR 173.201"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "49 CFR 173.201"
+      ]
+    }
+  },
+  {
+    "item": 43,
+    "cfr_successor_id": 1857,
+    "old_cfr_section_id": "us:cfr:12:165.7",
+    "old_paragraph": null,
+    "document": "2013-21653",
+    "citation": "78 FR 62018",
+    "date": "2014-01-01",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:12:part:6"
+      ]
+    ],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "12 CFR part 6"
+      ]
+    }
+  },
+  {
+    "item": 44,
+    "cfr_successor_id": 52830,
+    "old_cfr_section_id": "us:cfr:46:91.37-3",
+    "old_paragraph": null,
+    "document": "97-25572",
+    "citation": "62 FR 51188",
+    "date": "1997-10-30",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 45,
+    "cfr_successor_id": 9521,
+    "old_cfr_section_id": "us:cfr:17:151.2",
+    "old_paragraph": null,
+    "document": "2020-25332",
+    "citation": "86 FR 3236",
+    "date": "2021-03-15",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 46,
+    "cfr_successor_id": 55243,
+    "old_cfr_section_id": "us:cfr:47:80.11",
+    "old_paragraph": null,
+    "document": "2025-22633",
+    "citation": "90 FR 57698",
+    "date": "2026-02-10",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 47,
+    "cfr_successor_id": 2059,
+    "old_cfr_section_id": "us:cfr:12:202.9",
+    "old_paragraph": null,
+    "document": "E7-21697",
+    "citation": "72 FR 63445",
+    "date": "2007-12-10",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "cant_tell",
+    "key_to": [],
+    "first_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "cant_tell",
+      "successors": []
+    }
+  },
+  {
+    "item": 48,
+    "cfr_successor_id": 15148,
+    "old_cfr_section_id": "us:cfr:24:3500.6",
+    "old_paragraph": null,
+    "document": "2014-14007",
+    "citation": "79 FR 34224",
+    "date": "2014-07-16",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:12:part:1024"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "12 CFR part 1024"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "12 CFR part 1024"
+      ]
+    }
+  },
+  {
+    "item": 49,
+    "cfr_successor_id": 9531,
+    "old_cfr_section_id": "us:cfr:17:16.02",
+    "old_paragraph": null,
+    "document": "00-6345",
+    "citation": "65 FR 14452",
+    "date": "2000-03-17",
+    "successor_status": "no successor found",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 50,
+    "cfr_successor_id": 26393,
+    "old_cfr_section_id": "us:cfr:31:538.201",
+    "old_paragraph": null,
+    "document": "2018-14084",
+    "citation": "83 FR 30539",
+    "date": "2018-06-29",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 51,
+    "cfr_successor_id": 26397,
+    "old_cfr_section_id": "us:cfr:31:538.205",
+    "old_paragraph": null,
+    "document": "2018-14084",
+    "citation": "83 FR 30539",
+    "date": "2018-06-29",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 52,
+    "cfr_successor_id": 48435,
+    "old_cfr_section_id": "us:cfr:43:421.7",
+    "old_paragraph": null,
+    "document": "E7-11015",
+    "citation": "72 FR 31755",
+    "date": "2007-07-09",
+    "successor_status": "no successor found",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:43:part:423"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "43 CFR part 423"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "43 CFR part 423"
+      ]
+    }
+  },
+  {
+    "item": 53,
+    "cfr_successor_id": 13511,
+    "old_cfr_section_id": "us:cfr:21:640.3",
+    "old_paragraph": null,
+    "document": "2015-12228",
+    "citation": "80 FR 29842",
+    "date": "2016-05-23",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "section",
+        "us:cfr:21:630.10"
+      ],
+      [
+        "section",
+        "us:cfr:21:630.15"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "21 CFR 630.10",
+        "21 CFR 630.15"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "21 CFR 630.10",
+        "21 CFR 630.15"
+      ]
+    }
+  },
+  {
+    "item": 54,
+    "cfr_successor_id": 2422,
+    "old_cfr_section_id": "us:cfr:12:3.2",
+    "old_paragraph": null,
+    "document": "2013-21653",
+    "citation": "78 FR 62018",
+    "date": "2014-01-01",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": true,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 55,
+    "cfr_successor_id": 34548,
+    "old_cfr_section_id": "us:cfr:36:251.82",
+    "old_paragraph": null,
+    "document": "2013-13260",
+    "citation": "78 FR 33705",
+    "date": "2013-06-05",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:36:part:214"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "36 CFR part 214"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "36 CFR part 214",
+        "36 CFR 214.4"
+      ]
+    }
+  },
+  {
+    "item": 56,
+    "cfr_successor_id": 1833,
+    "old_cfr_section_id": "us:cfr:12:163.570",
+    "old_paragraph": null,
+    "document": "2015-11229",
+    "citation": "80 FR 28346",
+    "date": "2015-07-01",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "section",
+        "us:cfr:12:5.51"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "12 CFR 5.51(e)(2)"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "12 CFR 5.51(e)(2)"
+      ]
+    }
+  },
+  {
+    "item": 57,
+    "cfr_successor_id": 2063,
+    "old_cfr_section_id": "us:cfr:12:203.4",
+    "old_paragraph": null,
+    "document": "2017-27491",
+    "citation": "82 FR 60673",
+    "date": "2018-01-22",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "part",
+        "us:cfr:12:part:1003"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "12 CFR part 1003"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "12 CFR part 1003"
+      ]
+    }
+  },
+  {
+    "item": 58,
+    "cfr_successor_id": 2744,
+    "old_cfr_section_id": "us:cfr:12:329.7",
+    "old_paragraph": null,
+    "document": "2011-17686",
+    "citation": "76 FR 41392",
+    "date": "2011-07-21",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 59,
+    "cfr_successor_id": 30733,
+    "old_cfr_section_id": "us:cfr:33:153.409",
+    "old_paragraph": null,
+    "document": "2021-26046",
+    "citation": "86 FR 68123",
+    "date": "2022-01-03",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "removed",
+    "key_to": [],
+    "first_reader": {
+      "answer": "removed",
+      "successors": []
+    },
+    "second_reader": {
+      "answer": "removed",
+      "successors": []
+    }
+  },
+  {
+    "item": 60,
+    "cfr_successor_id": 50627,
+    "old_cfr_section_id": "us:cfr:46:111.81-9",
+    "old_paragraph": null,
+    "document": "96-13416",
+    "citation": "61 FR 28260",
+    "date": "1996-09-30",
+    "successor_status": "successor described, not mapped",
+    "old_in_force": false,
+    "key_answer": "moved",
+    "key_to": [
+      [
+        "section",
+        "us:cfr:46:111.81-1"
+      ]
+    ],
+    "first_reader": {
+      "answer": "moved",
+      "successors": [
+        "46 CFR 111.81-1"
+      ]
+    },
+    "second_reader": {
+      "answer": "moved",
+      "successors": [
+        "46 CFR 111.81-1"
+      ]
+    }
+  }
+]

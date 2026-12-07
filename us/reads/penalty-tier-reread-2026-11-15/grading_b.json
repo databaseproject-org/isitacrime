@@ -1,0 +1,509 @@
+{
+ "counts": {
+  "tiers before": 52,
+  "tiers after": 62,
+  "as provided tiers before": 10,
+  "as provided tiers after": 10,
+  "as provided steps before": 0,
+  "as provided steps after": 0,
+  "can't tell before": 10,
+  "can't tell after": 11,
+  "sections": 18,
+  "kind changed": 0
+ },
+ "sections": [
+  {
+   "statute": "10 U.S.C. 920b",
+   "before": {
+    "tiers": 4,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 9,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 5,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": "10 U.S.C. 920b(a) clause 3: intentional (the intentional touching ... with an intent to abuse, humiliate, harass, degrade); 10 U.S.C. 920b(b) clause 3: intentional (the intentional touching ... with an intent to abuse, humiliate, harass, degrade); 10 U.S.C. 920b(c) clause 2: intentional (intentionally exposing ... intentionally communicating ... with an intent to abu); 10 U.S.C. 920b(c) clause 3: intentional (any indecent conduct, intentionally done with or in the presence of a child)"
+  },
+  {
+   "statute": "15 U.S.C. 1176",
+   "before": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": "15 U.S.C. 1176: knowing (1172(a): \"knowingly to transport any gambling device\"; 1173(a)(2): \"knowing that)"
+  },
+  {
+   "statute": "15 U.S.C. 54",
+   "before": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 2,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 4,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 4,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": ""
+  },
+  {
+   "statute": "16 U.S.C. 123",
+   "before": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 2,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 3,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 1,
+    "none stated": 2,
+    "kind": "penalty section"
+   },
+   "still_open": [
+    {
+     "id": "16 U.S.C. 123 sentence 1 clause 3",
+     "max_term": "1 year",
+     "fine": "not more than $500, as an alternative to imprisonment",
+     "act": "not clear from the cited text",
+     "notes_or_basis": ""
+    }
+   ],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": "16 U.S.C. 123 sentence 1 clause 3: not clear from the cited text ()"
+  },
+  {
+   "statute": "16 U.S.C. 371",
+   "before": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": ""
+  },
+  {
+   "statute": "18 U.S.C. 1117",
+   "before": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": ""
+  },
+  {
+   "statute": "18 U.S.C. 113",
+   "before": {
+    "tiers": 8,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 7,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 8,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 7,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": "18 U.S.C. 113(a)(8): reckless ((b)(4): \"intentionally, knowingly, or recklessly impeding the normal breathing o)"
+  },
+  {
+   "statute": "18 U.S.C. 1153",
+   "before": {
+    "tiers": 18,
+    "as provided tiers": 10,
+    "as provided steps": 0,
+    "can't tell": 10,
+    "none stated": 7,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 21,
+    "as provided tiers": 10,
+    "as provided steps": 0,
+    "can't tell": 10,
+    "none stated": 8,
+    "kind": "penalty section"
+   },
+   "still_open": [
+    {
+     "id": "18 U.S.C. 1153(a) clause 1",
+     "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+    },
+    {
+     "id": "18 U.S.C. 1153(a) clause 2",
+     "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+    },
+    {
+     "id": "18 U.S.C. 1153(a) clause 3",
+     "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+    },
+    {
+     "id": "18 U.S.C. 1153(a) clause 4",
+     "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+    },
+    {
+     "id": "18 U.S.C. 1153(a) clause 8",
+     "max_term": "as provided in 18 U.S.C. chapter 109A",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a), incorporating felonies under chapter 109A"
+    },
+    {
+     "id": "18 U.S.C. 1153(a) clause 9",
+     "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+    },
+    {
+     "id": "18 U.S.C. 1153(a) clause 17",
+     "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+    },
+    {
+     "id": "18 U.S.C. 1153(a) clause 18",
+     "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+    },
+    {
+     "id": "18 U.S.C. 1153(a) clause 19",
+     "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+    },
+    {
+     "id": "18 U.S.C. 1153(a) clause 20",
+     "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+     "fine": "not clear from the cited text",
+     "act": "not clear from the cited text",
+     "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+    }
+   ],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": "18 U.S.C. 1153(a) clause 1: not clear from the cited text (); 18 U.S.C. 1153(a) clause 2: not clear from the cited text (); 18 U.S.C. 1153(a) clause 3: not clear from the cited text (); 18 U.S.C. 1153(a) clause 4: not clear from the cited text (); 18 U.S.C. 1153(a) clause 5: knowing (knowingly causes another person to engage in a sexual act; knowingly); 18 U.S.C. 1153(a) clause 7: knowing (knowingly engages in a sexual act); 18 U.S.C. 1153(a) clause 8: not clear from the cited text (); 18 U.S.C. 1153(a) clause 9: not clear from the cited text (); 18 U.S.C. 1153(a) clause 15: reckless (intentionally, knowingly, or recklessly impeding the normal breathing or circula); 18 U.S.C. 1153(a) clause 17: not clear from the cited text (); 18 U.S.C. 1153(a) clause 18: not clear from the cited text (); 18 U.S.C. 1153(a) clause 19: not clear from the cited text (); 18 U.S.C. 1153(a) clause 20: not clear from the cited text ()"
+  },
+  {
+   "statute": "18 U.S.C. 1791",
+   "before": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": ""
+  },
+  {
+   "statute": "18 U.S.C. 219",
+   "before": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": ""
+  },
+  {
+   "statute": "18 U.S.C. 2340A",
+   "before": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 2,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": true,
+   "mental_state_note": "18 U.S.C. 2340A(a): intentional (\"torture\" means an act committed by a person acting under the color of law speci)"
+  },
+  {
+   "statute": "18 U.S.C. 596",
+   "before": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 2,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": true,
+   "mental_state_note": "18 U.S.C. 596: knowing (where the request is made with the intent of compiling the result of the answers)"
+  },
+  {
+   "statute": "18 U.S.C. 878",
+   "before": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": "18 U.S.C. 878(a): willful (knowingly and willfully threatens)"
+  },
+  {
+   "statute": "18 U.S.C. 929",
+   "before": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": ""
+  },
+  {
+   "statute": "22 U.S.C. 8142",
+   "before": {
+    "tiers": 2,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 0,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": true,
+   "mental_state_note": "22 U.S.C. 8142(b): willful (8124: \"willfully to fail or refuse to permit, or to disrupt, delay, or otherwise)"
+  },
+  {
+   "statute": "42 U.S.C. 271",
+   "before": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": ""
+  },
+  {
+   "statute": "7 U.S.C. 228b-4",
+   "before": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": ""
+  },
+  {
+   "statute": "7 U.S.C. 6519",
+   "before": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "after": {
+    "tiers": 1,
+    "as provided tiers": 0,
+    "as provided steps": 0,
+    "can't tell": 0,
+    "none stated": 1,
+    "kind": "penalty section"
+   },
+   "still_open": [],
+   "criterion": "mental state",
+   "mental_state_changed": false,
+   "mental_state_note": ""
+  }
+ ]
+}

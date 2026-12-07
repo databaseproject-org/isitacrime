@@ -1,0 +1,29 @@
+Resolve references and identify penalties for the listed federal provisions. Use only the supplied material. The "item" field identifies the question.
+
+item "unresolved": a criminal tier ("section" and "tier") with an unresolved reference ("unresolved_words"). The supplied text includes References in Text notes and the units above the section ("units_above"). Say what each reference points to:
+ - a unit: give its tree id from units_above (e.g. "us:usc:7:ch:1:subch:II") or, if it is not above the section,
+   write it as "<chapter|subchapter|part> <number> of title <n>";
+ - "this title" when it really is the whole title (e.g. "any tax imposed by this title"): say "whole title" and why;
+ - an Act: name it and where the notes or text say it is classified;
+ - a section: give the citation the text supports;
+ - or "not reach" if, read in context, the words are not something the tier punishes violating (punishment,
+   definition, scope), or "can't tell".
+
+item "orphans" or "charged": a section ("section") that no penalty tier in the database reaches. "orphans" sections
+were read as stating prohibited conduct punished elsewhere; "charged" sections appear in federal criminal charge data.
+The pack has the section's text and candidate penalty sections (sections in the same chapter with a penalty heading,
+and sections that cite this one near a penalty word). Decide:
+ - "punished by": a candidate (or a section the text names) makes violating this section a crime: give its cite and
+   the deciding words from both texts;
+ - "civil only": the section's duties or prohibitions carry only civil or administrative penalties;
+ - "not conduct": the section is a definition, policy, procedure, jurisdiction, forfeiture or similar provision,
+   so nothing is expected to reach it (charged items: it is cited in charges for another reason);
+ - "no text": the pack has no text for the section (an old or renumbered cite);
+ - "can't tell": the pack is not enough (say what is missing).
+
+Return exactly one JSON object, no prose, no code fences:
+{"decision": [ {"words": "the unresolved word, or the section for orphans/charged",
+   "answer": "unit" | "whole title" | "act" | "section" | "not reach" | "punished by" | "civil only" | "not conduct" | "no text" | "can't tell",
+   "target": "tree id, cite or Act name, or empty", "quote": "deciding words, under 30 words", "why": "one sentence"} ]}
+
+PACK:

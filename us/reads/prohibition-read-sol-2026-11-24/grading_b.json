@@ -1,0 +1,162 @@
+{
+ "_about": "Answer key for 20 of 734 sections, drawn with seed 20261124.",
+ "outside_text_read": [
+  "49 U.S.C. 114"
+ ],
+ "sections": {
+  "31 CFR 1010.220": {
+   "conduct": "no",
+   "criminal": {
+    "12 U.S.C. 1956": "no",
+    "12 U.S.C. 1957": "no",
+    "31 U.S.C. 5322": "yes",
+    "31 U.S.C. 5324": "no"
+   },
+   "civil": {
+    "12 U.S.C. 1829b": "no",
+    "12 U.S.C. 1955": "no",
+    "31 U.S.C. 5321": "yes",
+    "31 U.S.C. 5336": "no"
+   }
+  },
+  "10 CFR 31.6": {
+   "conduct": "yes",
+   "criminal": {
+    "42 U.S.C. 2273": "yes"
+   },
+   "civil": {
+    "42 U.S.C. 2282": "yes"
+   }
+  },
+  "30 CFR 77.104": {
+   "conduct": "no",
+   "criminal": {
+    "30 U.S.C. 820": "no"
+   },
+   "civil": {
+    "30 U.S.C. 820": "no"
+   }
+  },
+  "46 CFR 91.25-35": {
+   "conduct": "no",
+   "criminal": {},
+   "civil": {
+    "49 U.S.C. 114": "no"
+   }
+  },
+  "16 CFR 1237.2": {
+   "conduct": "yes",
+   "criminal": {},
+   "civil": {}
+  },
+  "12 CFR 1022.136": {
+   "conduct": "yes",
+   "criminal": {},
+   "civil": {}
+  },
+  "16 CFR 1130.6": {
+   "conduct": "yes",
+   "criminal": {},
+   "civil": {}
+  },
+  "46 CFR 91.25-5": {
+   "conduct": "yes",
+   "criminal": {},
+   "civil": {
+    "49 U.S.C. 114": "no"
+   }
+  },
+  "46 CFR 153.491": {
+   "conduct": "no",
+   "criminal": {},
+   "civil": {}
+  },
+  "46 CFR 183.130": {
+   "conduct": "no",
+   "criminal": {},
+   "civil": {}
+  },
+  "12 CFR 1024.7": {
+   "conduct": "yes",
+   "criminal": {},
+   "civil": {}
+  },
+  "49 CFR 195.101": {
+   "conduct": "no",
+   "criminal": {
+    "49 U.S.C. 60123": "no"
+   },
+   "civil": {
+    "49 U.S.C. 60122": "no"
+   }
+  },
+  "33 CFR 401.10": {
+   "conduct": "yes",
+   "criminal": {},
+   "civil": {}
+  },
+  "12 CFR 1.5": {
+   "conduct": "yes",
+   "criminal": {},
+   "civil": {}
+  },
+  "33 CFR 151.2020": {
+   "conduct": "no",
+   "criminal": {},
+   "civil": {}
+  },
+  "10 CFR 30.15": {
+   "conduct": "no",
+   "criminal": {
+    "42 U.S.C. 2273": "no"
+   },
+   "civil": {}
+  },
+  "16 CFR 701.3": {
+   "conduct": "yes",
+   "criminal": {},
+   "civil": {}
+  },
+  "46 CFR 16.107": {
+   "conduct": "no",
+   "criminal": {},
+   "civil": {
+    "46 U.S.C. 2115": "yes"
+   }
+  },
+  "46 CFR 169.259": {
+   "conduct": "no",
+   "criminal": {},
+   "civil": {
+    "46 U.S.C. 6103": "no"
+   }
+  },
+  "16 CFR 1309.3": {
+   "conduct": "yes",
+   "criminal": {},
+   "civil": {}
+  }
+ },
+ "notes": {
+  "31 CFR 1010.220": "Section only says institutions 'should refer' to subpart B: no duty of its own, conduct no. Assuming a customer identification duty: it rests on 31 U.S.C. 5318 (subchapter II), so 5322 and 5321 reach it. Chapter 21 of title 12 and 1829b cover records and procedures; CIP subject is not those grants, so no. 5324 reaches structuring and 5313(a)/5325 reports only. 5336 civil reaches agency employee protocol violations only.",
+  "10 CFR 31.6": "Provisos (b) and (c) bind the licensee (device made and labeled per license; labels carry no-removal statement). Authority cites 2201 and 2111; rules on use and labeling of byproduct material rest on 2201(b)/(i), so 2273 reaches them. 2282 reaches rules and license terms issued under 2111; part 31 is the 2111 general license.",
+  "30 CFR 77.104": "Defines who is a qualified person for 77.704; a definition, not a duty. Even assuming a duty, it is not about equipment represented as complying (criminal) nor smoking standards (civil).",
+  "46 CFR 91.25-35": "Cross-reference to subchapter F inspection procedures: agency procedure, no duty. 114(v) reaches chapter 701 of title 46 and title 49 rules; this section is vessel inspection, resting on 46 U.S.C. 3306, not port security chapter 701, so subject test fails even though 70034 is on the part authority line.",
+  "16 CFR 1237.2": "Each booster seat must comply with ASTM F2640-18: regulated duty on makers and sellers.",
+  "12 CFR 1022.136": "duties on nationwide consumer reporting agencies",
+  "16 CFR 1130.6": "form format duties on manufacturers",
+  "46 CFR 91.25-5": "Close call on conduct: duty to apply and renew a certificate on time for tank vessels, not only loss of application. 114(v) reaches chapter 701 of title 46 regs; this section is a certificate of inspection rule resting on chapters 32/33 grants, subject is not chapter 701.",
+  "46 CFR 153.491": "waiver granted by Coast Guard; owner steps and pledge are conditions of the waiver",
+  "46 CFR 183.130": "permission to use alternative standards",
+  "12 CFR 1024.7": "Lender and broker must give GFE and stay within tolerances.",
+  "49 CFR 195.101": "Section only says when a component counts as qualified (permission/qualification). 60123(d) punishes excavation without one-call or ignoring markings, not component rules. 60122(a)(2) reaches LNG standards under 60103/60111; part 195 is hazardous liquids pipelines.",
+  "33 CFR 401.10": "Vessels must use mooring lines of stated size and strength.",
+  "12 CFR 1.5": "National banks must follow safe practices, assess obligors, keep records.",
+  "33 CFR 151.2020": "Applicability statement only.",
+  "10 CFR 30.15": "Exemption section; (b) only says persons should apply for a license. Even assuming a duty, the penalty reaches utilization-facility construction firms and DOE-indemnified contractors under DOE rules, not NRC byproduct material rules.",
+  "16 CFR 701.3": "Warrantor disclosure duty.",
+  "46 CFR 16.107": "Waiver request steps are conditions/agency procedure. If a duty existed, a chemical testing part under subtitle II fits 2115.",
+  "46 CFR 169.259": "Grant of power to the OCMI to require tests; not a casualty reporting duty even though 6101 is in the authority line.",
+  "16 CFR 1309.3": "Declares crib bumpers a banned hazardous product, which bans sale/distribution."
+ }
+}

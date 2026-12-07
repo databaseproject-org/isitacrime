@@ -1,0 +1,26 @@
+The check drew 20 of the 174 penalty tiers at random with seed 20261117 and compared each answer with the statute.
+All 314 quotations matched the supplied source text character for character.
+
+tier | reread answer (short) | grade | note
+16 U.S.C. 170 t2 | lands: Glacier National Park (162) | right | place named
+12 U.S.C. 1847 t2 | persons: companies, less government-owned and family partnerships | right | class with its definition
+16 U.S.C. 606 t1 | lands: public mineral lands; the listed States and districts (604); excludes railroads | right | the statute gives those places and exclusions
+16 U.S.C. 408k t1 | lands: Isle Royale National Park (408) | right | place named
+16 U.S.C. 430v t1 | lands: Kennesaw Mountain National Battlefield Park (430t) | right | place named
+18 U.S.C. 844 t5 | persons: licensees or permittees (842(f)) | right | tier is 844(a)(1) as applied to 842(f)
+18 U.S.C. 1711 t1 | persons: Postal Service officers or employees and those who aid them | right | offender class
+19 U.S.C. 1464 t1 | persons: masters of covered vessels, persons in charge of vehicles | right | offender class
+33 U.S.C. 1908 t1 | waters: U.S. ships anywhere; other ships in U.S. waters by Annex; ports; excludes (b)(3)(E), (F) | right | 1902 application section
+15 U.S.C. 3414 t3 | when: a declared natural gas supply emergency (3363(a)) | right | emergency trigger
+12 U.S.C. 1457 t2 | lands: States, D.C., territories (1458); persons by sentence; three exclusions | right | each sentence applies to its stated class
+21 U.S.C. 1906 t1 | persons: United States persons or within the U.S. (1904(c)(1)); excludes law enforcement (1904(d)) | right | scope and exception stated in section 1904
+18 U.S.C. 1544 t3 | none | right | no limit stated
+16 U.S.C. 98 t2 | lands: Mount Rainier National Park; excludes dangerous animals; excludes pre-1908 mineral claims | right | place named
+33 U.S.C. 499 t1 | waters: drawbridges across U.S. navigable rivers and waters | right | the posting words that put it in the target set are 33 U.S.C. 1's, not 499's
+16 U.S.C. 127 t2 | lands: Crater Lake National Park; excludes dangerous animals | right | place named
+42 U.S.C. 2273 t1 | two exclusions from 2095 reports, covers all | partly right | the exclusions narrow only the 2095 duty
+29 U.S.C. 1131 t1 | none | wrong | missed 29 U.S.C. 1003(b) (plans outside title I)
+33 U.S.C. 3 t1 | waters: navigable waters or waters under U.S. jurisdiction; when: posted | right | posting condition found
+16 U.S.C. 374 t2 | lands: the tract in Hot Springs National Park; excludes holders without knowledge | right | place named
+
+Right 18/20 (90%, Wilson 95% interval 70% to 97%), partly right 1/20 (2273), wrong 1/20 (1131).

@@ -1,0 +1,171 @@
+{
+  "penalty": {
+    "statute": "us:usc:42:271",
+    "targets": [
+      "us:usc:42:271#1"
+    ]
+  },
+  "links_reviewed": [
+    {
+      "cfr_section_id": "us:cfr:42:70.1",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section defines quarantine terms without imposing a duty a person can violate."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:70.13",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section limits eligibility and amounts for discretionary CDC payment."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:70.14",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section governs how federal officials prepare and serve orders."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:70.15",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The reassessment and service requirements apply only to federal officials."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:70.17",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section governs agency compilation and service of quarantine records."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:70.18",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section states penalties for violations elsewhere in the part."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:70.2",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section authorizes CDC action without imposing a duty a person can violate."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:70.6",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section describes the Director's detention authority and responsibilities toward detained individuals."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:70.8",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The precaution proviso limits the exemption for travel under competent orders."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:70.9",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "The collection timing rule concerns user fees under 31 U.S.C. 9701."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.1",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section sets scope and defines terms."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.11",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section exempts carriers from obtaining or delivering bills of health."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.2",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section states penalties for violations elsewhere in the part."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.20",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section grants the Director screening and information collection powers."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.29",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "Record assembly and service are agency responsibilities."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.30",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section limits agency payments and references existing third-party obligations."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.38",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "Reassessment and service are agency responsibilities."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.40",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section authorizes the Director to issue orders and specifies their contents."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.42",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The disinfection and cargo separation procedures are assigned to federal officials."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.43",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section exempts mail subject to an exception for restricted contents."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.46",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "Certificates are optional and inspections are authorized for the Public Health Service."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.50",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section states the subpart's purpose, defines terms, and provides for severability."
+    },
+    {
+      "cfr_section_id": "us:cfr:42:71.63",
+      "statute_id": "us:usc:42:271",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section authorizes future suspensions and itself imposes no duty on importers."
+    }
+  ]
+}

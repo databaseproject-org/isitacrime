@@ -1,0 +1,11 @@
+{
+ "4": {"answer": "moved", "to": ["30 CFR part 60"], "note": "preamble: 71.101's quartz standard 'is no longer needed because MSHA is adopting an independent respirable crystalline silica standard in part 60' (a replacement in a named part; part only)"},
+ "10": {"answer": "moved", "to": ["46 CFR part 160"], "note": "'New subparts 160.264 and 160.276 supersede the requirements for ... subpart 160.077' (line 693): subparts, not sections, so part only"},
+ "12": {"answer": "moved", "to": ["46 CFR 111.105-3"], "note": "'Sec. 111.105-7, which we are merging into Sec. 111.105-3' (line 2832) and 'we combine important provisions from 111.105-3, 111.105-5, and 111.105-7 into one revised section, 111.105-3' (line 3632)"},
+ "15": {"answer": "moved", "to": ["21 CFR 630.15"], "note": "'Informed consent for Source Plasma donation has long been required under current Sec. 640.61, and this rule continues those requirements ... Sec. 630.15(b)(2) requires the responsible physician to obtain the informed consent' (lines 3818-3824)"},
+ "23": {"answer": "cant_tell", "to": [], "note": "part 103 goes to chapter X by a distribution table with no entry for 103.181 and no sentence naming it"},
+ "35": {"answer": "moved", "to": ["46 CFR 111.105-3"], "note": "'we combine important provisions from Sec. Sec. 111.105-3, 111.105-5, and 111.105-7 into one revised section, Sec. 111.105-3' (line 3632)"},
+ "38": {"answer": "removed", "to": [], "note": "subpart D of part 1980 removed and reserved; the new part 3555 rule never says subpart D's or 1980.309's content moved there (only 'as has been the case in the past under 7 CFR 1980.309(h)')"},
+ "43": {"answer": "moved", "to": ["12 CFR part 6"], "note": "165.1-165.7 removed and the cross-reference to 'section 165.7' in 165.9 replaced by 'subpart B of part 6 of this chapter': the document points the removed section to its replacement (part only)"},
+ "55": {"answer": "moved", "to": ["36 CFR part 214"], "note": "'This final rule relocates the 251 Appeal Rule to a new part 214'; no sentence or table names 214.4 for 251.82"}
+}

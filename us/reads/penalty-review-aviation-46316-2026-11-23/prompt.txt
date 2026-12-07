@@ -1,0 +1,34 @@
+# Checking a penalty link
+
+A decision links a group of regulations to a criminal or civil penalty. The model found no duty or no applicable penalty on some links. Decide whether the supplied decision holds for each kind of section. Use the regulation, statute, rulemaking authority and enforcement records. Where the penalty does not apply, name the affected sections or parts.
+
+## Inputs
+- Read the supplied decision and the listed links, including any model explanation and the evidence supporting the decision.
+
+## Querying the evidence
+Use read-only copies of the federal rules, enforcement and reference databases.
+  The rules database is the default catalog; enforcement is attached as `enf`, reference as `federal_reference`.
+  - Text: `nodes` (`id` like `us:cfr:49:392.2`, paragraphs `us:cfr:49:392.2#a.1`, statutes `us:usc:49:524`, statute paragraphs
+    `us:usc:49:524#a`; columns `text`, `parent`, `attrs` (heading at `$.heading`)).
+  - Authority: `edges` with `kind='authorizes'`, `src` = statute id, `dst` = CFR section id, `attrs->>'precision'`.
+  - Penalties: `penalty_tiers`, `flat_penalty_tiers`, `penalty_targets` (what each penalty punishes).
+  - Routes: `regulation_reaches` (cfr_section_id, statute_id, penalty_kind, role, reach_status, reach_basis, grant_statute_id).
+    The model read: `prohibition_sections` (has_conduct, notes), `prohibition_items`, `prohibition_route_answers` (do not let them
+    decide for you; judge from the texts).
+  - Enforcement: `enf.charges` (cfr_section_id, statute_id, cfr_printed, statute_printed, charge_text, source_id, case_id, offense_level,
+    disposition); keep queries filtered by id.
+- Your own knowledge of the law, marked "from knowledge". No web.
+Write the result to the supplied answer path.
+
+## Answer
+Write one JSON object to your answer path:
+- `line`, `statute_id`, `penalty_kind`
+- `statute_reading`: the penalty's words that decide the question (quoted), and the issued-under path
+- `kinds`: one entry per kind of section you found among the line's links (and, if it matters, among the line's other sections):
+  `kind` (plain words), `sections` (ids), `verdict` ("line right: keep settled" | "line wrong: exclude" | "line wrong: leave to the read (disputed)"),
+  `why` (quote the regulation and statute words), `enforcement` (what the records on these sections show)
+- `carve_out`: the decision line(s) the build should add, each as {"nodes": ["<title> CFR <part or section>", ...], "status": "excluded" | "disputed",
+  "basis": "<one plain sentence>"}; [] when the line holds everywhere
+- `links_verdicts`: for EVERY link listed in your item file: {cfr_section_id, verdict: "keep settled" | "exclude" | "disputed", why (one line)}
+- `confidence`: high/medium/low, and what would raise it
+Use plain English.

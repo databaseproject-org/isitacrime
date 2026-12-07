@@ -1,0 +1,23 @@
+Is It a Crime?
+Published by Database Project
+https://isitacrime.org
+
+Copyright 2026 Alex Rienzie
+
+The project's code is licensed under the Apache License, Version 2.0.
+The compiled data is licensed under Creative Commons Attribution 4.0
+International, to the extent Alex Rienzie holds rights in it.
+
+Official source material and third-party material retain their own status
+and terms. These licenses grant no rights that the rights holder lacks.
+The copyright claim covers original code and compilation contributions,
+not U.S. government works.
+
+CourtListener data is provided by Free Law Project. Free Law Project has
+not produced, endorsed or verified this project's algorithmic analysis.
+Its terms prohibit FCRA eligibility and consumer-report uses of derived
+information. The source register carries that restriction.
+
+No source-document collection is included in this code release. Third-party
+software dependencies keep their own licenses; installing them doesn't change
+those licenses.

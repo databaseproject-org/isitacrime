@@ -1,0 +1,157 @@
+{
+ "by_group": {
+  "definition_chain": {
+   "conduct_n": 12,
+   "conduct_ok": 11,
+   "route_n": 9,
+   "route_ok": 8
+  },
+  "income_tax_regulations": {
+   "conduct_n": 8,
+   "conduct_ok": 6
+  },
+  "regulations_with_no_recorded_duty": {
+   "conduct_n": 10,
+   "conduct_ok": 7,
+   "route_n": 26,
+   "route_ok": 20
+  },
+  "agency_statement": {
+   "conduct_n": 4,
+   "conduct_ok": 4,
+   "route_n": 5,
+   "route_ok": 5
+  },
+  "letter_section": {
+   "conduct_n": 4,
+   "conduct_ok": 4,
+   "route_n": 2,
+   "route_ok": 1
+  },
+  "regulations_without_prior_answers": {
+   "conduct_n": 4,
+   "conduct_ok": 4,
+   "route_n": 4,
+   "route_ok": 4
+  },
+  "part_721_regulations_with_no_recorded_prohibition": {
+   "conduct_n": 4,
+   "conduct_ok": 4,
+   "route_n": 4,
+   "route_ok": 4
+  },
+  "clean_air_act_section_7413_c_1": {
+   "conduct_n": 2,
+   "conduct_ok": 2,
+   "route_n": 2,
+   "route_ok": 2
+  },
+  "cross_references_with_no_recorded_prohibition": {
+   "conduct_n": 4,
+   "conduct_ok": 4,
+   "route_n": 6,
+   "route_ok": 6
+  }
+ },
+ "splits": [],
+ "misses": [
+  [
+   "definition_chain",
+   "21 cfr 640.91",
+   "42 u.s.c. 271",
+   false,
+   true
+  ],
+  [
+   "definition_chain",
+   "21 cfr 201.127",
+   "conduct",
+   false,
+   true
+  ],
+  [
+   "income_tax_regulations",
+   "26 cfr 1.47-4",
+   "conduct",
+   true,
+   false
+  ],
+  [
+   "income_tax_regulations",
+   "26 cfr 1.50a-7",
+   "conduct",
+   true,
+   false
+  ],
+  [
+   "regulations_with_no_recorded_duty",
+   "31 cfr 526.406",
+   "22 u.s.c. 1741d",
+   true,
+   false
+  ],
+  [
+   "regulations_with_no_recorded_duty",
+   "31 cfr 526.406",
+   "50 u.s.c. 1705",
+   true,
+   false
+  ],
+  [
+   "regulations_with_no_recorded_duty",
+   "31 cfr 582.101",
+   "conduct",
+   false,
+   true
+  ],
+  [
+   "regulations_with_no_recorded_duty",
+   "31 cfr 582.101",
+   "50 u.s.c. 1705",
+   false,
+   true
+  ],
+  [
+   "regulations_with_no_recorded_duty",
+   "31 cfr 1021.630",
+   "12 u.s.c. 1956",
+   false,
+   true
+  ],
+  [
+   "regulations_with_no_recorded_duty",
+   "31 cfr 588.101",
+   "conduct",
+   false,
+   true
+  ],
+  [
+   "regulations_with_no_recorded_duty",
+   "31 cfr 588.101",
+   "50 u.s.c. 1705",
+   false,
+   true
+  ],
+  [
+   "regulations_with_no_recorded_duty",
+   "31 cfr 591.101",
+   "conduct",
+   false,
+   true
+  ],
+  [
+   "regulations_with_no_recorded_duty",
+   "31 cfr 591.101",
+   "50 u.s.c. 1705",
+   false,
+   true
+  ],
+  [
+   "letter_section",
+   "40 cfr 280.10",
+   "42 u.s.c. 6928",
+   false,
+   true
+  ]
+ ]
+}

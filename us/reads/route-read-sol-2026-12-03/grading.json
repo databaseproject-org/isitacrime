@@ -1,0 +1,443 @@
+{
+  "sample": 60,
+  "correct": 54,
+  "percent": 90.0,
+  "strata": {
+    "yes": {
+      "correct": 35,
+      "n": 40,
+      "percent": 87.5
+    },
+    "no": {
+      "correct": 19,
+      "n": 20,
+      "percent": 95.0
+    }
+  },
+  "positive_link_group": "yes",
+  "passing_score_percent": 85,
+  "passed": true,
+  "key_splits": 3,
+  "scored": [
+    {
+      "cite": "47 CFR 97.5",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.1074",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 52.105",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.1103",
+      "reader": "yes",
+      "truth": "no",
+      "correct": false,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.209",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.147",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 97.311",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.100",
+      "reader": "yes",
+      "truth": "no",
+      "correct": false,
+      "basis": "47 U.S.C. 307(e)(2) applies to operators who are authorized without an individual license. 47 CFR 80.13(b) requires specific authorization for radiotelegraph equipment. Section 80.13(c) authorizes specified marine radio transmissions, AIS, EPIRB and radar by rule. The source text gave no basis to treat Morse radiotelegraphy as an operation authorized by rule."
+    },
+    {
+      "cite": "47 CFR 80.605",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.305",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.1075",
+      "reader": "yes",
+      "truth": "unclear",
+      "correct": false,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.102",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "47 U.S.C. 307(e)(2) requires operators authorized without an individual license to follow Commission rules. 47 CFR 80.13(c) authorizes certain domestic ship-station transmissions in the 156 to 162 MHz band. The station-identification duty in 47 CFR 80.102 applies to those operators subject to the alternatives and exceptions in that section."
+    },
+    {
+      "cite": "47 CFR 80.871",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.59",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.326",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.334",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.905",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.927",
+      "reader": "yes",
+      "truth": "no",
+      "correct": false,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.901",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.1089",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.93",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 97.101",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.207",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 97.315",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.655",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.143",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.703",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.99",
+      "reader": "yes",
+      "truth": "no",
+      "correct": false,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.505",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 97.201",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.873",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.318",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 260.8",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.95",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.453",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.364",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.94",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.357",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 158.11",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.854",
+      "reader": "yes",
+      "truth": "yes",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.9310",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.2360",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.4211",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.4210",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.374",
+      "reader": "no",
+      "truth": "unclear",
+      "correct": false,
+      "basis": "The first paragraph concerns coast stations. Paragraphs (a) and (b) also allocate ship-station frequencies. 47 U.S.C. 306 requires foreign ship transmissions in U.S. jurisdiction to comply with interference-prevention rules. The source text leaves open which of these frequency allocation conditions apply to those transmissions."
+    },
+    {
+      "cite": "18 CFR 367.4050",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.4115",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.4350",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.4092",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.9120",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.1430",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.19",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.9250",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.25",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.1840",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.1720",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "47 CFR 80.479",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.4330",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.2320",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    },
+    {
+      "cite": "18 CFR 367.4191",
+      "reader": "no",
+      "truth": "no",
+      "correct": true,
+      "basis": "Independent keys agree"
+    }
+  ]
+}

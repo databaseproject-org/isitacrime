@@ -1,0 +1,2306 @@
+{
+"blm-06-2939:0012": {
+"src": "blm",
+"item": "1",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "The order bans discharging paintball guns and firearms. The general Bureau of Land Management rules do not name paintball."
+},
+"blm-01-28768:0015": {
+"src": "blm",
+"item": "2",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "public nudity is on new conduct list"
+},
+"blm-E8-15172:0009": {
+"src": "blm",
+"item": "3",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "rock climbing is on new conduct list"
+},
+"blm-05-14937:0010": {
+"src": "blm",
+"item": "4",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "paintball named only by Reclamation; no BLM section names it"
+},
+"blm-2024-26396:0026": {
+"src": "blm",
+"item": "5",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing on new conduct list"
+},
+"blm-2011-26184:0014": {
+"src": "blm",
+"item": "6",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "The order bans discharging paintball guns and firearms. The general Bureau of Land Management rules do not name paintball."
+},
+"blm-2013-03282:0056": {
+"src": "blm",
+"item": "7",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing on new conduct list"
+},
+"blm-2022-14051:0064": {
+"src": "blm",
+"item": "8",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "legal land description of closed area"
+},
+"blm-2024-30218:0237": {
+"src": "blm",
+"item": "9",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing anchors on new conduct list"
+},
+"blm-2024-08608:0027": {
+"src": "blm",
+"item": "10",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "trail building on new conduct list; structures alone named in 8365.1-2"
+},
+"blm-03-1541:0007": {
+"src": "blm",
+"item": "11",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "The rule sets age and license requirements for off-highway vehicle operators."
+},
+"blm-2024-30218:0218": {
+"src": "blm",
+"item": "12",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "glass containers on new conduct list"
+},
+"blm-2016-04065:0041": {
+"src": "blm",
+"item": "13",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "legal description of lands"
+},
+"blm-2011-26184:0013": {
+"src": "blm",
+"item": "14",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "ban on mechanized transport in a zone; vehicle closure of place"
+},
+"blm-04-8162:0001": {
+"src": "blm",
+"item": "15",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "camping only in designated area; no body entry carries it, summary does"
+},
+"blm-2021-05174:0019": {
+"src": "blm",
+"item": "16",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "The order bans discharging paintball guns and firearms. The general Bureau of Land Management rules do not name paintball."
+},
+"blm-05-14937:0005": {
+"src": "blm",
+"item": "17",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "hang gliding on new conduct list"
+},
+"blm-05-14937:0007": {
+"src": "blm",
+"item": "18",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "lead-in itself bans hang gliding; on new conduct list"
+},
+"blm-2013-03282:0068": {
+"src": "blm",
+"item": "19",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "place-specific ban on open fires"
+},
+"blm-2013-03282:0066": {
+"src": "blm",
+"item": "20",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing on new conduct list"
+},
+"blm-95-9193:0001": {
+"src": "blm",
+"item": "21",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "The notice regulates activities in caves. The limit on chalk applies to people in caves."
+},
+"blm-2013-09272:0012": {
+"src": "blm",
+"item": "22",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "paintball on new conduct list"
+},
+"blm-2010-8395:0033": {
+"src": "blm",
+"item": "23",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "wood cutting only in designated areas"
+},
+"blm-2010-13960:0006": {
+"src": "blm",
+"item": "24",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "definition"
+},
+"blm-05-7113:0005": {
+"src": "blm",
+"item": "25",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "statement on future planning; explanation"
+},
+"blm-E6-12927:0008": {
+"src": "blm",
+"item": "26",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "metal detecting on new conduct list"
+},
+"blm-2011-26184:0012": {
+"src": "blm",
+"item": "27",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "camping ban and sunset-sunrise closure of place"
+},
+"blm-05-4425:0024": {
+"src": "blm",
+"item": "28",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "no wood collecting at place"
+},
+"blm-E9-23247:0029": {
+"src": "blm",
+"item": "29",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "glass containers on new conduct list"
+},
+"blm-2016-04065:0026": {
+"src": "blm",
+"item": "30",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "lead-in states glass container ban; on new conduct list"
+},
+"blm-99-23598:0001": {
+"src": "blm",
+"item": "31",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "summary states closure; paintball on new conduct list"
+},
+"blm-2024-30218:0251": {
+"src": "blm",
+"item": "32",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing on new conduct list"
+},
+"blm-03-1541:0013": {
+"src": "blm",
+"item": "33",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "spray paint and paintball on new conduct list"
+},
+"blm-2024-30218:0230": {
+"src": "blm",
+"item": "34",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "fire ash and fire pan duty attached to campfires"
+},
+"blm-01-12514:0013": {
+"src": "blm",
+"item": "35",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "campground fee duty; fees named in developed sites"
+},
+"blm-2011-26184:0018": {
+"src": "blm",
+"item": "36",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "glass containers on new conduct list"
+},
+"blm-2024-30218:0242": {
+"src": "blm",
+"item": "37",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "group size limit"
+},
+"blm-97-34152:0001": {
+"src": "blm",
+"item": "38",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "summary explains; body entries carry the collecting limits"
+},
+"blm-2011-26190:0025": {
+"src": "blm",
+"item": "39",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "The order bans discharging paintball guns and firearms. The general Bureau of Land Management rules do not name paintball."
+},
+"blm-98-19573:0007": {
+"src": "blm",
+"item": "40",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "camping stay and relocation limits"
+},
+"blm-2024-08608:0029": {
+"src": "blm",
+"item": "41",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "metal detecting on new conduct list"
+},
+"blm-2024-08608:0024": {
+"src": "blm",
+"item": "42",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "pet waste duty attached to pets and refuse"
+},
+"blm-04-8156:0003": {
+"src": "blm",
+"item": "43",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "seasonal closure of plover areas to public access"
+},
+"blm-05-4425:0006": {
+"src": "blm",
+"item": "44",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "paintball on new conduct list"
+},
+"blm-05-4425:0026": {
+"src": "blm",
+"item": "45",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "The order bans discharging paintball guns and firearms. The general Bureau of Land Management rules do not name paintball."
+},
+"blm-03-30156:0005": {
+"src": "blm",
+"item": "46",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "closure of described lands to recreational use"
+},
+"blm-2011-26186:0029": {
+"src": "blm",
+"item": "47",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "The order bans discharging paintball guns and firearms. The general Bureau of Land Management rules do not name paintball."
+},
+"blm-00-26441:0001": {
+"src": "blm",
+"item": "48",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "summary is only statement of closure; paintball on new conduct list"
+},
+"blm-2021-16535:0027": {
+"src": "blm",
+"item": "49",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "disorderly conduct, State law adopted by 8365.1-7"
+},
+"blm-E5-8023:0016": {
+"src": "blm",
+"item": "50",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "glass containers on new conduct list"
+},
+"corps-207.750:0025": {
+"src": "corps",
+"item": "51",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Vessels must signal and wait for green lights at narrow section: waterway passage rule."
+},
+"fs-r03-tonto:deafc127:0005": {
+"src": "forest",
+"item": "52",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Fire ban in described area by order; 261.52 never restates."
+},
+"corps-334.700:0006": {
+"src": "corps",
+"item": "53",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "No entering or remaining in danger zone when active: closure of area."
+},
+"fs-r05-sierra:7fe8cfc9:0003": {
+"src": "forest",
+"item": "54",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Camping needs a wilderness permit: permit requirement on named camping."
+},
+"fs-r02-whiteriver:dacc01f8:0004": {
+"src": "forest",
+"item": "55",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Bans entering for recreational climbing; climbing is on the new conduct list."
+},
+"corps-207.275:0041": {
+"src": "corps",
+"item": "56",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "Lock lights the Government will display; lock operating procedure, binds no one."
+},
+"fs-r01-beaverhead-deerlodge:033343d1:0003": {
+"src": "forest",
+"item": "57",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Mandatory registration on entering wilderness: duty attached to entry rule 261.57."
+},
+"fs-r08-francismarionsumter:d02646d3:0005": {
+"src": "forest",
+"item": "58",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "Prospecting and panning remove a natural feature: 36 CFR 261.9(b) names removing any natural feature."
+},
+"fs-r08-ouachita:5a77b60f:0003": {
+"src": "forest",
+"item": "59",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Metal detecting is on the new conduct list; 261.53 names only entering closed areas."
+},
+"fs-r09-shawnee:462f1ad5:0004": {
+"src": "forest",
+"item": "60",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Rock climbing and rappelling are on the new conduct list."
+},
+"corps-334.460:0017": {
+"src": "corps",
+"item": "61",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Bans photographing in a restricted area; on the Corps new conduct list."
+},
+"fs-r09-allegheny:7897aaaf:0003": {
+"src": "forest",
+"item": "62",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Adds using and distributing and paraphernalia beyond 261.10; controlled substances are named."
+},
+"fs-r03-lincoln:f06918b5:0003": {
+"src": "forest",
+"item": "63",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Sledding and snow play are on the new conduct list."
+},
+"fs-r09-gmfl:4dedd6c6:0005": {
+"src": "forest",
+"item": "64",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "Lists persons exempt from the order; permission."
+},
+"fs-r04-ashley:c547cc1c:0008": {
+"src": "forest",
+"item": "65",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Limits on restraining pack animals near water or trees."
+},
+"fs-r09-monongahela:26235bec:0004": {
+"src": "forest",
+"item": "66",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Fire ban within 300 feet of two roads by order."
+},
+"fs-r04-sawtooth:aff91701:0019": {
+"src": "forest",
+"item": "67",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Fixed climbing anchors are on the new conduct list."
+},
+"fs-r03-carson:83a30283:0005": {
+"src": "forest",
+"item": "68",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "Described trail legal description; the prohibition entry carries the restriction."
+},
+"corps-207.260:0006": {
+"src": "corps",
+"item": "69",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Craft operators must avoid damaging canal works: property and vessel rule for this canal."
+},
+"fs-r09-gmfl:55f28774:0003": {
+"src": "forest",
+"item": "70",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Vehicle ban except snowmobiles when posted: vehicle restriction by order."
+},
+"fs-r05-shasta-trinity:b5cf7b82:0006": {
+"src": "forest",
+"item": "71",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Camping stay limit of 14 nights in 30 days."
+},
+"fs-r08-kisatchie:0dde5e77:0005": {
+"src": "forest",
+"item": "72",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "Described road for the closure; the prohibition entry carries the restriction."
+},
+"fs-r08-francismarionsumter:2cabd353:0002": {
+"src": "forest",
+"item": "73",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Metal detecting is on the new conduct list; 261.53(c) names only entering."
+},
+"fs-r02-psicc:b6adcc40:0003": {
+"src": "forest",
+"item": "74",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "The closure is to climbing and rappelling only (hiking and camping stay allowed): climbing is on the new conduct list."
+},
+"corps-207.750:0008": {
+"src": "corps",
+"item": "75",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Vessels must obey lock and canal personnel orders and signals; named lock rule."
+},
+"corps-334.475:0019": {
+"src": "corps",
+"item": "76",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Photographing in a restricted area is on the Corps new conduct list."
+},
+"corps-334.120:0003": {
+"src": "corps",
+"item": "77",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Anchoring, fishing, crabbing, trawling, dragging barred in danger zone by day."
+},
+"fs-r04-salmon-challis:3903bdb9:0005": {
+"src": "forest",
+"item": "78",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "Exemption list for the order; permission."
+},
+"fs-r09-ottawa:3a272b62:0001": {
+"src": "forest",
+"item": "79",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Controlled substances, paraphernalia and alcohol under State law are named; adds distributing and utilizing."
+},
+"fs-r04-sawtooth:35a919bf:0007": {
+"src": "forest",
+"item": "80",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Parasail on two lakes: towed boat water sport, plain instance of water skiing or boating."
+},
+"fs-r06-wallowa-whitman:a438425f:0003": {
+"src": "forest",
+"item": "81",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Closure of fire area to entering or being there."
+},
+"corps-334.460:0019": {
+"src": "corps",
+"item": "82",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Bans photographing in a restricted area; on the Corps new conduct list."
+},
+"fs-r08-danielboone:6b8bb041:0004": {
+"src": "forest",
+"item": "83",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Climbing and rappelling are on the new conduct list."
+},
+"fs-r02-riogrande:7d44f61d:0002": {
+"src": "forest",
+"item": "84",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "25 mph speed limit on a road by order: vehicle limit."
+},
+"fs-r08-danielboone:5d59dded:0004": {
+"src": "forest",
+"item": "85",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Climbing and rappelling are on the new conduct list."
+},
+"fs-r01-custergallatin:21452104:0002": {
+"src": "forest",
+"item": "86",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Firearm discharge ban near ski trail by order."
+},
+"fs-r02-arp:ec729612:0001": {
+"src": "forest",
+"item": "87",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Other acts apply 261.52 and 261.58, but the legend bars entering with sleds and tubes."
+},
+"fs-r05-tahoe:3455b579:0003": {
+"src": "forest",
+"item": "88",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Camping ban in restricted use areas except approved sites."
+},
+"corps-207.420:0006": {
+"src": "corps",
+"item": "89",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "No vessel movement in lock except under lockmaster direction: lock passage rule."
+},
+"corps-207.590:0020": {
+"src": "corps",
+"item": "90",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "Lists lock radio frequencies and listening watch; information only."
+},
+"corps-207.187:0009": {
+"src": "corps",
+"item": "91",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "Describes arrival posts; description only."
+},
+"corps-334.296:0004": {
+"src": "corps",
+"item": "92",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Magnetic field sources in a restricted area are on the Corps new conduct list."
+},
+"fwsdoc:f95bdcd80ad8:0004": {
+"src": "pages",
+"item": "93",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding wildlife on new conduct list"
+},
+"fwsdoc:951064ae0226:0010": {
+"src": "pages",
+"item": "94",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "dog leash and training rule; pets covered"
+},
+"fwsdoc:2c13493523c2:0008": {
+"src": "pages",
+"item": "95",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:0b5c8f6a8b83:0004": {
+"src": "pages",
+"item": "96",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:9ef9c0161a84:0008": {
+"src": "pages",
+"item": "97",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:eef2c5fb06ec:0042": {
+"src": "pages",
+"item": "98",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:0f5dd4348ed6:0031": {
+"src": "pages",
+"item": "99",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:de8841bc46fe:0008": {
+"src": "pages",
+"item": "100",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:8ae0d0848081:0009": {
+"src": "pages",
+"item": "101",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "horseback riding closure; stock covered"
+},
+"fwsdoc:e62e7ce0cf81:0017": {
+"src": "pages",
+"item": "102",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "consequence statement, not an act"
+},
+"fwsdoc:c3f69d1de2f6:0009": {
+"src": "pages",
+"item": "103",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "kites, sports, jogging on new conduct list"
+},
+"fwsdoc:b6203f8766bd:0020": {
+"src": "pages",
+"item": "104",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "stand and blind conditions for hunting"
+},
+"fwsdoc:4592abc6bb07:0011": {
+"src": "pages",
+"item": "105",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:563506a3951f:0003": {
+"src": "pages",
+"item": "106",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "description of Migratory Bird Treaty Act"
+},
+"fwsdoc:99e1e31700a4:0001": {
+"src": "pages",
+"item": "107",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "quotation"
+},
+"fwsdoc:d8c0c77c33f4:0004": {
+"src": "pages",
+"item": "108",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:6969375e448c:0007": {
+"src": "pages",
+"item": "109",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "kites on new conduct list"
+},
+"fwsdoc:050f3180e6a3:0057": {
+"src": "pages",
+"item": "110",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "advice on wildlife"
+},
+"fwsdoc:7fb6f4ce1f7e:0017": {
+"src": "pages",
+"item": "111",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:ebe669a9d078:0016": {
+"src": "pages",
+"item": "112",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "taking animals; refuge-wide ban copy"
+},
+"fwsdoc:c3f69d1de2f6:0013": {
+"src": "pages",
+"item": "113",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "running on new conduct list"
+},
+"fwsdoc:ebe669a9d078:0036": {
+"src": "pages",
+"item": "114",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "skates and skateboards; wheeled vehicle class"
+},
+"fwsdoc:0bf4e503e098:0017": {
+"src": "pages",
+"item": "115",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:ebe669a9d078:0014": {
+"src": "pages",
+"item": "116",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "permission"
+},
+"fwsdoc:a087ce7f4c7d:0007": {
+"src": "pages",
+"item": "117",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "leaving property overnight; refuge-wide copy"
+},
+"fwsdoc:c36089bf005f:0032": {
+"src": "pages",
+"item": "118",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "description of a law"
+},
+"fwsdoc:7ae37d0b84d2:0017": {
+"src": "pages",
+"item": "119",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:d5173137208e:0006": {
+"src": "pages",
+"item": "120",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:4c9882967f1b:0045": {
+"src": "pages",
+"item": "121",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "boats not allowed at place"
+},
+"fwsdoc:4c2111a3c078:0016": {
+"src": "pages",
+"item": "122",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:250cc539296e:0010": {
+"src": "pages",
+"item": "123",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:81955fb36d1d:0020": {
+"src": "pages",
+"item": "124",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list; other acts named"
+},
+"fwsdoc:779009eab672:0016": {
+"src": "pages",
+"item": "125",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "permit-related prohibited devices; weapon class"
+},
+"fwsdoc:d60e4eff40fe:0010": {
+"src": "pages",
+"item": "126",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:e403d30314d2:0010": {
+"src": "pages",
+"item": "127",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "bicycling banned on service roads and trails"
+},
+"fwsdoc:fd621269a046:0015": {
+"src": "pages",
+"item": "128",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "skates and skateboards vehicle class"
+},
+"fwsdoc:163b80007f2a:0008": {
+"src": "pages",
+"item": "129",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:0edbad760c24:0004": {
+"src": "pages",
+"item": "130",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "running on new conduct list"
+},
+"fwsdoc:8c81445981af:0011": {
+"src": "pages",
+"item": "131",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "kites and sports on new conduct list"
+},
+"fwsdoc:663b5c587af6:0006": {
+"src": "pages",
+"item": "132",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "alcohol and drugs; refuge-wide copy"
+},
+"fwsdoc:6969375e448c:0006": {
+"src": "pages",
+"item": "133",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "bicycling and skating banned"
+},
+"fwsdoc:6b3f2c5f2a6b:0084": {
+"src": "pages",
+"item": "134",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing on new conduct list"
+},
+"fwsdoc:7ea0b1e37acf:0012": {
+"src": "pages",
+"item": "135",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "kites and sports on new conduct list"
+},
+"fwsdoc:99e1e31700a4:0037": {
+"src": "pages",
+"item": "136",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "kites and sports on new conduct list"
+},
+"fwsdoc:1ccc46c2ac32:0015": {
+"src": "pages",
+"item": "137",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "hunting distance from roads and buildings"
+},
+"fwsdoc:efab0bbbab35:0001": {
+"src": "pages",
+"item": "138",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "welcome and permitted uses"
+},
+"fwsdoc:0d32c09cf722:0015": {
+"src": "pages",
+"item": "139",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "The source text resolved a disagreement.",
+"note": "\"Keep sports items home\" sits beside \"please keep balloons and kites at home\": a request, not a binding ban."
+},
+"fwsdoc:3f8e95a8d4ac:0003": {
+"src": "pages",
+"item": "140",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "molesting wildlife is disturbing"
+},
+"fwsdoc:30da9305f2a4:0059": {
+"src": "pages",
+"item": "141",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "hunting conditions on vehicles, radios, dogs"
+},
+"fwsdoc:f76305fae6b2:0007": {
+"src": "pages",
+"item": "142",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "State license rules adopted by 32.2(d)"
+},
+"fwsdoc:5debb8bae52b:0044": {
+"src": "pages",
+"item": "143",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list"
+},
+"fwsdoc:81721e4b84e4:0010": {
+"src": "pages",
+"item": "144",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "feeding on new conduct list; other acts named"
+},
+"fwsdoc:500ec9de9f6f:0019": {
+"src": "pages",
+"item": "145",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "blind spacing repeats refuge's own CFR paragraph"
+},
+"fwsdoc:af72e4c3d18b:0005": {
+"src": "pages",
+"item": "146",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "Paraphrase of 27.34 that adds kites and aerial devices only where they harass wildlife: disturbing wildlife is named (27.51), so it applies."
+},
+"fwsdoc:a08923717c62:0008": {
+"src": "pages",
+"item": "147",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "kites on new conduct list"
+},
+"wicl:1caa14df:0004": {
+"src": "park",
+"item": "148",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "picnic group size limit of thirty"
+},
+"rich:22064522:0051": {
+"src": "park",
+"item": "149",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "permit list includes launching uncrewed aircraft; no rule names drones"
+},
+"calo:9cbe947f:0040": {
+"src": "park",
+"item": "150",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "definition of e-bike"
+},
+"bowa:ed0c6b2c:0016": {
+"src": "park",
+"item": "151",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "permit list includes uncrewed aircraft; other acts restate permit rules"
+},
+"inde:8aeca2f0:0099": {
+"src": "park",
+"item": "152",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban with superintendent approval; no section names drones"
+},
+"calo:9cbe947f:0056": {
+"src": "park",
+"item": "153",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "interim ban on unmanned aircraft; drones not named"
+},
+"sahi:df43bd7c:0006": {
+"src": "park",
+"item": "154",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "visitor center hours of service"
+},
+"grte:594bb12c:0047": {
+"src": "park",
+"item": "155",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "closes road segment to stopping and parking"
+},
+"crla:94a31e27:0251": {
+"src": "park",
+"item": "156",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "snowmobile speed limit on road segment"
+},
+"peco:7aa1779b:0040": {
+"src": "park",
+"item": "157",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"stli:8a44680c:0007": {
+"src": "park",
+"item": "158",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"coro:da3f1c8e:0066": {
+"src": "park",
+"item": "159",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "repeats 2.37 solicitation ban with permit exception"
+},
+"upde:1a4c113a:0033": {
+"src": "park",
+"item": "160",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "smoking part applies 2.21; vaping outside buildings is on new list"
+},
+"bibe:48dc663c:0153": {
+"src": "park",
+"item": "161",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "area name heading, no act stated"
+},
+"glca:cebb7d1b:0138": {
+"src": "park",
+"item": "162",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "list object: toilet location name"
+},
+"kaho:5a8c9500:0038": {
+"src": "park",
+"item": "163",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "ball games and throwing discs are on new conduct list"
+},
+"alfl:b77a75d6:0014": {
+"src": "park",
+"item": "164",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "question heading about legal compliance"
+},
+"flfo:936efe47:0006": {
+"src": "park",
+"item": "165",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"viis:a0c9b9c3:0004": {
+"src": "park",
+"item": "166",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "parking only in designated areas, time limit"
+},
+"zion:f9f67df9:0007": {
+"src": "park",
+"item": "167",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing is on new conduct list; no section covers it"
+},
+"grsa:68c83f46:0110": {
+"src": "park",
+"item": "168",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "special speed limit in campground"
+},
+"cato:8c805f81:0095": {
+"src": "park",
+"item": "169",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "smoking closure applies 2.21; vaping outside buildings is new list"
+},
+"viis:1c342825:0078": {
+"src": "park",
+"item": "170",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "pets closed on beaches"
+},
+"chsc:29fc1ff4:0005": {
+"src": "park",
+"item": "171",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "sports and games and drones are on new conduct list"
+},
+"stli:8a44680c:0066": {
+"src": "park",
+"item": "172",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "skate possession ban tied to 2.20 devices"
+},
+"maca:082ecdee:0053": {
+"src": "park",
+"item": "173",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "conditions on transporting lawfully taken wildlife through park"
+},
+"samo:6e92606f:0010": {
+"src": "park",
+"item": "174",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "spray paint possession ban tied to vandalism"
+},
+"wica:a84ba9a0:0077": {
+"src": "park",
+"item": "175",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "2.62(b) already requires permit to scatter ashes"
+},
+"gate:946f9f5f:0160": {
+"src": "park",
+"item": "176",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "remote-control vehicles on new conduct list"
+},
+"hove:7bd7aa3f:0022": {
+"src": "park",
+"item": "177",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "hammocks and slacklines on new conduct list"
+},
+"mimi:fb14a745:0038": {
+"src": "park",
+"item": "178",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "permit for uncrewed aircraft; no section names drones"
+},
+"chat:0a40a675:0010": {
+"src": "park",
+"item": "179",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drones and rockets not named by any rule"
+},
+"mora:c27c61db:0182": {
+"src": "park",
+"item": "180",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "The source text resolved a disagreement.",
+"note": "Lead-in \"closures will be in effect as noted\": carried out by the entries that follow."
+},
+"heho:a5b2985a:0034": {
+"src": "park",
+"item": "181",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "camping permit requirement under 2.10(a)"
+},
+"ande:8ef493cd:0034": {
+"src": "park",
+"item": "182",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "pets banned in listed cemetery areas"
+},
+"cure:1052569d:0125": {
+"src": "park",
+"item": "183",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "vehicle parking limited to designated areas at campsites"
+},
+"band:8e024b50:0119": {
+"src": "park",
+"item": "184",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "picnic group size limit with permit above"
+},
+"caco:0e600c8c:0050": {
+"src": "park",
+"item": "185",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "policy title only, states no act"
+},
+"amme:7af5a14f:0041": {
+"src": "park",
+"item": "186",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "fires only in designated areas and receptacles"
+},
+"npsa:a2cb81f6:0005": {
+"src": "park",
+"item": "187",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"kimo:7b19c44c:0014": {
+"src": "park",
+"item": "188",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "ball games and frisbee on new conduct list"
+},
+"anjo:e891c298:0012": {
+"src": "park",
+"item": "189",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"rira:c837c073:0007": {
+"src": "park",
+"item": "190",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"slbe:39c588fd:0082": {
+"src": "park",
+"item": "191",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "e-cigarette use outside buildings is on new list"
+},
+"mnrr:969680ab:0062": {
+"src": "park",
+"item": "192",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "explanation of hunting rules, no act stated"
+},
+"afbg:6673bfb3:0016": {
+"src": "park",
+"item": "193",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "kites away from beaches and games on new list"
+},
+"jotr:818606a5:0060": {
+"src": "park",
+"item": "194",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "slacklines on new conduct list"
+},
+"crmo:1150157d:0089": {
+"src": "park",
+"item": "195",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "pack animal conditions under 2.16"
+},
+"chsc:29fc1ff4:0028": {
+"src": "park",
+"item": "196",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "2.51 already requires permit for demonstrations over 25"
+},
+"ozar:fc5deb04:0056": {
+"src": "park",
+"item": "197",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "fixed climbing anchors on new conduct list"
+},
+"valr:9226aba8:0093": {
+"src": "park",
+"item": "198",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "repeats ban on using fee sites without paying"
+},
+"nico:024fcf1a:0057": {
+"src": "park",
+"item": "199",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "trespass closure of listed private structures"
+},
+"fova:f0d2ee44:0035": {
+"src": "park",
+"item": "200",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"fobu:271f54ef:0007": {
+"src": "park",
+"item": "201",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "closes areas to public use at all times"
+},
+"romo:20dc34bf:0044": {
+"src": "park",
+"item": "202",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "seasonal closure of raptor nesting areas"
+},
+"sahi:df43bd7c:0118": {
+"src": "park",
+"item": "203",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "riding abreast allowed only on listed routes"
+},
+"stea:4773788a:0073": {
+"src": "park",
+"item": "204",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "pets prohibited in listed buildings and areas"
+},
+"adam:57b4c1aa:0013": {
+"src": "park",
+"item": "205",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "bags barred from historic houses; use limit"
+},
+"hafe:4f78eabd:0048": {
+"src": "park",
+"item": "206",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "repeats 2.52 permit and small group exception"
+},
+"mana:851b7510:0037": {
+"src": "park",
+"item": "207",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "balloons on new conduct list"
+},
+"fomr:89cac538:0105": {
+"src": "park",
+"item": "208",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "Closes listed park portions, not only buildings, to ENDS: vaping outside buildings is on the new conduct list."
+},
+"cave:7b19e789:0062": {
+"src": "park",
+"item": "209",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "closes roadway behind visitor center to public"
+},
+"hafe:4f78eabd:0062": {
+"src": "park",
+"item": "210",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "Smoking and ENDS closure outdoors within 10 feet of structures: vaping outside buildings is new conduct."
+},
+"fost:5ad65ef9:0008": {
+"src": "park",
+"item": "211",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"samo:6e92606f:0063": {
+"src": "park",
+"item": "212",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing and walking on resources only on designated trails"
+},
+"saju:583c731d:0061": {
+"src": "park",
+"item": "213",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "compliance note, states no act"
+},
+"whis:d344ab44:0069": {
+"src": "park",
+"item": "214",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "designates where model aircraft may be used; open-area designation"
+},
+"waco:7f860252:0043": {
+"src": "park",
+"item": "215",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "smoking closures apply 2.21; vaping outside buildings is new list"
+},
+"gaar:606baaa7:0024": {
+"src": "park",
+"item": "216",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "Permit requirement for launching or operating unmanned aircraft: drones are on the new conduct list for parks."
+},
+"samo:6e92606f:0044": {
+"src": "park",
+"item": "217",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "definition of unmanned aircraft"
+},
+"yell:69c68c63:0213": {
+"src": "park",
+"item": "218",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "prohibited acts in designated swimming areas"
+},
+"chir:f092e239:0041": {
+"src": "park",
+"item": "219",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing ruin walls named in 2.1; pinnacle climbing is new list"
+},
+"gumo:2f83d378:0034": {
+"src": "park",
+"item": "220",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"stli:8a44680c:0019": {
+"src": "park",
+"item": "221",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "sports and games on new conduct list"
+},
+"asis:875d70c0:0029": {
+"src": "park",
+"item": "222",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"cany:2b026226:0132": {
+"src": "park",
+"item": "223",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "garbage and food storage rules in campgrounds"
+},
+"puho:57197384:0050": {
+"src": "park",
+"item": "224",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "repeats 2.12(a)(2) chain saw permit rule"
+},
+"whis:d344ab44:0099": {
+"src": "park",
+"item": "225",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "permit application contents, a procedure"
+},
+"hafo:2326705a:0032": {
+"src": "park",
+"item": "226",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "permit list includes UAS use; no rule names drones"
+},
+"mono:6a3c79ea:0035": {
+"src": "park",
+"item": "227",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "definition of unmanned aircraft"
+},
+"mima:b4d9a6b9:0007": {
+"src": "park",
+"item": "228",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"fone:4f292295:0034": {
+"src": "park",
+"item": "229",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "ball games and frisbee on new conduct list"
+},
+"gegr:a70e865f:0003": {
+"src": "park",
+"item": "230",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "says hours are posted; pointer only"
+},
+"cany:2b026226:0060": {
+"src": "park",
+"item": "231",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "climbing chalk on new conduct list"
+},
+"pore:1c755021:0157": {
+"src": "park",
+"item": "232",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "road segment under speed limit heading"
+},
+"prwi:24fb6551:0031": {
+"src": "park",
+"item": "233",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "balloons on new conduct list"
+},
+"sajh:24b52dbd:0012": {
+"src": "park",
+"item": "234",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "sports, games and slacklines on new list"
+},
+"gosp:6b4fc56a:0030": {
+"src": "park",
+"item": "235",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "permit for uncrewed aircraft; no rule names drones"
+},
+"elis:bc4dab97:0007": {
+"src": "park",
+"item": "236",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"cane:8e86948b:0018": {
+"src": "park",
+"item": "237",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"chcu:d1ff88e5:0053": {
+"src": "park",
+"item": "238",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "drone ban; no section names drones"
+},
+"cong:148a8902:0015": {
+"src": "park",
+"item": "239",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "carts and wagons on new conduct list"
+},
+"hobe:3169fa39:0055": {
+"src": "park",
+"item": "240",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "The source text resolved a disagreement.",
+"note": "Black powder allowed only under a permit's limits: a permission with a condition binds; explosives named by 2.38."
+},
+"grte:594bb12c:0070": {
+"src": "park",
+"item": "241",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "repeats 5.7 construction ban"
+},
+"bicy:f2fe6ec7:0120": {
+"src": "park",
+"item": "242",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "ATV helmet, eye protection and supervision for minors"
+},
+"32.23-big-lake-national-wildlife-refuge:0032": {
+"src": "refuge_cfr",
+"item": "243",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Personal-use limit and tagging crawfish traps with license number: duty on fishing/trapping."
+},
+"32.27-prime-hook-national-wildlife-refuge:0013": {
+"src": "refuge_cfr",
+"item": "244",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Attend fishing and crabbing gear: condition attached to opened sport fishing."
+},
+"32.45-lost-trail-national-wildlife-refuge:0003": {
+"src": "refuge_cfr",
+"item": "245",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Game retrieval in closed areas needs a permit: permit condition on hunting."
+},
+"32.28-lower-suwannee-national-wildlife-refuge:0019": {
+"src": "refuge_cfr",
+"item": "246",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "The source text resolved a disagreement.",
+"note": "\"We allow hunting of deer ... during the archery season\": a permission with no \"only\" and no ban."
+},
+"32.45-lee-metcalf-national-wildlife-refuge:0015": {
+"src": "refuge_cfr",
+"item": "247",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Loitering is on the new conduct list; entry bans it at access points."
+},
+"32.24-san-luis-national-wildlife-refuge:0002": {
+"src": "refuge_cfr",
+"item": "248",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Shot shell possession limit in the field: ammunition condition on hunting."
+},
+"32.68-leopold-wetland-management-district:0007": {
+"src": "refuge_cfr",
+"item": "249",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Opening paragraph states its own ban on hunting at two WPAs: closes places."
+},
+"32.53-devils-lake-wetland-management-district:0004": {
+"src": "refuge_cfr",
+"item": "250",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Daily removal of boats, vehicles and property after fishing adds a time limit to 27.93."
+},
+"32.43-panther-swamp-national-wildlife-refuge:0024": {
+"src": "refuge_cfr",
+"item": "251",
+"relation": "restates",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Names species for the general ban on taking animals (27.21); nothing added."
+},
+"32.45-lee-metcalf-national-wildlife-refuge:0004": {
+"src": "refuge_cfr",
+"item": "252",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Loitering is on the new conduct list; season and place do not change that."
+},
+"32.34-neal-smith-national-wildlife-refuge:0001": {
+"src": "refuge_cfr",
+"item": "253",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "Opens migratory bird hunting on designated areas; permission, conditions follow in later entries."
+},
+"32.43-tallahatchie-river-national-wildlife-refuge:0019": {
+"src": "refuge_cfr",
+"item": "254",
+"relation": "applies",
+"new_conduct": false,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Stand and blind limits, marking, placement and removal times: conditions on hunting."
+},
+"26.34-tishomingo-national-wildlife-refuge:0001": {
+"src": "refuge_cfr",
+"item": "255",
+"relation": "new conduct",
+"new_conduct": true,
+"restriction": true,
+"basis": "Both readings agree.",
+"note": "Glass containers are on the new conduct list; the general rules supplied for the reading do not name them."
+},
+"32.41-kirtland-s-warbler-wildlife-management-area:0001": {
+"src": "refuge_cfr",
+"item": "256",
+"relation": "not a restriction",
+"new_conduct": false,
+"restriction": false,
+"basis": "Both readings agree.",
+"note": "Opens migratory bird hunting as State authorizes; permission, conditions follow."
+}
+}

@@ -1,0 +1,4846 @@
+{
+  "federal_rules": {
+    "act_heading_cites": {
+      "columns": [
+        "grant_statute_id",
+        "cfr_section_id",
+        "provenance_kind",
+        "load_id",
+        "act_names",
+        "named_in"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "act_penalty_names": {
+      "columns": [
+        "statute_id",
+        "provenance_kind",
+        "load_id",
+        "act_names"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "acts": {
+      "columns": [
+        "law_id",
+        "law_kind_detail",
+        "congress_number",
+        "law_number",
+        "chapter",
+        "enacted_date",
+        "statutes_at_large_cite",
+        "statutes_at_large_cites",
+        "n_sections_with_credit",
+        "n_amendment_notes",
+        "law_kind",
+        "n_sections_enacted",
+        "n_sections_amended",
+        "n_amendment_links",
+        "label",
+        "govinfo_link"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "govinfo_link": "official locator"
+      }
+    },
+    "cfr_amendment_dates": {
+      "columns": [
+        "cfr_node_id",
+        "date_kind",
+        "change_date",
+        "seq",
+        "is_substantive",
+        "is_removed",
+        "issue_dates",
+        "fr_match",
+        "ecfr_identifier",
+        "ecfr_name"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "cfr_incorporations": {
+      "columns": [
+        "cfr_section_id",
+        "standard_id",
+        "link_route",
+        "read_id",
+        "evidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "evidence": "text"
+      }
+    },
+    "cfr_part_duty_labels": {
+      "columns": [
+        "cfr_part_id",
+        "rule_kind",
+        "duties"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "duties": "text"
+      }
+    },
+    "cfr_section_changes": {
+      "columns": [
+        "cfr_node_id",
+        "fr_document_id",
+        "link_route",
+        "change_date",
+        "position",
+        "note_seq",
+        "inherited_from_cfr_node_id",
+        "confidence",
+        "is_from_lsa_range",
+        "in_source_notes",
+        "load_id",
+        "change_role",
+        "node_level",
+        "verb",
+        "verb_printed",
+        "date_printed",
+        "note_level",
+        "note_owner_printed",
+        "section_state",
+        "parse",
+        "cite_printed",
+        "correction_outcome",
+        "correction_basis",
+        "checks",
+        "record",
+        "lsa_document_confidence",
+        "lsa_entries",
+        "corrected",
+        "evidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "change_role": "text",
+        "node_level": "text",
+        "verb": "text",
+        "verb_printed": "text",
+        "date_printed": "text",
+        "note_level": "text",
+        "note_owner_printed": "text",
+        "section_state": "text",
+        "parse": "text",
+        "cite_printed": "text",
+        "correction_outcome": "text",
+        "correction_basis": "text",
+        "checks": "text",
+        "record": "text",
+        "lsa_document_confidence": "text",
+        "evidence": "text"
+      }
+    },
+    "cfr_section_current_successors": {
+      "columns": [
+        "cfr_successor_id",
+        "current_cfr_section_id",
+        "chain_outcome",
+        "chain_cfr_section_ids",
+        "n_changes",
+        "last_change_date"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "cfr_section_duties": {
+      "columns": [
+        "cfr_section_id",
+        "duty_label",
+        "provenance_kind",
+        "read_id",
+        "load_id"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "cfr_section_successors": {
+      "columns": [
+        "cfr_successor_id",
+        "old_cfr_section_id",
+        "change_kind",
+        "successor_status",
+        "new_cfr_section_id",
+        "change_date",
+        "change_date_precision",
+        "change_fr_document_id",
+        "source_url",
+        "is_document_text_checked",
+        "provenance_kind",
+        "read_id",
+        "quote",
+        "lsa_line",
+        "old_paragraph",
+        "new_paragraph",
+        "change_date_basis",
+        "change_document_number",
+        "change_fr_citation",
+        "quote_kind",
+        "quote_document_number",
+        "evidence_kinds",
+        "mapping_note",
+        "conflict_note"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "mapping_note": "text",
+        "conflict_note": "text"
+      }
+    },
+    "cfr_unit_summaries": {
+      "columns": [
+        "cfr_node_id",
+        "summary",
+        "shape",
+        "also_shapes",
+        "who_must_comply",
+        "notes"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "summary": "text",
+        "shape": "text",
+        "also_shapes": "text",
+        "who_must_comply": "text",
+        "notes": "text"
+      }
+    },
+    "civil_penalties": {
+      "columns": [
+        "civil_penalty_id",
+        "statute_id",
+        "position",
+        "paragraph_id",
+        "mental_state",
+        "conduct_quote",
+        "amount_quote",
+        "cite",
+        "liable",
+        "imposed_by",
+        "imposing_officials"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "civil_penalty_amounts": {
+      "columns": [
+        "civil_penalty_id",
+        "rung",
+        "max_amount_printed",
+        "max_usd",
+        "min_amount_printed",
+        "min_usd",
+        "amount_basis",
+        "quote",
+        "amount_basis_printed",
+        "condition"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "civil_penalty_pointers": {
+      "columns": [
+        "civil_pointer_id",
+        "statute_id",
+        "position",
+        "penalty_statute_id",
+        "quote",
+        "penalty_cite_printed",
+        "penalty_subsection"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "civil_penalty_sections": {
+      "columns": [
+        "statute_id",
+        "kind",
+        "reader_notes"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "reader_notes": "text"
+      }
+    },
+    "edges": {
+      "columns": [
+        "src",
+        "dst",
+        "kind",
+        "route",
+        "load_id",
+        "read_id",
+        "evidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "evidence": "text"
+      }
+    },
+    "federal_crime_counts": {
+      "columns": [
+        "reach_group",
+        "sort_order",
+        "source",
+        "n_sections",
+        "n_paragraph_items",
+        "n_acts",
+        "n_crimes_baker"
+      ],
+      "source_type": "VIEW"
+    },
+    "federal_crime_items": {
+      "columns": [
+        "source",
+        "statute_id",
+        "cfr_section_id",
+        "item_number",
+        "paragraph_printed",
+        "paragraph_id",
+        "title_number",
+        "agency_id",
+        "offense_class",
+        "mental_state",
+        "conduct_quote"
+      ],
+      "source_type": "VIEW"
+    },
+    "federal_crime_sections": {
+      "columns": [
+        "source",
+        "statute_id",
+        "cfr_section_id",
+        "title_number",
+        "cfr_part_id",
+        "agency_id",
+        "n_items",
+        "n_acts",
+        "n_crimes_baker",
+        "offense_class",
+        "max_term_days",
+        "is_life_term",
+        "mental_state",
+        "penalty_statute_ids",
+        "top_tier_id",
+        "top_step_max_term_days",
+        "max_term_days_first_violation",
+        "mental_states",
+        "offense_class_basis",
+        "class_first_violation",
+        "first_violation_note"
+      ],
+      "source_type": "VIEW"
+    },
+    "flat_penalty_steps": {
+      "columns": [
+        "tier_id",
+        "step",
+        "max_term",
+        "max_term_days",
+        "is_life_term",
+        "min_term",
+        "min_term_days",
+        "fine_max_usd",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "offense_class",
+        "fine_basis",
+        "grade_id",
+        "ladder_id",
+        "quote",
+        "circumstance",
+        "condition",
+        "fine"
+      ],
+      "source_type": "VIEW"
+    },
+    "flat_penalty_tiers": {
+      "columns": [
+        "tier_id",
+        "statute_id",
+        "position",
+        "max_term",
+        "max_term_days",
+        "is_life_term",
+        "min_term",
+        "min_term_days",
+        "fine_max_usd",
+        "is_fined_under_title_18",
+        "term_basis",
+        "mental_state",
+        "is_also_willful",
+        "n_steps",
+        "is_hand_corrected",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "offense_class",
+        "fine_basis",
+        "offense_id",
+        "base_grade_id",
+        "ladder_id",
+        "is_fact_keyed",
+        "max_term_days_low",
+        "max_term_days_high",
+        "grade_levels",
+        "act_quote",
+        "term_quote",
+        "mental_state_quote",
+        "cite",
+        "paragraphs",
+        "fine",
+        "alternatives",
+        "further_intent",
+        "knowledge_of_law",
+        "purpose_required",
+        "pending",
+        "lower_rung_of",
+        "lower_rung_of_tier",
+        "offense_class_rule"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "pending": "text"
+      }
+    },
+    "fr_documents": {
+      "columns": [
+        "fr_document_id",
+        "volume",
+        "cite_date",
+        "n_notes",
+        "n_sections_linked",
+        "agency_ids",
+        "publication_date",
+        "effective_date",
+        "start_page",
+        "end_page",
+        "docket_ids",
+        "match_basis",
+        "load_id",
+        "lookup_load_id",
+        "lookup_fetched_date",
+        "doc_type",
+        "title",
+        "citation",
+        "document_number",
+        "page",
+        "cites_printed",
+        "lookup_status",
+        "lookup_reason",
+        "rins",
+        "proposed_rule_document_numbers",
+        "proposed_rule_dates",
+        "lookup_confidence",
+        "html_url",
+        "json_url",
+        "cfr_references",
+        "split_documents"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "lookup_status": "text",
+        "lookup_reason": "text",
+        "lookup_confidence": "text",
+        "html_url": "official locator",
+        "json_url": "official locator"
+      }
+    },
+    "law_units": {
+      "columns": [
+        "law_id",
+        "subtitle",
+        "part",
+        "statute_id",
+        "usc_node_id",
+        "division",
+        "title",
+        "law_section",
+        "law_subsection",
+        "unit_printed",
+        "relation",
+        "stat",
+        "basis"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "nodes": {
+      "columns": [
+        "id",
+        "kind",
+        "source_url",
+        "parent",
+        "load_id",
+        "label",
+        "text",
+        "address",
+        "address_note"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "address_note": "text"
+      }
+    },
+    "penalty_chains": {
+      "columns": [
+        "chain_id",
+        "statute_id",
+        "prohibition_statute_id",
+        "penalty_statute_id",
+        "penalty_target_id",
+        "tier_ids",
+        "term",
+        "object_scope_id",
+        "confidence",
+        "provenance_kind",
+        "load_id",
+        "definition_quote",
+        "prohibition_quote",
+        "penalty_quote",
+        "chain_kind",
+        "prohibition_route",
+        "prohibition_paragraphs",
+        "link_words",
+        "object_domain"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_enhancements": {
+      "columns": [
+        "enhancement_id",
+        "statute_id",
+        "position",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "quote",
+        "cite",
+        "applies_to",
+        "condition",
+        "effect"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_fact_rungs": {
+      "columns": [
+        "tier_id",
+        "rung_step",
+        "fact_kind",
+        "rule",
+        "provenance_kind",
+        "load_id",
+        "quote",
+        "deciding_fact"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_fine_schedules": {
+      "columns": [
+        "offense_class",
+        "schedule_printed",
+        "individual_max_usd",
+        "organization_max_usd",
+        "individual_max_if_death_usd",
+        "organization_max_if_death_usd",
+        "schedule_statute_id",
+        "quote",
+        "alternative"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_grades": {
+      "columns": [
+        "grade_id",
+        "statute_id",
+        "ladder_id",
+        "step",
+        "max_term",
+        "max_term_days",
+        "is_life_term",
+        "offense_class",
+        "min_term",
+        "min_term_days",
+        "fine_max_usd",
+        "fine_basis",
+        "term_basis",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "quote",
+        "grade_kind",
+        "circumstance",
+        "condition",
+        "offense_class_rule",
+        "fine"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_ladders": {
+      "columns": [
+        "ladder_id",
+        "statute_id",
+        "position",
+        "n_steps",
+        "n_tiers",
+        "provenance_kind",
+        "read_id",
+        "load_id"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_limits": {
+      "columns": [
+        "limit_id",
+        "tier_id",
+        "is_authorization_restated",
+        "read_date",
+        "provenance_kind",
+        "read_id",
+        "quote_from_statute_ids",
+        "definition_statute_ids",
+        "load_id",
+        "limit_text",
+        "quote",
+        "limit_kind",
+        "covers",
+        "quote_from_printed",
+        "defined_as",
+        "definition_cites_printed",
+        "notes"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "notes": "text"
+      }
+    },
+    "penalty_offense_classes": {
+      "columns": [
+        "offense_class",
+        "rank",
+        "term_more_than_days",
+        "term_up_to_days",
+        "is_life_or_death",
+        "has_no_imprisonment",
+        "quote"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_offenses": {
+      "columns": [
+        "offense_id",
+        "statute_id",
+        "position",
+        "n_tiers",
+        "mental_state",
+        "is_also_willful",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "alternatives",
+        "further_intent",
+        "knowledge_of_law",
+        "purpose_required"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_raises": {
+      "columns": [
+        "enhancement_id",
+        "tier_id",
+        "scope",
+        "route",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "quote",
+        "via"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_scope_sections": {
+      "columns": [
+        "scope_id",
+        "statute_id",
+        "in_scope",
+        "provenance_kind",
+        "read_id",
+        "load_id"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_scopes": {
+      "columns": [
+        "scope_id",
+        "owner_id",
+        "statute_id",
+        "target_ids",
+        "target_kind",
+        "rule",
+        "law_id",
+        "note_statute_id",
+        "n_members",
+        "n_read_members",
+        "n_named_apart",
+        "confidence",
+        "provenance_kind",
+        "read_id",
+        "scope_statute_id",
+        "scope_usc_node_id",
+        "load_id",
+        "phrase",
+        "scope_word",
+        "scope_basis",
+        "law_unit",
+        "note_text",
+        "agreement"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "note_text": "text"
+      }
+    },
+    "penalty_sections": {
+      "columns": [
+        "statute_id",
+        "kind",
+        "n_tiers",
+        "n_offenses",
+        "n_grades",
+        "n_ladders",
+        "n_enhancements",
+        "mental_state",
+        "is_also_willful",
+        "max_term",
+        "max_term_days",
+        "is_life_term",
+        "offense_class",
+        "min_term",
+        "min_term_days",
+        "fine_max_usd",
+        "fine_basis",
+        "term_basis",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "cite",
+        "kind_basis",
+        "kind_source",
+        "reader_notes",
+        "reread_reason",
+        "shared_fields",
+        "alternatives",
+        "further_intent",
+        "knowledge_of_law",
+        "purpose_required",
+        "offense_class_rule",
+        "fine"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "reader_notes": "text",
+        "reread_reason": "text"
+      }
+    },
+    "penalty_target_corrections": {
+      "columns": [
+        "target_id",
+        "old_target_usc_node_id",
+        "new_target_usc_node_id",
+        "rule",
+        "field",
+        "words",
+        "reason"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "field": "text",
+        "words": "text",
+        "reason": "text"
+      }
+    },
+    "penalty_targets": {
+      "columns": [
+        "target_id",
+        "owner_level",
+        "owner_id",
+        "statute_id",
+        "position",
+        "target_kind",
+        "route",
+        "target_paragraph_id",
+        "role",
+        "issued_under_statute_ids",
+        "officer_definition_statute_id",
+        "chapter_cfr_node_ids",
+        "confidence",
+        "provenance_kind",
+        "read_id",
+        "target_statute_id",
+        "target_usc_node_id",
+        "load_id",
+        "quote",
+        "officer_definition_quote",
+        "target_text",
+        "subsection",
+        "subject_words",
+        "resolved_by",
+        "issued_under_rule",
+        "scope_basis",
+        "instrument_class",
+        "cfr_map",
+        "issuing_officer",
+        "issuing_agencies",
+        "officer_rule",
+        "open_group",
+        "other_kind",
+        "flags"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "resolved_by": "text",
+        "scope_basis": "text",
+        "flags": "text"
+      }
+    },
+    "penalty_tier_retirements": {
+      "columns": [
+        "tier_id",
+        "statute_id",
+        "now_id",
+        "now_step",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "quote",
+        "target_quote",
+        "cite",
+        "fate",
+        "now_kind",
+        "why",
+        "quote_statute_id",
+        "target_quote_statute_id"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cite": "text",
+        "fate": "text",
+        "now_kind": "text",
+        "why": "text",
+        "quote_statute_id": "text",
+        "target_quote_statute_id": "text"
+      }
+    },
+    "penalty_tier_rungs": {
+      "columns": [
+        "tier_id",
+        "rung_step",
+        "fact_kind",
+        "rule",
+        "max_term",
+        "max_term_days",
+        "min_term",
+        "offense_class",
+        "grade_level",
+        "grade_id",
+        "quote",
+        "deciding_fact",
+        "fine"
+      ],
+      "source_type": "VIEW"
+    },
+    "penalty_tier_targets": {
+      "columns": [
+        "tier_id",
+        "target_id",
+        "owner_level",
+        "owner_id",
+        "statute_id",
+        "position",
+        "target_kind",
+        "route",
+        "target_paragraph_id",
+        "role",
+        "issued_under_statute_ids",
+        "officer_definition_statute_id",
+        "chapter_cfr_node_ids",
+        "confidence",
+        "provenance_kind",
+        "read_id",
+        "target_statute_id",
+        "target_usc_node_id",
+        "load_id",
+        "quote",
+        "officer_definition_quote",
+        "target_text",
+        "subsection",
+        "subject_words",
+        "resolved_by",
+        "issued_under_rule",
+        "scope_basis",
+        "instrument_class",
+        "cfr_map",
+        "issuing_officer",
+        "issuing_agencies",
+        "officer_rule",
+        "open_group",
+        "other_kind",
+        "flags"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "resolved_by": "text",
+        "scope_basis": "text",
+        "flags": "text"
+      }
+    },
+    "penalty_tiers": {
+      "columns": [
+        "tier_id",
+        "statute_id",
+        "position",
+        "offense_id",
+        "base_grade_id",
+        "ladder_id",
+        "is_hand_corrected",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "act_quote",
+        "term_quote",
+        "mental_state_quote",
+        "cite",
+        "paragraphs",
+        "pending",
+        "lower_rung_of",
+        "lower_rung_of_tier"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "pending": "text"
+      }
+    },
+    "place_rule_sections": {
+      "columns": [
+        "place_rule_id",
+        "cfr_section_id",
+        "link_route",
+        "load_id",
+        "cite_printed",
+        "source_column"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cite_printed": "text",
+        "source_column": "text"
+      }
+    },
+    "prohibition_items": {
+      "columns": [
+        "cfr_section_id",
+        "paragraph_printed",
+        "paragraph_id",
+        "item_kind",
+        "is_counted",
+        "n_acts",
+        "read_id",
+        "provenance_kind",
+        "quote",
+        "subject"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "subject": "text"
+      }
+    },
+    "prohibition_route_answers": {
+      "columns": [
+        "cfr_section_id",
+        "statute_id",
+        "penalty_kind",
+        "is_reached",
+        "has_conduct_in_pack",
+        "read_id",
+        "provenance_kind",
+        "asked_as",
+        "reason",
+        "link_check"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "asked_as": "text",
+        "reason": "text",
+        "link_check": "text"
+      }
+    },
+    "prohibition_sections": {
+      "columns": [
+        "cfr_section_id",
+        "has_conduct",
+        "has_government_conduct",
+        "n_counted_items",
+        "n_acts",
+        "read_id",
+        "provenance_kind",
+        "duty_kind_provisional",
+        "binds",
+        "reader_notes",
+        "duty_kind_basis"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "reader_notes": "text",
+        "duty_kind_basis": "text"
+      }
+    },
+    "reach_decisions": {
+      "columns": [
+        "statute_id",
+        "target_id",
+        "grant_statute_id",
+        "penalty_kind",
+        "cfr_node_id",
+        "cfr_part_id",
+        "reach_rank",
+        "priority",
+        "provenance_kind",
+        "load_id",
+        "reach_status",
+        "grant_from",
+        "node_level",
+        "when_status",
+        "when_basis",
+        "action",
+        "reach_basis"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "grant_from": "text",
+        "node_level": "text",
+        "when_status": "text",
+        "when_basis": "text",
+        "action": "text",
+        "reach_basis": "text"
+      }
+    },
+    "reach_routes": {
+      "columns": [
+        "target_id",
+        "route",
+        "grant_statute_id",
+        "cfr_node_id",
+        "provenance_kind",
+        "load_id",
+        "quote",
+        "section_number"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "reach_subject_terms": {
+      "columns": [
+        "owner_kind",
+        "owner_id",
+        "provenance_kind",
+        "load_id",
+        "why",
+        "terms",
+        "required_terms",
+        "match_level",
+        "words"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "why": "text",
+        "terms": "text",
+        "required_terms": "text",
+        "match_level": "text",
+        "words": "text"
+      }
+    },
+    "regulation_reaches": {
+      "columns": [
+        "cfr_section_id",
+        "target_id",
+        "owner_id",
+        "statute_id",
+        "role",
+        "grant_statute_id",
+        "scope_id",
+        "cfr_part_id",
+        "precision_rank",
+        "is_cite_within_grants",
+        "in_agency_chapters",
+        "is_subject_matched",
+        "reach_rank",
+        "penalty_kind",
+        "is_pair_check_yes",
+        "reach_status",
+        "precision",
+        "grant_from",
+        "unit_check",
+        "reach_basis"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "grant_from": "text",
+        "unit_check": "text",
+        "reach_basis": "text"
+      }
+    },
+    "regulation_stated_penalties": {
+      "columns": [
+        "cfr_section_id",
+        "cfr_node_ids",
+        "max_term_days",
+        "is_authority_text_read",
+        "penalty_statute_id",
+        "mental_state",
+        "quote",
+        "mental_state_quote",
+        "fine_printed",
+        "authority_printed"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "restriction_type_sections": {
+      "columns": [
+        "restriction_type_id",
+        "cfr_section_id",
+        "link_route"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "rule_versions": {
+      "columns": [
+        "rule_version_id",
+        "valid_from_date",
+        "valid_to_date",
+        "is_valid_from_lower_bound",
+        "edition_year",
+        "fetched_for_date",
+        "cfr_section_id",
+        "load_id",
+        "editions_merged",
+        "note",
+        "text_source"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "note": "text",
+        "text_source": "text"
+      }
+    },
+    "section_agencies": {
+      "columns": [
+        "cfr_node_id",
+        "agency_id",
+        "co_issuer_agency_ids",
+        "basis"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "basis": "text"
+      }
+    },
+    "stale_authority_cites": {
+      "columns": [
+        "cfr_section_id",
+        "now_statute_ids",
+        "cite_printed",
+        "cite_status"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "statute_crime_items": {
+      "columns": [
+        "statute_id",
+        "item_number",
+        "paragraph_printed",
+        "n_acts",
+        "max_prison_months",
+        "offense_class",
+        "mental_state",
+        "is_counted",
+        "read_id",
+        "provenance_kind",
+        "conduct_quote",
+        "prison_quote",
+        "fine_quote",
+        "mental_state_quote",
+        "conduct",
+        "max_prison_printed",
+        "fine_printed",
+        "mental_state_words",
+        "not_counted_reason"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "conduct": "text",
+        "max_prison_printed": "text",
+        "fine_printed": "text",
+        "mental_state_words": "text",
+        "not_counted_reason": "text"
+      }
+    },
+    "statute_crime_sections": {
+      "columns": [
+        "statute_id",
+        "n_crimes_baker",
+        "n_acts",
+        "n_items",
+        "max_prison_months",
+        "offense_class",
+        "fine_stated_max_usd",
+        "fine_max_individual_usd",
+        "penalized_statute_ids",
+        "is_regulation_penalty",
+        "activity_id",
+        "confidence",
+        "model",
+        "read_id",
+        "provenance_kind",
+        "crime_quote",
+        "regulation_quote",
+        "creates_crime",
+        "penalized_printed",
+        "review_status",
+        "screen_route",
+        "reader_notes"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "review_status": "text",
+        "screen_route": "text",
+        "reader_notes": "text"
+      }
+    },
+    "statute_definitions": {
+      "columns": [
+        "definition_id",
+        "statute_id",
+        "paragraph_id",
+        "term",
+        "kind",
+        "scope_kind",
+        "scope_node_ids",
+        "using_statute_ids",
+        "tier_ids",
+        "is_term_of_punished_conduct",
+        "scope_quote",
+        "quote",
+        "why",
+        "agency_law_conditions",
+        "reader_notes"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "why": "text",
+        "reader_notes": "text"
+      }
+    },
+    "statute_notes": {
+      "columns": [
+        "statute_id",
+        "note_text",
+        "note_kind"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "note_kind": "text"
+      }
+    },
+    "statute_stub_causes": {
+      "columns": [
+        "statute_id",
+        "moved_to_statute_id",
+        "is_made_by_build",
+        "cause"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cause": "text"
+      }
+    },
+    "target_agency_limits": {
+      "columns": [
+        "target_id",
+        "agency_ids",
+        "cfr_node_ids",
+        "imposing_cfr_node_ids",
+        "provenance_kind",
+        "load_id",
+        "how"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "how": "text"
+      }
+    },
+    "usc_amendments": {
+      "columns": [
+        "statute_id",
+        "paragraph_id",
+        "law_id",
+        "is_unit_unresolved",
+        "is_range",
+        "law_section_printed",
+        "designation",
+        "substituted",
+        "inserted",
+        "struck_out",
+        "change",
+        "evidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "change": "text",
+        "evidence": "text"
+      }
+    },
+    "usc_title_summaries": {
+      "columns": [
+        "usc_node_id",
+        "summary",
+        "organization",
+        "crime_relevance"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "summary": "text",
+        "organization": "text",
+        "crime_relevance": "text"
+      }
+    },
+    "usc_unit_summaries": {
+      "columns": [
+        "usc_node_id",
+        "summary",
+        "shape",
+        "also_shapes",
+        "status_terms",
+        "place_kind",
+        "who_must_comply",
+        "notes"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "summary": "text",
+        "shape": "text",
+        "also_shapes": "text",
+        "status_terms": "text",
+        "place_kind": "text",
+        "who_must_comply": "text",
+        "notes": "text"
+      }
+    },
+    "civil_penalty_amount_bounds": {
+      "columns": [
+        "civil_penalty_id",
+        "rung",
+        "condition",
+        "amount_basis",
+        "max_usd",
+        "min_usd",
+        "max_amount_printed",
+        "bound_kind",
+        "ceiling_usd"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "crime_rule_duty_kinds": {
+      "columns": [
+        "duty_kind",
+        "n_sections",
+        "n_paragraph_items",
+        "n_acts"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "disputed_links": {
+      "columns": [
+        "cfr_section_id",
+        "statute_id",
+        "penalty_kind",
+        "n_reach_rows",
+        "reader_reason",
+        "is_reader_reached",
+        "read_id",
+        "sample_result"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "cfr_section_id": "text",
+        "statute_id": "text",
+        "penalty_kind": "text",
+        "reader_reason": "text",
+        "read_id": "identifier linkage",
+        "sample_result": "text"
+      }
+    },
+    "grant_unit_checks": {
+      "columns": [
+        "target_id",
+        "cfr_part_id",
+        "answer",
+        "statute_ids",
+        "basis",
+        "quote",
+        "answer_date",
+        "provenance_kind",
+        "read_id",
+        "load_id"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "target_id": "text",
+        "cfr_part_id": "text",
+        "answer": "text",
+        "statute_ids": "text",
+        "basis": "text",
+        "quote": "text",
+        "provenance_kind": "text",
+        "read_id": "identifier linkage",
+        "load_id": "identifier linkage"
+      }
+    },
+    "incorporated_standards": {
+      "columns": [
+        "standard_id",
+        "title",
+        "designation_printed",
+        "publisher",
+        "publisher_printed",
+        "edition",
+        "year",
+        "free_access",
+        "free_access_source",
+        "obtain_from",
+        "found_in",
+        "is_part_level_only",
+        "incorporating_sections_printed",
+        "designation_evidence",
+        "free_access_evidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "standard_id": "text",
+        "title": "text",
+        "designation_printed": "text",
+        "publisher": "text",
+        "publisher_printed": "text",
+        "edition": "text",
+        "free_access": "text",
+        "free_access_source": "text",
+        "obtain_from": "text",
+        "found_in": "text",
+        "incorporating_sections_printed": "text",
+        "designation_evidence": "text",
+        "free_access_evidence": "text"
+      }
+    },
+    "local_rule_slices": {
+      "columns": [
+        "reach_group",
+        "sort_order",
+        "source",
+        "n_place_rules",
+        "n_new_conduct_acts"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "node_id_changes": {
+      "columns": [
+        "old_id",
+        "new_id",
+        "kind",
+        "why"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "old_id": "text",
+        "new_id": "text",
+        "kind": "text",
+        "why": "text"
+      }
+    },
+    "paragraph_id_changes": {
+      "columns": [
+        "old_id",
+        "new_id",
+        "rule"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "old_id": "text",
+        "new_id": "text",
+        "rule": "text"
+      }
+    },
+    "penalty_section_ranges": {
+      "columns": [
+        "statute_id",
+        "max_term_days_low",
+        "max_term_days_high",
+        "grade_levels",
+        "has_fact_keyed_tiers",
+        "n_tiers"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "penalty_tier_fines": {
+      "columns": [
+        "tier_id",
+        "fine",
+        "fine_basis",
+        "offense_class",
+        "fine_per_unit",
+        "individual_max_usd",
+        "organization_max_usd",
+        "individual_max_if_death_usd",
+        "organization_max_if_death_usd",
+        "alternative",
+        "fine_stated_usd",
+        "fine_3571_individual_usd",
+        "fine_3571_organization_usd",
+        "fine_3571_rule"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "penalty_tier_first_violations": {
+      "columns": [
+        "tier_id",
+        "extra_element",
+        "further_intent_or_purpose"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "penalty_tier_limits": {
+      "columns": [
+        "limit_id",
+        "tier_id",
+        "limit_kind",
+        "limit_text",
+        "covers",
+        "quote",
+        "quote_from_printed",
+        "quote_from_statute_ids",
+        "defined_as",
+        "definition_cites_printed",
+        "definition_statute_ids",
+        "notes",
+        "read_date",
+        "provenance_kind",
+        "read_id",
+        "load_id"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "limit_id": "text",
+        "tier_id": "text",
+        "limit_kind": "text",
+        "limit_text": "text",
+        "covers": "text",
+        "quote": "text",
+        "quote_from_printed": "text",
+        "quote_from_statute_ids": "text",
+        "defined_as": "text",
+        "definition_cites_printed": "text",
+        "definition_statute_ids": "text",
+        "notes": "text",
+        "provenance_kind": "text",
+        "read_id": "identifier linkage",
+        "load_id": "identifier linkage"
+      }
+    },
+    "prohibition_counts": {
+      "columns": [
+        "reach_group",
+        "n_sections",
+        "n_paragraph_items",
+        "n_acts"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "prohibition_section_reaches": {
+      "columns": [
+        "cfr_section_id",
+        "has_conduct",
+        "n_counted_items",
+        "n_acts",
+        "read_id",
+        "is_duty_counted",
+        "is_in_force",
+        "criminal_reach",
+        "civil_reach",
+        "duty_kind_provisional",
+        "duty_kind_basis"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "read_id": "identifier linkage"
+      }
+    },
+    "reviewed_statute_penalty_links": {
+      "columns": [
+        "statute_id",
+        "penalty_statute_id",
+        "tier_id",
+        "step",
+        "offense_class",
+        "max_term_days",
+        "is_life_term",
+        "penalty_quote",
+        "condition",
+        "link_basis"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "statute_id": "text",
+        "penalty_statute_id": "text",
+        "tier_id": "text",
+        "offense_class": "text",
+        "penalty_quote": "text",
+        "condition": "text",
+        "link_basis": "text"
+      }
+    },
+    "reviewed_statute_penalty_summaries": {
+      "columns": [
+        "statute_id",
+        "penalty_statute_ids",
+        "offense_class",
+        "max_term_days",
+        "is_life_term",
+        "top_tier_id",
+        "top_step"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "section_civil_penalties": {
+      "columns": [
+        "cfr_section_id",
+        "civil_penalty_id",
+        "statute_id",
+        "cite",
+        "imposed_by",
+        "imposing_officials",
+        "reach_via",
+        "target_ids"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "section_civil_summaries": {
+      "columns": [
+        "cfr_section_id",
+        "civil_imposed_by",
+        "n_civil_penalties",
+        "civil_penalty_ids",
+        "civil_statute_ids",
+        "max_usd_per_violation",
+        "is_uncapped_per_violation",
+        "max_usd_per_day",
+        "is_uncapped_per_day",
+        "max_usd_per_violation_per_day",
+        "is_uncapped_per_violation_per_day",
+        "max_usd_total",
+        "is_uncapped_total",
+        "max_usd_as_printed",
+        "is_uncapped_as_printed"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "section_reviews": {
+      "columns": [
+        "review_id",
+        "subject_id",
+        "subject_printed",
+        "question",
+        "method",
+        "finding",
+        "decision",
+        "applied_note",
+        "review_date",
+        "is_still_current",
+        "notes",
+        "provenance_kind",
+        "load_id"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "subject_id": "text",
+        "subject_printed": "text",
+        "question": "text",
+        "method": "text",
+        "finding": "text",
+        "decision": "text",
+        "applied_note": "text",
+        "notes": "text",
+        "provenance_kind": "text",
+        "load_id": "identifier linkage"
+      }
+    },
+    "single_rung_penalty_tiers": {
+      "columns": [
+        "tier_id",
+        "statute_id",
+        "position",
+        "cite",
+        "paragraphs",
+        "act_quote",
+        "max_term",
+        "max_term_days",
+        "is_life_term",
+        "min_term",
+        "min_term_days",
+        "fine",
+        "fine_max_usd",
+        "is_fined_under_title_18",
+        "term_basis",
+        "term_quote",
+        "mental_state",
+        "alternatives",
+        "further_intent",
+        "knowledge_of_law",
+        "is_also_willful",
+        "purpose_required",
+        "mental_state_quote",
+        "pending",
+        "lower_rung_of",
+        "lower_rung_of_tier",
+        "n_steps",
+        "is_hand_corrected",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "offense_class",
+        "offense_class_rule",
+        "fine_basis",
+        "offense_id",
+        "base_grade_id",
+        "ladder_id"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "tier_id": "text",
+        "statute_id": "text",
+        "cite": "text",
+        "paragraphs": "text",
+        "act_quote": "text",
+        "max_term": "text",
+        "min_term": "text",
+        "fine": "text",
+        "term_basis": "text",
+        "term_quote": "text",
+        "mental_state": "text",
+        "alternatives": "text",
+        "further_intent": "text",
+        "knowledge_of_law": "text",
+        "purpose_required": "text",
+        "mental_state_quote": "text",
+        "pending": "text",
+        "lower_rung_of": "text",
+        "lower_rung_of_tier": "text",
+        "provenance_kind": "text",
+        "read_id": "identifier linkage",
+        "load_id": "identifier linkage",
+        "offense_class": "text",
+        "offense_class_rule": "text",
+        "fine_basis": "text",
+        "offense_id": "text",
+        "base_grade_id": "text",
+        "ladder_id": "text"
+      }
+    }
+  },
+  "federal_reference": {
+    "activities": {
+      "columns": [
+        "activity_id",
+        "name",
+        "activity_group",
+        "description",
+        "question",
+        "synonyms",
+        "merged_from"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "merged_from": "text"
+      }
+    },
+    "activity_match_methods": {
+      "columns": [
+        "method",
+        "route",
+        "description"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "activity_matches": {
+      "columns": [
+        "place_rule_id",
+        "restriction_type_id",
+        "activity_id",
+        "method",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "evidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "evidence": "text"
+      }
+    },
+    "agencies": {
+      "columns": [
+        "agency_id",
+        "node_id",
+        "agency_name",
+        "short_name",
+        "parent_agency_id",
+        "mission_category",
+        "org_type",
+        "level",
+        "department_id",
+        "is_independent",
+        "rollup_group",
+        "end_date",
+        "end_date_precision",
+        "chain",
+        "public_lists",
+        "in_agency_table_build",
+        "is_cfr_issuer",
+        "head_kind",
+        "successor_status",
+        "branch",
+        "description",
+        "description_source",
+        "federal_register_slug",
+        "ecfr_slug",
+        "end_date_source",
+        "identity_source",
+        "parent_source",
+        "statutory_head_office",
+        "statutory_head_short",
+        "statutory_head_basis",
+        "statutory_head_source",
+        "statutory_head_cite_text",
+        "executive_schedule_level",
+        "administrative_head_office",
+        "administrative_head_short",
+        "administrative_head_basis",
+        "administrative_head_source",
+        "administrative_head_cite_text",
+        "head_relation",
+        "head_note",
+        "deputy_office",
+        "deputy_source",
+        "successor_basis",
+        "successor_source",
+        "successor_note",
+        "branch_basis",
+        "branch_source",
+        "oversight_relation",
+        "oversight_by",
+        "oversight_source",
+        "check_status",
+        "check_note",
+        "branch_rule"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "description_source": "text",
+        "end_date_source": "text",
+        "identity_source": "text",
+        "parent_source": "text",
+        "statutory_head_basis": "text",
+        "statutory_head_source": "text",
+        "statutory_head_cite_text": "text",
+        "administrative_head_basis": "text",
+        "administrative_head_source": "text",
+        "administrative_head_cite_text": "text",
+        "head_note": "text",
+        "deputy_source": "text",
+        "successor_basis": "text",
+        "successor_source": "text",
+        "successor_note": "text",
+        "branch_basis": "text",
+        "branch_source": "text",
+        "oversight_source": "text",
+        "check_status": "text",
+        "check_note": "text",
+        "branch_rule": "text"
+      }
+    },
+    "agency_aliases": {
+      "columns": [
+        "agency_id",
+        "alias",
+        "alias_source"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "alias_source": "text"
+      }
+    },
+    "agency_parent_links": {
+      "columns": [
+        "agency_id",
+        "parent_agency_id",
+        "link_kind",
+        "federal_register_parent",
+        "ecfr_parent",
+        "cfr_heading_parent",
+        "parent_source",
+        "note"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "parent_source": "text",
+        "note": "text"
+      }
+    },
+    "agency_parents": {
+      "columns": [
+        "agency_id",
+        "parent_agency_id",
+        "link_kind",
+        "federal_register_parent",
+        "ecfr_parent",
+        "cfr_heading_parent",
+        "parent_source",
+        "note"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "parent_source": "text",
+        "note": "text"
+      }
+    },
+    "agency_successors": {
+      "columns": [
+        "agency_id",
+        "successor_agency_id",
+        "position"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "cfr_chapter_agencies": {
+      "columns": [
+        "chapter",
+        "subtitle",
+        "part",
+        "cfr_node_id",
+        "agency_id",
+        "role",
+        "in_rules_database",
+        "n_sections",
+        "nonreserved_sections_at_agency_build",
+        "title",
+        "basis",
+        "issuer_source",
+        "chapter_heading",
+        "agency_heading"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "title": "text",
+        "basis": "text",
+        "issuer_source": "text",
+        "chapter_heading": "text",
+        "agency_heading": "text"
+      }
+    },
+    "designation_lists": {
+      "columns": [
+        "list_code",
+        "list_name",
+        "list_publisher",
+        "source_url",
+        "published_date",
+        "fetched_date"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "place_aliases": {
+      "columns": [
+        "place_id",
+        "alias",
+        "alias_kind",
+        "alias_source"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "alias_kind": "text",
+        "alias_source": "text"
+      }
+    },
+    "place_rule_items": {
+      "columns": [
+        "place_rule_id",
+        "line_printed",
+        "item_kind",
+        "is_counted",
+        "read_id",
+        "quote",
+        "subject"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "subject": "text"
+      }
+    },
+    "place_rule_places": {
+      "columns": [
+        "place_rule_id",
+        "place_id",
+        "link_basis",
+        "matched_text",
+        "link_source"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "matched_text": "text",
+        "link_source": "text"
+      }
+    },
+    "place_rule_readings": {
+      "columns": [
+        "place_rule_id",
+        "has_restriction",
+        "read_cfr_section_id",
+        "cfr_relation",
+        "n_counted_items",
+        "n_acts",
+        "n_acts_listed",
+        "n_new_conduct_acts",
+        "read_id",
+        "is_cfr_text",
+        "in_headline_section",
+        "binds",
+        "not_restriction_kind",
+        "condition_text",
+        "cite_fit",
+        "new_conduct_text",
+        "repeats_cfr_entry"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "not_restriction_kind": "text",
+        "condition_text": "text",
+        "cite_fit": "text",
+        "new_conduct_text": "text",
+        "repeats_cfr_entry": "text"
+      }
+    },
+    "place_rule_type_methods": {
+      "columns": [
+        "method",
+        "route",
+        "read_id",
+        "description"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "place_rule_types": {
+      "columns": [
+        "place_rule_id",
+        "restriction_type_id",
+        "method",
+        "model",
+        "confidence",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "evidence",
+        "reader_agreement"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "evidence": "text",
+        "reader_agreement": "text"
+      }
+    },
+    "place_rules": {
+      "columns": [
+        "place_rule_id",
+        "source_url",
+        "source_id",
+        "fetched_date",
+        "issuing_agency_id",
+        "cfr_section_id",
+        "effective_start_date",
+        "effective_start_date_precision",
+        "effective_end_date",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "title",
+        "text",
+        "place_name_printed",
+        "issuing_agency_printed",
+        "cfr_cite_printed",
+        "place_basis",
+        "state_printed",
+        "restriction_type"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "place_basis": "text",
+        "state_printed": "text",
+        "restriction_type": "text"
+      }
+    },
+    "places": {
+      "columns": [
+        "place_id",
+        "name",
+        "place_category",
+        "place_type",
+        "state",
+        "managing_agency_id",
+        "source_url",
+        "is_site_listed",
+        "n_site_rules",
+        "member_place_ids",
+        "list_source",
+        "nps_unit"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "list_source": "text"
+      }
+    },
+    "restriction_types": {
+      "columns": [
+        "restriction_type_id",
+        "name",
+        "parent_restriction_type_id",
+        "level",
+        "general_restriction_type_id",
+        "cfr_node_id",
+        "paragraph_id",
+        "provenance_kind",
+        "read_id",
+        "load_id",
+        "description"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "description": "text"
+      }
+    },
+    "agency_structure_checks": {
+      "columns": [
+        "agency_id",
+        "field",
+        "old_value",
+        "new_value",
+        "verdict",
+        "basis_cite_printed",
+        "statute_id",
+        "cfr_section_id",
+        "basis_quote",
+        "url",
+        "check_source_kind",
+        "rule_test",
+        "provenance_kind",
+        "read_id"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "agency_id": "text",
+        "field": "text",
+        "old_value": "text",
+        "new_value": "text",
+        "verdict": "text",
+        "basis_cite_printed": "text",
+        "statute_id": "text",
+        "cfr_section_id": "text",
+        "basis_quote": "text",
+        "url": "public locator",
+        "check_source_kind": "text",
+        "rule_test": "text",
+        "provenance_kind": "text",
+        "read_id": "identifier linkage"
+      }
+    },
+    "id_changes": {
+      "columns": [
+        "old_id",
+        "new_id",
+        "id_kind",
+        "old_name",
+        "evidence_text",
+        "note"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "old_id": "text",
+        "new_id": "text",
+        "id_kind": "text",
+        "old_name": "text",
+        "evidence_text": "text",
+        "note": "text"
+      }
+    },
+    "local_rule_slices": {
+      "columns": [
+        "reach_group",
+        "sort_order",
+        "source",
+        "n_place_rules",
+        "n_new_conduct_acts"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "place_rule_counts": {
+      "columns": [
+        "source_id",
+        "is_cfr_text",
+        "cfr_relation",
+        "n_place_rules",
+        "n_counted_items",
+        "n_acts",
+        "n_new_conduct_acts",
+        "n_acts_already_in_headline",
+        "n_cfr_sections"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "place_rule_signer_gaps": {
+      "columns": [
+        "document_id",
+        "source_group",
+        "document_url",
+        "not_printed_reason",
+        "looked_in",
+        "provenance_kind",
+        "read_id",
+        "load_id"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "document_id": "text",
+        "source_group": "text",
+        "not_printed_reason": "text",
+        "looked_in": "text",
+        "provenance_kind": "text",
+        "read_id": "identifier linkage",
+        "load_id": "identifier linkage",
+        "document_url": "official locator"
+      }
+    },
+    "place_rule_signers": {
+      "columns": [
+        "document_id",
+        "source_group",
+        "document_url",
+        "signer_number",
+        "official_name_printed",
+        "official_title_printed",
+        "is_approving_official",
+        "signed_date_printed",
+        "signed_date",
+        "signed_date_precision",
+        "where_found",
+        "quote",
+        "provenance_kind",
+        "read_id",
+        "load_id"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "document_id": "text",
+        "source_group": "text",
+        "official_name_printed": "text",
+        "official_title_printed": "text",
+        "signed_date_printed": "text",
+        "signed_date_precision": "text",
+        "where_found": "text",
+        "quote": "text",
+        "provenance_kind": "text",
+        "read_id": "identifier linkage",
+        "load_id": "identifier linkage",
+        "document_url": "official locator"
+      }
+    },
+    "standard_access_checks": {
+      "columns": [
+        "standard_id",
+        "access_status",
+        "status_basis",
+        "source_url",
+        "checked_date",
+        "provenance_kind",
+        "read_id",
+        "load_id"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "standard_id": "text",
+        "access_status": "text",
+        "status_basis": "text",
+        "source_url": "public locator",
+        "provenance_kind": "text",
+        "read_id": "identifier linkage",
+        "load_id": "identifier linkage"
+      }
+    },
+    "standard_incorporation_checks": {
+      "columns": [
+        "cfr_section_id",
+        "standard_id",
+        "link_routes",
+        "is_incorporated",
+        "binding",
+        "quote",
+        "key_basis",
+        "provenance_kind",
+        "read_id"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cfr_section_id": "text",
+        "standard_id": "text",
+        "link_routes": "text",
+        "binding": "text",
+        "quote": "text",
+        "key_basis": "text",
+        "provenance_kind": "text",
+        "read_id": "identifier linkage"
+      }
+    },
+    "standard_prices": {
+      "columns": [
+        "standard_id",
+        "price_usd",
+        "price_kind",
+        "edition_priced",
+        "is_incorporated_edition",
+        "format",
+        "source_url",
+        "read_date",
+        "price_quote",
+        "note",
+        "provenance_kind",
+        "read_id"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "standard_id": "text",
+        "price_kind": "text",
+        "edition_priced": "text",
+        "format": "text",
+        "source_url": "public locator",
+        "price_quote": "text",
+        "note": "text",
+        "provenance_kind": "text",
+        "read_id": "identifier linkage"
+      }
+    }
+  },
+  "federal_enforcement": {
+    "action_case_links": {
+      "columns": [
+        "action_id",
+        "case_id",
+        "confidence",
+        "link_method",
+        "evidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "link_method": "text",
+        "evidence": "text"
+      }
+    },
+    "action_datasets": {
+      "columns": [
+        "source_id",
+        "dataset",
+        "action_source_label",
+        "fetched_date",
+        "n_actions"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "agency_actions": {
+      "columns": [
+        "action_id",
+        "source_id",
+        "dataset",
+        "respondent_org",
+        "state",
+        "docket_printed",
+        "case_id",
+        "opened_date",
+        "opened_date_precision",
+        "closed_date",
+        "closed_date_precision",
+        "penalty_proposed_usd",
+        "penalty_assessed_usd",
+        "penalty_paid_usd",
+        "source_url",
+        "is_respondent_individual",
+        "entity_id",
+        "penalty_kind",
+        "redress_usd",
+        "penalty_best_usd",
+        "penalty_best_basis",
+        "penalty_best_year",
+        "penalty_best_in_2025_usd",
+        "event_id",
+        "is_event_primary",
+        "agency_id",
+        "action_type",
+        "case_link_method",
+        "case_link_confidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "action_type": "text",
+        "case_link_method": "text",
+        "case_link_confidence": "text"
+      }
+    },
+    "agency_parent_links": {
+      "columns": [
+        "agency_id",
+        "parent_agency_id",
+        "link_kind"
+      ],
+      "source_type": "VIEW"
+    },
+    "archive_files": {
+      "columns": [
+        "captured_at",
+        "n_bytes",
+        "is_loaded",
+        "series",
+        "original_url",
+        "archive_url"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "series": "text",
+        "original_url": "public locator",
+        "archive_url": "public locator"
+      }
+    },
+    "bis_details": {
+      "columns": [
+        "action_id",
+        "order_date",
+        "penalty_in_text_usd",
+        "n_cfr_cites",
+        "n_statute_cites",
+        "bis_case_number",
+        "pdf_url",
+        "order_kind",
+        "text_status"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "bis_case_number": "text",
+        "pdf_url": "public locator",
+        "order_kind": "text",
+        "text_status": "text"
+      }
+    },
+    "case_number_schemes": {
+      "columns": [
+        "court",
+        "case_type",
+        "docket_year",
+        "n_numbers",
+        "n_multi_office_numbers",
+        "mode"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "case_relevances": {
+      "columns": [
+        "case_id",
+        "statute_ids",
+        "reason"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "reason": "text"
+      }
+    },
+    "case_source_methods": {
+      "columns": [
+        "method",
+        "source_id",
+        "fetched_date",
+        "source_printed"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "source_printed": "text"
+      }
+    },
+    "case_sources": {
+      "columns": [
+        "case_id",
+        "method",
+        "source_office"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "source_office": "text"
+      }
+    },
+    "caseload_measures": {
+      "columns": [
+        "source_id",
+        "measure",
+        "fetched_date",
+        "note"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "note": "text"
+      }
+    },
+    "cases": {
+      "columns": [
+        "case_id",
+        "court",
+        "office",
+        "case_type",
+        "docket_year",
+        "docket_number",
+        "docket_display",
+        "numbering",
+        "n_courtlistener_records",
+        "is_fjc_verified",
+        "is_pacer_seen",
+        "pacer_first_seen_at"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "cfr_cite_crosswalks": {
+      "columns": [
+        "cfr_printed",
+        "source_id",
+        "cfr_part_id",
+        "cfr_section_id",
+        "cfr_paragraph",
+        "method",
+        "n_charges"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "cfr_cite_successors": {
+      "columns": [
+        "cfr_section_id",
+        "cfr_successor_id",
+        "change_kind",
+        "successor_status",
+        "new_cfr_section_id",
+        "current_cfr_section_id",
+        "chain_outcome",
+        "change_date",
+        "change_fr_document_id",
+        "applies_after_date",
+        "applies_through_date",
+        "is_last_change",
+        "old_paragraph",
+        "change_document_number"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "cfr_part_cite_resolutions": {
+      "columns": [
+        "cfr_part_id",
+        "n_charges",
+        "n_sections",
+        "n_sections_read",
+        "n_duty_sections",
+        "cfr_section_id",
+        "resolution"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "resolution": "text"
+      }
+    },
+    "charge_counts": {
+      "columns": [
+        "cfr_printed",
+        "cfr_part_id",
+        "cfr_section_id",
+        "calendar_year",
+        "n_violations",
+        "n_out_of_service",
+        "cfr_method"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cfr_method": "text"
+      }
+    },
+    "charge_doubts": {
+      "columns": [
+        "charge_id",
+        "doubt_kind"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "doubt_kind": "text"
+      }
+    },
+    "charge_paragraphs": {
+      "columns": [
+        "charge_id",
+        "paragraph_id",
+        "method",
+        "paragraph_address"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "charge_wrapper_objects": {
+      "columns": [
+        "charge_id",
+        "wrapper_statute_id",
+        "object_charge_id",
+        "object_statute_id",
+        "is_same_stage",
+        "is_object_felony",
+        "object_statute_sub",
+        "note"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "note": "text"
+      }
+    },
+    "charges": {
+      "columns": [
+        "charge_id",
+        "subject_kind",
+        "case_id",
+        "action_id",
+        "document_id",
+        "source_id",
+        "stage",
+        "seq",
+        "statute_id",
+        "statute_sub",
+        "cfr_printed",
+        "cfr_part_id",
+        "cfr_section_id",
+        "cfr_paragraph",
+        "offense_level",
+        "disposition_code",
+        "prison_months",
+        "probation_months",
+        "fine_usd",
+        "charge_date",
+        "charge_date_precision",
+        "charge_date_kind",
+        "count_group_id",
+        "offense_group_id",
+        "link_level",
+        "link_basis",
+        "rule_version_id",
+        "statute_printed",
+        "statute_method",
+        "cfr_method",
+        "source_rule_code",
+        "charge_text",
+        "disposition",
+        "penalty_text",
+        "case_link_method"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "statute_method": "text",
+        "cfr_method": "text",
+        "source_rule_code": "text",
+        "charge_text": "text",
+        "disposition": "text",
+        "penalty_text": "text",
+        "case_link_method": "text"
+      }
+    },
+    "cite_readings": {
+      "columns": [
+        "source_id",
+        "action_id",
+        "statute_id",
+        "statute_sub",
+        "statute_printed",
+        "quote"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "statute_printed": "text",
+        "quote": "text"
+      }
+    },
+    "cpi_annual_averages": {
+      "columns": [
+        "calendar_year",
+        "cpi_u",
+        "n_months",
+        "note"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "note": "text"
+      }
+    },
+    "cpsc_nov_details": {
+      "columns": [
+        "action_id",
+        "sheet_row",
+        "nov_date",
+        "nov_date_precision",
+        "product_name",
+        "model_number",
+        "violation_description",
+        "violation_cite_printed",
+        "action_requested",
+        "firm_country"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "product_name": "text",
+        "model_number": "text",
+        "violation_description": "text",
+        "violation_cite_printed": "text",
+        "action_requested": "text",
+        "firm_country": "text"
+      }
+    },
+    "document_agencies": {
+      "columns": [
+        "document_id",
+        "position",
+        "code"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "code": "text"
+      }
+    },
+    "document_agency_codes": {
+      "columns": [
+        "agency_id",
+        "level",
+        "code"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "code": "text"
+      }
+    },
+    "document_cases": {
+      "columns": [
+        "document_id",
+        "case_id",
+        "docket_printed",
+        "method",
+        "confidence",
+        "n_candidates"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "document_kinds": {
+      "columns": [
+        "source_id",
+        "document_kind",
+        "source_printed"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "document_kind": "text",
+        "source_printed": "text"
+      }
+    },
+    "documents": {
+      "columns": [
+        "document_id",
+        "source_url",
+        "document_date",
+        "document_date_precision",
+        "court",
+        "court_level",
+        "stage",
+        "is_regulatory",
+        "n_individuals",
+        "n_organizations",
+        "agency_id",
+        "reporter_cite",
+        "document_kind"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "document_kind": "text"
+      }
+    },
+    "enforcement_tier_rules": {
+      "columns": [
+        "source_id",
+        "dataset",
+        "enforcement_tier",
+        "penalty_test",
+        "is_tier_settled",
+        "source_url",
+        "definition_fetched_date",
+        "record_table",
+        "record_type",
+        "record_stage",
+        "enforcement_tier_with_penalty",
+        "tier_rule",
+        "tier_basis",
+        "tier_reason",
+        "instrument_key",
+        "source_term",
+        "source_definition",
+        "source_definition_note"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "record_table": "text",
+        "record_type": "text",
+        "record_stage": "text",
+        "enforcement_tier_with_penalty": "text",
+        "tier_rule": "text",
+        "tier_basis": "text",
+        "tier_reason": "text",
+        "instrument_key": "identifier",
+        "source_term": "text",
+        "source_definition": "text",
+        "source_definition_note": "text"
+      }
+    },
+    "entities": {
+      "columns": [
+        "entity_id",
+        "entity_name",
+        "entity_type",
+        "country",
+        "state",
+        "n_actions",
+        "n_agencies",
+        "agency_names"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "entity_identifiers": {
+      "columns": [
+        "entity_id",
+        "id_system",
+        "source_agency"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "id_system": "text",
+        "source_agency": "text"
+      }
+    },
+    "epa_case_details": {
+      "columns": [
+        "action_id",
+        "icis_activity_id",
+        "case_number",
+        "fiscal_year",
+        "region",
+        "status_date",
+        "federal_penalty_usd",
+        "state_local_penalty_usd",
+        "supplemental_project_usd",
+        "compliance_action_cost_usd",
+        "federal_cost_recovery_usd",
+        "state_local_cost_recovery_usd",
+        "penalty_collected_usd",
+        "total_penalty_assessed_usd",
+        "n_law_sections",
+        "referred_doj_date",
+        "complaint_filed_date",
+        "concluded_date",
+        "activity_type_code",
+        "status",
+        "outcome",
+        "doj_docket_printed",
+        "doj_docket_kind",
+        "regional_docket",
+        "primary_statute_printed"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "activity_type_code": "text",
+        "status": "text",
+        "outcome": "text",
+        "doj_docket_printed": "docket",
+        "doj_docket_kind": "text",
+        "regional_docket": "docket",
+        "primary_statute_printed": "text"
+      }
+    },
+    "epa_law_section_crosswalks": {
+      "columns": [
+        "statute_id",
+        "cfr_part_printed",
+        "n_charges",
+        "statute_code",
+        "law_section_code",
+        "law_section_description",
+        "usc_title",
+        "usc_section",
+        "usc_sub",
+        "statute_method",
+        "crosswalk_rule"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "statute_code": "text",
+        "law_section_code": "text",
+        "law_section_description": "text",
+        "usc_title": "text",
+        "usc_section": "text",
+        "usc_sub": "text",
+        "statute_method": "text",
+        "crosswalk_rule": "text"
+      }
+    },
+    "event_group_members": {
+      "columns": [
+        "event_id",
+        "member_id",
+        "is_primary",
+        "rule",
+        "member_kind",
+        "member_source",
+        "evidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "member_source": "text",
+        "evidence": "text"
+      }
+    },
+    "fdic_orders": {
+      "columns": [
+        "action_id",
+        "fdic_document_id",
+        "category",
+        "role",
+        "issued_date",
+        "terminated_date",
+        "n_respondents",
+        "civil_money_penalty_usd",
+        "restitution_usd",
+        "n_rows_merged",
+        "n_map_cites",
+        "n_pdf_cites",
+        "pdf_http_status",
+        "n_pdf_bytes",
+        "order_title",
+        "action_type",
+        "dockets",
+        "docket_suffixes",
+        "bank_city",
+        "bank_state",
+        "file_url",
+        "other_file_urls",
+        "pdf_kind"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "order_title": "text",
+        "action_type": "text",
+        "dockets": "docket",
+        "docket_suffixes": "text",
+        "bank_city": "text",
+        "bank_state": "text",
+        "file_url": "public locator",
+        "other_file_urls": "public locator",
+        "pdf_kind": "text"
+      }
+    },
+    "fec_mur_details": {
+      "columns": [
+        "action_id",
+        "n_respondents",
+        "has_knowing_willful_mention",
+        "n_documents",
+        "mur_type",
+        "outcome",
+        "document_urls"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "mur_type": "text",
+        "outcome": "text",
+        "document_urls": "public locator"
+      }
+    },
+    "fec_mur_respondents": {
+      "columns": [
+        "action_id",
+        "is_respondent_individual",
+        "penalty_usd",
+        "is_penalty_counted",
+        "disposition"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "disposition": "text"
+      }
+    },
+    "ferc_actions": {
+      "columns": [
+        "action_id",
+        "docket",
+        "order_date",
+        "closed_date",
+        "civil_penalty_text_total_usd",
+        "civil_penalty_usd",
+        "disgorgement_text_total_usd",
+        "other_payment_text_total_usd",
+        "unclassified_amount_total_usd",
+        "has_cfr_named",
+        "has_statute_named",
+        "has_reliability_standard_named",
+        "has_tariff_named",
+        "has_other_text_named",
+        "in_list_of_2026",
+        "n_rows_merged",
+        "action_key",
+        "subject",
+        "order_cites",
+        "sanctions_text",
+        "findings_text"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "action_key": "identifier",
+        "subject": "text",
+        "order_cites": "text",
+        "sanctions_text": "text",
+        "findings_text": "text"
+      }
+    },
+    "ferc_cite_bases": {
+      "columns": [
+        "charge_id",
+        "action_id",
+        "seq",
+        "cite_text",
+        "basis"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cite_text": "legal locator",
+        "basis": "text"
+      }
+    },
+    "ferc_procedure_cites": {
+      "columns": [
+        "action_id",
+        "cite_text"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cite_text": "legal locator"
+      }
+    },
+    "fmcsa_cases": {
+      "columns": [
+        "action_id",
+        "fiscal_year",
+        "case_number",
+        "state",
+        "country",
+        "closed_date",
+        "settled_usd",
+        "n_sections",
+        "n_cfr_cites",
+        "n_other_cites",
+        "is_dot_number_invalid",
+        "sheet_row",
+        "city",
+        "subject_type",
+        "sections_printed"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "city": "text",
+        "subject_type": "text",
+        "sections_printed": "legal locator"
+      }
+    },
+    "fmcsa_closed_case_summaries": {
+      "columns": [
+        "fiscal_year",
+        "n_cases",
+        "settled_usd",
+        "is_total",
+        "snapshot_date",
+        "subject_type"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "fsis_admin_actions": {
+      "columns": [
+        "action_id",
+        "noie_date",
+        "deferral_date",
+        "suspension_effective_date",
+        "suspension_abeyance_date",
+        "closure_letter_of_warning_date",
+        "n_reports",
+        "report_table",
+        "location",
+        "establishment_size",
+        "basis_marks",
+        "report_note",
+        "first_report_quarter",
+        "last_report_quarter"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "location": "text",
+        "establishment_size": "text",
+        "basis_marks": "text",
+        "report_note": "text",
+        "first_report_quarter": "text",
+        "last_report_quarter": "text"
+      }
+    },
+    "fsis_basis_codes": {
+      "columns": [
+        "level",
+        "cfr_node_ids",
+        "basis_code",
+        "meaning",
+        "charge_level_printed",
+        "cfr_method",
+        "evidence_in_rules_of_practice",
+        "sections_in_rules_printed"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "basis_code": "text",
+        "meaning": "text",
+        "charge_level_printed": "text",
+        "cfr_method": "text",
+        "evidence_in_rules_of_practice": "text",
+        "sections_in_rules_printed": "text"
+      }
+    },
+    "fsis_court_actions": {
+      "columns": [
+        "action_id",
+        "n_reports",
+        "report_table",
+        "location",
+        "summary",
+        "dates_by_event",
+        "first_report_quarter",
+        "last_report_quarter"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "report_table": "text",
+        "location": "text",
+        "summary": "text",
+        "first_report_quarter": "text",
+        "last_report_quarter": "text"
+      }
+    },
+    "fsis_notices": {
+      "columns": [
+        "action_id",
+        "state",
+        "notice_date",
+        "n_reports",
+        "report_table",
+        "city",
+        "first_report_quarter",
+        "last_report_quarter"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "report_table": "text",
+        "city": "text",
+        "first_report_quarter": "text",
+        "last_report_quarter": "text"
+      }
+    },
+    "magistrate_case_links": {
+      "columns": [
+        "criminal_case_id",
+        "magistrate_case_id",
+        "court",
+        "office",
+        "magistrate_docket_printed"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "magistrate_docket_printed": "docket"
+      }
+    },
+    "msha_details": {
+      "columns": [
+        "action_id",
+        "mine_id",
+        "violator_id",
+        "violator_type",
+        "is_significant_and_substantial",
+        "n_affected",
+        "assessment_case_number",
+        "assessment_type",
+        "assessment_status",
+        "assessment_status_date",
+        "proposed_penalty_usd",
+        "current_assessment_usd",
+        "paid_usd",
+        "docket_original_penalty_usd",
+        "docket_decision_penalty_usd",
+        "n_docket_rows",
+        "is_contested",
+        "mine_state",
+        "mine_type",
+        "coal_metal",
+        "negligence",
+        "likelihood",
+        "injury_illness",
+        "section_of_act",
+        "docket_decision_type"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "nhtsa_cite_roles": {
+      "columns": [
+        "charge_id",
+        "action_id",
+        "seq",
+        "role",
+        "cite_printed",
+        "paragraphs"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "nhtsa_orders": {
+      "columns": [
+        "action_id",
+        "order_date",
+        "total_penalty_usd",
+        "paid_up_front_usd",
+        "deferred_or_contingent_usd",
+        "performance_obligation_usd",
+        "term",
+        "is_parts_sum_equal",
+        "query_number",
+        "recall_numbers",
+        "order_date_kind",
+        "order_date_note",
+        "penalty_note",
+        "admission",
+        "document_kind",
+        "performance_obligations_brief"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "query_number": "text",
+        "recall_numbers": "text",
+        "order_date_kind": "text",
+        "order_date_note": "text",
+        "penalty_note": "text",
+        "admission": "text",
+        "document_kind": "text",
+        "performance_obligations_brief": "text"
+      }
+    },
+    "noaa_cases": {
+      "columns": [
+        "action_id",
+        "case_number",
+        "stage",
+        "region",
+        "nova_usd",
+        "settlement_usd",
+        "amended_amount_usd",
+        "has_written_warning",
+        "has_nops",
+        "report_period",
+        "statutes_named_printed",
+        "conduct",
+        "outcome",
+        "case_group"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "report_period": "text",
+        "statutes_named_printed": "text",
+        "conduct": "text",
+        "outcome": "text",
+        "case_group": "text"
+      }
+    },
+    "noaa_statute_maps": {
+      "columns": [
+        "statute_id",
+        "n_actions_naming_it",
+        "statute_named",
+        "statute_printed",
+        "statute_kind",
+        "rules_text_start",
+        "basis"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "statute_named": "text",
+        "statute_printed": "text",
+        "statute_kind": "text",
+        "rules_text_start": "text",
+        "basis": "text"
+      }
+    },
+    "nrc_actions": {
+      "columns": [
+        "action_id",
+        "category",
+        "calendar_year",
+        "severity",
+        "color",
+        "penalty_total_usd",
+        "letter_http_status",
+        "n_page_cites",
+        "n_letter_cfr",
+        "n_letter_aea",
+        "is_individual",
+        "n_letter_chars",
+        "ea_numbers",
+        "id_printed",
+        "forms",
+        "penalty_amounts_printed",
+        "other_amounts_printed",
+        "page_url",
+        "letter_url",
+        "letter_note",
+        "letter_accession",
+        "letter_document_types",
+        "letter_cfr_printed",
+        "procedural_cites_printed",
+        "letter_usc_printed",
+        "letter_aea_sections",
+        "letter_severity",
+        "letter_color",
+        "letter_penalties_printed",
+        "penalty_basis",
+        "other_named_cites_printed"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "ea_numbers": "text",
+        "id_printed": "text",
+        "forms": "text",
+        "penalty_amounts_printed": "text",
+        "other_amounts_printed": "text",
+        "page_url": "public locator",
+        "letter_url": "public locator",
+        "letter_note": "text",
+        "letter_accession": "text",
+        "letter_document_types": "text",
+        "letter_cfr_printed": "text",
+        "procedural_cites_printed": "text",
+        "letter_usc_printed": "text",
+        "letter_aea_sections": "text",
+        "letter_severity": "text",
+        "letter_color": "text",
+        "letter_penalties_printed": "text",
+        "penalty_basis": "text",
+        "other_named_cites_printed": "text"
+      }
+    },
+    "nrc_search_actions": {
+      "columns": [
+        "action_id",
+        "category",
+        "calendar_year",
+        "severity",
+        "color",
+        "penalty_total_usd",
+        "letter_http_status",
+        "n_page_cites",
+        "n_letter_cfr",
+        "n_letter_aea",
+        "is_individual",
+        "n_letter_chars",
+        "document_date",
+        "is_category_inferred",
+        "ea_numbers",
+        "forms",
+        "letter_url",
+        "letter_accession",
+        "letter_document_types",
+        "letter_cfr_printed",
+        "procedural_cites_printed",
+        "letter_usc_printed",
+        "letter_aea_sections",
+        "letter_severity",
+        "letter_color",
+        "letter_penalties_printed",
+        "penalty_basis",
+        "other_named_cites_printed",
+        "document_kind",
+        "other_letters_same_ea"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "ea_numbers": "text",
+        "forms": "text",
+        "letter_url": "public locator",
+        "letter_accession": "text",
+        "letter_document_types": "text",
+        "letter_cfr_printed": "text",
+        "procedural_cites_printed": "text",
+        "letter_usc_printed": "text",
+        "letter_aea_sections": "text",
+        "letter_severity": "text",
+        "letter_color": "text",
+        "letter_penalties_printed": "text",
+        "penalty_basis": "text",
+        "other_named_cites_printed": "text",
+        "document_kind": "text",
+        "other_letters_same_ea": "text"
+      }
+    },
+    "ofac_details": {
+      "columns": [
+        "action_id",
+        "media_id",
+        "release_date",
+        "n_penalties",
+        "amount_usd",
+        "n_pdf_rows_sharing",
+        "n_cfr_cites",
+        "n_statute_cites",
+        "release_date_note",
+        "release_kind",
+        "text_status"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "release_date_note": "text",
+        "release_kind": "text",
+        "text_status": "text"
+      }
+    },
+    "opinion_links": {
+      "columns": [
+        "document_id",
+        "statute_id",
+        "cfr_section_id",
+        "link_route",
+        "link_kind",
+        "target_kind",
+        "position",
+        "is_agreeing_with_registry",
+        "is_quote_verified",
+        "is_quote_scrubbed_of_party_names",
+        "read_id",
+        "match_basis",
+        "target_printed",
+        "relevance",
+        "cfr_cited_printed",
+        "outcome",
+        "challenge_type",
+        "holding_or_dicta",
+        "printed_with_link",
+        "holding_or_dicta_as_read",
+        "mention_location",
+        "link_strength",
+        "holding",
+        "quote",
+        "evidence",
+        "question"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "target_printed": "legal locator",
+        "relevance": "text",
+        "cfr_cited_printed": "text",
+        "outcome": "text",
+        "challenge_type": "text",
+        "holding_or_dicta": "text",
+        "holding_or_dicta_as_read": "text",
+        "mention_location": "text",
+        "link_strength": "text",
+        "holding": "text",
+        "quote": "text",
+        "evidence": "text",
+        "question": "text"
+      }
+    },
+    "opinion_panels": {
+      "columns": [
+        "statute_id",
+        "cfr_section_id",
+        "n_appellate_opinions",
+        "n_criminal_opinions",
+        "cite_printed",
+        "panel_key",
+        "coverage"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cite_printed": "text",
+        "panel_key": "identifier",
+        "coverage": "text"
+      }
+    },
+    "opinions": {
+      "columns": [
+        "document_id",
+        "court_printed",
+        "court_level",
+        "decision_year",
+        "is_published",
+        "is_criminal_case",
+        "n_cited_by",
+        "source_url",
+        "cite_printed",
+        "caption"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "penalty_owners": {
+      "columns": [
+        "owner_id",
+        "owner_level",
+        "penalty_statute_id"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "phmsa_cases": {
+      "columns": [
+        "action_id",
+        "cpf_number",
+        "phmsa_operator_id",
+        "region",
+        "pipeline_type",
+        "how_discovered",
+        "case_type",
+        "proposed_penalty_usd",
+        "assessed_penalty_usd",
+        "collected_penalty_usd",
+        "case_status",
+        "latest_order_type",
+        "opened_date",
+        "latest_order_date",
+        "closed_date",
+        "notice_sent_date",
+        "operator_response_date",
+        "operator_request_hearing_date",
+        "hearing_date",
+        "final_order_date",
+        "petition_for_reconsideration_date",
+        "decision_on_petition_date",
+        "consent_order_date",
+        "corrective_action_order_date",
+        "order_direct_amendment_date",
+        "safety_order_date",
+        "penalty_collected_date",
+        "region_withdrawn_date",
+        "opened_year",
+        "closed_year",
+        "has_order_issued",
+        "has_final_order",
+        "has_petition_for_reconsideration",
+        "has_decision_on_petition",
+        "has_consent_order",
+        "has_corrective_action_order",
+        "has_order_direct_amendment",
+        "has_safety_order",
+        "has_penalty_collected",
+        "has_case_closure",
+        "has_proposed_civil_penalty",
+        "has_proposed_compliance_order",
+        "has_penalty_reduction",
+        "report_type",
+        "notice_actions",
+        "cited_regulations_printed",
+        "violation_category",
+        "basis_for_penalty_reduction",
+        "report_number",
+        "wms_activity_seq",
+        "data_source"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "notice_actions": "text",
+        "cited_regulations_printed": "text",
+        "violation_category": "text",
+        "basis_for_penalty_reduction": "text",
+        "report_number": "text",
+        "wms_activity_seq": "text",
+        "data_source": "text"
+      }
+    },
+    "phmsa_hazmat_cases": {
+      "columns": [
+        "action_id",
+        "report_year",
+        "report_page",
+        "case_number",
+        "state",
+        "penalty_collected_usd",
+        "n_cfr_cites",
+        "n_other_cites",
+        "case_kind",
+        "location",
+        "opened_year_printed",
+        "type_code",
+        "region_code",
+        "cites_printed",
+        "duplicate_of_case_number"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "case_kind": "text",
+        "location": "text",
+        "opened_year_printed": "text",
+        "type_code": "text",
+        "region_code": "text",
+        "cites_printed": "text",
+        "duplicate_of_case_number": "text"
+      }
+    },
+    "phmsa_hazmat_orders": {
+      "columns": [
+        "case_number",
+        "order_date",
+        "in_annual_reports",
+        "order_type"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "order_type": "text"
+      }
+    },
+    "phmsa_hazmat_other_cites": {
+      "columns": [
+        "action_id",
+        "cite_text",
+        "basis"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cite_text": "text",
+        "basis": "text"
+      }
+    },
+    "rule_civil_penalties": {
+      "columns": [
+        "cfr_section_id",
+        "civil_owner_id",
+        "n_candidates",
+        "reach_status"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "rule_penalty_tiers": {
+      "columns": [
+        "cfr_section_id",
+        "tier_id",
+        "n_candidates",
+        "reach_status"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "sec_admin_litigation_links": {
+      "columns": [
+        "admin_action_id",
+        "litigation_action_id",
+        "docket",
+        "method"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "sec_admin_proceedings": {
+      "columns": [
+        "action_id",
+        "order_date",
+        "index_date",
+        "fiscal_year",
+        "n_documents",
+        "has_commission_opinion",
+        "n_respondents_listed",
+        "is_caption_plural",
+        "n_cites",
+        "file_number",
+        "proceeding_type",
+        "sec_category",
+        "settlement",
+        "release_numbers",
+        "civil_penalty_amounts_usd",
+        "disgorgement_amounts_usd",
+        "prejudgment_interest_amounts_usd"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "file_number": "text",
+        "proceeding_type": "text",
+        "sec_category": "text",
+        "settlement": "text",
+        "release_numbers": "text"
+      }
+    },
+    "statute_caseloads": {
+      "columns": [
+        "statute_id",
+        "source_id",
+        "measure",
+        "fiscal_year",
+        "value",
+        "statute_printed"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "statute_cite_crosswalks": {
+      "columns": [
+        "source_id",
+        "statute_id",
+        "statute_sub",
+        "method",
+        "n_charges",
+        "statute_printed"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "statute_civil_penalty_sections": {
+      "columns": [
+        "conduct_statute_id",
+        "civil_owner_id",
+        "target_id",
+        "penalty_statute_id",
+        "match_basis",
+        "scope_id",
+        "conduct_subsection",
+        "quote"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "quote": "text"
+      }
+    },
+    "statute_id_respellings": {
+      "columns": [
+        "printed_statute_id",
+        "statute_id",
+        "how"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "how": "text"
+      }
+    },
+    "statute_key_penalties": {
+      "columns": [
+        "statute_id",
+        "statute_sub",
+        "penalty_statute_id",
+        "match_basis",
+        "is_mental_state_needed"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "statute_key_tiers": {
+      "columns": [
+        "statute_id",
+        "statute_sub",
+        "tier_id",
+        "route",
+        "match_basis",
+        "n_candidates",
+        "is_mental_state_needed"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "statute_punishing_sections": {
+      "columns": [
+        "conduct_statute_id",
+        "owner_id",
+        "target_id",
+        "match_basis",
+        "scope_id",
+        "conduct_subsection",
+        "scope_rule",
+        "quote"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "quote": "text"
+      }
+    },
+    "tier_rungs": {
+      "columns": [
+        "tier_id",
+        "rung_step",
+        "grade_id",
+        "max_term",
+        "offense_class",
+        "grade_level",
+        "fact_kind",
+        "deciding_fact",
+        "rung_paragraph"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "tsa_summary_rows": {
+      "columns": [
+        "action_id",
+        "report_year",
+        "cfr_printed",
+        "cfr_section_id",
+        "penalty_proposed_usd",
+        "penalty_assessed_usd",
+        "is_final_row",
+        "case_printed",
+        "violation",
+        "penalty_printed",
+        "outcome"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "case_printed": "docket",
+        "violation": "text",
+        "penalty_printed": "text",
+        "outcome": "text"
+      }
+    },
+    "us_party_civil_cases": {
+      "columns": [
+        "court",
+        "office",
+        "docket",
+        "docket_year",
+        "docket_number",
+        "filed_date",
+        "terminated_date",
+        "disposition_code",
+        "case_id",
+        "fjc_district",
+        "nature_of_suit",
+        "amount_received_code",
+        "fjc_tape_year"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "fjc_district": "text",
+        "nature_of_suit": "text",
+        "amount_received_code": "text",
+        "fjc_tape_year": "text"
+      }
+    },
+    "uscg_deficiencies": {
+      "columns": [
+        "deficiency_id",
+        "action_id",
+        "misle_activity_id",
+        "activity_start_date",
+        "vessel_misle_id",
+        "is_foreign_flag",
+        "issued_date",
+        "due_date",
+        "resolved_date",
+        "source_year",
+        "n_cfr_sections",
+        "n_cfr_part_only",
+        "n_cfr_range",
+        "n_usc",
+        "n_intl",
+        "n_subpart_refs",
+        "has_cfr_33_46_49_named",
+        "vin_type",
+        "vessel_class",
+        "vessel_type",
+        "flag",
+        "issuing_unit",
+        "system",
+        "subsystem",
+        "component",
+        "action_code",
+        "action_text",
+        "class_document",
+        "smc",
+        "issc"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "vin_type": "text",
+        "vessel_class": "text",
+        "vessel_type": "text",
+        "flag": "text",
+        "issuing_unit": "text",
+        "system": "text",
+        "subsystem": "text",
+        "component": "text",
+        "action_code": "text",
+        "action_text": "text",
+        "class_document": "text",
+        "smc": "text",
+        "issc": "text"
+      }
+    },
+    "fra_cases": {
+      "columns": [
+        "action_id",
+        "fiscal_year",
+        "report_page",
+        "case_year",
+        "case_number",
+        "family_code",
+        "family_name",
+        "case_no",
+        "n_violations",
+        "proposed_penalty_usd",
+        "claim_usd",
+        "settlement_usd",
+        "settlement_date",
+        "termination_status",
+        "is_paired_by_order",
+        "is_in_other_fiscal_year",
+        "is_individual_case",
+        "comment"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "comment": "text"
+      }
+    },
+    "fra_case_links": {
+      "columns": [
+        "action_id",
+        "family_code",
+        "link_kind",
+        "target_printed",
+        "cfr_part_id",
+        "statute_id",
+        "confidence"
+      ],
+      "source_type": "BASE TABLE"
+    },
+    "agency_coverage_rollups": {
+      "columns": [
+        "dimension",
+        "label",
+        "population",
+        "n_agencies",
+        "n_agency_data",
+        "n_court_only",
+        "n_none",
+        "n_sections_reached",
+        "n_sections_reached_agency_data",
+        "n_sections_reached_court_only",
+        "n_sections_reached_none",
+        "share_agencies_agency_data",
+        "share_sections_reached_agency_data"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {}
+    },
+    "agency_coverages": {
+      "columns": [
+        "agency_id",
+        "n_sections",
+        "n_sections_reached",
+        "coverage",
+        "coverage_basis",
+        "own_sources",
+        "n_own_actions",
+        "n_agency_source_charges_citing_its_rules",
+        "enforcing_sources_citing_its_rules",
+        "n_court_charges_citing_its_rules",
+        "n_doj_releases_naming_it"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "agency_id": "text",
+        "coverage": "text",
+        "coverage_basis": "text",
+        "own_sources": "text",
+        "enforcing_sources_citing_its_rules": "text"
+      }
+    },
+    "agency_enforcement_paths": {
+      "columns": [
+        "path_id",
+        "agency_id",
+        "regime",
+        "regime_statute_id",
+        "path",
+        "summary_label",
+        "used_in_practice",
+        "source_note",
+        "n_paper_sections",
+        "n_paper_sections_settled",
+        "n_paper_sections_unsettled",
+        "practice_sources",
+        "practice_first_year",
+        "practice_last_year",
+        "n_court_documents_criminal",
+        "n_court_documents_civil_judicial",
+        "n_court_documents_other",
+        "court_sources",
+        "n_no_violation_found",
+        "n_inspection_finding",
+        "n_warning",
+        "n_administrative_order",
+        "n_administrative_penalty",
+        "n_civil_judicial",
+        "n_criminal",
+        "n_exclusion_debarment",
+        "n_other",
+        "row_kind"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "agency_id": "text",
+        "regime": "text",
+        "regime_statute_id": "text",
+        "path": "text",
+        "summary_label": "text",
+        "used_in_practice": "text",
+        "source_note": "text",
+        "practice_sources": "text",
+        "court_sources": "text",
+        "row_kind": "text"
+      }
+    },
+    "benchmark_coverages": {
+      "columns": [
+        "benchmark_id",
+        "agency_id",
+        "fiscal_year",
+        "measure",
+        "loaded_measure",
+        "loaded_measure_kind",
+        "rollup_tier",
+        "is_in_rollup",
+        "n_benchmark",
+        "loaded_count",
+        "coverage_pct",
+        "match_quality",
+        "benchmark_match_quality",
+        "benchmark_year_basis",
+        "loaded_year_basis",
+        "is_independent",
+        "match_why",
+        "loaded_note",
+        "source_url"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "benchmark_id": "text",
+        "agency_id": "text",
+        "measure": "text",
+        "loaded_measure": "text",
+        "loaded_measure_kind": "text",
+        "rollup_tier": "text",
+        "match_quality": "text",
+        "benchmark_match_quality": "text",
+        "benchmark_year_basis": "text",
+        "loaded_year_basis": "text",
+        "match_why": "text",
+        "loaded_note": "text",
+        "source_url": "official locator"
+      }
+    },
+    "charge_branches": {
+      "columns": [
+        "charge_id",
+        "local_order",
+        "branch_kind",
+        "charged_statute_id",
+        "conduct_statute_id",
+        "penalty_statute_id",
+        "cfr_section_id",
+        "n_links"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "charge_cfr_successors": {
+      "columns": [
+        "charge_id",
+        "cfr_section_id",
+        "cfr_paragraph",
+        "charge_date",
+        "change_date",
+        "change_document_number",
+        "change_fr_document_id",
+        "change_kind",
+        "successor_status",
+        "old_paragraph",
+        "new_cfr_section_id",
+        "current_cfr_section_id",
+        "chain_outcome",
+        "is_paragraph_match",
+        "cfr_successor_id"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "charge_cites_not_in_rules": {
+      "columns": [
+        "charge_id",
+        "id_kind",
+        "cited_id",
+        "outcome",
+        "rule",
+        "charge_date",
+        "charge_date_precision",
+        "removed_date",
+        "is_charged_before_removal",
+        "successor_ids",
+        "applies_through_cfr_section_id"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "id_kind": "text",
+        "cited_id": "text",
+        "outcome": "text",
+        "rule": "text",
+        "charge_date_precision": "text",
+        "successor_ids": "text",
+        "applies_through_cfr_section_id": "text"
+      }
+    },
+    "charge_penalty_rungs": {
+      "columns": [
+        "charge_id",
+        "tier_id",
+        "route",
+        "rung_step",
+        "grade_id",
+        "max_term",
+        "offense_class",
+        "grade_level",
+        "deciding_fact",
+        "record_grade",
+        "rung_basis",
+        "n_candidates"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "tier_id": "text",
+        "route": "text",
+        "grade_id": "text",
+        "max_term": "text",
+        "offense_class": "text",
+        "grade_level": "text",
+        "deciding_fact": "text",
+        "record_grade": "text",
+        "rung_basis": "text"
+      }
+    },
+    "charge_penalty_tiers": {
+      "columns": [
+        "charge_id",
+        "tier_id",
+        "penalty_statute_id",
+        "route",
+        "match_basis",
+        "n_candidates",
+        "reach_status"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "tier_id": "text",
+        "penalty_statute_id": "text",
+        "route": "text",
+        "match_basis": "text",
+        "reach_status": "text"
+      }
+    },
+    "charge_statutes": {
+      "columns": [
+        "charge_id",
+        "statute_id",
+        "role",
+        "method"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "statute_id": "text",
+        "role": "text",
+        "method": "text"
+      }
+    },
+    "cited_ids_not_in_rules": {
+      "columns": [
+        "cited_id",
+        "id_kind",
+        "outcome",
+        "rule",
+        "removed_date",
+        "date_basis",
+        "successor_ids",
+        "applies_through_cfr_section_id",
+        "heading",
+        "reason",
+        "evidence",
+        "n_charge_rows"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "cited_id": "text",
+        "id_kind": "text",
+        "outcome": "text",
+        "rule": "text",
+        "date_basis": "text",
+        "successor_ids": "text",
+        "applies_through_cfr_section_id": "text",
+        "heading": "text",
+        "reason": "text",
+        "evidence": "text"
+      }
+    },
+    "count_groups": {
+      "columns": [
+        "count_group_id",
+        "offense_group_id",
+        "case_id",
+        "statute_id",
+        "cfr_section_id",
+        "source_groups",
+        "n_source_groups",
+        "n_charge_rows"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "case_id": "text",
+        "statute_id": "text",
+        "cfr_section_id": "text",
+        "source_groups": "text"
+      }
+    },
+    "dropped_opinion_links": {
+      "columns": [
+        "document_id",
+        "statute_id",
+        "cfr_section_id",
+        "link_route",
+        "link_kind",
+        "target_kind",
+        "target_printed",
+        "position",
+        "relevance",
+        "cfr_cited_printed",
+        "outcome",
+        "challenge_type",
+        "holding_or_dicta",
+        "is_agreeing_with_registry",
+        "is_quote_verified",
+        "is_quote_scrubbed_of_party_names",
+        "printed_with_link",
+        "read_id",
+        "holding_or_dicta_as_read",
+        "match_basis",
+        "mention_location",
+        "link_strength",
+        "drop_reason",
+        "holding",
+        "quote",
+        "evidence"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "document_id": "text",
+        "statute_id": "text",
+        "cfr_section_id": "text",
+        "link_route": "text",
+        "link_kind": "text",
+        "target_kind": "text",
+        "target_printed": "legal locator",
+        "relevance": "text",
+        "cfr_cited_printed": "text",
+        "outcome": "text",
+        "challenge_type": "text",
+        "holding_or_dicta": "text",
+        "read_id": "identifier linkage",
+        "holding_or_dicta_as_read": "text",
+        "match_basis": "text",
+        "mention_location": "text",
+        "link_strength": "text",
+        "drop_reason": "text",
+        "holding": "text",
+        "quote": "text",
+        "evidence": "text"
+      }
+    },
+    "ed_clery_documents": {
+      "columns": [
+        "action_id",
+        "list_year",
+        "source_url",
+        "is_fine_document"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "action_id": "text",
+        "source_url": "public locator"
+      }
+    },
+    "enforcement_benchmarks": {
+      "columns": [
+        "benchmark_id",
+        "agency_id",
+        "fiscal_year",
+        "year_basis",
+        "measure",
+        "measure_group",
+        "n_benchmark",
+        "benchmark_usd",
+        "unit_notes",
+        "definition_quoted",
+        "source_title",
+        "source_url",
+        "table_or_page",
+        "retrieved_date",
+        "comparable_to",
+        "match_quality",
+        "match_why",
+        "reading"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "benchmark_id": "text",
+        "agency_id": "text",
+        "year_basis": "text",
+        "measure": "text",
+        "measure_group": "text",
+        "unit_notes": "text",
+        "definition_quoted": "text",
+        "source_title": "text",
+        "table_or_page": "text",
+        "comparable_to": "text",
+        "match_quality": "text",
+        "match_why": "text",
+        "reading": "text",
+        "source_url": "official locator"
+      }
+    },
+    "enforcement_coverage_matches": {
+      "columns": [
+        "match_id",
+        "agency_id",
+        "measure",
+        "loaded_measure",
+        "loaded_measure_kind",
+        "rollup_tier",
+        "is_independent",
+        "loaded_year_basis",
+        "is_in_rollup",
+        "note"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "match_id": "text",
+        "agency_id": "text",
+        "measure": "text",
+        "loaded_measure": "text",
+        "loaded_measure_kind": "text",
+        "rollup_tier": "text",
+        "loaded_year_basis": "text",
+        "note": "text"
+      }
+    },
+    "fda_warning_letter_subjects": {
+      "columns": [
+        "letter_id",
+        "action_ids",
+        "statute_printed",
+        "statute_id",
+        "product_class"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "action_ids": "text",
+        "statute_printed": "text",
+        "statute_id": "text",
+        "product_class": "text"
+      }
+    },
+    "fda_warning_letters": {
+      "columns": [
+        "letter_id",
+        "posted_date",
+        "issued_date",
+        "issuing_office",
+        "response_letter_date",
+        "closeout_letter_date",
+        "match_level",
+        "action_ids",
+        "n_api_actions",
+        "product_class"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "issuing_office": "text",
+        "match_level": "text",
+        "action_ids": "text",
+        "product_class": "text"
+      }
+    },
+    "fra_family_legends": {
+      "columns": [
+        "fiscal_year",
+        "code",
+        "family_name"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "code": "text",
+        "family_name": "text"
+      }
+    },
+    "fra_family_maps": {
+      "columns": [
+        "family_code",
+        "cfr_part_printed",
+        "cfr_part_id",
+        "statute_printed",
+        "statute_id",
+        "confidence",
+        "why"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "family_code": "text",
+        "cfr_part_printed": "text",
+        "cfr_part_id": "text",
+        "statute_printed": "text",
+        "statute_id": "text",
+        "confidence": "text",
+        "why": "text"
+      }
+    },
+    "fra_report_facts": {
+      "columns": [
+        "fiscal_year",
+        "report_page",
+        "section",
+        "subsection",
+        "metric",
+        "value",
+        "value_kind"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "section": "text",
+        "subsection": "text",
+        "metric": "text",
+        "value_kind": "text"
+      }
+    },
+    "fsis_report_facts": {
+      "columns": [
+        "fiscal_year",
+        "quarter",
+        "page",
+        "report_table",
+        "table_title",
+        "column_label",
+        "value_printed",
+        "value"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "report_table": "text",
+        "table_title": "text",
+        "column_label": "text",
+        "value_printed": "text"
+      }
+    },
+    "id_changes": {
+      "columns": [
+        "old_id",
+        "new_id",
+        "id_kind",
+        "why"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "old_id": "text",
+        "new_id": "text",
+        "id_kind": "text",
+        "why": "text"
+      }
+    },
+    "link_level_rule_enforcement_counts": {
+      "columns": [
+        "cfr_section_id",
+        "link_level",
+        "link_basis",
+        "source_id",
+        "n_charges",
+        "n_actions"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "method_definitions": {
+      "columns": [
+        "table_name",
+        "method",
+        "meaning"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "table_name": "text",
+        "method": "text",
+        "meaning": "text"
+      }
+    },
+    "named_agency_coverages": {
+      "columns": [
+        "agency_id",
+        "n_sections",
+        "n_sections_reached",
+        "coverage",
+        "coverage_basis",
+        "own_sources",
+        "n_own_actions",
+        "n_agency_source_charges_citing_its_rules",
+        "enforcing_sources_citing_its_rules",
+        "n_court_charges_citing_its_rules",
+        "n_doj_releases_naming_it",
+        "agency_name",
+        "mission_category",
+        "rollup_group",
+        "org_type"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "agency_id": "text",
+        "coverage": "text",
+        "coverage_basis": "text",
+        "own_sources": "text",
+        "enforcing_sources_citing_its_rules": "text",
+        "agency_name": "text",
+        "mission_category": "text",
+        "rollup_group": "text",
+        "org_type": "text"
+      }
+    },
+    "offense_groups": {
+      "columns": [
+        "offense_group_id",
+        "case_id",
+        "statute_id",
+        "cfr_section_id",
+        "n_counts",
+        "source_groups",
+        "n_source_groups",
+        "n_charge_rows"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "case_id": "text",
+        "statute_id": "text",
+        "cfr_section_id": "text",
+        "source_groups": "text"
+      }
+    },
+    "penalty_definitions": {
+      "columns": [
+        "action_source_label",
+        "dataset_prefix",
+        "column_name",
+        "meaning",
+        "penalty_kind"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "action_source_label": "text",
+        "dataset_prefix": "text",
+        "column_name": "text",
+        "meaning": "text",
+        "penalty_kind": "text"
+      }
+    },
+    "provision_case_counts": {
+      "columns": [
+        "provision_kind",
+        "provision_id",
+        "n_cases",
+        "n_offenses",
+        "n_lions_matters_not_tied",
+        "n_releases_not_tied",
+        "n_other_documents_not_tied"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "rule_statute_chains": {
+      "columns": [
+        "cfr_section_id",
+        "penalty_statute_id",
+        "owner_id",
+        "target_id",
+        "grant_statute_id",
+        "grant_basis",
+        "scope_id",
+        "precision_rank",
+        "link_precision",
+        "unit_check",
+        "is_in_agency_chapters",
+        "reach_status"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "cfr_section_id": "text",
+        "penalty_statute_id": "text",
+        "owner_id": "text",
+        "target_id": "text",
+        "grant_statute_id": "text",
+        "grant_basis": "text",
+        "scope_id": "text",
+        "link_precision": "text",
+        "unit_check": "text",
+        "reach_status": "text"
+      }
+    },
+    "sec_admin_documents": {
+      "columns": [
+        "action_id",
+        "file_number",
+        "release_number",
+        "order_date",
+        "index_date",
+        "document_type",
+        "source_url",
+        "n_bytes"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "action_id": "text",
+        "file_number": "text",
+        "release_number": "text",
+        "document_type": "text",
+        "source_url": "public locator"
+      }
+    },
+    "section_penalty_regimes": {
+      "columns": [
+        "cfr_section_id",
+        "agency_id",
+        "regime_statute_id",
+        "regime_cite",
+        "reach_status"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "cfr_section_id": "text",
+        "agency_id": "text",
+        "regime_statute_id": "text",
+        "regime_cite": "text",
+        "reach_status": "text"
+      }
+    },
+    "section_rule_enforcement_counts": {
+      "columns": [
+        "cfr_section_id",
+        "source_id",
+        "n_charges",
+        "n_actions",
+        "first_year",
+        "last_year"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "source_coverage_years": {
+      "columns": [
+        "dataset_label",
+        "source_id",
+        "calendar_year",
+        "n_months_covered",
+        "n_rows",
+        "n_window_months",
+        "status"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "status": "text"
+      }
+    },
+    "source_discrepancies": {
+      "columns": [
+        "case_id",
+        "field",
+        "source_a",
+        "source_b",
+        "statute_id",
+        "n_defendants_a",
+        "n_defendants_b",
+        "kind"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "case_id": "text",
+        "field": "text",
+        "source_a": "text",
+        "source_b": "text",
+        "statute_id": "text",
+        "kind": "text"
+      }
+    },
+    "source_summaries": {
+      "columns": [
+        "source_id",
+        "agency_name",
+        "status",
+        "enforcement_kind",
+        "access_route",
+        "pulled_date",
+        "period_first_date",
+        "period_last_date",
+        "n_actions_loaded",
+        "n_charges_loaded",
+        "link_cfr_pct",
+        "link_statute_pct",
+        "link_paragraph_pct",
+        "gaps_left",
+        "why",
+        "deeper_route",
+        "deeper_how"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "source_id": "text",
+        "agency_name": "text",
+        "status": "text",
+        "enforcement_kind": "text",
+        "access_route": "text",
+        "gaps_left": "text",
+        "why": "text",
+        "deeper_route": "text",
+        "deeper_how": "text"
+      }
+    },
+    "statute_caseload_statuses": {
+      "columns": [
+        "statute_id",
+        "caseload_status",
+        "scope_note",
+        "status_date"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "statute_id": "text",
+        "caseload_status": "text",
+        "scope_note": "text"
+      }
+    },
+    "tier_benchmark_coverages": {
+      "columns": [
+        "basis",
+        "rollup_tier",
+        "loaded_measure_kind",
+        "fiscal_year",
+        "n_measures",
+        "n_benchmark",
+        "loaded_count",
+        "coverage_pct"
+      ],
+      "source_type": "VIEW",
+      "restore": {}
+    },
+    "tiered_agency_actions": {
+      "columns": [
+        "action_id",
+        "source_id",
+        "dataset",
+        "action_type",
+        "state",
+        "docket_printed",
+        "case_id",
+        "case_link_method",
+        "opened_date",
+        "opened_date_precision",
+        "closed_date",
+        "closed_date_precision",
+        "penalty_proposed_usd",
+        "penalty_assessed_usd",
+        "penalty_paid_usd",
+        "source_url",
+        "is_respondent_individual",
+        "entity_id",
+        "penalty_kind",
+        "redress_usd",
+        "penalty_best_usd",
+        "penalty_best_basis",
+        "penalty_best_year",
+        "penalty_best_in_2025_usd",
+        "case_link_confidence",
+        "event_id",
+        "is_event_primary",
+        "agency_id",
+        "enforcement_tier",
+        "enforcement_tier_rule",
+        "instrument_key",
+        "respondent_type"
+      ],
+      "source_type": "VIEW",
+      "restore": {
+        "action_id": "text",
+        "source_id": "text",
+        "dataset": "text",
+        "action_type": "text",
+        "state": "text",
+        "docket_printed": "text",
+        "case_id": "text",
+        "case_link_method": "text",
+        "opened_date_precision": "text",
+        "closed_date_precision": "text",
+        "source_url": "public locator",
+        "penalty_kind": "text",
+        "penalty_best_basis": "text",
+        "case_link_confidence": "text",
+        "event_id": "text",
+        "agency_id": "text",
+        "enforcement_tier": "text",
+        "enforcement_tier_rule": "text",
+        "instrument_key": "identifier",
+        "respondent_type": "text"
+      }
+    },
+    "unresolved_case_candidates": {
+      "columns": [
+        "document_id",
+        "case_id",
+        "basis"
+      ],
+      "source_type": "BASE TABLE",
+      "restore": {
+        "document_id": "text",
+        "case_id": "text",
+        "basis": "text"
+      }
+    }
+  }
+}

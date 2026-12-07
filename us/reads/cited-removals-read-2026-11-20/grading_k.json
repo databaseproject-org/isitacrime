@@ -1,0 +1,947 @@
+{
+  "tag": "v4",
+  "right": 55,
+  "of": 60,
+  "wrong": [
+    {
+      "item": 4,
+      "cfr_successor_id": 25080,
+      "section": "30 CFR 71.101",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:30:part:60"
+      ],
+      "read": "removed",
+      "read_to": [],
+      "right": false,
+      "quote_found": true,
+      "quote": "MSHA is removing Sec.  71.101 in its entirety and reserving the section number. The respirable coal mine dust standard when quartz is present in Sec.  71.101 is no longer needed because MSHA is adopting an independent respirable crystalline silica standard in part 60.",
+      "reason": "The document removes and reserves 71.101 and says it is no longer needed, with no statement that its content was relocated to a named CFR section (the new part 60 standard is independent, not a destination)."
+    },
+    {
+      "item": 16,
+      "cfr_successor_id": 25050,
+      "section": "30 CFR 70.205",
+      "key": "removed",
+      "key_to": [],
+      "read": "cant_tell",
+      "read_to": [],
+      "right": false,
+      "quote_found": true,
+      "quote": "Sec.  70.205  [Removed]\n\n0\n25. Effective April 14, 2025, remove Sec.  70.205.\n\nSec.  70.205T  [Redesignated as Sec.  70.205]\n\n0\n26. Effective April 14, 2025, redesignate Sec.  70.205T as Sec.  70.205.",
+      "reason": "The document removes the existing Sec. 70.205 only as a technical step and immediately redesignates the temporary Sec. 70.205T (amended text) as Sec. 70.205, so the section keeps its number and is only revised in place (the preamble says it amends paragraph (c) and the rest remains unchanged)."
+    },
+    {
+      "item": 23,
+      "cfr_successor_id": 25539,
+      "section": "31 CFR 103.181",
+      "key": "cant_tell",
+      "key_to": [],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:31:part:31"
+      ],
+      "right": false,
+      "quote_found": true,
+      "quote": "Part 103 of Title 31 of the Code of Federal Regulations is removed.",
+      "reason": "The document removes all of Part 103 and moves the BSA regulations to the new Chapter X (31 CFR parts 1000-1099) with a distribution table, but the visible table rows do not show 103.181 itself, so only the chapter can be named as the destination."
+    },
+    {
+      "item": 43,
+      "cfr_successor_id": 1857,
+      "section": "12 CFR 165.7",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:12:part:6"
+      ],
+      "read": "removed",
+      "read_to": [],
+      "right": false,
+      "quote_found": true,
+      "quote": "Sec. Sec.  165.1 through 165.7   [Removed and Reserved]\n\n0\n24. Sections 165.1 through 165.7 are removed and reserved.",
+      "reason": "Amendatory instruction 24 removes and reserves 12 CFR 165.1 through 165.7, which includes 165.7, and no passage says its content moved to a named CFR place (only a cross-reference in 165.9(a) now points to subpart B of part 6, which is not tied to 165.7's content as a destination for the section itself)."
+    },
+    {
+      "item": 53,
+      "cfr_successor_id": 13511,
+      "section": "21 CFR 640.3",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:21:630.10",
+        "us:cfr:21:630.15"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:21:630.10",
+        "us:cfr:21:part:630"
+      ],
+      "right": false,
+      "quote_found": true,
+      "quote": "The final rule removes from the CFR 640.3, which addresses suitability requirements for Whole Blood donors. This subject is now addressed in part 630.",
+      "reason": "The document removes § 640.3 and says its subject is now addressed in part 630, replacing references to it with § 630.10 (and 630.15 elsewhere)."
+    }
+  ],
+  "quotes_not_found": 0,
+  "rows": [
+    {
+      "item": 1,
+      "cfr_successor_id": 55312,
+      "section": "47 CFR 80.803",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec. Sec.  80.801 through 80.806  [Removed]\n\n0\n72. Remove Sec. Sec.  80.801 through 80.806.",
+      "reason": "80.803 falls within the range 80.801 through 80.806 that is removed, and no passage says that content went to another CFR section (80.807 and 80.818-80.823 are redesignated separately)."
+    },
+    {
+      "item": 2,
+      "cfr_successor_id": 62897,
+      "section": "49 CFR 172.446",
+      "key": "cant_tell",
+      "key_to": [],
+      "read": "cant_tell",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "In part 172, subpart I consisting of Secs. 172.801 through 172.807, is removed.",
+      "reason": "The passages show only removal of Secs. 172.801-172.807 (subpart I); 172.446 is in subpart E and no passage mentions it or a range containing it."
+    },
+    {
+      "item": 3,
+      "cfr_successor_id": 62962,
+      "section": "49 CFR 172.804",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "In part 172, subpart I consisting of Secs. 172.801 through 172.807, is removed.",
+      "reason": "The amendatory instruction removes subpart I, which contains 172.804, and no passage says its content moved to another CFR place."
+    },
+    {
+      "item": 4,
+      "cfr_successor_id": 25080,
+      "section": "30 CFR 71.101",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:30:part:60"
+      ],
+      "read": "removed",
+      "read_to": [],
+      "right": false,
+      "quote_found": true,
+      "quote": "MSHA is removing Sec.  71.101 in its entirety and reserving the section number. The respirable coal mine dust standard when quartz is present in Sec.  71.101 is no longer needed because MSHA is adopting an independent respirable crystalline silica standard in part 60.",
+      "reason": "The document removes and reserves 71.101 and says it is no longer needed, with no statement that its content was relocated to a named CFR section (the new part 60 standard is independent, not a destination)."
+    },
+    {
+      "item": 5,
+      "cfr_successor_id": 30778,
+      "section": "33 CFR 159.205",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec. 159.205  [Removed]\n\n    9. Remove Sec. 159.205.",
+      "reason": "The document directly instructs removal of Sec. 159.205 and no passage says its content was moved to another CFR location."
+    },
+    {
+      "item": 6,
+      "cfr_successor_id": 2271,
+      "section": "12 CFR 226.36",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Subpart F, consisting of Sec.  226.36, is removed.",
+      "reason": "The amendatory instruction removes Subpart F (226.36) outright, and the preamble says the section and its commentary are deleted, with no destination named in the CFR."
+    },
+    {
+      "item": 7,
+      "cfr_successor_id": 51971,
+      "section": "46 CFR 192.15-20",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:46:part:199"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:46:part:199"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "Subchapter W replaces most of the lifesaving equipment regulations currently individually prescribed in separate subchapters applicable to tank vessels, cargo and miscellaneous vessels, passenger vessels, nautical school vessels, and oceanographic research vessels.",
+      "reason": "The document removes all of Part 192 (\"Part 192 is removed\"), and its lifesaving requirements for oceanographic research vessels are consolidated into the new subchapter W, whose sections are numbered in part 199."
+    },
+    {
+      "item": 8,
+      "cfr_successor_id": 55234,
+      "section": "47 CFR 80.01",
+      "key": "cant_tell",
+      "key_to": [],
+      "read": "cant_tell",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec. Sec.  80.1  through 80.3 [Removed and Reserved]",
+      "reason": "The passages show removal of Secs. 80.1 through 80.3 and other sections, but no passage names the exact section number 80.01 (which is not 80.1), so it cannot be determined."
+    },
+    {
+      "item": 9,
+      "cfr_successor_id": 62849,
+      "section": "49 CFR 172.316",
+      "key": "cant_tell",
+      "key_to": [],
+      "read": "cant_tell",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec.  172.316",
+      "reason": "The only mention of 172.316 is a bare entry in the list of affected sections, with no text or amendatory instruction showing it was removed or moved (other sections like 172.315(d) are explicitly deleted, but 172.316 is not described)."
+    },
+    {
+      "item": 10,
+      "cfr_successor_id": 51175,
+      "section": "46 CFR 160.077-13",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:46:part:160"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:46:part:160"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "New subparts 160.264 and 160.276 supersede the requirements for foam buoyant vests in subpart 160.060, marine buoyancy devices in subpart 160.064, inflatable recreational personal flotation devices in subpart 160.076, and hybrid inflatable personal flotation devices in subpart 160.077.",
+      "reason": "The document removes subpart 160.077 in its entirety, which includes 160.077-13, and says new subparts 160.264 and 160.276 supersede its requirements; because the document calls these subparts, the destination is written as part 160."
+    },
+    {
+      "item": 11,
+      "cfr_successor_id": 8869,
+      "section": "15 CFR 744.15",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Section 744.15 is removed and reserved.",
+      "reason": "The amendatory instruction removes and reserves § 744.15 because no general orders exist anymore, and no passage says its content moved to another CFR section."
+    },
+    {
+      "item": 12,
+      "cfr_successor_id": 50584,
+      "section": "46 CFR 111.105-7",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:46:111.105-3"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:46:111.105-3"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "we combine important provisions from Sec. Sec.  111.105-3, 111.105-5, and 111.105-7 into one revised section, Sec.  111.105-3, titled ``Approved Equipment.''",
+      "reason": "The document removes and reserves 111.105-7 but states its provisions were combined/merged into revised 111.105-3."
+    },
+    {
+      "item": 13,
+      "cfr_successor_id": 2057,
+      "section": "12 CFR 202.16",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec.  202.16  [Removed] ... 4. Section 202.16 is removed.",
+      "reason": "The amendatory instruction removes § 202.16 outright; the old content was deleted rather than moved, and the § 202.17 redesignation as § 202.16 is a different section's content reusing the number."
+    },
+    {
+      "item": 14,
+      "cfr_successor_id": 51236,
+      "section": "46 CFR 161.002-6",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Secs. 161.002-5, 161.002-6, and 161.002-7 [Removed] ... 215. Sections 161.002-5, 161.002-6, and 161.002-7 are removed.",
+      "reason": "The amendatory instruction removes 161.002-6 outright and no passage says its content went to another CFR section or part."
+    },
+    {
+      "item": 15,
+      "cfr_successor_id": 13512,
+      "section": "21 CFR 640.61",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:21:630.15"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:21:630.15"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "Informed consent for Source Plasma donation has long been required under current Sec.  640.61, and this rule continues those requirements for Source Plasma and plasmapheresis collections.",
+      "reason": "Instruction 41 removes Sec. 640.61, and the preamble says its informed consent requirements continue in Sec. 630.15(b)(2), which requires the responsible physician to obtain the informed consent of a plasmapheresis donor."
+    },
+    {
+      "item": 16,
+      "cfr_successor_id": 25050,
+      "section": "30 CFR 70.205",
+      "key": "removed",
+      "key_to": [],
+      "read": "cant_tell",
+      "read_to": [],
+      "right": false,
+      "quote_found": true,
+      "quote": "Sec.  70.205  [Removed]\n\n0\n25. Effective April 14, 2025, remove Sec.  70.205.\n\nSec.  70.205T  [Redesignated as Sec.  70.205]\n\n0\n26. Effective April 14, 2025, redesignate Sec.  70.205T as Sec.  70.205.",
+      "reason": "The document removes the existing Sec. 70.205 only as a technical step and immediately redesignates the temporary Sec. 70.205T (amended text) as Sec. 70.205, so the section keeps its number and is only revised in place (the preamble says it amends paragraph (c) and the rest remains unchanged)."
+    },
+    {
+      "item": 17,
+      "cfr_successor_id": 63874,
+      "section": "49 CFR 386.23",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec.  386.23  [Removed] 0 19. Remove Sec.  386.23.",
+      "reason": "The amendatory instruction removes Sec. 386.23 outright, and no passage says its content (Content of Consent Order) was moved to another CFR section."
+    },
+    {
+      "item": 18,
+      "cfr_successor_id": 25120,
+      "section": "30 CFR 75.1502(c)(4)",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "It also removes ETS Sec.  75.1502(c)(4) that had allowed evacuation drills to satisfy escapeway drill requirements in Sec.  75.383.",
+      "reason": "The document removes ETS 75.1502(c)(4) as no longer necessary and its Table 2 marks it DELETED, with no destination named; the new final-rule 75.1502(c)(4) is different text reusing the number."
+    },
+    {
+      "item": 19,
+      "cfr_successor_id": 1273,
+      "section": "11 CFR 100.7(b)(19)",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "100.7(b)(19) reserved.....................  Removed",
+      "reason": "The distribution table maps reserved 100.7(b)(19) to 'Removed' rather than to any new section, and Section 100.7 is removed and reserved as a whole."
+    },
+    {
+      "item": 20,
+      "cfr_successor_id": 71540,
+      "section": "7 CFR 274.3(b)",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "274.3(b)...............................  Removed.",
+      "reason": "The Distribution Table lists old 274.3(b) as Removed; the new 274.3(b) is a different paragraph, 274.12(g)(4)(ii), reusing the number, which does not count as a destination."
+    },
+    {
+      "item": 21,
+      "cfr_successor_id": 22378,
+      "section": "29 CFR 1910.39",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec. 1910.39  [Removed]\n\n    12. Section 1910.39 is removed.",
+      "reason": "The document removes 1910.39 because it only held outdated source-identification text about consensus standards, and no passage says its content went to another CFR section."
+    },
+    {
+      "item": 22,
+      "cfr_successor_id": 13622,
+      "section": "21 CFR 820.186",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Subparts C through O of the QS regulation have been removed and reserved.",
+      "reason": "The document revises part 820 into only Subparts A and B and removes Subparts C through O (which contained 820.186), with no passage saying 820.186's content went to another CFR section."
+    },
+    {
+      "item": 23,
+      "cfr_successor_id": 25539,
+      "section": "31 CFR 103.181",
+      "key": "cant_tell",
+      "key_to": [],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:31:part:31"
+      ],
+      "right": false,
+      "quote_found": true,
+      "quote": "Part 103 of Title 31 of the Code of Federal Regulations is removed.",
+      "reason": "The document removes all of Part 103 and moves the BSA regulations to the new Chapter X (31 CFR parts 1000-1099) with a distribution table, but the visible table rows do not show 103.181 itself, so only the chapter can be named as the destination."
+    },
+    {
+      "item": 24,
+      "cfr_successor_id": 1426,
+      "section": "11 CFR 400.21",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Under the authority of 2 U.S.C. 437d(a)(8), part 400 is removed.",
+      "reason": "The document removes all of 11 CFR part 400 (including 400.21) because the Millionaires' Amendment was invalidated, and no passage says the content moved to another CFR place."
+    },
+    {
+      "item": 25,
+      "cfr_successor_id": 52864,
+      "section": "46 CFR 94.60-1",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:46:part:199"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:46:part:199"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "53. Part 94 is removed.",
+      "reason": "Part 94 is removed with the lifesaving rules for cargo and miscellaneous vessels, which the document says are consolidated into new subchapter W (the part 199 sections it cites), but it names no specific destination section for 94.60-1."
+    },
+    {
+      "item": 26,
+      "cfr_successor_id": 30791,
+      "section": "33 CFR 160.216",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec.  160.216  [Removed]  0 4. Remove Sec.  160.216.",
+      "reason": "The document removes the old 160.216 outright, and the later redesignation of 160.215 as 160.216 only reuses the number, so no passage says the removed content went elsewhere."
+    },
+    {
+      "item": 27,
+      "cfr_successor_id": 13626,
+      "section": "21 CFR 820.22",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Revise part 820 to read as follows:",
+      "reason": "The whole of part 820 is revised so that 820.22 no longer appears (the table of contents lists 820.20-820.30 as [Reserved]), and no passage says its content moved to another CFR place."
+    },
+    {
+      "item": 28,
+      "cfr_successor_id": 25076,
+      "section": "30 CFR 70.508",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:30:part:62"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:30:part:62"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "6. Subpart F (Secs. 70.500 through 70.511) is removed.",
+      "reason": "The document removes subpart F, which contains 70.508, and says the new part 62 is a single uniform noise standard that consolidates and replaces the existing coal-mine standards in part 70, subpart F."
+    },
+    {
+      "item": 29,
+      "cfr_successor_id": 27463,
+      "section": "31 CFR 595.304",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "amends 31 CFR chapter V by removing part 595.",
+      "reason": "The document removes all of part 595, which contains 595.304, and no passage says its content was moved to another CFR location."
+    },
+    {
+      "item": 30,
+      "cfr_successor_id": 25096,
+      "section": "30 CFR 71.802",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:30:part:62"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:30:part:62"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "8. Subpart I (Secs. 71.800 through 71.805) is removed.",
+      "reason": "Subpart I, which contains 71.802, is removed, and the document says the old coal-mine noise standards (part 71, subpart I) were consolidated into the single uniform noise standard in new part 62."
+    },
+    {
+      "item": 31,
+      "cfr_successor_id": 52081,
+      "section": "46 CFR 280.71",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Parts 251, 252, 276, 280, 281 and 283, of title 46, CFR, are removed and reserved for future use by MarAd.",
+      "reason": "The document removes all of part 280, which contains 280.71, and no passage says its content moved to another CFR place; the ODS regulations are described as superseded by a statute (Maritime Security Act), not a CFR section."
+    },
+    {
+      "item": 32,
+      "cfr_successor_id": 1952,
+      "section": "12 CFR 172.7",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:12:part:22"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:12:part:22"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "Effective October 1, 2015, part 172 is removed.",
+      "reason": "Part 172 is removed in full, and the document says the OCC is integrating its national bank and Federal savings association flood insurance rules into 12 CFR part 22, which now also covers Federal savings associations."
+    },
+    {
+      "item": 33,
+      "cfr_successor_id": 75983,
+      "section": "8 CFR 1208.16",
+      "key": "cant_tell",
+      "key_to": [],
+      "read": "cant_tell",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "16. All sections in part 208 are duplicated in part 1208, as set out in the following table: [...] Sec.   208.16................. Withholding of removal ... Sec.   1208.16",
+      "reason": "The document duplicates part 208 (including 208.16) into new part 1208 section 1208.16, which creates 1208.16 rather than removing it, so nothing shows 8 CFR 1208.16 being removed or moved."
+    },
+    {
+      "item": 34,
+      "cfr_successor_id": 76386,
+      "section": "9 CFR 2.8",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec. Sec.  2.6 through 2.8   [Removed and Reserved]",
+      "reason": "The amendatory instruction states that sections 2.6 through 2.8 are removed and reserved, and no passage says the content of 2.8 went to another CFR place."
+    },
+    {
+      "item": 35,
+      "cfr_successor_id": 50583,
+      "section": "46 CFR 111.105-5",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:46:111.105-3"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:46:111.105-3"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "we combine important provisions from Sec. Sec.  111.105-3, 111.105-5, and 111.105-7 into one revised section, Sec.  111.105-3, titled ``Approved Equipment.''",
+      "reason": "The document removes and reserves 111.105-5 but states its important provisions were combined into revised 111.105-3."
+    },
+    {
+      "item": 36,
+      "cfr_successor_id": 25520,
+      "section": "31 CFR 103.175(g)",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "103.175(g).............................  Deleted.",
+      "reason": "The distribution table lists 103.175(g) as Deleted with no destination, and Part 103 is removed as a whole."
+    },
+    {
+      "item": 37,
+      "cfr_successor_id": 26523,
+      "section": "31 CFR 541.201",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "OFAC amends 31 CFR chapter V by removing part 541.",
+      "reason": "The document removes all of 31 CFR part 541, which contains section 541.201, because the underlying national emergency was terminated, and no passage says the content moved elsewhere in the CFR."
+    },
+    {
+      "item": 38,
+      "cfr_successor_id": 71173,
+      "section": "7 CFR 1980.309",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "2. Subpart D of part 1980 is removed and reserved.",
+      "reason": "Section 1980.309 lies within subpart D of part 1980, which the document removes and reserves, and no passage names a destination for this section's content (the 1980.309(h) mention is only a past reference)."
+    },
+    {
+      "item": 39,
+      "cfr_successor_id": 27469,
+      "section": "31 CFR 595.310",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "amends 31 CFR chapter V by removing part 595.",
+      "reason": "The document removes the whole of part 595, which contains section 595.310, and no passage says the content was moved to another CFR location."
+    },
+    {
+      "item": 40,
+      "cfr_successor_id": 1400,
+      "section": "11 CFR 109.2",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:11:109.10"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:11:109.10"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "The NPRM proposed to move the reporting requirements for persons other than political committees who make independent expenditures from pre-BCRA 11 CFR 109.2 to new 11 CFR 109.10.",
+      "reason": "Section 109.2 is removed and reserved, but the preamble says its content was moved to new 109.10 (and 109.1(f) content to 104.4(f), which concerns 109.1 not 109.2)."
+    },
+    {
+      "item": 41,
+      "cfr_successor_id": 1858,
+      "section": "12 CFR 165.7",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Because Sec. Sec.  165.8 and 165.9 are the only sections in current part 165, the final rule removes part 165 in its entirety.",
+      "reason": "The document removes all of part 165 (including reserved 165.1-165.7) and says only 165.8 was consolidated into part 19 subpart M, with no destination named for 165.7."
+    },
+    {
+      "item": 42,
+      "cfr_successor_id": 62981,
+      "section": "49 CFR 173.324",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:49:173.201"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:49:173.201"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "Instead of having a specific packaging section for this material, RSPA is revising its packaging reference in Column (8B) of the HMT to read ``Sec. 173.201'' for non-bulk packaging authorizations and is removing Sec. 173.324.",
+      "reason": "The document removes 173.324 and says non-bulk packaging for ethyl methyl ether is now authorized by the 173.201 reference in the Hazardous Materials Table, replacing the specific section."
+    },
+    {
+      "item": 43,
+      "cfr_successor_id": 1857,
+      "section": "12 CFR 165.7",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:12:part:6"
+      ],
+      "read": "removed",
+      "read_to": [],
+      "right": false,
+      "quote_found": true,
+      "quote": "Sec. Sec.  165.1 through 165.7   [Removed and Reserved]\n\n0\n24. Sections 165.1 through 165.7 are removed and reserved.",
+      "reason": "Amendatory instruction 24 removes and reserves 12 CFR 165.1 through 165.7, which includes 165.7, and no passage says its content moved to a named CFR place (only a cross-reference in 165.9(a) now points to subpart B of part 6, which is not tied to 165.7's content as a destination for the section itself)."
+    },
+    {
+      "item": 44,
+      "cfr_successor_id": 52830,
+      "section": "46 CFR 91.37-3",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Subpart 91.37 [Removed]    221. Remove subpart 91.37 consisting of Secs. 91.37-1 through 91.37-85.",
+      "reason": "The document removes all of subpart 91.37, including 91.37-3, and no passage says its content moved to another CFR place."
+    },
+    {
+      "item": 45,
+      "cfr_successor_id": 9521,
+      "section": "17 CFR 151.2",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Under the authority of section 8a(5) of the Commodity Exchange Act, 7 U.S.C. 12a(5), remove and reserve part 151.",
+      "reason": "The document removes and reserves all of part 151 (including 151.2) due to vacatur and conforming part 150 revisions, without naming any CFR destination for the section's content."
+    },
+    {
+      "item": 46,
+      "cfr_successor_id": 55243,
+      "section": "47 CFR 80.11",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Sec.  80.11  [Removed and Reserved]\n\n0\n126. Remove and reserve Sec.  80.11.",
+      "reason": "The amendatory instruction removes and reserves § 80.11 (scope), and no passage says its content went to another CFR section or part."
+    },
+    {
+      "item": 47,
+      "cfr_successor_id": 2059,
+      "section": "12 CFR 202.9",
+      "key": "cant_tell",
+      "key_to": [],
+      "read": "cant_tell",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "Section 202.9 is amended by removing paragraph (h).",
+      "reason": "The document removes only paragraph (h) of 202.9 and the section itself stays, so the section as a whole is not removed or moved."
+    },
+    {
+      "item": 48,
+      "cfr_successor_id": 15148,
+      "section": "24 CFR 3500.6",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:12:part:1024"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:12:part:1024"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "Entities covered by these statutes must now comply with the regulations issued by the CFPB. Accordingly, HUD is removing the regulations from title 24 of the Code of Federal Regulations.",
+      "reason": "Part 3500 (RESPA), including 3500.6, is removed, and the document says RESPA is now governed by the CFPB's regulations at 12 CFR part 1024, per footnote 4."
+    },
+    {
+      "item": 49,
+      "cfr_successor_id": 9531,
+      "section": "17 CFR 16.02",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "4. Sections 16.02 and 16.03 are removed and reserved.",
+      "reason": "The amendatory instruction removes and reserves 16.02, and the document says the requirement was deleted because firms now report directly, naming no CFR destination."
+    },
+    {
+      "item": 50,
+      "cfr_successor_id": 26393,
+      "section": "31 CFR 538.201",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "1. Remove part 538.",
+      "reason": "The document removes the whole of part 538, which contains 538.201, and no passage says its content was moved to another CFR location."
+    },
+    {
+      "item": 51,
+      "cfr_successor_id": 26397,
+      "section": "31 CFR 538.205",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "1. Remove part 538.",
+      "reason": "The document removes all of 31 CFR part 538, which contains 538.205, and no passage says its content was moved to another CFR location."
+    },
+    {
+      "item": 52,
+      "cfr_successor_id": 48435,
+      "section": "43 CFR 421.7",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:43:part:423"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:43:part:423"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "Reclamation is removing from the Code of Federal Regulations the existing 43 CFR part 421 (Rules of Conduct at Hoover Dam) and making public conduct on all Reclamation projects subject to 43 CFR part 423",
+      "reason": "Part 421, including section 421.7, is removed, and the document says public conduct at Hoover Dam is now governed by the existing 43 CFR part 423."
+    },
+    {
+      "item": 53,
+      "cfr_successor_id": 13511,
+      "section": "21 CFR 640.3",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:21:630.10",
+        "us:cfr:21:630.15"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:21:630.10",
+        "us:cfr:21:part:630"
+      ],
+      "right": false,
+      "quote_found": true,
+      "quote": "The final rule removes from the CFR 640.3, which addresses suitability requirements for Whole Blood donors. This subject is now addressed in part 630.",
+      "reason": "The document removes § 640.3 and says its subject is now addressed in part 630, replacing references to it with § 630.10 (and 630.15 elsewhere)."
+    },
+    {
+      "item": 54,
+      "cfr_successor_id": 2422,
+      "section": "12 CFR 3.2",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "3. Remove subpart A, consisting of Sec. Sec.  3.1 through 3.4.",
+      "reason": "The OCC instruction removes subpart A (§§ 3.1–3.4), which contains § 3.2, and no passage ties that old content to a named new section (new subpart A is added at the same number for different text)."
+    },
+    {
+      "item": 55,
+      "cfr_successor_id": 34548,
+      "section": "36 CFR 251.82",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:36:part:214"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:36:part:214"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "This final rule relocates the 251 Appeal Rule to a new part 214 entitled, ``Postdecisional Administrative Review Process for Occupancy or Use of National Forest System Lands and Resources,'' and reserves 36 CFR part 251, subpart C.",
+      "reason": "Subpart C (251.80-251.103, including 251.82) is removed and reserved, and the document says the 251 Appeal Rule was relocated to new 36 CFR part 214, which has a section 214.4 listing appealable decisions that expands on 251.82."
+    },
+    {
+      "item": 56,
+      "cfr_successor_id": 1833,
+      "section": "12 CFR 163.570",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:12:5.51"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:12:5.51"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "Notice of change of director  163.550-163.590     5.51.",
+      "reason": "Subpart H of part 163 (§§163.550-163.590, containing 163.570) is removed and the document's table maps it to 12 CFR 5.51, whose content-of-notice provisions absorb §163.570."
+    },
+    {
+      "item": 57,
+      "cfr_successor_id": 2063,
+      "section": "12 CFR 203.4",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:12:part:1003"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:12:part:1003"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "the Board is repealing the Board's Regulation C, 12 CFR part 203, and the Official Staff Commentary that accompanies the regulation, which has been superseded by the final rules issued by the Bureau.",
+      "reason": "The document removes all of part 203 and says it was superseded by the Bureau's Regulation C, which it identifies as 12 CFR part 1003, the rules now covering HMDA entities."
+    },
+    {
+      "item": 58,
+      "cfr_successor_id": 2744,
+      "section": "12 CFR 329.7",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "1. Part 329 is removed and reserved.",
+      "reason": "The whole of part 329 is removed. The document says only the definition of \"interest\" (329.1(c)) and section 329.103 are carried into part 330, and no passage sends 329.7 anywhere."
+    },
+    {
+      "item": 59,
+      "cfr_successor_id": 30733,
+      "section": "33 CFR 153.409",
+      "key": "removed",
+      "key_to": [],
+      "read": "removed",
+      "read_to": [],
+      "right": true,
+      "quote_found": true,
+      "quote": "6. Subpart D, consisting of Sec. Sec.  153.401 through 153.417, is removed.",
+      "reason": "Section 153.409 falls within the removed range 153.401-153.417 (subpart D), and the document says these defunct fund regulations were repealed by OPA 90 and are simply removed, not relocated to another CFR place."
+    },
+    {
+      "item": 60,
+      "cfr_successor_id": 50627,
+      "section": "46 CFR 111.81-9",
+      "key": "moved",
+      "key_to": [
+        "us:cfr:46:111.81-1"
+      ],
+      "read": "moved",
+      "read_to": [
+        "us:cfr:46:111.81-1"
+      ],
+      "right": true,
+      "quote_found": true,
+      "quote": "Secs. 111.81-7 and 111.81-9 have been consolidated into Sec. 111.81-1.",
+      "reason": "The document removes 111.81-9 and states it was consolidated into 111.81-1."
+    }
+  ]
+}

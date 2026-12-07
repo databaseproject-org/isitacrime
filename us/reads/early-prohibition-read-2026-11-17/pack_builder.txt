@@ -1,0 +1,65 @@
+"""Group existing input packets by charge count and write a packet manifest."""
+
+import argparse
+import json
+import shutil
+from pathlib import Path
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("packets", type=Path)
+parser.add_argument("charge_counts", type=Path)
+parser.add_argument("output", type=Path)
+parser.add_argument("--group-size", type=int, default=75)
+args = parser.parse_args()
+if args.group_size < 1:
+    parser.error("--group-size must be at least 1")
+
+charges = {
+    row["cite"]: row["charge_rows"]
+    for row in json.loads(args.charge_counts.read_text(encoding="utf-8"))
+}
+packets = []
+for path in args.packets.glob("*.json"):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    cites = [section["cite"] for section in data["sections"]]
+    questions = sum(
+        len(section.get(key, []))
+        for section in data["sections"]
+        for key in ("criminal_questions", "civil_questions")
+    )
+    packets.append({
+        "pack": data["statute"],
+        "file": path,
+        "sections": cites,
+        "charge_rows": sum(charges[cite] for cite in cites),
+        "questions": questions,
+    })
+
+packets.sort(key=lambda packet: (-packet["charge_rows"], packet["pack"]))
+args.output.mkdir(parents=True, exist_ok=True)
+groups = []
+for start in range(0, len(packets), args.group_size):
+    name = f"c{start // args.group_size + 1:02d}"
+    folder = args.output / name / "packs"
+    folder.mkdir(parents=True, exist_ok=True)
+    group = packets[start:start + args.group_size]
+    for packet in group:
+        shutil.copy(packet["file"], folder)
+        packet["chunk"] = name
+    groups.append({
+        "chunk": name,
+        "packs": len(group),
+        "sections": sum(len(packet["sections"]) for packet in group),
+        "questions": sum(packet["questions"] for packet in group),
+        "charge_rows": sum(packet["charge_rows"] for packet in group),
+    })
+manifest = {
+    "chunk_size": args.group_size,
+    "order": "pack total charge rows, highest first",
+    "chunks": groups,
+    "packs": [
+        {key: value for key, value in packet.items() if key != "file"}
+        for packet in packets
+    ],
+}
+(args.output / "manifest.json").write_text(json.dumps(manifest, indent=1), encoding="utf-8")

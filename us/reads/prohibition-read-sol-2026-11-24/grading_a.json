@@ -1,0 +1,339 @@
+{
+ "seed": 20261124,
+ "sections": 20,
+ "answered": 20,
+ "conduct agree with key": "19 of 20",
+ "pairs": 19,
+ "disputed pairs adjudicated": 0,
+ "raw (against the key)": {
+  "criminal": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "tn": 7,
+   "unclear": 0,
+   "precision": 1.0,
+   "precision 95%": [
+    0.207,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall 95%": [
+    0.207,
+    1.0
+   ]
+  },
+  "civil": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "tn": 10,
+   "unclear": 0,
+   "precision": 1.0,
+   "precision 95%": [
+    0.207,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall 95%": [
+    0.207,
+    1.0
+   ]
+  }
+ },
+ "adjudicated": {
+  "criminal": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "tn": 7,
+   "unclear": 0,
+   "precision": 1.0,
+   "precision 95%": [
+    0.207,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall 95%": [
+    0.207,
+    1.0
+   ]
+  },
+  "civil": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "tn": 10,
+   "unclear": 0,
+   "precision": 1.0,
+   "precision 95%": [
+    0.207,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall 95%": [
+    0.207,
+    1.0
+   ]
+  }
+ },
+ "adjudication": {},
+ "pair rows": [
+  {
+   "cite": "31 CFR 1010.220",
+   "kind": "criminal",
+   "statute": "12 U.S.C. 1956",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The advisory cross-reference imposes no duty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "31 CFR 1010.220",
+   "kind": "criminal",
+   "statute": "12 U.S.C. 1957",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The advisory cross-reference imposes no duty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "31 CFR 1010.220",
+   "kind": "criminal",
+   "statute": "31 U.S.C. 5322",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The advisory cross-reference imposes no duty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "31 CFR 1010.220",
+   "kind": "criminal",
+   "statute": "31 U.S.C. 5324",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The advisory cross-reference imposes no reporting or recordkeeping duty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "31 CFR 1010.220",
+   "kind": "civil",
+   "statute": "12 U.S.C. 1829b",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The advisory cross-reference imposes no recordkeeping duty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "31 CFR 1010.220",
+   "kind": "civil",
+   "statute": "12 U.S.C. 1955",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The advisory cross-reference imposes no duty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "31 CFR 1010.220",
+   "kind": "civil",
+   "statute": "31 U.S.C. 5321",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The advisory cross-reference imposes no duty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "31 CFR 1010.220",
+   "kind": "civil",
+   "statute": "31 U.S.C. 5336",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section sets no protocols for requesting agency staff.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "10 CFR 31.6",
+   "kind": "criminal",
+   "statute": "42 U.S.C. 2273",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Device installation, servicing, and labeling govern byproduct material use under section 2201(b).",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "10 CFR 31.6",
+   "kind": "civil",
+   "statute": "42 U.S.C. 2282",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "The penalty expressly covers terms and conditions of licenses issued under section 2111.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "30 CFR 77.104",
+   "kind": "criminal",
+   "statute": "30 U.S.C. 820",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section defines personnel qualifications for line repair.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "30 CFR 77.104",
+   "kind": "civil",
+   "statute": "30 U.S.C. 820",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "Line repair qualifications fall outside the miner smoking penalty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "46 CFR 91.25-35",
+   "kind": "civil",
+   "statute": "49 U.S.C. 114",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The reference identifies procedures for marine engineering equipment inspections.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "46 CFR 91.25-5",
+   "kind": "civil",
+   "statute": "49 U.S.C. 114",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section sets certification application conditions under Title 46.",
+   "reader_positive": false,
+   "key_conduct": "yes",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "49 CFR 195.101",
+   "kind": "criminal",
+   "statute": "49 U.S.C. 60123",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "Component qualification does not concern excavation practices or damage reporting.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "49 CFR 195.101",
+   "kind": "civil",
+   "statute": "49 U.S.C. 60122",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section provides an optional way to qualify metallic components.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "10 CFR 30.15",
+   "kind": "criminal",
+   "statute": "42 U.S.C. 2273",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The product limits define exemptions, and the application language is advisory.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "46 CFR 16.107",
+   "kind": "civil",
+   "statute": "46 U.S.C. 2115",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section sets waiver application conditions and imposes no chemical testing duty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "46 CFR 169.259",
+   "kind": "civil",
+   "statute": "46 U.S.C. 6103",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section authorizes suitability tests and inspections and imposes no casualty reporting duty.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "no",
+   "key_positive": false,
+   "truth_positive": false
+  }
+ ],
+ "precision_check": {
+  "rule": "Compares criminal precision and its 95% confidence interval with the 85% threshold.",
+  "precision": 1.0,
+  "interval": [
+   0.207,
+   1.0
+  ],
+  "interval_entirely_below_threshold": false
+ }
+}

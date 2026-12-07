@@ -1,0 +1,541 @@
+{
+ "scores": {
+  "blm": {
+   "n": 50,
+   "unanswered": 0,
+   "nc_precision": [
+    29,
+    30,
+    96.7,
+    [
+     83.3,
+     99.4
+    ]
+   ],
+   "nc_miss": [
+    0,
+    15,
+    0.0,
+    [
+     -0.0,
+     20.4
+    ]
+   ],
+   "relation": [
+    49,
+    50,
+    98.0,
+    [
+     89.5,
+     99.6
+    ]
+   ],
+   "binds": [
+    50,
+    50,
+    100.0,
+    [
+     92.9,
+     100.0
+    ]
+   ],
+   "reference_nc": 29,
+   "weighted": {
+    "nc_precision": 96.7,
+    "nc_miss": 0.0,
+    "relation": 99.9,
+    "binds": 100.0
+   }
+  },
+  "forest+corps": {
+   "n": 42,
+   "unanswered": 0,
+   "nc_precision": [
+    14,
+    19,
+    73.7,
+    [
+     51.2,
+     88.2
+    ]
+   ],
+   "nc_miss": [
+    0,
+    16,
+    0.0,
+    [
+     0.0,
+     19.4
+    ]
+   ],
+   "relation": [
+    37,
+    42,
+    88.1,
+    [
+     75.0,
+     94.8
+    ]
+   ],
+   "binds": [
+    42,
+    42,
+    100.0,
+    [
+     91.6,
+     100.0
+    ]
+   ],
+   "reference_nc": 14,
+   "weighted": {
+    "nc_precision": 74.2,
+    "nc_miss": 0.0,
+    "relation": 99.9,
+    "binds": 100.0
+   }
+  },
+  "pages": {
+   "n": 55,
+   "unanswered": 0,
+   "nc_precision": [
+    29,
+    35,
+    82.9,
+    [
+     67.3,
+     91.9
+    ]
+   ],
+   "nc_miss": [
+    0,
+    15,
+    0.0,
+    [
+     -0.0,
+     20.4
+    ]
+   ],
+   "relation": [
+    45,
+    55,
+    81.8,
+    [
+     69.7,
+     89.8
+    ]
+   ],
+   "binds": [
+    52,
+    55,
+    94.5,
+    [
+     85.1,
+     98.1
+    ]
+   ],
+   "reference_nc": 29,
+   "weighted": {
+    "nc_precision": 82.9,
+    "nc_miss": 0.0,
+    "relation": 83.2,
+    "binds": 91.7
+   }
+  },
+  "park": {
+   "n": 95,
+   "unanswered": 0,
+   "nc_precision": [
+    46,
+    50,
+    92.0,
+    [
+     81.2,
+     96.8
+    ]
+   ],
+   "nc_miss": [
+    0,
+    35,
+    0.0,
+    [
+     0.0,
+     9.9
+    ]
+   ],
+   "relation": [
+    88,
+    95,
+    92.6,
+    [
+     85.6,
+     96.4
+    ]
+   ],
+   "binds": [
+    91,
+    95,
+    95.8,
+    [
+     89.7,
+     98.4
+    ]
+   ],
+   "reference_nc": 46,
+   "weighted": {
+    "nc_precision": 92.0,
+    "nc_miss": 0.0,
+    "relation": 94.5,
+    "binds": 96.4
+   }
+  },
+  "refuge_cfr": {
+   "n": 14,
+   "unanswered": 0,
+   "nc_precision": [
+    3,
+    3,
+    100.0,
+    [
+     43.8,
+     100.0
+    ]
+   ],
+   "nc_miss": [
+    0,
+    8,
+    0.0,
+    [
+     0.0,
+     32.4
+    ]
+   ],
+   "relation": [
+    14,
+    14,
+    100.0,
+    [
+     78.5,
+     100.0
+    ]
+   ],
+   "binds": [
+    14,
+    14,
+    100.0,
+    [
+     78.5,
+     100.0
+    ]
+   ],
+   "reference_nc": 3,
+   "weighted": {
+    "nc_precision": 100.0,
+    "nc_miss": 0.0,
+    "relation": 100.0,
+    "binds": 100.0
+   }
+  },
+  "all": {
+   "n": 256,
+   "unanswered": 0,
+   "nc_precision": [
+    121,
+    137,
+    88.3,
+    [
+     81.9,
+     92.7
+    ]
+   ],
+   "nc_miss": [
+    0,
+    89,
+    0.0,
+    [
+     0.0,
+     4.1
+    ]
+   ],
+   "relation": [
+    233,
+    256,
+    91.0,
+    [
+     86.9,
+     93.9
+    ]
+   ],
+   "binds": [
+    249,
+    256,
+    97.3,
+    [
+     94.5,
+     98.7
+    ]
+   ],
+   "reference_nc": 121,
+   "weighted": {
+    "nc_precision": 90.9,
+    "nc_miss": 0.0,
+    "relation": 94.0,
+    "binds": 96.6
+   }
+  }
+ },
+ "disagreements": [
+  {
+   "id": "blm-95-9193:0001",
+   "src": "blm",
+   "ref": "applies",
+   "ref_note": "Cave restrictions notice: what a person may do or use inside caves (closed list 7); chalk is a condition on being in a cave.",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Discharging paint guns in caves",
+   "nc_check": "43 CFR 8365.2-5 names firearms and weapons in developed sites. BLM rules do not name paintball or paint gun use in caves.",
+   "cfr": "43 CFR 8364.1"
+  },
+  {
+   "id": "fs-r01-beaverhead-deerlodge:033343d1:0003",
+   "src": "forest",
+   "ref": "applies",
+   "ref_note": "Mandatory registration on entering wilderness: duty attached to entry rule 261.57.",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Completing a self-issued registration card when entering wilderness",
+   "nc_check": "36 CFR 261.57(a) names entering or being in wilderness, with no registration duty.",
+   "cfr": "36 CFR 261.57"
+  },
+  {
+   "id": "fs-r08-francismarionsumter:d02646d3:0005",
+   "src": "forest",
+   "ref": "applies",
+   "ref_note": "Prospecting and panning remove a natural feature: 36 CFR 261.9(b) names removing any natural feature.",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "prospecting for hard rock minerals, including gold panning",
+   "nc_check": "36 CFR 261.9 names damaging or removing natural features. Neither it nor 261.53 names prospecting for minerals.",
+   "cfr": "36 CFR 261.53"
+  },
+  {
+   "id": "fs-r09-allegheny:7897aaaf:0003",
+   "src": "forest",
+   "ref": "applies",
+   "ref_note": "Adds using and distributing and paraphernalia beyond 261.10; controlled substances are named.",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Distributing controlled substances or drug paraphernalia",
+   "nc_check": "36 CFR 261.10 names possession of controlled substances and paraphernalia. Its commercial provisions do not cover distribution generally.",
+   "cfr": "36 CFR 261.53"
+  },
+  {
+   "id": "fs-r09-ottawa:3a272b62:0001",
+   "src": "forest",
+   "ref": "applies",
+   "ref_note": "Controlled substances, paraphernalia and alcohol under State law are named; adds distributing and utilizing.",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Using or distributing controlled substances or drug paraphernalia",
+   "nc_check": "36 CFR 261.10(p) and (q) name possession. The cited drug schedule identifies substances, and 261.53 names entry and presence.",
+   "cfr": "36 CFR 261.53"
+  },
+  {
+   "id": "fs-r04-sawtooth:35a919bf:0007",
+   "src": "forest",
+   "ref": "applies",
+   "ref_note": "Parasail on two lakes: towed boat water sport, plain instance of water skiing or boating.",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Possessing or using a parasail",
+   "nc_check": "36 CFR 261.58 names water skiing, watercraft and aircraft landings. It does not name parasailing or possessing parasails.",
+   "cfr": "36 CFR 261.56"
+  },
+  {
+   "id": "fwsdoc:050f3180e6a3:0057",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "advice on wildlife",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  },
+  {
+   "id": "fwsdoc:ebe669a9d078:0036",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "skates and skateboards; wheeled vehicle class",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Using skates, skateboards, luge boards, or similar devices",
+   "nc_check": "50 CFR 26.32 names ice skating, and 27.31 covers vehicle travel. Neither names recreational use of these devices as a class.",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:a087ce7f4c7d:0007",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "leaving property overnight; refuge-wide copy",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.93"
+  },
+  {
+   "id": "fwsdoc:779009eab672:0016",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "permit-related prohibited devices; weapon class",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Using nonweapon devices capable of spraying people or wildlife",
+   "nc_check": "50 CFR 27.43 covers weapons. The page also covers nonweapon sprayers without requiring interference with people or disturbance of wildlife.",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:fd621269a046:0015",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "skates and skateboards vehicle class",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "skateboarding",
+   "nc_check": "50 CFR 26.32 names ice skating and similar recreation but does not name skateboarding.",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:663b5c587af6:0006",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "alcohol and drugs; refuge-wide copy",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.81"
+  },
+  {
+   "id": "fwsdoc:6969375e448c:0006",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "bicycling and skating banned",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Sunbathing",
+   "nc_check": "50 CFR 26.32 names swimming and bathing. It does not name sunbathing.",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:efab0bbbab35:0001",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "welcome and permitted uses",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  },
+  {
+   "id": "fwsdoc:0d32c09cf722:0015",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "\"Keep sports items home\" sits beside \"please keep balloons and kites at home\": a request, not a binding ban.",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "bringing sports equipment onto the refuge",
+   "nc_check": "50 CFR 26.32 names several recreational uses but does not name ball sports or bringing equipment for them.",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:af72e4c3d18b:0005",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "Paraphrase of 27.34 that adds kites and aerial devices only where they harass wildlife: disturbing wildlife is named (27.51), so it applies.",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Flying kites at altitudes that harass wildlife",
+   "nc_check": "50 CFR 27.34 names aircraft operations. It does not name flying kites.",
+   "cfr": "50 CFR 27.34"
+  },
+  {
+   "id": "sahi:df43bd7c:0006",
+   "src": "park",
+   "ref": "not a restriction",
+   "ref_note": "visitor center hours of service",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "36 CFR 1.5"
+  },
+  {
+   "id": "samo:6e92606f:0010",
+   "src": "park",
+   "ref": "applies",
+   "ref_note": "spray paint possession ban tied to vandalism",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Possessing spray paint, grease pencils or paint pens",
+   "nc_check": "36 CFR 2.1 and 2.31 cover defacing resources and vandalism. Neither names possession of these marking supplies.",
+   "cfr": "36 CFR 1.5"
+  },
+  {
+   "id": "caco:0e600c8c:0050",
+   "src": "park",
+   "ref": "not a restriction",
+   "ref_note": "policy title only, states no act",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Using unmanned aircraft without authorization",
+   "nc_check": "36 CFR 2.17 covers aircraft for human flight under 1.4 and does not name unmanned aircraft.",
+   "cfr": "36 CFR 1.5"
+  },
+  {
+   "id": "whis:d344ab44:0069",
+   "src": "park",
+   "ref": "not a restriction",
+   "ref_note": "designates where model aircraft may be used; open-area designation",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Operating model aircraft without a permit",
+   "nc_check": "36 CFR 2.17 names aircraft for human flight, as defined in 1.4, without naming model aircraft.",
+   "cfr": "36 CFR 1.5"
+  },
+  {
+   "id": "yell:69c68c63:0213",
+   "src": "park",
+   "ref": "applies",
+   "ref_note": "prohibited acts in designated swimming areas",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "climbing cliffs or trees in swimming areas",
+   "nc_check": "36 CFR 3.17 names swimming area uses but does not name climbing cliffs or trees. 36 CFR 2.1 names climbing cultural resources.",
+   "cfr": "36 CFR 3.17"
+  },
+  {
+   "id": "whis:d344ab44:0099",
+   "src": "park",
+   "ref": "not a restriction",
+   "ref_note": "permit application contents, a procedure",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "36 CFR 2.10"
+  },
+  {
+   "id": "bicy:f2fe6ec7:0120",
+   "src": "park",
+   "ref": "applies",
+   "ref_note": "ATV helmet, eye protection and supervision for minors",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "36 CFR 4.2"
+  }
+ ]
+}

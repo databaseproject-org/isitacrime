@@ -1,0 +1,240 @@
+agency,term,found,who_issues,imposes,court_involved,url
+MSHA,citation,True,agency,finding only,no,https://www.govinfo.gov/link/uscode/30/814?link-type=html
+MSHA,withdrawal order,True,agency,order,no,https://www.govinfo.gov/link/uscode/30/814?link-type=html
+MSHA,safeguard (notice to provide safeguard),True,agency,order,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-30.xml?part=75&section=75.1403-1
+MSHA,notice (sec. 107(b) notice of conditions),True,agency,finding only,no,https://www.govinfo.gov/link/uscode/30/817?link-type=html
+MSHA,written notice (WrittenNo),True,n/a,none,no,https://arlweb.msha.gov/OpenGovernmentData/DataSets/violations_Definition_File.txt
+MSHA,proposed assessment of civil penalty,True,agency,money,sometimes,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-30.xml?part=100
+OSHA,inspection,True,agency,mixed,sometimes,https://apiprod.dol.gov/v4/datasets?page=2
+OSHA,inspection type code A,False,agency,none,no,
+OSHA,inspection type code B,False,agency,none,no,
+OSHA,inspection type code C,False,agency,none,no,
+OSHA,inspection type code D,False,agency,none,no,
+OSHA,inspection type code E,False,agency,none,no,
+OSHA,inspection type code F,False,agency,none,no,
+OSHA,inspection type code G,False,agency,none,no,
+OSHA,inspection type code H,False,agency,none,no,
+OSHA,inspection type code I,False,agency,none,no,
+OSHA,inspection type code J,False,agency,none,no,
+OSHA,inspection type code K,False,agency,none,no,
+OSHA,inspection type code L,False,agency,none,no,
+OSHA,inspection type code M,False,agency,none,no,
+OSHA,inspection type code N,False,agency,none,no,
+OSHA,inspection scope code A,False,agency,none,no,
+OSHA,inspection scope code B,False,agency,none,no,
+OSHA,inspection scope code C,False,agency,none,no,
+OSHA,inspection scope code D,False,agency,none,no,
+OSHA,citation,True,agency,finding only,sometimes,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-29.xml?part=1903
+OSHA,proposed penalty,True,agency,money,sometimes,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-29.xml?part=1903
+WHD,concluded compliance action,True,agency,mixed,no,https://apiprod.dol.gov/v4/datasets?page=4
+WHD,civil money penalty,True,agency,money,sometimes,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-29.xml?part=580
+WHD,back wages (agreed to pay),True,agency,money,sometimes,https://www.govinfo.gov/link/uscode/29/216?link-type=html
+FRA,"civil penalty case (assessed, then settled)",True,agency,money,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=209
+FMCSA,closed enforcement case,True,agency,money,no,https://ai.fmcsa.dot.gov/downloadfile.axd/Enforcement_Programs_Closed_Cases_Report_Description_1.pdf
+FMCSA,Notice of Claim (NOC),True,agency,money,sometimes,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=386
+FMCSA,"subject type (Carrier, HM Carrier, Shipper, Broker, Freight Forwarder, Cargo Tank Facility, Drug Consortium, Passenger Carrier, Other)",True,n/a,none,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=386
+PHMSA,notice of probable violation,True,agency,charge only (no sanction yet),no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=190
+PHMSA,notice of amendment,True,agency,charge only (no sanction yet),no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=190
+PHMSA,warning,True,agency,finding only,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=190
+PHMSA,corrective action order,True,agency,order,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=190
+PHMSA,safety order,True,agency,order,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=190
+PHMSA,ticket,True,agency,money,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=107
+PHMSA,civil penalty case (notice of probable violation),True,agency,money,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=107
+NHTSA,consent order,True,agency,mixed,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=578&section=578.8
+USCG,"deficiency / requirement on Form CG-835, Notice of Merchant Marine Inspection Requirements",True,agency,finding only,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-46.xml?part=2&section=2.01-10
+TSA,Warning Notice,True,agency,finding only,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=1503
+TSA,Letter of Correction,True,agency,finding only,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=1503
+TSA,counseling,False,agency,none,no,
+TSA,Notice of Noncompliance,True,agency,finding only,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=1503
+TSA,consent order,True,agency,mixed,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=1503
+TSA,Order Assessing Civil Penalty,True,agency,money,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=1503
+TSA,Notice of Proposed Civil Penalty (case pending),True,agency,charge only (no sanction yet),no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=1503
+TSA,final decision and order (TSA decision maker),True,agency,money,sometimes,https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-49.xml?part=1503
+EPA,violation (SDWIS),True,agency,finding only,no,https://echo.epa.gov/tools/data-downloads/sdwa-download-summary
+EPA,MCL- Maximum Contaminant Level Violation,True,agency,finding only,no,https://echo.epa.gov/tools/data-downloads/sdwa-download-summary
+EPA,MRDL- Maximum Residual Disinfectant Level,True,agency,finding only,no,https://echo.epa.gov/tools/data-downloads/sdwa-download-summary
+EPA,TT- Treatment Technique Violation,True,agency,finding only,no,https://echo.epa.gov/tools/data-downloads/sdwa-download-summary
+EPA,MON- Monitoring Violation,True,agency,finding only,no,https://echo.epa.gov/tools/data-downloads/sdwa-download-summary
+EPA,RPT- Reporting Violation,True,agency,finding only,no,https://echo.epa.gov/tools/data-downloads/sdwa-download-summary
+EPA,Other- Other Violation,True,agency,finding only,no,https://echo.epa.gov/tools/data-downloads/sdwa-download-summary
+EPA,MR- Monitoring and Reporting,True,agency,finding only,no,https://echo.epa.gov/tools/data-downloads/sdwa-download-summary
+EPA,health based violation (IS_HEALTH_BASED_IND),True,n/a,none,no,https://echo.epa.gov/tools/data-downloads/sdwa-download-summary
+EPA,"violation (RCRAInfo), determined by EPA or State",True,agency,finding only,no,https://echo.epa.gov/tools/data-downloads/rcrainfo-download-summary
+EPA,Federally Reportable Violation (FRV),True,agency,finding only,no,https://echo.epa.gov/help/reports/dfr-data-dictionary
+EPA,High Priority Violation (HPV),True,agency,finding only,no,https://echo.epa.gov/help/reports/dfr-data-dictionary
+EPA,Administrative - Formal (AFR) enforcement case,True,agency,mixed,no,https://echo.epa.gov/tools/data-downloads/icis-fec-download-summary
+EPA,Judicial (JDC) enforcement case,True,agency then court,mixed,yes,https://echo.epa.gov/tools/data-downloads/icis-fec-download-summary
+EPA,informal enforcement action / Notice of Violation,True,agency,none,no,https://echo.epa.gov/tools/data-downloads/icis-fec-download-summary
+FDA,NAI (No Action Indicated),False,agency,finding only,no,
+FDA,VAI (voluntary action indicated),True,agency,finding only,no,https://www.federalregister.gov/documents/full_text/text/1998/05/01/98-11530.txt
+FDA,OAI (official action indicated),True,agency,finding only,no,https://www.federalregister.gov/documents/full_text/text/1998/05/01/98-11530.txt
+FDA,written report of inspectional observations (FDA Form 483),True,agency,finding only,no,https://www.govinfo.gov/link/uscode/21/374?link-type=html
+FDA,suitable written notice or warning (Warning Letter),True,agency,none,no,https://www.govinfo.gov/link/uscode/21/336?link-type=html
+FDA,injunction proceedings,True,agency then court,order,yes,https://www.govinfo.gov/link/uscode/21/332?link-type=html
+FDA,seizure (libel of information and condemnation),True,agency then court,order,yes,https://www.govinfo.gov/link/uscode/21/334?link-type=html
+FDA,refused admission (import refusal),True,agency,order,no,https://www.govinfo.gov/link/uscode/21/381?link-type=html
+CPSC,Notice of Violation (NOV) / Letter of Advice (LOA),True,agency,none,no,https://www.cpsc.gov/Recalls/Violations
+CPSC,CFP - Correct Future Production,True,agency,none,no,https://www.cpsc.gov/content/violations
+CPSC,SSC - Stop Sale and Correct Future Production,True,agency,none,no,https://www.cpsc.gov/content/violations
+CPSC,RSSC - Consumer Level Recall,True,agency,none,no,https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_RegulatedProductsHandbook.pdf
+CPSC,DSSC - Distribution Level Recall,True,agency,none,no,https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_RegulatedProductsHandbook.pdf
+CPSC,Seize (CBP seizure at port at CPSC request),True,agency,order,no,https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_RegulatedProductsHandbook.pdf
+CPSC,Recondition / Conditional Release for Reconditioning,True,agency,order,no,https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_RegulatedProductsHandbook.pdf
+CPSC,Export (exportation of noncomplying goods at port),True,agency,order,no,https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_RegulatedProductsHandbook.pdf
+CPSC,Stop Operating,False,agency,none,no,
+CPSC,Correct Online Listing,False,agency,none,no,
+CPSC,UNILATERAL NOTICE,False,agency,none,no,
+CPSC,Release (CBP action),False,agency,none,no,
+FSIS,"prior notification (Notice of Intended Enforcement, NOIE)",True,agency,none,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-9?part=500
+FSIS,suspension,True,agency,order,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-9?part=500
+FSIS,withholding action,True,agency,order,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-9?part=500
+FSIS,"administrative enforcement actions (regulatory control, withholding, suspension)",True,agency,order,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-9?part=500
+FSIS,written notice of warning,True,agency,none,no,https://www.govinfo.gov/link/uscode/21/676?link-type=html
+FSIS,Prohibited activity notice,False,agency,none,no,
+FSIS,withdrawal of inspection (food safety grounds),True,agency,charge only (no sanction yet),no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-9?part=500
+FSIS,refusal or withdrawal of inspection for unfitness,True,agency,ban,no,https://www.govinfo.gov/link/uscode/21/671?link-type=html
+FSIS,custom exempt (exemption from inspection),True,agency,order,no,https://www.govinfo.gov/link/uscode/21/623?link-type=html
+FSIS,Administrative civil penalty,False,agency,money,no,
+FSIS,criminal penalties (misdemeanors; felonies),True,court,mixed,yes,https://www.govinfo.gov/link/uscode/21/676?link-type=html
+FSIS,Pre-trial diversion,False,court,none,sometimes,
+FSIS,injunction proceedings,True,agency then court,order,yes,https://www.govinfo.gov/link/uscode/21/674?link-type=html
+FSIS,seizure and condemnation,True,agency then court,order,yes,https://www.govinfo.gov/link/uscode/21/673?link-type=html
+FSIS,Other civil action,False,agency then court,mixed,yes,
+FSIS,HACCP size (large / small / very small),True,n/a,none,no,https://www.federalregister.gov/documents/full_text/text/2019/10/01/2019-20245.txt
+APHIS,"official warning (Official Warning Letter, APHIS 7060)",True,agency,none,no,https://www.aphis.usda.gov/mission/enforcement-summaries
+APHIS,OGC Complaint (administrative complaint),True,agency,charge only (no sanction yet),no,https://www.aphis.usda.gov/awa/enforcement
+APHIS,order to show cause,True,agency,charge only (no sanction yet),no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-7?part=1&subpart=H
+APHIS,consent decision,True,agency,mixed,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-7?part=1&subpart=H
+APHIS,Decision and Order,True,agency,mixed,no,https://www.aphis.usda.gov/awa/enforcement
+APHIS,Stipulation (pre-litigation settlement agreement),True,agency,money,no,https://www.aphis.usda.gov/awa/enforcement
+APHIS,license suspension,True,agency,order,no,https://www.govinfo.gov/link/uscode/7/2149?link-type=html
+APHIS,confiscation of animals,True,agency,order,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-9?part=2&section=2.129
+NOAA,Notice of Violation and Assessment (NOVA),True,agency,money,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=904
+NOAA,Notice of Permit Sanction (NOPS),True,agency,ban,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=904
+NOAA,Written warning,True,agency,none,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=904
+NOAA,settlement / compromise of civil penalty,True,agency,money,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=904
+NOAA,NOVA becomes final administrative decision,True,agency,money,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=904
+NOAA,payment of final civil penalty,True,agency,money,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=904
+NOAA,dismissed or withdrawn,False,agency,none,no,
+NOAA,returned to OLE,False,agency,none,no,
+NOAA,summary settlement,True,agency,money,no,https://www.noaa.gov/general-counsel/gc-enforcement-section/frequently-asked-questions-enforcement
+SEC,Litigation Releases,True,agency then court,mixed,yes,https://www.sec.gov/enforcement-litigation/litigation-releases
+SEC,settled administrative proceedings,True,agency,mixed,no,https://www.sec.gov/enforcement-litigation/administrative-proceedings
+SEC,order instituting proceedings,True,agency,charge only (no sanction yet),no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-17.xml?part=201
+SEC,bar (Exchange Act 15(b)(6)),True,agency,ban,no,https://www.govinfo.gov/link/uscode/15/78o?link-type=html
+SEC,"Section 12(j) denial, suspension, or revocation of registration",True,agency,order,no,https://www.govinfo.gov/link/uscode/15/78l?link-type=html
+SEC,Rule 102(e) suspension and disbarment,True,agency,ban,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-17.xml?part=201
+SEC,stop order,True,agency,order,no,https://www.govinfo.gov/link/uscode/15/77h?link-type=html
+SEC,administrative proceedings,True,agency,mixed,no,https://www.sec.gov/divisions/enforce/enforcementmanual.pdf
+CFTC,administrative enforcement proceedings / order,True,agency,mixed,no,https://www.cftc.gov/LawRegulation/EnforcementManual.pdf
+CFTC,civil injunctive action in federal court (complaint),True,agency then court,charge only (no sanction yet),yes,https://www.cftc.gov/LawRegulation/EnforcementManual.pdf
+CFTC,relief in federal court actions (final judgment / consent order),True,court,mixed,yes,https://www.cftc.gov/LawRegulation/EnforcementManual.pdf
+CFTC,ex parte restraining order (CEA 6c),True,court,order,yes,https://www.cftc.gov/LawRegulation/EnforcementManual.pdf
+CFTC,initial decision,True,agency,mixed,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-17.xml?part=10
+CFTC,"notice (to deny, condition, suspend, revoke or restrict registration)",True,agency,charge only (no sanction yet),no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-17.xml?part=3&section=3.60
+CFTC,award (whistleblower),True,agency,none,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-17.xml?part=165
+CFTC,Enforcement Advisories,True,agency,none,no,https://www.cftc.gov/LawRegulation/EnforcementManual.pdf
+CFTC,Non-Prosecution Agreement,True,agency,none,no,https://www.cftc.gov/LawRegulation/EnforcementManual.pdf
+CFTC,press release,True,agency,none,sometimes,https://www.cftc.gov/LawRegulation/EnforcementManual.pdf
+FEC,reason to believe,True,agency,finding only,no,https://www.govinfo.gov/link/fr/72/12545?link-type=pdf
+FEC,probable cause to believe,True,agency,finding only,no,https://www.fec.gov/resources/cms-content/documents/respondent_guide.pdf
+FEC,pre-probable cause conciliation,True,agency,mixed,no,https://www.fec.gov/resources/cms-content/documents/respondent_guide.pdf
+FEC,post-probable cause conciliation,True,agency,mixed,no,https://www.fec.gov/resources/cms-content/documents/respondent_guide.pdf
+FEC,conciliation agreement,True,agency,mixed,no,https://www.fec.gov/resources/cms-content/documents/respondent_guide.pdf
+FEC,civil penalty,True,agency,money,sometimes,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-11.xml?part=111
+FEC,dismiss with admonishment,True,agency,finding only,no,https://www.govinfo.gov/link/fr/72/12545?link-type=pdf
+FEC,dismissal (prosecutorial discretion),True,agency,none,no,https://www.govinfo.gov/link/fr/72/12545?link-type=pdf
+FEC,Enforcement Priority System (dismissal of matters not warranting resources),True,agency,none,no,https://www.fec.gov/resources/cms-content/documents/respondent_guide.pdf
+FEC,Dismissed-Stale,False,agency,none,no,
+FEC,dismiss / dismissal,True,agency,none,no,https://www.govinfo.gov/link/fr/72/12545?link-type=pdf
+FEC,no reason to believe,True,agency,none,no,https://www.govinfo.gov/link/fr/72/12545?link-type=pdf
+FEC,no probable cause to believe,True,agency,none,no,https://www.fec.gov/resources/cms-content/documents/respondent_guide.pdf
+FEC,"reason to believe, but take no further action",True,agency,none,no,https://www.govinfo.gov/link/fr/72/12545?link-type=pdf
+FEC,civil action (52 U.S.C. 30109(a)(6)),True,agency then court,mixed,yes,https://www.govinfo.gov/link/uscode/52/30109?link-type=html
+FEC,No Jurisdiction,False,agency,none,no,
+FEC,knowing and willful violation (referral to the Attorney General),True,agency,none,no,https://www.govinfo.gov/link/uscode/52/30109?link-type=html
+FEC,complaint,True,n/a,none,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-11.xml?part=111
+FTC,consent agreement / consent order,True,agency,order,no,https://www.ftc.gov/about-ftc/mission/enforcement-authority
+FTC,administrative adjudication (Part 3 complaint),True,agency,charge only (no sanction yet),sometimes,https://www.ftc.gov/about-ftc/mission/enforcement-authority
+FTC,Section 13(b) injunction action,True,agency then court,order,yes,https://www.ftc.gov/about-ftc/mission/enforcement-authority
+FTC,civil penalty (order violation),True,agency then court,money,yes,https://www.ftc.gov/about-ftc/mission/enforcement-authority
+FTC,"civil penalty (Clayton Act 7A, HSR)",True,agency then court,money,yes,https://www.govinfo.gov/link/uscode/15/18a?link-type=html
+FTC,administrative enforcement,True,agency,order,sometimes,https://www.ftc.gov/about-ftc/mission/enforcement-authority
+FCC,notice of apparent liability,True,agency,charge only (no sanction yet),no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-47.xml?part=1&section=1.80
+FCC,forfeiture order,True,agency,money,sometimes,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-47.xml?part=1&section=1.80
+FCC,Memorandum Opinion and Order,False,agency,mixed,no,
+NRC,Notice of Violation,True,agency,finding only,no,https://www.nrc.gov/about-nrc/regulatory/enforcement/program-overview.html
+NRC,severity level,True,agency,finding only,no,https://www.nrc.gov/about-nrc/regulatory/enforcement/program-overview.html
+NRC,White SDP finding,True,agency,finding only,no,https://www.nrc.gov/about-nrc/regulatory/enforcement/program-overview.html
+NRC,Notice of Violation and Proposed Imposition of Civil Penalty,True,agency,money,no,https://www.nrc.gov/about-nrc/regulatory/enforcement/program-overview.html
+NRC,order imposing civil penalty,True,agency,money,no,https://www.nrc.gov/about-nrc/regulatory/enforcement/program-overview.html
+NRC,Confirmatory Order,True,agency,order,no,https://www.nrc.gov/regulations-legislation/how-we-regulate/enforcement/issued-significant-enforcement-actions/2024-non-licensee-actions
+NRC,order to an unlicensed person (deliberate misconduct),True,agency,ban,no,https://www.nrc.gov/about-nrc/regulatory/enforcement/program-overview.html
+NRC,closing letter,False,agency,none,no,
+NRC,escalated enforcement action,True,agency,mixed,no,https://www.nrc.gov/about-nrc/regulatory/enforcement/program-overview.html
+FERC,order assessing a civil penalty,True,agency,money,sometimes,https://www.govinfo.gov/link/uscode/16/823b?link-type=html
+ED,final program review determination,True,agency,finding only,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-34.xml?part=668&subpart=H
+ED,fine proceedings,True,agency,money,no,https://www.ecfr.gov/api/versioner/v1/full/2026-11-05/title-34.xml?part=668&subpart=G
+ED,settlement agreement,False,agency,mixed,no,
+FRB,order to cease and desist,True,agency,order,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+FRB,written agreements,True,agency,order,no,https://www.federalreserve.gov/supervisionreg/enforcement-actions-about.htm
+FRB,civil money penalty (assessment by written notice),True,agency,money,sometimes,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+FRB,"orders of suspension or removal from office, or prohibition from participation",True,agency,ban,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+FRB,written notice suspending or prohibiting a party charged with certain crimes,True,agency,ban,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+FRB,notice of intention to remove or prohibit,True,agency,charge only (no sanction yet),no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+FRB,directive to take prompt regulatory action (PCA directive),True,agency,order,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=263
+FRB,Section 19 Letters,True,agency,ban,no,https://www.federalreserve.gov/supervisionreg/enforcement-actions-about.htm
+FRB,interlocutory review,True,agency,none,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=263
+FRB,order to terminate activities (BHC Act section 5(e)),True,agency,order,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap17-sec1844.htm
+FRB,order issued upon consent,True,agency,order,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+FRB,"order stayed, modified, terminated, or set aside",True,agency,order,sometimes,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+OCC,Formal Agreements (FA),True,agency,order,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Cease & Desist Orders (C&D) or Personal Cease-and-Desist Order (PC&D),True,agency,order,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Restitution Order,True,agency,mixed,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Civil Money Penalty Orders (CMP),True,agency,money,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Prohibition Order (1818(e)),True,agency,ban,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,1829 Prohibition Notifications (1829),True,agency,ban,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Prohibition/Suspension Order for Criminal Conduct (1818(g)),True,agency,ban,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Notice (Notice of Charges/Notice of Assessment of Civil Money Penalty),True,agency,charge only (no sanction yet),no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Prompt Corrective Action Directives (PCAD),True,agency,order,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Capital Directive (CD),True,agency,order,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Safety & Soundness Orders (SASO),True,agency,order,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,GLBA Agreement,True,agency,order,no,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+OCC,Securities Enforcement Actions (SEC),True,agency,mixed,sometimes,https://www.occ.gov/topics/laws-and-regulations/enforcement-actions/enforcement-action-types/index-enforcement-action-types.html
+FDIC,"cease-and-desist order (or consent order, if stipulated)",True,agency,order,no,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-04.pdf
+FDIC,Temporary Cease-and-Desist Orders,True,agency,order,sometimes,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-04.pdf
+FDIC,Personal Cease-and-Desist Orders (PC&D),True,agency,order,no,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-04.pdf
+FDIC,Civil Money Penalties under Section 8(i)(2),True,agency,money,no,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-09.pdf
+FDIC,Removal or Prohibition order (Section 8(e)),True,agency,ban,no,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-06.pdf
+FDIC,Suspension or Prohibition Actions Pending Criminal Proceedings (Section 8(g)),True,agency,ban,no,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-06.pdf
+FDIC,"Notice of disapproval (change of director or senior executive officer, section 32)",True,agency,ban,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=303
+FDIC,Supervisory Directives (PCA),True,agency,order,no,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-05.pdf
+FDIC,"directive (capital directive, International Lending Supervision Act)",True,agency,order,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap40-sec3907.htm
+FDIC,written agreement entered into with the agency,True,agency,order,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+FDIC,Liability of commonly controlled depository institutions (cross guaranty),True,agency,money,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1815.htm
+FDIC,order for restitution (Section 8(b)(6)),True,agency,mixed,no,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-09.pdf
+FDIC,safety and soundness order (Section 39),True,agency,order,no,https://www.fdic.gov/system/files/2024-07/ch-10.pdf
+FDIC,Involuntary Insurance Termination under Section 8(a)(2),True,agency,order,no,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-07.pdf
+FDIC,Voluntary termination of insurance,True,n/a,none,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+FDIC,temporary order suspending deposit insurance,True,agency,order,no,https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap16-sec1818.htm
+FDIC,consent applications (section 19),True,agency,none,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=303
+FDIC,Disapproval of acquisition of control (Change in Bank Control Act),True,agency,order,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=303
+FDIC,Appointing the FDIC as Receiver or Conservator (self-appointment),True,agency,order,no,https://www.fdic.gov/regulations/examinations/enforcement-actions/ch-05.pdf
+FDIC,Other Action,False,n/a,none,n/a,
+FinCEN,assessment of civil money penalties,True,agency,money,no,https://www.fincen.gov/news-room/enforcement-actions
+CFPB,administrative adjudication proceeding / consent order,True,agency,mixed,no,https://www.consumerfinance.gov/enforcement/actions/
+CFPB,action in federal district court,True,court,mixed,yes,https://www.consumerfinance.gov/enforcement/actions/
+OFAC,Finding of Violation,True,agency,finding only,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-31?part=501
+OFAC,Penalty Notice,True,agency,money,sometimes,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-31?part=501
+OFAC,Settlements,True,agency,money,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-31?part=501
+OFAC,Civil Penalties Information Chart,True,agency,mixed,no,https://ofac.treasury.gov/civil-penalties-and-enforcement-information
+OFAC,Cautionary Letter,True,agency,none,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-31?part=501
+BIS,charging letter,True,agency,charge only (no sanction yet),no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=766
+BIS,decision and order (ALJ) / Under Secretary written order,True,agency,mixed,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=766
+BIS,settlement agreement and order,True,agency,mixed,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=766
+BIS,administrative action denying export privileges (after conviction),True,agency then court,ban,yes,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=766
+BIS,temporary denial order,True,agency,ban,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=766
+BIS,related persons orders,True,agency,mixed,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?part=766
+BIS,Denial of export privileges,True,agency,ban,no,https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-15?section=764.3
+CFTC,Bill of Indictment,True,court,charge only (no sanction yet),yes,https://www.cftc.gov/PressRoom/PressReleases/5176-06
+CFTC,Information,True,court,charge only (no sanction yet),yes,https://www.cftc.gov/PressRoom/PressReleases/5523-08

@@ -1,0 +1,331 @@
+{
+ "samples 6 to 21": {
+  "conduct": {
+   "agree": 148,
+   "n": 157,
+   "rate": 0.9426751592356688,
+   "ci95": [
+    0.8946525904188518,
+    0.9695516950396366
+   ],
+   "split": 3
+  },
+  "criminal": {
+   "tn": 127,
+   "tp": 45,
+   "split": 9,
+   "fn": 5,
+   "fp": 6,
+   "precision": {
+    "numerator": 45,
+    "denominator": 51,
+    "rate": 0.8823529411764706,
+    "ci95": [
+     0.766188977022052,
+     0.9449500123582724
+    ]
+   },
+   "recall": {
+    "numerator": 45,
+    "denominator": 50,
+    "rate": 0.9,
+    "ci95": [
+     0.7863950966521162,
+     0.956524876008429
+    ]
+   },
+   "effective_positive_agreement_sensitivity": {
+    "tn": 133,
+    "tp": 45,
+    "fn": 5,
+    "fp": 6,
+    "precision": {
+     "numerator": 45,
+     "denominator": 51,
+     "rate": 0.8823529411764706,
+     "ci95": [
+      0.766188977022052,
+      0.9449500123582724
+     ]
+    },
+    "recall": {
+     "numerator": 45,
+     "denominator": 50,
+     "rate": 0.9,
+     "ci95": [
+      0.7863950966521162,
+      0.956524876008429
+     ]
+    }
+   }
+  },
+  "civil": {
+   "tn": 151,
+   "tp": 71,
+   "split": 8,
+   "fp": 9,
+   "fn": 6,
+   "precision": {
+    "numerator": 71,
+    "denominator": 80,
+    "rate": 0.8875,
+    "ci95": [
+     0.7998158913432244,
+     0.9396738130517298
+    ]
+   },
+   "recall": {
+    "numerator": 71,
+    "denominator": 77,
+    "rate": 0.922077922077922,
+    "ci95": [
+     0.840241945501405,
+     0.9637995380912008
+    ]
+   },
+   "effective_positive_agreement_sensitivity": {
+    "tn": 154,
+    "tp": 71,
+    "fp": 9,
+    "fn": 6,
+    "precision": {
+     "numerator": 71,
+     "denominator": 80,
+     "rate": 0.8875,
+     "ci95": [
+      0.7998158913432244,
+      0.9396738130517298
+     ]
+    },
+    "recall": {
+     "numerator": 71,
+     "denominator": 77,
+     "rate": 0.922077922077922,
+     "ci95": [
+      0.840241945501405,
+      0.9637995380912008
+     ]
+    }
+   }
+  }
+ },
+ "samples 1 to 5": {
+  "conduct": {
+   "agree": 43,
+   "n": 47,
+   "rate": 0.9148936170212766,
+   "ci95": [
+    0.8006819480497736,
+    0.9664064205302869
+   ],
+   "split": 3
+  },
+  "criminal": {
+   "tp": 18,
+   "tn": 68,
+   "split": 19,
+   "fn": 1,
+   "precision": {
+    "numerator": 18,
+    "denominator": 18,
+    "rate": 1.0,
+    "ci95": [
+     0.8241154494176252,
+     1.0
+    ]
+   },
+   "recall": {
+    "numerator": 18,
+    "denominator": 19,
+    "rate": 0.9473684210526315,
+    "ci95": [
+     0.7536078466345479,
+     0.99064824750947
+    ]
+   },
+   "effective_positive_agreement_sensitivity": {
+    "tp": 18,
+    "tn": 77,
+    "fp": 2,
+    "fn": 1,
+    "precision": {
+     "numerator": 18,
+     "denominator": 20,
+     "rate": 0.9,
+     "ci95": [
+      0.6989617935882066,
+      0.9721341060158468
+     ]
+    },
+    "recall": {
+     "numerator": 18,
+     "denominator": 19,
+     "rate": 0.9473684210526315,
+     "ci95": [
+      0.7536078466345479,
+      0.99064824750947
+     ]
+    }
+   }
+  },
+  "civil": {
+   "tp": 8,
+   "fn": 2,
+   "tn": 36,
+   "split": 5,
+   "fp": 1,
+   "precision": {
+    "numerator": 8,
+    "denominator": 9,
+    "rate": 0.8888888888888888,
+    "ci95": [
+     0.5649937852319399,
+     0.9801096286728695
+    ]
+   },
+   "recall": {
+    "numerator": 8,
+    "denominator": 10,
+    "rate": 0.8,
+    "ci95": [
+     0.49015684672072335,
+     0.9433190520193067
+    ]
+   },
+   "effective_positive_agreement_sensitivity": {
+    "tp": 8,
+    "fn": 2,
+    "tn": 38,
+    "fp": 2,
+    "precision": {
+     "numerator": 8,
+     "denominator": 10,
+     "rate": 0.8,
+     "ci95": [
+      0.49015684672072335,
+      0.9433190520193067
+     ]
+    },
+    "recall": {
+     "numerator": 8,
+     "denominator": 10,
+     "rate": 0.8,
+     "ci95": [
+      0.49015684672072335,
+      0.9433190520193067
+     ]
+    }
+   }
+  }
+ },
+ "samples 1 to 21": {
+  "conduct": {
+   "agree": 191,
+   "n": 204,
+   "rate": 0.9362745098039216,
+   "ci95": [
+    0.894037288930961,
+    0.9623841396954543
+   ],
+   "split": 6
+  },
+  "criminal": {
+   "tp": 63,
+   "tn": 195,
+   "split": 28,
+   "fn": 6,
+   "fp": 6,
+   "precision": {
+    "numerator": 63,
+    "denominator": 69,
+    "rate": 0.9130434782608695,
+    "ci95": [
+     0.8229829488715114,
+     0.9595369298790927
+    ]
+   },
+   "recall": {
+    "numerator": 63,
+    "denominator": 69,
+    "rate": 0.9130434782608695,
+    "ci95": [
+     0.8229829488715114,
+     0.9595369298790927
+    ]
+   },
+   "effective_positive_agreement_sensitivity": {
+    "tp": 63,
+    "tn": 210,
+    "fp": 8,
+    "fn": 6,
+    "precision": {
+     "numerator": 63,
+     "denominator": 71,
+     "rate": 0.8873239436619719,
+     "ci95": [
+      0.7930974330875985,
+      0.941787978234447
+     ]
+    },
+    "recall": {
+     "numerator": 63,
+     "denominator": 69,
+     "rate": 0.9130434782608695,
+     "ci95": [
+      0.8229829488715114,
+      0.9595369298790927
+     ]
+    }
+   }
+  },
+  "civil": {
+   "tp": 79,
+   "fn": 8,
+   "tn": 187,
+   "split": 13,
+   "fp": 10,
+   "precision": {
+    "numerator": 79,
+    "denominator": 89,
+    "rate": 0.8876404494382022,
+    "ci95": [
+     0.8053880872134394,
+     0.9378132363311784
+    ]
+   },
+   "recall": {
+    "numerator": 79,
+    "denominator": 87,
+    "rate": 0.9080459770114943,
+    "ci95": [
+     0.8289125711515433,
+     0.952667674022474
+    ]
+   },
+   "effective_positive_agreement_sensitivity": {
+    "tp": 79,
+    "fn": 8,
+    "tn": 192,
+    "fp": 11,
+    "precision": {
+     "numerator": 79,
+     "denominator": 90,
+     "rate": 0.8777777777777778,
+     "ci95": [
+      0.7942607696004786,
+      0.930364556480918
+     ]
+    },
+    "recall": {
+     "numerator": 79,
+     "denominator": 87,
+     "rate": 0.9080459770114943,
+     "ci95": [
+      0.8289125711515433,
+      0.952667674022474
+     ]
+    }
+   }
+  }
+ }
+}

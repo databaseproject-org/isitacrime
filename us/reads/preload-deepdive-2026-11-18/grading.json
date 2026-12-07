@@ -1,0 +1,339 @@
+{
+ "42 U.S.C. 271": {
+  "questions": 107,
+  "answers": {
+   "yes": 61,
+   "no": 45,
+   "unclear": 1
+  },
+  "decided": {
+   "readers agree": 71,
+   "Opus adjudicated": 36
+  },
+  "route_basis": {
+   "42 U.S.C. 264 is one grant of many for this part": 107
+  },
+  "by_part": {
+   "21 CFR part 110": {
+    "yes": 4,
+    "no": 3
+   },
+   "21 CFR part 111": {
+    "yes": 5,
+    "no": 19
+   },
+   "21 CFR part 113": {
+    "no": 2,
+    "yes": 6
+   },
+   "21 CFR part 114": {
+    "yes": 5
+   },
+   "21 CFR part 120": {
+    "yes": 9
+   },
+   "21 CFR part 123": {
+    "yes": 8,
+    "no": 1
+   },
+   "21 CFR part 129": {
+    "yes": 5
+   },
+   "21 CFR part 606": {
+    "yes": 6,
+    "no": 6
+   },
+   "21 CFR part 610": {
+    "no": 1,
+    "yes": 4
+   },
+   "21 CFR part 630": {
+    "yes": 3,
+    "no": 1
+   },
+   "21 CFR part 640": {
+    "no": 10,
+    "yes": 5,
+    "unclear": 1
+   },
+   "21 CFR part 660": {
+    "yes": 1,
+    "no": 1
+   },
+   "21 CFR part 680": {
+    "no": 1
+   }
+  }
+ },
+ "49 U.S.C. 114": {
+  "questions": 35,
+  "answers": {
+   "unclear": 14,
+   "no": 18,
+   "yes": 3
+  },
+  "decided": {
+   "Opus adjudicated": 14,
+   "readers agree": 21
+  },
+  "route_basis": {
+   "The cited statute does not match the subject of the regulation": 35
+  },
+  "by_part": {
+   "46 CFR part 148": {
+    "unclear": 2
+   },
+   "46 CFR part 175": {
+    "no": 1
+   },
+   "46 CFR part 35": {
+    "unclear": 10,
+    "no": 10
+   },
+   "46 CFR part 38": {
+    "unclear": 2,
+    "no": 7
+   },
+   "49 CFR part 1570": {
+    "yes": 2
+   },
+   "49 CFR part 1580": {
+    "yes": 1
+   }
+  }
+ },
+ "50 U.S.C. 1705": {
+  "questions": 136,
+  "answers": {
+   "no": 32,
+   "yes": 103,
+   "unclear": 1
+  },
+  "decided": {
+   "Consistency check by Opus": 88,
+   "readers agree": 47,
+   "Opus adjudicated": 1
+  },
+  "route_basis": {
+   "broad cite": 105,
+   "IEEPA on the Export Administration Regulations left unsettled: ECRA continues the rules (50 U.S.C. 4826)": 31
+  },
+  "by_part": {
+   "15 CFR part 732": {
+    "no": 2
+   },
+   "15 CFR part 734": {
+    "yes": 2,
+    "no": 1
+   },
+   "15 CFR part 736": {
+    "yes": 1
+   },
+   "15 CFR part 738": {
+    "no": 1
+   },
+   "15 CFR part 740": {
+    "yes": 5
+   },
+   "15 CFR part 742": {
+    "yes": 16,
+    "no": 4
+   },
+   "15 CFR part 743": {
+    "yes": 2
+   },
+   "15 CFR part 744": {
+    "yes": 9
+   },
+   "15 CFR part 746": {
+    "yes": 10,
+    "no": 4
+   },
+   "15 CFR part 748": {
+    "no": 1,
+    "yes": 1
+   },
+   "15 CFR part 750": {
+    "yes": 1
+   },
+   "15 CFR part 756": {
+    "no": 1
+   },
+   "15 CFR part 758": {
+    "yes": 6,
+    "no": 2
+   },
+   "15 CFR part 762": {
+    "yes": 4
+   },
+   "15 CFR part 764": {
+    "yes": 4,
+    "no": 2
+   },
+   "15 CFR part 766": {
+    "no": 7
+   },
+   "15 CFR part 770": {
+    "no": 1
+   },
+   "15 CFR part 772": {
+    "no": 1
+   },
+   "31 CFR part 501": {
+    "yes": 4
+   },
+   "31 CFR part 510": {
+    "no": 1,
+    "yes": 6
+   },
+   "31 CFR part 525": {
+    "yes": 1
+   },
+   "31 CFR part 536": {
+    "yes": 1
+   },
+   "31 CFR part 544": {
+    "no": 1,
+    "yes": 2
+   },
+   "31 CFR part 547": {
+    "yes": 1
+   },
+   "31 CFR part 548": {
+    "no": 1,
+    "yes": 1
+   },
+   "31 CFR part 551": {
+    "yes": 1
+   },
+   "31 CFR part 553": {
+    "yes": 1
+   },
+   "31 CFR part 560": {
+    "yes": 12,
+    "unclear": 1,
+    "no": 2
+   },
+   "31 CFR part 561": {
+    "yes": 1
+   },
+   "31 CFR part 578": {
+    "yes": 1
+   },
+   "31 CFR part 583": {
+    "yes": 1
+   },
+   "31 CFR part 586": {
+    "yes": 1
+   },
+   "31 CFR part 587": {
+    "yes": 1
+   },
+   "31 CFR part 589": {
+    "yes": 6
+   },
+   "31 CFR part 599": {
+    "yes": 1
+   }
+  }
+ },
+ "50 U.S.C. 4819": {
+  "questions": 65,
+  "answers": {
+   "no": 15,
+   "yes": 50
+  },
+  "decided": {
+   "readers agree": 64,
+   "Opus adjudicated": 1
+  },
+  "route_basis": {
+   "broad cite": 65
+  },
+  "by_part": {
+   "15 CFR part 732": {
+    "no": 2
+   },
+   "15 CFR part 734": {
+    "yes": 3
+   },
+   "15 CFR part 736": {
+    "yes": 1
+   },
+   "15 CFR part 738": {
+    "no": 1
+   },
+   "15 CFR part 740": {
+    "yes": 5
+   },
+   "15 CFR part 742": {
+    "yes": 10
+   },
+   "15 CFR part 743": {
+    "yes": 2
+   },
+   "15 CFR part 744": {
+    "yes": 9
+   },
+   "15 CFR part 746": {
+    "yes": 7
+   },
+   "15 CFR part 748": {
+    "yes": 2
+   },
+   "15 CFR part 750": {
+    "yes": 1
+   },
+   "15 CFR part 756": {
+    "no": 1
+   },
+   "15 CFR part 758": {
+    "yes": 3,
+    "no": 1
+   },
+   "15 CFR part 762": {
+    "yes": 4
+   },
+   "15 CFR part 764": {
+    "yes": 2,
+    "no": 1
+   },
+   "15 CFR part 766": {
+    "no": 7
+   },
+   "15 CFR part 770": {
+    "yes": 1
+   },
+   "15 CFR part 772": {
+    "no": 1
+   },
+   "31 CFR part 560": {
+    "no": 1
+   }
+  }
+ },
+ "7 U.S.C. 2149": {
+  "questions": 109,
+  "answers": {
+   "no": 1,
+   "yes": 108
+  },
+  "decided": {
+   "readers agree": 109
+  },
+  "route_basis": {
+   "broad cite": 109
+  },
+  "by_part": {
+   "9 CFR part 1": {
+    "no": 1
+   },
+   "9 CFR part 2": {
+    "yes": 31
+   },
+   "9 CFR part 3": {
+    "yes": 77
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+section,graded_tier,key,opus_answer,grade,note
+21 U.S.C. 841,(a)(1) manufacture/distribute/dispense,"(b)(1)-(3) rungs plus (b)(4) 844 rungs (1, 2, 3 yrs); (b)(5) fine only; wording identical across tiers","one tier for (a)(1) and (a)(2) direct acts: base 1 yr, 25 steps incl. three (b)(4) rungs; 2-priors rung life, min 25",pass,Shared rungs worded identically with the (h) tier.
+21 U.S.C. 841,(h)(1) internet dispensing,(b)(1)-(3) rungs only,base 1 yr; 22 steps incl. nine (b)(1)(A)/(B) rungs; no (b)(4),pass,
+18 U.S.C. 1512,(a)(2)(A) use or threat of force,"base 20, step 30, (j); no killing rungs","own tier: base 20, steps 30 and (j)",pass,
+18 U.S.C. 115,attempted murder,"20 yrs, fine under title 18 (1113)","clause 5: 20 yrs, under title 18",pass,
+18 U.S.C. 115,conspiracy to murder,any term of years or life (1117),"clause 3 (kidnapping, murder, both conspiracies): base any term of years or life",pass,
+21 U.S.C. 960,(a)(1)-(2) import/export,(b)(1)-(3) plus (b)(4)-(7); base 1 yr,base 1 yr; 21 steps,pass,
+21 U.S.C. 960,(a)(3) 959 offenses,"same schedule; base the lowest rung that can apply; 959(a) lacks (b)(5)-(7), base 5 yrs","959(a) tier: base 5 yrs, 13 steps, act negligent; 959(c)(1) and 959(c)(2) tiers base 1 yr, 21 steps",pass,
+22 U.S.C. 2797a,(a)(1) and (b),lead decision: (b) points to 2778(c); zero tiers,"0 tiers; 3 conduct entries punished by 2778(c), with the 50 U.S.C. 4604/4605 strand 'not named'",pass,
+21 U.S.C. 331,conduct list,every prohibited act,"0 tiers, 117 conduct entries",pass,
+8 U.S.C. 1253,(a)(1) failure to depart,4 yrs; 10 yrs for the 1227(a) classes,"4 yrs, step 10 yrs; (C) split; (b) willful and knowing tiers",pass,
+21 U.S.C. 861,(a) employing minors,"twice / three times, min 1 yr; third conviction under 841(b)(1)(A); (d) adds 5 yrs/$50,000","(a)(1)+(a)(2): twice, (d)(2) step, three times, five 841(b)(1)(A) rungs; (a)(3) tier; (d)(1) tier 5 yrs/$50,000 added",pass,
+42 U.S.C. 405,(c)(2)(C)(viii)(II),"5 yrs, $5,000 (7213(a)(1)-(4))","5 yrs, $5,000 plus costs, willful",pass,
+18 U.S.C. 1512,[count] 15 expected,"(a)(1)(A)-(C); (a)(2)(A), (B)(i,iii,iv), (B)(ii), (C); (b)(1), (b)(2)(A,C,D), (b)(2)(B), (b)(3); (c)(1), (c)(2); (d); (k)","15, that makeup",count: right,
+21 U.S.C. 841,[count] 13 expected,direct acts; two possession tiers; (b)(6); (b)(7)(A); (c)(1)-(3); (d)(1); (f)(1); (f)(2); (g)(1); (h)(1),"13, that makeup; (c)(2) and (g)(1) negligent",count: right,
+21 U.S.C. 960,[count] 9 expected,"(a)(1)-(2); (a)(3) by 959(a), (c)(1), (c)(2); (d)(1); (d)(2)+(6)+(7); (d)(3)+(4); (d)(5); (d)(7) possession","9, that makeup; (d)(3)+(4) negligent",count: right,
+21 U.S.C. 861,[count] 4 expected,(a)(1)+(a)(2); (a)(3); (d)(1); (f),4,count: right,
+18 U.S.C. 115,[count] 12 expected,per paragraph: assault; assault with intent to commit another felony; kidnapping+murder+conspiracies; attempted kidnapping; attempted murder; threats,"12, that makeup",count: right,Included the penalty step in 18 U.S.C. 1201(g).
+8 U.S.C. 1253,[count] 4 expected,"(a)(1)(A,B,D); (a)(1)(C); (b) willful; (b) knowing",4,count: right,

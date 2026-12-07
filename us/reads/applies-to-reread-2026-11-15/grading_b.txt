@@ -1,0 +1,14 @@
+A separate check covered 10 tiers drawn with seed 20261116. The reference answers were set before the GPT-6-Astra read on November 15.
+tier | expected limit | model answer | grade
+16 U.S.C. 693a t1 | lands: game sanctuaries and refuges in Ouachita NF | lands: same (16 U.S.C. 693) | right
+16 U.S.C. 707 t1 | none | when: only migratory bird species native to the U.S. (16 U.S.C. 703(b)(1)) | right (the provision imposes that limit)
+36 U.S.C. 509 t1 | when: during the inaugural period (501(2), 502(a)) | none | wrong (the input omitted the grant in section 502)
+30 U.S.C. 820 t3 | persons: mine operators | persons: operators (802(d)); excludes: orders in (a)(1)/815(c) decisions (optional); excludes: subchapter IV (820(l), real) | right
+49 U.S.C. 524 t1 | none | excludes: sections 31138, 31139 (optional, instrument scope) | right
+29 U.S.C. 1851 t1 | excludes: persons listed in 1803(a) | excludes: family business exemption (1803(a)(1)) only | partly right (limit found, list incomplete)
+12 U.S.C. 1786 t1 | none | none | right
+16 U.S.C. 606 t1 | lands: public mineral lands in the listed States and districts (604) | lands: same, two rows; excludes: railroad corporations (604, real) | right
+12 U.S.C. 1457 t1 | excludes: names in use 7/24/1970; excludes: the Corporation | both, plus statutory authorization (optional); persons: "Organizations" (the class addressed by this tier); lands: States, D.C., territories (1458) | right
+50 U.S.C. 3811 t1 | none | persons for clauses 1 and 2 (scoped; optional); when: indictment within five years (a limitations period, not a limit) | partly right (one error row)
+Tiers right 7/10, partly right 2/10, wrong 1/10. Required limits found 6 of 7 (one incomplete: 1851). Error rows 1 (3811 limitations period). Invented places 0.
+The statute limits section 509 to the inaugural period and section 1851 to the exceptions in 1803(a). The limitations period for section 3811 is outside this classification.

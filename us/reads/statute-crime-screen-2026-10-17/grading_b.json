@@ -1,0 +1,80 @@
+{
+ "n": 200,
+ "creates_crime_accuracy": 0.955,
+ "confusion_label_vs_pipeline": {
+  "no->no": 52,
+  "no->penalty_only": 1,
+  "penalty_only->no": 3,
+  "penalty_only->penalty_only": 15,
+  "penalty_only->yes": 4,
+  "yes->no": 1,
+  "yes->yes": 124
+ },
+ "yes_precision": 0.9688,
+ "yes_recall": 0.992,
+ "both_yes": 124,
+ "baker_exact": 104,
+ "baker_total_label": 280,
+ "baker_total_pipeline": 259,
+ "finer_exact": 97,
+ "finer_total_label": 617,
+ "finer_total_pipeline": 615,
+ "prison_exact": 121,
+ "prison_compared": 124,
+ "screen_check_non_candidates": {
+  "n": 40,
+  "labelled_yes": 1,
+  "pipeline_yes": 0,
+  "missed_yes": [
+   "40:6135"
+  ]
+ },
+ "errors": [
+  {
+   "id": "54:320105",
+   "label": "penalty_only",
+   "pipeline": "no"
+  },
+  {
+   "id": "33:1908",
+   "label": "penalty_only",
+   "pipeline": "yes"
+  },
+  {
+   "id": "21:2313",
+   "label": "penalty_only",
+   "pipeline": "no"
+  },
+  {
+   "id": "7:13a",
+   "label": "penalty_only",
+   "pipeline": "yes"
+  },
+  {
+   "id": "10:4754",
+   "label": "no",
+   "pipeline": "penalty_only"
+  },
+  {
+   "id": "15:6309",
+   "label": "penalty_only",
+   "pipeline": "yes"
+  },
+  {
+   "id": "50:1709",
+   "label": "penalty_only",
+   "pipeline": "no"
+  },
+  {
+   "id": "33:495",
+   "label": "penalty_only",
+   "pipeline": "yes"
+  },
+  {
+   "id": "40:6135",
+   "label": "yes",
+   "pipeline": "no"
+  }
+ ],
+ "labels_sha256": "144ce1e9ef5b56f5e13c347e8c8d7f87ffd68d0945ee345334768f029404a770"
+}

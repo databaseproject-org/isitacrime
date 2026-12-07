@@ -1,0 +1,23 @@
+For each of the 50 listed standards, use the publisher’s own page to record the price of the edition named by the regulation.
+
+The input lists each standard, its edition and its publisher. Use "designation_evidence", which quotes the rule, to identify the exact document and edition.
+
+Rules (strict):
+- Publisher sites only (asme.org, store.astm.org / astm.org, nfpa.org, api.org / apiwebstore.org, imo.org / IMO publishing, aar.org / its publications store, cganet.com, un.org / UN publications shop, eagle.org (ABS), icao.int / store.icao.int, iec.ch / webstore.iec.ch, nema.org, ampp.org (NACE), csagroup.org, itu.int, aatcc.org, tceq.texas.gov, tc.canada.ca, epa.gov, etc.). Never reseller sites (Techstreet, Document Center, GlobalSpec, ANSI webstore counts as a reseller unless it is the publisher), never search-engine snippets as the price source. You may use a web search only to find the publisher page URL.
+- No sign-ups, no logins, no purchases, no carts beyond viewing a product page, no forms. If a price is shown only after login, record that.
+- Where a site refuses automated reads (403, bot wall, empty JS shell), record read_status "site_refused" with the URL tried; do not retry that site more than twice in total and do not try to get around it.
+- The incorporated edition is often old (e.g. ASTM D1946-90). If the publisher no longer sells that edition, price the current edition and set is_incorporated_edition false, and say so in note. If the publisher states the incorporated edition is "historical" and sold, price that.
+- Record the non-member (list) price in USD when both member and non-member prices show; give the other in note. Prefer PDF/single-user digital; if only print, say so in format.
+- Some entries are free government documents (EPA, Transport Canada regulations, TCEQ methods): confirm free from the agency page if the page loads; read_status "free_from_publisher".
+- Do not guess. A price is recorded only if you read it on the page this session. If the same document appears twice in the list (e.g. two rows for ASME PTC 19.10-1981), read it once and fill both rows.
+
+Give one CSV row per input row using these fields in order.
+standard_id,rank,title,publisher,read_status,price_usd,price_kind,edition_priced,is_incorporated_edition,format,source_url,read_date,quote,note
+- read_status: price_read | free_from_publisher | no_price_shown | login_required | not_sold | site_refused | page_not_found | not_attempted
+- price_usd: number only (e.g. 525), empty if none read
+- price_kind: list | non_member | member_only_shown | empty
+- read_date: UTC date when you read the publisher’s page
+- quote: the price words as printed, under 15 words
+Use proper CSV quoting. Plain English in notes, no em dashes.
+
+Summarize the counts by read_status and list any publishers whose pages were inaccessible.

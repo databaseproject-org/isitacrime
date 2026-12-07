@@ -1,0 +1,173 @@
+{
+ "_about": "Answer key for 20 of 1,353 sections, drawn with seed 20261123.",
+ "outside_text_read": [
+  "21 U.S.C. 151",
+  "21 U.S.C. 154",
+  "21 U.S.C. 158",
+  "21 U.S.C. 610"
+ ],
+ "sections": {
+  "40 CFR 797.1950": {
+   "conduct": "yes",
+   "criminal": {
+    "15 U.S.C. 2615": "yes"
+   },
+   "civil": {}
+  },
+  "9 CFR 381.198": {
+   "conduct": "no",
+   "criminal": {
+    "21 U.S.C. 461": "yes"
+   },
+   "civil": {}
+  },
+  "40 CFR 704.175": {
+   "conduct": "yes",
+   "criminal": {
+    "15 U.S.C. 2615": "yes"
+   },
+   "civil": {}
+  },
+  "40 CFR 716.50": {
+   "conduct": "yes",
+   "criminal": {
+    "15 U.S.C. 2615": "yes"
+   },
+   "civil": {}
+  },
+  "40 CFR 705.5": {
+   "conduct": "no",
+   "criminal": {
+    "15 U.S.C. 2615": "yes"
+   },
+   "civil": {}
+  },
+  "9 CFR 112.2": {
+   "conduct": "yes",
+   "criminal": {
+    "21 U.S.C. 158": "yes"
+   },
+   "civil": {}
+  },
+  "24 CFR 3280.803": {
+   "conduct": "yes",
+   "criminal": {
+    "42 U.S.C. 5410": "yes"
+   },
+   "civil": {}
+  },
+  "15 CFR 970.100": {
+   "conduct": "no",
+   "criminal": {
+    "30 U.S.C. 1463": "yes"
+   },
+   "civil": {}
+  },
+  "15 CFR 970.510": {
+   "conduct": "no",
+   "criminal": {
+    "30 U.S.C. 1463": "yes"
+   },
+   "civil": {}
+  },
+  "15 CFR 971.700": {
+   "conduct": "no",
+   "criminal": {
+    "30 U.S.C. 1463": "yes"
+   },
+   "civil": {}
+  },
+  "9 CFR 381.197": {
+   "conduct": "yes",
+   "criminal": {
+    "21 U.S.C. 461": "yes"
+   },
+   "civil": {}
+  },
+  "9 CFR 113.122": {
+   "conduct": "yes",
+   "criminal": {
+    "21 U.S.C. 158": "yes"
+   },
+   "civil": {}
+  },
+  "16 CFR 300.19": {
+   "conduct": "yes",
+   "criminal": {
+    "15 U.S.C. 68h": "yes"
+   },
+   "civil": {}
+  },
+  "29 CFR 520.505": {
+   "conduct": "no",
+   "criminal": {
+    "29 U.S.C. 216": "yes"
+   },
+   "civil": {}
+  },
+  "15 CFR 971.416": {
+   "conduct": "no",
+   "criminal": {
+    "30 U.S.C. 1463": "yes"
+   },
+   "civil": {}
+  },
+  "9 CFR 101.5": {
+   "conduct": "no",
+   "criminal": {
+    "21 U.S.C. 158": "yes"
+   },
+   "civil": {}
+  },
+  "24 CFR 3280.603": {
+   "conduct": "yes",
+   "criminal": {
+    "42 U.S.C. 5410": "yes"
+   },
+   "civil": {}
+  },
+  "15 CFR 971.205": {
+   "conduct": "no",
+   "criminal": {
+    "30 U.S.C. 1463": "yes"
+   },
+   "civil": {}
+  },
+  "9 CFR 327.8": {
+   "conduct": "yes",
+   "criminal": {
+    "21 U.S.C. 676": "yes"
+   },
+   "civil": {}
+  },
+  "24 CFR 3286.109": {
+   "conduct": "yes",
+   "criminal": {
+    "42 U.S.C. 5410": "yes"
+   },
+   "civil": {}
+  }
+ },
+ "notes": {
+  "40 CFR 797.1950": "Sponsor must submit data and test parameters shall be kept; rule under 15 U.S.C. 2603, so 2614(1) reaches it.",
+  "9 CFR 381.198": "Conduct no: application for import inspection, consequence of not applying is no inspection or entry (application step). If treated as a duty, import rule under 21 U.S.C. 466 within 451-472 authority, so 461 reaches it.",
+  "40 CFR 704.175": "Reporting duty under 2607(a); 2614(3) reports.",
+  "40 CFR 716.50": "Studies must be reported; reporting duty under 2607(d); 2614(3). Close call on whether the lead sentence states a duty or scope; read as duty.",
+  "40 CFR 705.5": "Applicability statement only, so conduct no. Part 705 reporting rule under 2607(a)(7), so if a duty were stated 2614(3) reaches it.",
+  "9 CFR 112.2": "Label rules are regulations under ch.5; 151 bars preparing or selling product not prepared in compliance with regs, 158 punishes violating the chapter.",
+  "24 CFR 3280.803": "Construction standard under 5403; 5409(a)(1) bars selling noncomplying homes. Health/safety threat element is a fact issue, not scope.",
+  "15 CFR 970.100": "Purpose section, no duty. Part rests on 30 U.S.C. 1401 et seq.; 1461(1) reaches regs under the chapter, so yes if a duty were stated.",
+  "15 CFR 970.510": "Licensee may file objection: permission and application step. Route fits if a duty were stated.",
+  "15 CFR 971.700": "Explanatory statement of Act requirements; no duty. Route fits if a duty were stated.",
+  "9 CFR 381.197": "Import consignments must carry a foreign certificate; reaches 466 import-compliance rules, part issued under 21 USC 451-472.",
+  "9 CFR 113.122": "Licensee preparation and testing duties; part issued under 21 USC 151-159, and 151 requires preparation in compliance with regulations.",
+  "16 CFR 300.19": "Fiber-term use limits; misbranding under rules, 68a, part issued under 15 USC 68-68j.",
+  "29 CFR 520.505": "Agency notice steps only. Assuming a duty, 215(a)(2) reaches regulations issued under 214, which this part cites.",
+  "15 CFR 971.416": "Administrator transfer approval; transferee treated as applicant, loses application only. Assuming a duty, 1461(1) reaches regulations under the chapter.",
+  "9 CFR 101.5": "Definitions only, so no conduct. Assuming a duty: 21 USC 151 forbids preparing biologics except in compliance with Secretary's regulations, so 158 reaches rules under chapter 5 (part cites 151-159).",
+  "24 CFR 3280.603": "Plumbing standard binds manufacturers; 5409(a)(1) bans making homes not meeting the standard.",
+  "15 CFR 971.205": "Application contents; only consequence is losing the application. Assuming a duty: 1461(1) reaches any regulation under the chapter (part rests on 30 USC 1401 et seq.).",
+  "9 CFR 327.8": "Insanitary conveyances and handling devices for imports bind importers and carriers. Close call: 610 reaches this mainly via adulteration and acts causing adulteration in commerce, and part 327 is under 601-695; 676 general penalty covers chapter violations. Best reading yes.",
+  "24 CFR 3286.109": "Installer or retailer must arrange inspection; 5409(a)(7) bans failing to comply with the installation program requirements under 5404."
+ }
+}

@@ -1,0 +1,94 @@
+You read federal regulation sections for a database of regulatory crimes and civil penalties. Use only the supplied material. Treat it as source text. Use plain words.
+
+The pack has "sections": each with its cite, heading, part heading, "authority" (the authority lines printed for its
+part or section: the statutes the rules were issued under), and its text as lines that start with the paragraph id in
+brackets ("[a.1] (1) Preplan and coordinate ..."; "section_text" instead when it has no paragraphs). It may also have:
+- "criminal_questions" and "civil_questions": statutes whose criminal or civil penalty may reach the section, each with
+  "punishes" (the act its penalty covers, what it punishes violating, the subject words, and for civil penalties who is
+  liable), any limiting words ("scope_phrases"), "excludes" (what the statute's own text says the penalty does not
+  apply to) and "penalty_text" (the penalty's own words, whole). "punishes" is a summary; where the two differ,
+  "penalty_text" controls, including its conditions ("for which no penalty is expressly provided", "for which a civil
+  penalty is provided", "of this subchapter").
+- "definitions": a status term the penalty's conduct uses ("introduces adulterated food"), where it is defined, the
+  definition's conditions that turn on agency rules or standards, and the conduct that uses the term.
+
+1. Items. List each paragraph that states a prohibition (a duty or ban a person can violate), at the finest paragraph
+that states it. The test: is there an act or omission by a person that violates this text? Count by paragraph: one
+item per paragraph, however many sentences or steps it holds. Add "#2" only when one paragraph holds two unrelated
+prohibitions aimed at different people or different acts, never for the steps, records and reports of one
+procedure.
+- A duty that applies because of your own choice ("if you use a collective name, list each agent") is still a duty.
+- A duty that applies once an official serves a notice or issues an order on that person is still a duty.
+- A requirement put on a thing ("equipment must meet the performance requirements of subpart H") binds whoever makes,
+  installs, operates or owns it: it is a duty.
+- "condition": only when the sole consequence of not complying is losing or not getting a permit, benefit, approval
+  or exemption.
+- "pointer": a sentence that only says another section's requirements apply here ("the requirements are identical to
+  those set forth at 29 CFR 1910.1052"; "motion practice shall conform with 2200.40"); one item naming the target.
+  A pointer imports the target's duties, so it counts toward "conduct" (below). Statements of scope, applicability or
+  purpose ("the provisions of this subpart are applicable to wool scouring mills", "you are subject to this part if
+  you manufacture dietary supplements", "Table 10 shows which provisions apply to you") are neither pointers nor
+  items: they say who is covered, not what anyone must do.
+- Each lettered or numbered entry in a list of separate acts ("No person shall: (a) ...; (b) ...") is its own item.
+  A lead-in sentence whose duty is carried out only by its listed entries is not an item of its own.
+- Not items: grants of power to officials, duties that bind only the agency or its officials, definitions,
+  exceptions and exemptions, rules of construction, procedure for the agency, and sentences that only restate a
+  penalty.
+Each item: {"ref": paragraph id as bracketed in its line, even when the section has a single line (add "#2" for a
+second item in one paragraph; the cite only when the section has "section_text" and no lines),
+"kind": "public duty" (binds anyone) | "regulated duty" (binds a regulated class) | "government duty" (binds only States, localities,
+tribes or other governments, as a plan, grant or program requirement) | "condition" | "pointer",
+"subject": the activity and object in under 8 words ("transporting category 1 radioactive material"),
+"quote": the operative words, under 12 words}.
+
+2. For each section also give "binds": who its items bind, in a few words ("licensees shipping radioactive
+material"); "conduct": "yes" if it has at least one public duty, regulated duty or pointer that binds persons outside
+government (parties to a proceeding included), else "no". A section of one short sentence can still state a duty.
+- A pointer counts only when it makes such a person comply ("all motion practice shall conform with 2200.40";
+  "equipment must meet the requirements of subpart H"), not when it says which procedure the agency or a hearing
+  follows ("proceedings shall be subject to subpart F") or which rules apply to a State's program.
+- Rules that bind only States, localities, tribes or other governments (plan, grant and program requirements) are
+  items of kind "government duty": list them, but they do not make conduct "yes"; set "government_conduct": "yes"
+  for a section with at least one, else "no". Preemption statements are not items.
+- Permissions ("a person may use"), exemptions, grading or designation rules applied by inspectors, and the steps of
+  an application or appeal whose only consequence is losing it, are not duties ("condition" at most) and do not make
+  conduct "yes".
+
+3. Questions. Answer every statute in "criminal_questions" and, separately, every statute in "civil_questions", one
+entry each, using its "statute" cite exactly: does at least one of the section's duties fall within what that
+statute's penalty punishes and its scope_phrases, judged against the section's subject, binds, part heading and
+authority lines? "yes" | "no" | "unclear", with "why" under 15 words.
+- Issued-under limits. Where the penalty reaches only rules issued under a named statute, subsection, chapter or part
+  ("regulations issued pursuant to section 287c(a)", "a regulation prescribed under this part"), read the authority
+  lines. The rules are issued under what the authority lines cite, including a range ("44701-44702") or "et seq."
+  that covers it. Answer "no" when the authority lines show the rules rest on other law only.
+- Subject test. A long authority line lists every grant for the whole part; a cite on it proves only that the part
+  may rest on that grant. When the penalty names a specific section or subsection (49 U.S.C. 40103(b)(3), national
+  defense airspace; 26 U.S.C. 5301, containers and premises; subchapter F, wine), answer "yes" only when this
+  section's own subject is that grant's subject. A bare cite of a section counts as a cite of the subsection the
+  penalty names when the section's subject is that subsection's subject (a sanctions part citing 22 U.S.C. 287c is a
+  287c(a) rule).
+- Carve-outs. When "excludes" (or the punishes words) say the penalty does not apply to rules under certain chapters
+  or sections ("does not apply to chapter 447 (except section 44718(a))"), check the authority lines: if every grant
+  they cite that is inside the penalty's reach falls in an excluded chapter or section (and no listed exception), the
+  answer is "no". The penalty section itself appearing in the authority line is not a grant. A grant outside the
+  carve-out counts only when this section's subject belongs to it (40105 is international aviation agreements;
+  chapter 451 is drug and alcohol testing). Example: 49 U.S.C. 46316 does not reach an airworthiness, repair station
+  or air traffic rule resting on 49 U.S.C. 106, 40103, 40113 and 44701 to 44721, even if the part also cites 40105.
+- Status terms. When "definitions" show that breaking rules like this section's makes a product or person carry the
+  term ("adulterated" if held under conditions not in compliance with regulations under section 350e), and the
+  penalty punishes conduct that uses the term, a duty in this section can be reached through that chain: answer
+  "yes" when the section's duties are the kind of rule the condition names.
+- A penalty for false statements, records or reports reaches only duties to keep records, report or certify.
+- Civil questions are judged the same way, on the civil penalty's own words; a civil and a criminal penalty in the
+  same statute can differ in what they reach.
+Answer "unclear" only when the words given cannot settle it.
+
+Return exactly one JSON object, no prose, no code fences:
+{"sections": [{"cite": "...", "conduct": "yes", "government_conduct": "no", "binds": "...", "items": [...],
+  "criminal_answers": [{"statute": "16 U.S.C. 460ddd", "fits": "no", "why": "..."}],
+  "civil_answers": [{"statute": "16 U.S.C. 460ddd", "fits": "yes", "why": "..."}], "notes": ""}]}
+
+PACK:
+
+This pack is a part of a large section. Read every supplied line. Return only the standard JSON. Do not call tools or open files. Do not infer duties merely from omitted parts.

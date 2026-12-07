@@ -1,0 +1,41 @@
+# Agency enforcement action definitions
+
+Goal: for each enforcement instrument (action type) in your list, find the AGENCY'S OWN definition of that instrument, quoted verbatim, from an official U.S. government source, and record it in a JSON file. This feeds a lookup table that classifies 11.3 million agency enforcement records into tiers (inspection_finding, warning, administrative_order, administrative_penalty, civil_judicial, criminal, exclusion_debarment, other). The quote is what lets a reader check the tier, so it must say what the instrument IS (who issues it, whether it imposes money, an order, or only a finding, whether a court is involved).
+
+## Sources, in order of preference
+1. The agency's own data dictionary / glossary / field definitions for the dataset (e.g. ECHO data download summaries, MSHA Open Government data definition files, DOL enforcedata data dictionary, FDA Data Dashboard glossary, FEC API docs, orders.fdic.gov help).
+2. The agency's enforcement manual or policy (OSHA Field Operations Manual, NRC Enforcement Policy, FSIS directives, EPA penalty policies, CFTC/SEC enforcement manuals, OCC/FRB enforcement action pages).
+3. The regulation that creates the instrument, from eCFR (https://www.ecfr.gov, API at https://www.ecfr.gov/api/versioner/v1/... or https://www.ecfr.gov/api/renderer/v1/...), or the statute from https://uscode.house.gov.
+Only official .gov (or .mil) hosts. Federal Register (federalregister.gov) and govinfo.gov count as official.
+
+## Fetch rules (strict)
+- When fetching from the publisher, use the User-Agent `Mozilla/5.0 (compatible; research-fetch/1.0)` without personal identifiers in requests.
+- If a host answers 403, 429, a captcha, or a bot wall: do NOT retry with another UA, a proxy, the Internet Archive, a cache, or any other workaround. Record the block (host, URL, status) and try a DIFFERENT official source for the same definition (usually eCFR or govinfo). If none, record found=false.
+- Copy quotes from the source document itself.
+- Save the source document with a descriptive name. For PDFs, also save the extracted text.
+- Limit requests to about one per second per host. Avoid crawling.
+
+## What to record
+Save the definitions as a JSON list, one object per key in your list (every key must appear, even if not found):
+```
+{"key": "msha:citation",
+ "agency": "MSHA",
+ "term": "the agency's own name for the instrument, as printed in the source",
+ "found": true,
+ "quote": "verbatim text from the saved file, ideally 1-3 sentences, max about 80 words; may join two short passages with ' ... '",
+ "url": "exact URL fetched",
+ "document": "document title and section/field/page (e.g. 'Violations data set definition file, field VIOLATION_TYPE_CD' or '30 CFR 100.2')",
+ "raw_file": "raw/<file>",
+ "who_issues": "agency | court | agency then court | n/a",
+ "imposes": "money | order | finding only | ban | charge only (no sanction yet) | none | mixed",
+ "court_involved": "yes | no | sometimes",
+ "note": "anything that bears on the tier: e.g. 'a citation carries a proposed penalty assessed separately'; or why not found and what was checked (URLs, statuses)"}
+```
+- Copy each quote exactly from the source text. Whitespace may differ. Leave typos as printed and use ' ... ' between separate passages.
+- If the source defines a code (e.g. 'OAI = Official Action Indicated'), quote the code line and the definition line.
+- If several keys share one definition, repeat the quote per key.
+- found=false needs a note naming what you checked.
+- No em dashes in your own text (notes). Quotes stay verbatim.
+
+## Summary
+Alongside the JSON, give counts for definitions found, unavailable and blocked. List the hosts that refused access and any instruments whose definitions conflict with the supplied classification.

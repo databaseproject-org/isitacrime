@@ -1,0 +1,4785 @@
+{
+ "rule": "Use the answer when the grading readers agree. Review disagreements against the legal text.",
+ "scores": {
+  "samples 1 to 5 civil": {
+   "tp": 8,
+   "fp": 3,
+   "fn": 1,
+   "tn": 40,
+   "precision": 0.727,
+   "precision 95%": [
+    0.434,
+    0.903
+   ],
+   "recall": 0.889,
+   "recall 95%": [
+    0.565,
+    0.98
+   ]
+  },
+  "samples 1 to 5 criminal": {
+   "tp": 19,
+   "fp": 5,
+   "fn": 4,
+   "tn": 78,
+   "precision": 0.792,
+   "precision 95%": [
+    0.595,
+    0.908
+   ],
+   "recall": 0.826,
+   "recall 95%": [
+    0.629,
+    0.93
+   ]
+  },
+  "samples 1 to 21 civil": {
+   "tp": 80,
+   "fp": 14,
+   "fn": 5,
+   "tn": 198,
+   "precision": 0.851,
+   "precision 95%": [
+    0.765,
+    0.909
+   ],
+   "recall": 0.941,
+   "recall 95%": [
+    0.87,
+    0.975
+   ]
+  },
+  "samples 1 to 21 criminal": {
+   "tp": 65,
+   "fp": 11,
+   "fn": 6,
+   "tn": 216,
+   "precision": 0.855,
+   "precision 95%": [
+    0.759,
+    0.917
+   ],
+   "recall": 0.915,
+   "recall 95%": [
+    0.828,
+    0.961
+   ]
+  },
+  "samples 6 to 21 civil": {
+   "tp": 72,
+   "fp": 11,
+   "fn": 4,
+   "tn": 158,
+   "precision": 0.867,
+   "precision 95%": [
+    0.778,
+    0.924
+   ],
+   "recall": 0.947,
+   "recall 95%": [
+    0.872,
+    0.979
+   ]
+  },
+  "samples 6 to 21 criminal": {
+   "tp": 46,
+   "fp": 6,
+   "fn": 2,
+   "tn": 138,
+   "precision": 0.885,
+   "precision 95%": [
+    0.77,
+    0.946
+   ],
+   "recall": 0.958,
+   "recall 95%": [
+    0.86,
+    0.988
+   ]
+  }
+ },
+ "disputed pairs: which source the adjudication agreed with": {
+  "civil": {
+   "reader right": 8,
+   "claude right": 7,
+   "astra wrong": 7,
+   "sol wrong": 8,
+   "reader wrong": 19,
+   "claude wrong": 4,
+   "astra right": 20,
+   "sol right": 19
+  },
+  "criminal": {
+   "reader wrong": 17,
+   "claude wrong": 5,
+   "astra wrong": 13,
+   "sol right": 21,
+   "claude right": 12,
+   "astra right": 14,
+   "reader right": 10,
+   "sol wrong": 6
+  }
+ },
+ "stop rule": {
+  "precision": 0.855,
+  "interval": [
+   0.759,
+   0.917
+  ],
+  "stop": false
+ },
+ "pairs": [
+  {
+   "id": "sample 1|37 CFR 5.11|criminal|22 U.S.C. 2778",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|criminal|42 U.S.C. 2273",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|22 U.S.C. 2778",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|22 U.S.C. 2779a",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "(a) and (d) bar foreign filing without a license, but the 2779a penalty is given 'In the enforcement of this section' and capped 'for each violation of this section', the offset incentive-payment ban, which foreign patent filing does not touch.",
+    "which_source_right": [
+     "reader",
+     "claude"
+    ]
+   }
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|22 U.S.C. 2780",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "The 2780 civil penalty is 'In the enforcement of this section' (munitions transactions with terrorism-supporting countries) and capped per 'violation of this section'; a foreign-filing license rule is not that subject.",
+    "which_source_right": [
+     "reader",
+     "claude"
+    ]
+   }
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|42 U.S.C. 2114",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|42 U.S.C. 2167",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|42 U.S.C. 2168",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|42 U.S.C. 2210h",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|42 U.S.C. 2282",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "2282 clause (2) reaches anyone who 'violates any provision of section 2077'; 5.11(c) requires compliance with 10 CFR part 810 (the 2077(b) bar on unauthorized assistance) for technical data exported for foreign filing, and the part authority cites 42 U.S.C. 2011 et seq. and the 10 CFR 810.7 delegation. Close call: the penalty is imposed by the Commission while 810 is DOE's.",
+    "which_source_right": [
+     "astra"
+    ]
+   }
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|42 U.S.C. 2282b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|37 CFR 5.11|civil|42 U.S.C. 2282c",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|29 CFR 1917.153|criminal|29 U.S.C. 666",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 1|29 CFR 1917.153|criminal|33 U.S.C. 941",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 1|29 CFR 1917.153|civil|29 U.S.C. 666",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 1|42 CFR 84.89|criminal|29 U.S.C. 666",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Part 84 sets criteria for NIOSH approval of respirators; the weight limit's only consequence is that a heavier apparatus is not approved, so it is a condition. Assuming a duty, 666 reaches regulations prescribed under the OSH Act, which the authority line cites (29 U.S.C. 651 et seq.).",
+    "which_source_right": [
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 1|42 CFR 84.89|criminal|30 U.S.C. 820",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "no",
+    "reason": "Approval condition, not a duty. 820 punishes an operator's violation of a 'mandatory health or safety standard'; a device approval specification binds no mine operator and is not such a standard despite the 811 and 842(h) cites.",
+    "which_source_right": [
+     "claude",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 1|42 CFR 84.89|civil|29 U.S.C. 666",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Approval condition, not a duty; assuming one, the civil clause reaches employer violations of 'regulations prescribed pursuant to this chapter' and the part rests on 29 U.S.C. 651 et seq.",
+    "which_source_right": [
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 1|42 CFR 84.89|civil|30 U.S.C. 820",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "no",
+    "reason": "Approval condition, not a duty; 820(a) civil penalties fall on the 'operator of a coal or other mine' for violating mandatory standards, which a respirator approval criterion is not.",
+    "which_source_right": [
+     "claude",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 1|30 CFR 7.43|criminal|30 U.S.C. 820",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|30 CFR 7.43|civil|30 U.S.C. 820",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|20 CFR 345.122|criminal|45 U.S.C. 359",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|27 CFR 447.44|criminal|22 U.S.C. 2778",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 1|29 CFR 1919.80|criminal|29 U.S.C. 666",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 1|29 CFR 1919.80|criminal|33 U.S.C. 941",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 1|29 CFR 1919.80|civil|29 U.S.C. 666",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 1|49 CFR 399.203|criminal|49 U.S.C. 521",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|49 CFR 399.203|criminal|49 U.S.C. 524",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|49 CFR 399.203|criminal|49 U.S.C. 526",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|49 CFR 399.203|civil|49 U.S.C. 521",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|28 CFR 540.41|criminal|18 U.S.C. 1791",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|28 CFR 540.41|criminal|5 U.S.C. 552a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 1|21 CFR 1312.45|criminal|21 U.S.C. 842",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 110.60|criminal|46 U.S.C. 70036",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 110.60|civil|33 U.S.C. 2072",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 110.60|civil|46 U.S.C. 70006",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 110.60|civil|46 U.S.C. 70036",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 19.359|criminal|19 U.S.C. 81s",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 19.359|criminal|26 U.S.C. 5603",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 19.359|criminal|26 U.S.C. 5606",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 19.359|criminal|26 U.S.C. 5661",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 19.359|criminal|26 U.S.C. 5674",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 19.359|criminal|26 U.S.C. 5687",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 19.359|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 19.359|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 19.359|civil|19 U.S.C. 81s",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.101|criminal|19 U.S.C. 81s",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.101|criminal|26 U.S.C. 5603",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.101|criminal|26 U.S.C. 5606",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.101|criminal|26 U.S.C. 5661",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.101|criminal|26 U.S.C. 5674",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.101|criminal|26 U.S.C. 5687",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "Each package 'shall be marked with the word EXPORT ... prior to its removal'; 5604 punishes emptying, removing or altering marks but not failing to apply one, and 5601 punishes unauthorized removal, so no specific chapter 51 penalty covers this and the 5687 residual applies.",
+    "which_source_right": [
+     "claude",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 2|27 CFR 28.101|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.101|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.101|civil|19 U.S.C. 81s",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|10 CFR 26.151|criminal|42 U.S.C. 2273",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|10 CFR 26.151|civil|42 U.S.C. 2282",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|10 CFR 26.151|civil|42 U.S.C. 2282b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 154.520|criminal|46 U.S.C. 70036",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 2|33 CFR 154.520|civil|33 U.S.C. 1321",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 2|33 CFR 154.520|civil|46 U.S.C. 70036",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 2|46 CFR 91.50-1|criminal|46 U.S.C. 70036",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 2|46 CFR 91.50-1|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|46 CFR 91.50-1|civil|46 U.S.C. 3318",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 2|46 CFR 91.50-1|civil|46 U.S.C. 70036",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 2|46 CFR 91.50-1|civil|46 U.S.C. 70119",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|46 CFR 91.50-1|civil|46 U.S.C. 70120",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|46 CFR 91.50-1|civil|49 U.S.C. 114",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.127|criminal|19 U.S.C. 81s",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.127|criminal|26 U.S.C. 5603",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.127|criminal|26 U.S.C. 5606",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.127|criminal|26 U.S.C. 5661",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "tp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "The sentence makes 'the provisions of subpart O ... shall be applicable' to in-transit wine losses, a pointer importing loss reporting and tax liability duties on the exporter; the inline authority 26 U.S.C. 5370 and 5371 is subchapter F, so 5661 reaches it.",
+    "which_source_right": [
+     "reader",
+     "claude",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 2|27 CFR 28.127|criminal|26 U.S.C. 5674",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.127|criminal|26 U.S.C. 5687",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|27 CFR 28.127|criminal|26 U.S.C. 7203",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "Pointer imports subpart O loss duties, including paying tax on unremitted losses and reporting losses; 7203 reaches willful failure to pay tax or supply information required by title 26 regulations.",
+    "which_source_right": [
+     "claude",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 2|27 CFR 28.127|criminal|26 U.S.C. 7206",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "Pointer imports subpart O loss notices and claims, documents required by internal revenue regulations whose false execution 7206 punishes.",
+    "which_source_right": [
+     "claude",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 2|27 CFR 28.127|civil|19 U.S.C. 81s",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|10 CFR 51.62|criminal|42 U.S.C. 2273",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|10 CFR 51.62|civil|42 U.S.C. 2282b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 127.009|criminal|33 U.S.C. 1514",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 127.009|criminal|46 U.S.C. 70036",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 127.009|civil|33 U.S.C. 1514",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 127.009|civil|46 U.S.C. 70036",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 127.009|civil|46 U.S.C. 70119",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|33 CFR 127.009|civil|46 U.S.C. 70120",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|10 CFR 2.602|criminal|42 U.S.C. 2273",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|10 CFR 2.602|civil|42 U.S.C. 2282",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 2|10 CFR 2.602|civil|42 U.S.C. 2282b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 960.4-1|criminal|42 U.S.C. 2273",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 960.4-1|civil|42 U.S.C. 2114",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 960.4-1|civil|42 U.S.C. 2167",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 960.4-1|civil|42 U.S.C. 2168",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 960.4-1|civil|42 U.S.C. 2210h",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 960.4-1|civil|42 U.S.C. 2282",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 960.4-1|civil|42 U.S.C. 2282b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 960.4-1|civil|42 U.S.C. 2282c",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|22 CFR 51.42|criminal|18 U.S.C. 1542",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|22 CFR 51.42|criminal|18 U.S.C. 1544",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|22 CFR 51.42|criminal|18 U.S.C. 1546",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|22 CFR 51.42|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|22 CFR 51.42|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|20 CFR 655.605|criminal|18 U.S.C. 1546",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "The section sets the Administrator's investigation procedure and an optional complaint ('may file'); employer obligations appear only as findings to be made. If it held a duty, it would be the truthful attestation under 8 U.S.C. 1288(c), within 1546(a)'s false statement in a 'document required by the immigration laws or regulations'.",
+    "which_source_right": [
+     "claude",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 3|10 CFR 835.1301|criminal|42 U.S.C. 2273",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 3|10 CFR 835.1301|civil|42 U.S.C. 2282a",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 3|10 CFR 835.1301|civil|42 U.S.C. 2282b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 95.29|criminal|42 U.S.C. 2273",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 3|10 CFR 95.29|civil|42 U.S.C. 2282b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|6 CFR 115.116|criminal|18 U.S.C. 1546",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|6 CFR 115.116|criminal|5 U.S.C. 552a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|6 CFR 115.116|criminal|8 U.S.C. 1253",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|6 CFR 115.116|civil|8 U.S.C. 1224",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|22 CFR 41.11|criminal|18 U.S.C. 1546",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|8 CFR 1244.10|criminal|18 U.S.C. 1546",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|50 CFR 300.24|criminal|16 U.S.C. 957",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 3|50 CFR 300.24|civil|16 U.S.C. 957",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "'It is unlawful for any person or vessel ... to' states many bans, so conduct is yes. But 957's only sanctions are that a violator 'shall be fined', criminal fines with forfeiture; 957 states no civil penalty (enforcement is cross-referenced to 1826g), so the civil route fails.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 3|10 CFR 820.31|criminal|42 U.S.C. 2273",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 3|10 CFR 820.31|civil|42 U.S.C. 2282b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|26 CFR 1.904-4|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|26 CFR 1.904-4|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|26 CFR 1.338-6|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|26 CFR 1.338-6|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "Taxpayers must allocate ADSP and AGUB as prescribed and 'cannot exceed the fair market value', but 7206 reaches only falsely executing a 'document required' by a regulation; the section imposes no document duty, and the (c)(5)(iv) return position is only the manner of an optional election.",
+    "which_source_right": [
+     "reader",
+     "claude",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 4|26 CFR 1.413-2|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|26 CFR 1.413-2|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|29 CFR 503.51|criminal|18 U.S.C. 1546",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|20 CFR 404.2035|criminal|42 U.S.C. 408",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|26 CFR 1.382-8|criminal|26 U.S.C. 7203",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 4|26 CFR 1.382-8|criminal|26 U.S.C. 7206",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 4|26 CFR 1.471-2|criminal|26 U.S.C. 7203",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 4|26 CFR 1.471-2|criminal|26 U.S.C. 7206",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "tp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "Paragraphs (c) and (e) require the taxpayer to maintain disposition records and record and preserve inventories; 7206(3) reaches fraudulent execution of any 'entry, or other document required ... by any regulation made in pursuance' of the internal revenue laws, which covers a required inventory record (close: the bond/permit/entry list could be read narrowly).",
+    "which_source_right": [
+     "reader",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 4|32 CFR 552.18|criminal|10 U.S.C. 987",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|32 CFR 552.18|criminal|15 U.S.C. 1611",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|32 CFR 552.18|criminal|18 U.S.C. 1382",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 4|32 CFR 552.18|criminal|50 U.S.C. 797",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "(f)(4) bars guide dogs from working-dog kennels, (k)(2) limits labor representatives' activities on the installation, and (n) bars drivers from picking up hitchhikers; 797 reaches regulations 'relating to ... unsatisfactory conditions on such property, or the ingress thereto', and the part cites 797. Close call: hitchhiking alone is personal safety.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 4|20 CFR 416.1565|criminal|42 U.S.C. 408",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 4|20 CFR 404.1510|criminal|42 U.S.C. 408",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|26 CFR 301.7623-4|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Every operative sentence binds the Whistleblower Office or IRS ('will pay', 'will analyze'); (d)(3)'s notarized allocation agreement is an option for a different split and (d)(5) only states that awards are 'subject to current Federal tax reporting' rules. Assuming a reporting duty, a title 26 regulation is within 7203.",
+    "which_source_right": [
+     "claude",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 5|26 CFR 301.7623-4|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "No duty binds a person outside government (agency award computation, optional allocation agreement, tax-applicability statement). Assuming a required document, 7206 reaches documents 'required ... by any regulation made in pursuance' of the internal revenue laws.",
+    "which_source_right": [
+     "claude",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 5|26 CFR 36.3121(l)(8)-1|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|26 CFR 36.3121(l)(8)-1|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|39 CFR 913.3|criminal|18 U.S.C. 1711",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|39 CFR 913.3|criminal|18 U.S.C. 1712",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|39 CFR 913.3|criminal|18 U.S.C. 1721",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|26 CFR 1.1091-2|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|26 CFR 1.1091-2|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|26 CFR 55.6065-1|criminal|26 U.S.C. 7203",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 5|26 CFR 55.6065-1|criminal|26 U.S.C. 7206",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 5|5 CFR 7001.102|criminal|18 U.S.C. 1711",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|5 CFR 7001.102|criminal|18 U.S.C. 1712",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|5 CFR 7001.102|criminal|18 U.S.C. 1721",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|26 CFR 25.2515-2|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|26 CFR 25.2515-2|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|26 CFR 1.960-7|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|26 CFR 1.960-7|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|39 CFR 965.2|criminal|18 U.S.C. 1711",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|39 CFR 965.2|criminal|18 U.S.C. 1712",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|39 CFR 965.2|criminal|18 U.S.C. 1721",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|29 CFR 2530.204-4|criminal|26 U.S.C. 7203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 5|29 CFR 2530.204-4|criminal|26 U.S.C. 7206",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|criminal|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|criminal|42 U.S.C. 300gg-15",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|criminal|42 U.S.C. 300h-2",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|criminal|42 U.S.C. 6928",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|15 U.S.C. 2647",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|33 U.S.C. 1321",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|33 U.S.C. 1322",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|42 U.S.C. 300g-3",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|42 U.S.C. 300gg-22",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|42 U.S.C. 300h-2",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|42 U.S.C. 6991e",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|42 U.S.C. 6992d",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 35.360|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|23 CFR 450.100|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|23 CFR 450.100|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|23 CFR 450.100|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|23 CFR 450.100|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 52.540|criminal|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 6|40 CFR 52.540|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 6|40 CFR 52.540|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 52.540|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|31 CFR 590.311|criminal|50 U.S.C. 1705",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|31 CFR 590.311|criminal|50 U.S.C. 4819",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|31 CFR 555.106|criminal|50 U.S.C. 1705",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|31 CFR 555.106|criminal|50 U.S.C. 4819",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 51.912|criminal|42 U.S.C. 7412",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 51.912|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 51.912|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 51.912|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 51.912|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 52.1321|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 52.1321|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 52.1321|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|40 CFR 52.1321|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|14 CFR 1216.503|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|14 CFR 1216.503|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|31 CFR 550.309|criminal|50 U.S.C. 1705",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|31 CFR 550.309|criminal|50 U.S.C. 4819",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|31 CFR 528.509|criminal|50 U.S.C. 1705",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 6|31 CFR 528.509|criminal|50 U.S.C. 4819",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 61.64|criminal|42 U.S.C. 7412",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 61.64|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 61.64|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 61.64|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.95|criminal|42 U.S.C. 7412",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.95|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.95|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.95|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.95|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 62.14425|criminal|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 62.14425|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 62.14425|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 62.14425|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 62.15150|criminal|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 62.15150|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 62.15150|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 62.15150|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 62.9660|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 62.9660|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 62.9660|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 62.9660|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 65.100|criminal|42 U.S.C. 7412",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 65.100|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 65.100|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 65.100|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 65.100|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 60.1065|criminal|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 60.1065|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 60.1065|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 60.1065|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.9910|criminal|42 U.S.C. 7412",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.9910|criminal|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 63.9910|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 63.9910|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.9910|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.1457|criminal|42 U.S.C. 7412",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.1457|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.1457|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.1457|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 63.1457|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 60.5990|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 60.5990|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 7|40 CFR 60.5990|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 7|40 CFR 60.5990|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 98.2|criminal|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 8|40 CFR 98.2|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 8|40 CFR 98.2|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 98.2|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1054.240|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1054.240|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1054.240|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1054.240|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 230.21|criminal|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 230.21|civil|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 230.21|civil|33 U.S.C. 1321",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 230.21|civil|33 U.S.C. 1322",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1042.915|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "The pointer imports 40 CFR 1068.10, which only tells a submitter how to claim confidential treatment (mark it or lose the protection), a condition of a benefit rather than a duty. If it were a duty, it attaches to documents filed under the Act, within 7413(c)(2)(A).",
+    "which_source_right": []
+   }
+  },
+  {
+   "id": "sample 8|40 CFR 1042.915|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1042.915|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1042.915|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 82.106|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 8|40 CFR 73.10|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 73.10|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 8|40 CFR 86.090-5|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 86.090-5|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "Manufacturers 'shall' certify, test and design emission controls, but these are subchapter II mobile source rules; 7413(b)(2) and (d)(1)(B) reach requirements of subchapters I, III, IV-A, V and VI and 7603 only, and mobile source violations are penalized under 7524.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 8|40 CFR 86.090-5|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 86.090-5|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1054.655|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1054.655|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1054.655|civil|42 U.S.C. 7511b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1054.655|civil|42 U.S.C. 7545",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 1090.1610|criminal|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 8|40 CFR 1090.1610|civil|42 U.S.C. 7413",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 8|40 CFR 1090.1610|civil|42 U.S.C. 7545",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 8|40 CFR 81.81|criminal|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 8|40 CFR 81.81|civil|42 U.S.C. 7413",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|40 CFR 410.53|criminal|33 U.S.C. 1319",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|40 CFR 410.53|civil|33 U.S.C. 1319",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|40 CFR 410.95|criminal|33 U.S.C. 1319",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|40 CFR 410.95|civil|33 U.S.C. 1319",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|40 CFR 415.61|criminal|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "The section only defines terms and says part 401 definitions and methods of analysis 'shall apply to this subpart', a rule of construction, not a duty; assuming a duty, subpart F effluent limits rest on 1311, 1316 and 1317, all within 1319(c).",
+    "which_source_right": [
+     "claude",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 9|40 CFR 415.61|civil|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Definitions only ('For the purpose of this subpart'); assuming a duty, a violation of 1311/1316/1317 limits is within 1319(d).",
+    "which_source_right": [
+     "claude",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 9|46 CFR 25.25-15|criminal|33 U.S.C. 1908",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|46 CFR 25.25-15|criminal|46 U.S.C. 4311",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "PFDs 'carried on a vessel must have' approved retroreflective material binds owners and operators, but 4311(a) punishes only 'willfully operating a recreational vessel'; subpart 25.25 lifesaving rules are uninspected commercial vessel rules resting on chapter 41 (recreational PFD carriage is in 33 CFR 175), and a 4302 cite on the part proves only that other part 25 subparts rest on it (close).",
+    "which_source_right": [
+     "reader"
+    ]
+   }
+  },
+  {
+   "id": "sample 9|46 CFR 25.25-15|civil|33 U.S.C. 1908",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|46 CFR 25.25-15|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|46 CFR 25.25-15|civil|46 U.S.C. 3318",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|46 CFR 25.25-15|civil|46 U.S.C. 4106",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|46 CFR 25.25-15|civil|46 U.S.C. 4311",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "Chapter 43 applies to recreational vessels and associated equipment (46 U.S.C. 4301); this subpart's retroreflective rule is a commercial uninspected vessel requirement under 4102, not a regulation prescribed under chapter 43, so 4311(d) does not reach it (close).",
+    "which_source_right": [
+     "reader"
+    ]
+   }
+  },
+  {
+   "id": "sample 9|40 CFR 256.30|criminal|42 U.S.C. 6928",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|40 CFR 426.102|criminal|33 U.S.C. 1319",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|40 CFR 426.102|civil|33 U.S.C. 1319",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|40 CFR 432.60|criminal|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|40 CFR 432.60|civil|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|40 CFR 426.70|criminal|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|40 CFR 426.70|civil|33 U.S.C. 1319",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|33 CFR 157.206|criminal|33 U.S.C. 1908",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|33 CFR 157.206|criminal|46 U.S.C. 3718",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|33 CFR 157.206|civil|33 U.S.C. 1908",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|33 CFR 157.206|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|33 CFR 157.206|civil|46 U.S.C. 3318",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 9|33 CFR 157.206|civil|46 U.S.C. 3718",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 9|40 CFR 262.230|criminal|42 U.S.C. 6928",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.418|criminal|49 U.S.C. 46306",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.418|criminal|49 U.S.C. 46307",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.418|criminal|49 U.S.C. 46315",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.418|civil|49 U.S.C. 46301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 10|14 CFR 121.125|criminal|49 U.S.C. 46306",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.125|criminal|49 U.S.C. 46307",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.125|criminal|49 U.S.C. 46315",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.125|civil|49 U.S.C. 46301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 10|14 CFR 107.145|criminal|49 U.S.C. 46306",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 107.145|criminal|49 U.S.C. 46307",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 107.145|criminal|49 U.S.C. 46315",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 107.145|civil|49 U.S.C. 46301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 10|14 CFR 121.665|criminal|49 U.S.C. 46306",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.665|criminal|49 U.S.C. 46307",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.665|criminal|49 U.S.C. 46315",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 121.665|civil|49 U.S.C. 46301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 10|14 CFR 29.1333|criminal|49 U.S.C. 46306",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 29.1333|criminal|49 U.S.C. 46315",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 29.1333|civil|49 U.S.C. 46301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 10|14 CFR 13.65|criminal|49 U.S.C. 46306",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 13.65|criminal|49 U.S.C. 46315",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 13.65|criminal|49 U.S.C. 5124",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Filing a notice of appeal, briefs and motions within deadlines are appeal steps whose only consequence is losing the appeal; the rest binds the Administrator and Director. Assuming a duty, the part cites 5121-5124 and (g) covers hazmat appeals under 5127.",
+    "which_source_right": [
+     "claude",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 10|14 CFR 13.65|civil|49 U.S.C. 46301",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Appeal steps and agency procedure only; assuming a duty, the part rests on 40113 and 44701-44704, within 46301(d).",
+    "which_source_right": [
+     "claude",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 10|14 CFR 13.65|civil|49 U.S.C. 5123",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Appeal steps and agency procedure only; assuming a duty, the part cites chapter 51 grants (5121-5124), so 5123's 'regulation ... issued under this chapter' fits.",
+    "which_source_right": [
+     "claude",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 10|14 CFR 25.531|criminal|49 U.S.C. 46306",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 25.531|criminal|49 U.S.C. 46314",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 25.531|criminal|49 U.S.C. 46315",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 25.531|civil|49 U.S.C. 46301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 10|14 CFR 29.2|criminal|49 U.S.C. 46306",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 29.2|criminal|49 U.S.C. 46315",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|14 CFR 29.2|civil|49 U.S.C. 46301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 10|49 CFR 1503.645|criminal|49 U.S.C. 21311",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|49 CFR 1503.645|criminal|49 U.S.C. 46314",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 10|49 CFR 1503.645|civil|49 U.S.C. 114",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 10|49 CFR 1503.645|civil|49 U.S.C. 46301",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "'An employee of the agency may not be called as an expert or opinion witness, for any party other than TSA' binds parties to the proceeding; 46301(a)(1)(B) reaches 'a regulation prescribed ... under' chapter 401, and the part rests on 40113 (chapter 401, not excepted) and chapter 449. Close call on whether a hearing rule is meant to carry a penalty.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 10|43 CFR 2887.11|criminal|30 U.S.C. 195",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 10|43 CFR 2887.11|criminal|43 U.S.C. 1733",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 11|17 CFR 246.8|criminal|15 U.S.C. 77x",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 11|17 CFR 246.8|criminal|15 U.S.C. 78ff",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 11|17 CFR 246.8|criminal|15 U.S.C. 78m-2",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|17 CFR 246.8|civil|15 U.S.C. 77h-1",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 11|17 CFR 246.8|civil|15 U.S.C. 77t",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 11|17 CFR 246.8|civil|15 U.S.C. 78ff",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|17 CFR 246.8|civil|15 U.S.C. 78u",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 11|17 CFR 246.8|civil|15 U.S.C. 78u-1",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|17 CFR 246.8|civil|15 U.S.C. 78u-2",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 11|46 CFR 175.118|criminal|46 U.S.C. 3718",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|46 CFR 175.118|criminal|49 U.S.C. 5124",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|46 CFR 175.118|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|46 CFR 175.118|civil|46 U.S.C. 3318",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 11|46 CFR 175.118|civil|46 U.S.C. 3718",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|46 CFR 175.118|civil|49 U.S.C. 114",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|46 CFR 175.118|civil|49 U.S.C. 5123",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|43 CFR 4770.5|criminal|16 U.S.C. 1338",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|43 CFR 4770.5|criminal|43 U.S.C. 1733",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|43 CFR 4770.5|criminal|43 U.S.C. 315a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|43 CFR 3933.31|criminal|30 U.S.C. 195",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "'File the assignment application within 90 calendar days' and the contents of the request for approval are application steps whose consequence is non-approval of the assignment (close). Assuming a duty, a scheme to circumvent these chapter 3A implementing regulations (part cites 30 U.S.C. 241(a)) is within 195(a)(1).",
+    "which_source_right": [
+     "claude",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 11|43 CFR 3933.31|criminal|43 U.S.C. 1733",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "The requirements are steps in the application. The part governs public land leases under 43 U.S.C. 1733 and 1740. Section 1733(a) would reach a duty under those rules.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 11|20 CFR 220.102|criminal|45 U.S.C. 231l",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|20 CFR 220.179|criminal|45 U.S.C. 231l",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "The section lists when the Board may find disability ended; failing to submit evidence or follow treatment only ends the annuity ('the Board will find that the annuitant's disability has ended'), a benefit condition. Assuming a duty, 231l reaches information 'required by the Board in the administration of this subchapter'.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 11|14 CFR 16.213|criminal|49 U.S.C. 46307",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|14 CFR 16.213|civil|49 U.S.C. 46301",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "'Discovery is limited to' the listed methods binds the parties to the proceeding, so conduct is yes. But it is hearing procedure resting on proceeding authority (46101, 46104, 47122) outside the 46301(a)(1)(A) list; the listed grants it cites (47107(b), 47133, 44502(b), and 40113's general power) concern airport obligations, not how discovery runs, so the civil penalty does not reach it.",
+    "which_source_right": [
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 11|29 CFR 2570.66|criminal|29 U.S.C. 1131",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|29 CFR 2570.66|civil|29 U.S.C. 1132",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|29 CFR 2570.50|criminal|29 U.S.C. 1131",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|29 CFR 2570.50|civil|29 U.S.C. 1132",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 11|49 CFR 176.3|criminal|49 U.S.C. 5124",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 11|49 CFR 176.3|civil|49 U.S.C. 5123",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 12|50 CFR 82.6|criminal|16 U.S.C. 1375",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|50 CFR 82.6|criminal|16 U.S.C. 1387",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|50 CFR 82.6|civil|16 U.S.C. 1375",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|18 CFR 300.1|criminal|16 U.S.C. 825o",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|18 CFR 300.1|civil|16 U.S.C. 825n",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|33 CFR 67.01-5|criminal|14 U.S.C. 544",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|33 CFR 67.01-5|criminal|43 U.S.C. 1350",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|33 CFR 67.01-5|civil|43 U.S.C. 1350",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|30 CFR 550.117|criminal|43 U.S.C. 1350",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|30 CFR 550.117|civil|30 U.S.C. 1719",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "The one sentence says a producibility determination 'invokes minimum royalty status on the lease as provided in 30 CFR 1202.53', a statement of legal effect that directs no one to act. Assuming a duty, royalty obligations under mineral leasing law rules are within 1719.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 12|30 CFR 550.117|civil|43 U.S.C. 1350",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Statement of legal effect, not a duty; assuming one, a lease royalty rule resting on 43 U.S.C. 1334 is a regulation issued under OCSLA subchapter III.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 12|33 CFR 67.05-5|criminal|14 U.S.C. 544",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 12|33 CFR 67.05-5|criminal|43 U.S.C. 1350",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 12|33 CFR 67.05-5|civil|43 U.S.C. 1350",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 12|50 CFR 218.237|criminal|16 U.S.C. 1375",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|50 CFR 218.237|criminal|16 U.S.C. 1387",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|50 CFR 218.237|civil|16 U.S.C. 1375",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|50 CFR 216.85|criminal|16 U.S.C. 1375",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 12|50 CFR 216.85|criminal|16 U.S.C. 1387",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|50 CFR 216.85|civil|16 U.S.C. 1375",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 12|33 CFR 147.827|criminal|14 U.S.C. 544",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|33 CFR 147.827|criminal|43 U.S.C. 1350",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 12|33 CFR 147.827|civil|43 U.S.C. 1350",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 12|20 CFR 10.730|criminal|18 U.S.C. 1922",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|9 CFR 201.112|criminal|7 U.S.C. 207",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|9 CFR 201.112|criminal|7 U.S.C. 221",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 12|9 CFR 201.112|civil|7 U.S.C. 207",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|12 CFR 1026.42|criminal|10 U.S.C. 987",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|12 CFR 1026.42|criminal|15 U.S.C. 1611",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|18 CFR 367.9310|criminal|15 U.S.C. 717t",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|18 CFR 367.9310|criminal|16 U.S.C. 825o",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|18 CFR 367.9310|civil|15 U.S.C. 717t-1",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|18 CFR 367.9310|civil|16 U.S.C. 823b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|18 CFR 367.9310|civil|16 U.S.C. 825n",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|18 CFR 367.9310|civil|16 U.S.C. 825o-1",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "Service companies 'must include' rents in account 931 and keep subaccounts, but 825o-1 reaches rules under subchapter II; accounting rules rest on subchapter III (16 U.S.C. 825) and PUHCA 2005, not a subchapter II grant.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 13|24 CFR 30.10|criminal|15 U.S.C. 1717",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|24 CFR 30.10|civil|12 U.S.C. 1723i",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|24 CFR 30.10|civil|12 U.S.C. 1735f-14",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|24 CFR 30.10|civil|15 U.S.C. 1717a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|12 CFR 614.4120|civil|12 U.S.C. 2268",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|12 CFR 614.4120|civil|42 U.S.C. 4012a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|12 CFR 1010.507|criminal|15 U.S.C. 1717",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|12 CFR 1010.507|civil|15 U.S.C. 1717a",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|18 CFR 50.4|criminal|16 U.S.C. 825o",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|18 CFR 50.4|civil|16 U.S.C. 825n",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|18 CFR 50.4|civil|16 U.S.C. 825o-1",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 13|18 CFR 292.201|criminal|15 U.S.C. 3414",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|18 CFR 292.201|criminal|16 U.S.C. 825o",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|18 CFR 292.201|civil|15 U.S.C. 3414",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|18 CFR 292.201|civil|16 U.S.C. 823b",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|18 CFR 292.201|civil|16 U.S.C. 825n",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|16 CFR 456.1|criminal|15 U.S.C. 50",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|16 CFR 456.1|civil|15 U.S.C. 45",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|29 CFR 541.304|civil|29 U.S.C. 216",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 13|29 CFR 788.9|civil|29 U.S.C. 216",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|12 CFR 238.11|criminal|12 U.S.C. 1467a",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 14|12 CFR 238.11|criminal|15 U.S.C. 78ff",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|12 CFR 238.11|civil|12 U.S.C. 1467a",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 14|12 CFR 238.11|civil|15 U.S.C. 78u",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|12 CFR 238.11|civil|15 U.S.C. 78u-1",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|12 CFR 238.11|civil|15 U.S.C. 78u-2",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|17 CFR 249b.200|criminal|15 U.S.C. 78ff",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "'This form shall be used for application for registration ... and for amendment' only designates the form; the duty to amend lives in the clearing agency rules, and application steps are conditions. Assuming a duty, it is an Exchange Act rule within 78ff(a).",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 14|17 CFR 249b.200|criminal|15 U.S.C. 78m-2",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|17 CFR 249b.200|civil|15 U.S.C. 78ff",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|17 CFR 249b.200|civil|15 U.S.C. 78u",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Form designation only, no independent duty; assuming one, 78u(d)(3) reaches violations of 'the rules or regulations thereunder'.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 14|17 CFR 249b.200|civil|15 U.S.C. 78u-1",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|17 CFR 249b.200|civil|15 U.S.C. 78u-2",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Form designation only, no independent duty; assuming one, 78u-2 reaches violation of 'any rule or regulation issued under this chapter'.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 14|21 CFR 888.1|criminal|21 U.S.C. 333",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "tp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "Paragraph (b): a manufacturer submitting a premarket notification 'shall state why the device is substantially equivalent ... as required by 807.87', a content duty of the notice 360(k) requires; omitting required 360(k) notice information is a 331(p) act punished by 333(a).",
+    "which_source_right": [
+     "reader",
+     "astra"
+    ]
+   }
+  },
+  {
+   "id": "sample 14|21 CFR 888.1|civil|21 U.S.C. 333",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "tp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "The premarket notification content duty is 'a requirement of this chapter which relates to devices' under 333(f)(1).",
+    "which_source_right": [
+     "reader",
+     "astra"
+    ]
+   }
+  },
+  {
+   "id": "sample 14|21 CFR 886.1375|criminal|21 U.S.C. 333",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|21 CFR 886.1375|civil|21 U.S.C. 333",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|21 CFR 886.5918|criminal|21 U.S.C. 333",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|21 CFR 886.5918|civil|21 U.S.C. 333",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|12 CFR 1234.12|criminal|15 U.S.C. 78ff",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 14|12 CFR 1234.12|civil|12 U.S.C. 4636",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 14|12 CFR 1234.12|civil|15 U.S.C. 78u",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 14|12 CFR 1234.12|civil|15 U.S.C. 78u-1",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|12 CFR 1234.12|civil|15 U.S.C. 78u-2",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 14|12 CFR 221.4|criminal|15 U.S.C. 78ff",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 14|12 CFR 221.4|civil|15 U.S.C. 78u",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 14|12 CFR 221.4|civil|15 U.S.C. 78u-1",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|12 CFR 221.4|civil|15 U.S.C. 78u-2",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 14|21 CFR 874.1090|criminal|21 U.S.C. 333",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|21 CFR 874.1090|civil|21 U.S.C. 333",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|21 CFR 874.3850|criminal|21 U.S.C. 333",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|21 CFR 874.3850|civil|21 U.S.C. 333",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 14|12 CFR 250.180|civil|12 U.S.C. 1817",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "Banks and their CEOs must report changes in control and stock-secured loans; the section's inline authority is 12 U.S.C. 1817 and its subject, change-in-control and stock-loan reporting, is 1817(j) ((9), (12)), so it counts as a rule under 'this subsection' reached by 1817(j)(16).",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 14|12 CFR 250.180|civil|12 U.S.C. 504",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|16 CFR 240.13|criminal|15 U.S.C. 50",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "These are advisory guides: liability 'may result' and parties 'should not' do things; the binding law is section 5 and the Robinson-Patman Act, not the guide. Assuming an invoice-accuracy duty, a willful false entry in accounts or records of a person subject to the subchapter is within 15 U.S.C. 50 (close).",
+    "which_source_right": [
+     "reader"
+    ]
+   }
+  },
+  {
+   "id": "sample 15|24 CFR 203.44|criminal|10 U.S.C. 987",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|24 CFR 203.44|criminal|15 U.S.C. 1611",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|24 CFR 203.44|civil|12 U.S.C. 1735f-14",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 15|9 CFR 3.37|criminal|7 U.S.C. 2158",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|9 CFR 3.37|civil|7 U.S.C. 2149",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 15|46 CFR 112.01-15|criminal|46 U.S.C. 3718",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|46 CFR 112.01-15|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|46 CFR 112.01-15|civil|46 U.S.C. 3318",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|46 CFR 112.01-15|civil|46 U.S.C. 3718",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|33 CFR 334.640|criminal|33 U.S.C. 1",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 15|33 CFR 334.640|criminal|33 U.S.C. 3",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 15|24 CFR 1005.705|criminal|10 U.S.C. 987",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|24 CFR 1005.705|criminal|15 U.S.C. 1611",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|16 CFR 23.9|criminal|15 U.S.C. 50",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 15|27 CFR 6.95|criminal|15 U.S.C. 50",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 160.050-7|criminal|46 U.S.C. 3718",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 160.050-7|criminal|46 U.S.C. 4311",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 160.050-7|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 160.050-7|civil|46 U.S.C. 3318",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 160.050-7|civil|46 U.S.C. 3718",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 160.050-7|civil|46 U.S.C. 4311",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 503.21|criminal|5 U.S.C. 552a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|30 CFR 881.4|criminal|30 U.S.C. 1268",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|49 CFR 10.39|criminal|5 U.S.C. 552a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|30 CFR 872.10|criminal|30 U.S.C. 1268",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 164.019-11|criminal|46 U.S.C. 3718",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "Affidavits 'must be notarized' and 'must contain' listed data, a record and certification duty on component suppliers. The part cites 46 U.S.C. 3703, which covers 'equipping' of chapter 37 vessels including lifesaving equipment, so it is 'a regulation prescribed under this chapter'.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 16|46 CFR 164.019-11|criminal|46 U.S.C. 4311",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 164.019-11|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|46 CFR 164.019-11|civil|46 U.S.C. 3318",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 16|46 CFR 164.019-11|civil|46 U.S.C. 3718",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "Same affidavit duty; 3718(a)(1) makes 'a person violating ... a regulation prescribed under this chapter' civilly liable, and 3703 is cited.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 16|46 CFR 164.019-11|civil|46 U.S.C. 4311",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 16|25 CFR 515.9|criminal|5 U.S.C. 552a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|12 CFR 1070.48|criminal|5 U.S.C. 552a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|49 CFR 10.41|criminal|5 U.S.C. 552a",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 16|30 CFR 912.701|criminal|30 U.S.C. 1268",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 76.56|criminal|47 U.S.C. 501",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "'Each cable operator shall carry' qualified local stations; the same duties are stated in 47 U.S.C. 534 and 535, so a willful failure is a failure to do a thing 'in this chapter required to be done' under 501, which 502's rule-violation fine does not displace for the statutory duty.",
+    "which_source_right": [
+     "astra"
+    ]
+   }
+  },
+  {
+   "id": "sample 17|47 CFR 76.56|criminal|47 U.S.C. 502",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|47 CFR 76.56|civil|47 U.S.C. 503",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|47 CFR 76.56|civil|47 U.S.C. 511",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 76.56|civil|47 U.S.C. 554",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 64.6040|criminal|47 U.S.C. 501",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "'A Provider shall provide' TRS access and 'no Provider shall levy' charges are regulated duties, but 501 punishes acts 'in this chapter' prohibited or required 'for which no penalty ... is provided'; violation of Commission rules is punished by 502, so 501 does not reach these rule duties.",
+    "which_source_right": [
+     "reader",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 17|47 CFR 64.6040|criminal|47 U.S.C. 502",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|47 CFR 64.6040|civil|47 U.S.C. 503",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|47 CFR 64.6040|civil|47 U.S.C. 511",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|49 CFR 231.7|criminal|49 U.S.C. 21311",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|49 CFR 231.7|civil|49 U.S.C. 21301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|49 CFR 231.7|civil|49 U.S.C. 21302",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|49 CFR 246.203|criminal|49 U.S.C. 21311",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|49 CFR 246.203|civil|49 U.S.C. 21301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|49 CFR 246.203|civil|49 U.S.C. 21302",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|7 CFR 958.42|criminal|7 U.S.C. 608c",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|49 CFR 246.106|criminal|49 U.S.C. 21311",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|49 CFR 246.106|civil|49 U.S.C. 21301",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|49 CFR 246.106|civil|49 U.S.C. 21302",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 1.14|criminal|47 U.S.C. 501",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 1.14|criminal|47 U.S.C. 502",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "tp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "'The appropriate reference to the FCC Record shall be included' binds anyone citing Commission documents in filings. Section 502 reaches 'any rule ... made or imposed by the Commission under authority of this chapter' and the part cites chapter 5.",
+    "which_source_right": [
+     "reader",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 17|47 CFR 1.14|criminal|47 U.S.C. 606",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 1.14|civil|47 U.S.C. 203",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 1.14|civil|47 U.S.C. 227b-1",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 1.14|civil|47 U.S.C. 503",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "tp",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "Same 'shall be included' citation duty; 503(b)(1)(B) reaches failure to comply with 'any rule, regulation, or order issued by the Commission under this chapter', and no carve-out applies.",
+    "which_source_right": [
+     "reader",
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 17|47 CFR 1.14|civil|47 U.S.C. 511",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 1.14|civil|47 U.S.C. 554",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 24.104|criminal|47 U.S.C. 501",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 24.104|criminal|47 U.S.C. 502",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 24.104|civil|47 U.S.C. 503",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|47 CFR 24.104|civil|47 U.S.C. 511",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|46 CFR 28.300|criminal|46 U.S.C. 4507",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|46 CFR 28.300|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|46 CFR 28.300|civil|46 U.S.C. 3318",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "no",
+    "reason": "Covered fishing industry vessels 'must comply with the requirements of this subpart'; but 3318(a) applies 'Except as otherwise provided in this part', and 46 U.S.C. 4507(a) separately penalizes vessels operated in violation of chapter 45 rules, which is what this part rests on (4502).",
+    "which_source_right": [
+     "reader",
+     "astra"
+    ]
+   }
+  },
+  {
+   "id": "sample 17|46 CFR 28.300|civil|46 U.S.C. 4507",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 17|46 CFR 28.300|civil|46 U.S.C. 6103",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|46 CFR 28.300|civil|46 U.S.C. 8103",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 17|49 CFR 40.411|criminal|49 U.S.C. 21311",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 18|46 CFR 401.340|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 18|46 CFR 401.340|civil|46 U.S.C. 6103",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 18|46 CFR 401.340|civil|46 U.S.C. 9308",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 18|16 CFR 1209.10|criminal|15 U.S.C. 2070",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Paragraph (a) says the standard 'does not require that a manufacturer ... test' and only describes the statutory certification duty of 15 U.S.C. 2063 and a separate certification rule; (b) states Commission intent. Assuming a certification duty, 2068(a)(6) and 2070 reach it.",
+    "which_source_right": [
+     "reader"
+    ]
+   }
+  },
+  {
+   "id": "sample 18|16 CFR 1209.10|civil|15 U.S.C. 2069",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "Descriptive only, no duty of its own; assuming a certification duty, a knowing 2068(a)(6) violation is within 2069.",
+    "which_source_right": [
+     "reader"
+    ]
+   }
+  },
+  {
+   "id": "sample 18|7 CFR 989.76|criminal|7 U.S.C. 608c",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 18|7 CFR 981.14|criminal|7 U.S.C. 608c",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 18|7 CFR 1007.86|criminal|7 U.S.C. 608c",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 18|46 CFR 195.30-90|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 18|46 CFR 195.30-90|civil|46 U.S.C. 3318",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 18|7 CFR 201.68|criminal|7 U.S.C. 1596",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 18|7 CFR 201.68|civil|7 U.S.C. 1596",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 18|46 CFR 127.600|civil|46 U.S.C. 2115",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 18|46 CFR 127.600|civil|46 U.S.C. 3318",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 18|12 CFR 1235.3|civil|12 U.S.C. 4636",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 18|33 CFR 118.95|criminal|14 U.S.C. 544",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 19|12 CFR 620.11|civil|12 U.S.C. 2268",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 19|40 CFR 721.5450|criminal|15 U.S.C. 2625",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 19|40 CFR 721.11294|criminal|15 U.S.C. 2625",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 19|40 CFR 721.10334|criminal|15 U.S.C. 2625",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 19|13 CFR 124.603|civil|15 U.S.C. 657t",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 19|12 CFR 1223.21|civil|12 U.S.C. 4636",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 19|40 CFR 721.11349|criminal|15 U.S.C. 2625",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 19|40 CFR 721.5454|criminal|15 U.S.C. 2625",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 19|12 CFR 1203.1|civil|12 U.S.C. 4636",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 19|13 CFR 120.553|civil|15 U.S.C. 657t",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 20|34 CFR 685.205|civil|20 U.S.C. 1094",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 20|33 CFR 117.815|criminal|33 U.S.C. 499",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 20|33 CFR 117.815|civil|33 U.S.C. 499",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 20|34 CFR 674.62|civil|20 U.S.C. 1082",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 20|34 CFR 674.62|civil|20 U.S.C. 1094",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 20|34 CFR 694.5|civil|20 U.S.C. 1094",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 20|22 CFR 1104.18|civil|16 U.S.C. 470ff",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 20|33 CFR 117.118|criminal|33 U.S.C. 499",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 20|33 CFR 117.118|civil|33 U.S.C. 499",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 20|34 CFR 600.4|civil|20 U.S.C. 1094",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 20|13 CFR 107.660|civil|15 U.S.C. 687g",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 20|40 CFR 21.4|civil|15 U.S.C. 657t",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 20|21 CFR 12.78|civil|21 U.S.C. 1041",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "tn",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "(a) binds the Commissioner and (b) 'Any motion ... must be made within 10 days' is a procedural step whose only consequence is losing the motion. Assuming a duty, the part's authority cites 21 U.S.C. 1034, so it is a 'regulation issued under this chapter' (chapter-wide reach, so no specific-grant subject test).",
+    "which_source_right": [
+     "reader",
+     "claude",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 21|47 CFR 73.2080|criminal|47 U.S.C. 502",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 21|47 CFR 73.2080|civil|47 U.S.C. 503",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 21|47 CFR 73.2080|civil|47 U.S.C. 511",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|47 CFR 0.204|criminal|47 U.S.C. 502",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|47 CFR 0.204|civil|47 U.S.C. 503",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|47 CFR 0.204|civil|47 U.S.C. 511",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|7 CFR 3550.119|civil|42 U.S.C. 1490s",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|46 CFR 502.26|criminal|46 U.S.C. 505",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|46 CFR 502.26|civil|46 U.S.C. 41107",
+   "truth_positive": true,
+   "how": "adjudicated",
+   "reader_positive": false,
+   "label": "fn",
+   "adjudication": {
+    "conduct": "yes",
+    "route": "yes",
+    "reason": "'An attorney practicing before the Commission is expected to conform to the standards of conduct' of the ABA Model Rules and this chapter binds practitioners, a pointer making them comply. The part rests on part A grants including 41301-41310 (complaints, investigations, hearings), so it is a regulation 'issued under this part' within 41107.",
+    "which_source_right": [
+     "astra",
+     "sol"
+    ]
+   }
+  },
+  {
+   "id": "sample 21|7 CFR 1951.900|civil|42 U.S.C. 1490s",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|47 CFR 73.187|criminal|47 U.S.C. 502",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 21|47 CFR 73.187|civil|47 U.S.C. 503",
+   "truth_positive": true,
+   "how": "all agree",
+   "reader_positive": true,
+   "label": "tp"
+  },
+  {
+   "id": "sample 21|47 CFR 73.187|civil|47 U.S.C. 511",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|47 CFR 3.73|criminal|47 U.S.C. 502",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|47 CFR 3.73|civil|47 U.S.C. 503",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|47 CFR 3.73|civil|47 U.S.C. 511",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|7 CFR 3565.156|civil|42 U.S.C. 1490s",
+   "truth_positive": false,
+   "how": "adjudicated",
+   "reader_positive": true,
+   "label": "fp",
+   "adjudication": {
+    "conduct": "no",
+    "route": "yes",
+    "reason": "'At the time of application' the lender must obtain and the borrower must give certifications; these are steps of the guarantee application whose only consequence is not getting the guarantee. If they were duties, 1490s(c)(B) reaches 'providing the Secretary with false certifications' under subchapter III rules (42 U.S.C. 1480). Close call on the lender's duty.",
+    "which_source_right": [
+     "astra"
+    ]
+   }
+  },
+  {
+   "id": "sample 21|46 CFR 565.13|criminal|46 U.S.C. 505",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|46 CFR 565.13|civil|46 U.S.C. 41107",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|10 CFR 503.14|criminal|42 U.S.C. 8432",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  },
+  {
+   "id": "sample 21|10 CFR 503.14|civil|42 U.S.C. 8433",
+   "truth_positive": false,
+   "how": "all agree",
+   "reader_positive": false,
+   "label": "tn"
+  }
+ ]
+}

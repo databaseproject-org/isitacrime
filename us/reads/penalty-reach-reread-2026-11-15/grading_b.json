@@ -1,0 +1,1953 @@
+[
+ {
+  "statute": "21 U.S.C. 333",
+  "key_tier": "21 U.S.C. 333(a)(1)",
+  "paragraphs": "(a)(1), (a)(2) (prior-conviction rung)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 333(a)(1) clause 1",
+   "21 U.S.C. 333(a)(1) clause 2",
+   "21 U.S.C. 333(a)(1) clause 3",
+   "21 U.S.C. 333(a)(1) clause 4"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 331 (conduct)"
+  ],
+  "new_targets": [
+   "21:331",
+   "21:350f"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 333",
+  "key_tier": "21 U.S.C. 333(a)(2)",
+  "paragraphs": "(a)(2) (intent rung)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 333(a)(2) clause 1"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 331 (conduct)"
+  ],
+  "new_targets": [
+   "21:331"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 333",
+  "key_tier": "21 U.S.C. 333(b)(1)",
+  "paragraphs": "(b)(1)(A)-(D), (b)(6)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 333(b)(1)",
+   "21 U.S.C. 333(b)(6)"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 331(t) (conduct)",
+   "section: 21 U.S.C. 381(d)(1) (conduct)",
+   "section: 21 U.S.C. 353(c)(1) (conduct)",
+   "section: 21 U.S.C. 353(c)(2) (conduct)",
+   "section: 21 U.S.C. 353(e)(1) (conduct)",
+   "section: 21 U.S.C. 384(e) (conduct)"
+  ],
+  "new_targets": [
+   "21:331",
+   "21:353",
+   "21:381",
+   "21:384"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 333",
+  "key_tier": "21 U.S.C. 333(b)(7)",
+  "paragraphs": "(b)(7)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 333(b)(7)"
+  ],
+  "key_targets": [],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 333",
+  "key_tier": "21 U.S.C. 333(b)(8)",
+  "paragraphs": "(b)(8)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 333(b)(8)"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 331(i)(3) (conduct)",
+   "section: 21 U.S.C. 331(fff)(3) (conduct)"
+  ],
+  "new_targets": [
+   "21:331"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 333",
+  "key_tier": "21 U.S.C. 333(e)(1)",
+  "paragraphs": "(e)(1), (e)(2)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 333(e)(1) clause 1",
+   "21 U.S.C. 333(e)(1) clause 2"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 355 (authorization)",
+   "instrument: order of a physician (authorization)"
+  ],
+  "new_targets": [
+   "21:355",
+   "words:order of a physician"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 333",
+  "key_tier": "21 U.S.C. 333(e)(1) (possession with intent)",
+  "paragraphs": "(e)(1), (e)(2)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 333(e)(1) clause 1",
+   "21 U.S.C. 333(e)(1) clause 2"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 355 (authorization)",
+   "instrument: order of a physician (authorization)"
+  ],
+  "new_targets": [
+   "21:355",
+   "words:order of a physician"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 960",
+  "key_tier": "21 U.S.C. 960(a)(1)",
+  "paragraphs": "(a)(1), (a)(2), (b)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 960(a)(1)"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 825 (conduct)",
+   "section: 21 U.S.C. 952 (conduct)",
+   "section: 21 U.S.C. 953 (conduct)",
+   "section: 21 U.S.C. 957 (conduct)",
+   "section: 21 U.S.C. 955 (conduct)"
+  ],
+  "new_targets": [
+   "21:825",
+   "21:952",
+   "21:953",
+   "21:955",
+   "21:957"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 960",
+  "key_tier": "21 U.S.C. 960(a)(3)",
+  "paragraphs": "(a)(3), (b)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 960(a)(3)",
+   "21 U.S.C. 960(a)(3) clause 2",
+   "21 U.S.C. 960(a)(3) clause 3"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 959 (conduct)"
+  ],
+  "new_targets": [
+   "21:959"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 960",
+  "key_tier": "21 U.S.C. 960(d)(1)",
+  "paragraphs": "(d)(1)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 960(d)(1)"
+  ],
+  "key_targets": [
+   "unit: 21 U.S.C. ch. 13, subch. I (conduct)",
+   "unit: 21 U.S.C. ch. 13, subch. II (conduct)"
+  ],
+  "new_targets": [
+   "words:subchapter I",
+   "words:this subchapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 960",
+  "key_tier": "21 U.S.C. 960(d)(3)",
+  "paragraphs": "(d)(3), (d)(4)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 960(d)(3)",
+   "21 U.S.C. 960(d)(4)"
+  ],
+  "key_targets": [
+   "unit: 21 U.S.C. ch. 13, subch. I (conduct)",
+   "unit: 21 U.S.C. ch. 13, subch. II (conduct)",
+   "body of law: laws of the country to which the chemical is exported (conduct)"
+  ],
+  "new_targets": [
+   "words:subchapter I",
+   "words:the laws of the country to which the chemical is exported",
+   "words:this subchapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 960",
+  "key_tier": "21 U.S.C. 960(d)(5)",
+  "paragraphs": "(d)(5)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 960(d)(5)"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 971 (conduct)"
+  ],
+  "new_targets": [
+   "21:971"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 960",
+  "key_tier": "21 U.S.C. 960(d)(2)",
+  "paragraphs": "(d)(2), (d)(6), (d)(7)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 960(d)(2)",
+   "21 U.S.C. 960(d)(7) clause 2"
+  ],
+  "key_targets": [
+   "body of law: laws of the country to which the chemical is exported (conduct)",
+   "section: 21 U.S.C. 952 (conduct)",
+   "section: 21 U.S.C. 957 (conduct)",
+   "section: 21 U.S.C. 971 (conduct)",
+   "section: 21 U.S.C. 971(d) (conduct)",
+   "section: 21 U.S.C. 959 (conduct)"
+  ],
+  "new_targets": [
+   "21:952",
+   "21:957",
+   "21:959",
+   "21:971",
+   "words:the laws of the country to which the chemical is exported"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 843",
+  "key_tier": "21 U.S.C. 843(a), (b), (c)",
+  "paragraphs": "(a)(1)-(5), (a)(9), (b), (c)(1), (c)(2), (d)(1)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 843(a)",
+   "21 U.S.C. 843(c)(1)"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 828 (authorization)",
+   "unit: 21 U.S.C. ch. 13, subch. I and subch. II (documents required under the (conduct)",
+   "section: 21 U.S.C. 830(a) (conduct)",
+   "act: Controlled Substances Import and Export Act (21 U.S.C. 951 et seq.) (authorization)",
+   "body of law: law making the Schedule I transaction illegal ('illegally') (predicate)"
+  ],
+  "new_targets": [
+   "21:802",
+   "21:828",
+   "21:830",
+   "21:951",
+   "21:952",
+   "21:953",
+   "21:954",
+   "21:955",
+   "21:955a_to_955d",
+   "21:956",
+   "21:957",
+   "21:958",
+   "21:959",
+   "21:960",
+   "21:960a",
+   "21:961",
+   "21:962",
+   "21:963",
+   "21:964",
+   "21:965",
+   "21:966",
+   "21:967",
+   "21:968",
+   "21:969",
+   "21:970",
+   "21:971",
+   "words:Application, report, record, or other document required unde",
+   "words:Order or order form required by 21 U.S.C. 828",
+   "words:Registration required by this subchapter or subchapter II",
+   "words:subchapter II",
+   "words:this subchapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 843",
+  "key_tier": "21 U.S.C. 843(a)(6), (a)(7)",
+  "paragraphs": "(a)(6), (a)(7), (d)(1)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 843(a)(6)"
+  ],
+  "key_targets": [
+   "unit: 21 U.S.C. ch. 13, subch. I and subch. II (manufacture 'in violation of (predicate)",
+   "body of law: laws of the country to which the item is exported (predicate)"
+  ],
+  "new_targets": [
+   "words:subchapter II",
+   "words:the laws of the country to which it is exported",
+   "words:this subchapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "21 U.S.C. 843",
+  "key_tier": "21 U.S.C. 843(a)(8)",
+  "paragraphs": "(a)(8), (d)(1)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 843(a)",
+   "21 U.S.C. 843(a)(8) clause 1"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 830 (conduct)"
+  ],
+  "new_targets": [
+   "21:802",
+   "21:828",
+   "21:830",
+   "21:951",
+   "21:952",
+   "21:953",
+   "21:954",
+   "21:955",
+   "21:955a_to_955d",
+   "21:956",
+   "21:957",
+   "21:958",
+   "21:959",
+   "21:960",
+   "21:960a",
+   "21:961",
+   "21:962",
+   "21:963",
+   "21:964",
+   "21:965",
+   "21:966",
+   "21:967",
+   "21:968",
+   "21:969",
+   "21:970",
+   "21:971",
+   "words:Application, report, record, or other document required unde",
+   "words:Order or order form required by 21 U.S.C. 828",
+   "words:Registration required by this subchapter or subchapter II",
+   "words:subchapter II",
+   "words:this subchapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [
+   "21:828",
+   "21:951"
+  ],
+  "pass": false
+ },
+ {
+  "statute": "21 U.S.C. 843",
+  "key_tier": "21 U.S.C. 843(d)(2)",
+  "paragraphs": "(a)(6), (a)(7), (d)(2)",
+  "overlapping_new_tiers": [
+   "21 U.S.C. 843(d)(2)"
+  ],
+  "key_targets": [
+   "section: 21 U.S.C. 843(a)(6), (a)(7) (conduct)",
+   "unit: 21 U.S.C. ch. 13, subch. I and subch. II (predicate)"
+  ],
+  "new_targets": [
+   "words:subchapter II",
+   "words:the laws of the country to which it is exported",
+   "words:this subchapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1594",
+  "key_tier": "18 U.S.C. 1594(a), (b) [1581]",
+  "paragraphs": "(a), (b)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1594(a) clause 1",
+   "18 U.S.C. 1594(a) clause 2",
+   "18 U.S.C. 1594(b) clause 1",
+   "18 U.S.C. 1594(b) clause 2"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1581 (conduct)"
+  ],
+  "new_targets": [
+   "18:1581",
+   "18:1584",
+   "18:1590"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1594",
+  "key_tier": "18 U.S.C. 1594(a), (b) [1583]",
+  "paragraphs": "(a), (b)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1594(a) clause 3",
+   "18 U.S.C. 1594(a) clause 4",
+   "18 U.S.C. 1594(a) clause 5",
+   "18 U.S.C. 1594(b) clause 3",
+   "18 U.S.C. 1594(b) clause 4",
+   "18 U.S.C. 1594(b) clause 5"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1583 (conduct)"
+  ],
+  "new_targets": [
+   "18:1583"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1594",
+  "key_tier": "18 U.S.C. 1594(a) [1584]",
+  "paragraphs": "(a)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1594(a) clause 1",
+   "18 U.S.C. 1594(a) clause 6"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1584 (conduct)"
+  ],
+  "new_targets": [
+   "18:1581",
+   "18:1584",
+   "18:1590"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1594",
+  "key_tier": "18 U.S.C. 1594(a), (b) [1589, 1590]",
+  "paragraphs": "(a), (b)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1594(a) clause 1",
+   "18 U.S.C. 1594(a) clause 7",
+   "18 U.S.C. 1594(a) clause 8",
+   "18 U.S.C. 1594(b) clause 1",
+   "18 U.S.C. 1594(b) clause 6",
+   "18 U.S.C. 1594(b) clause 7"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1589 (conduct)",
+   "section: 18 U.S.C. 1590 (conduct)"
+  ],
+  "new_targets": [
+   "18:1581",
+   "18:1584",
+   "18:1589",
+   "18:1590"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1594",
+  "key_tier": "18 U.S.C. 1594(a) [1591]",
+  "paragraphs": "(a)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1594(a) clause 9",
+   "18 U.S.C. 1594(a) clause 10",
+   "18 U.S.C. 1594(a) clause 11",
+   "18 U.S.C. 1594(c) clause 1",
+   "18 U.S.C. 1594(c) clause 2",
+   "18 U.S.C. 1594(c) clause 3"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1591 (conduct)"
+  ],
+  "new_targets": [
+   "18:1591"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1594",
+  "key_tier": "18 U.S.C. 1594(b) [1592]",
+  "paragraphs": "(b)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1594(b) clause 8",
+   "18 U.S.C. 1594(b) clause 9",
+   "18 U.S.C. 1594(b) clause 10",
+   "18 U.S.C. 1594(b) clause 11"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1592 (conduct)"
+  ],
+  "new_targets": [
+   "18:1592"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1594",
+  "key_tier": "18 U.S.C. 1594(c)",
+  "paragraphs": "(c)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1594(b) clause 11",
+   "18 U.S.C. 1594(c) clause 1",
+   "18 U.S.C. 1594(c) clause 2",
+   "18 U.S.C. 1594(c) clause 3"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1591 (conduct)"
+  ],
+  "new_targets": [
+   "18:1591",
+   "18:1592"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [
+   "18:1592"
+  ],
+  "pass": false
+ },
+ {
+  "statute": "18 U.S.C. 1512",
+  "key_tier": "18 U.S.C. 1512(a)(1)",
+  "paragraphs": "(a)(1), (a)(3)(A), (a)(3)(B)(i), (j)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1512(a)(1)"
+  ],
+  "key_targets": [],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1512",
+  "key_tier": "18 U.S.C. 1512(a)(2)",
+  "paragraphs": "(a)(2), (a)(3)(B)(ii), (a)(3)(C), (j)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1512(a)(2)",
+   "18 U.S.C. 1512(a)(2) clause 2"
+  ],
+  "key_targets": [],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1512",
+  "key_tier": "18 U.S.C. 1512(b)",
+  "paragraphs": "(b), (j)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1512(b)",
+   "18 U.S.C. 1512(b) clause 2"
+  ],
+  "key_targets": [],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1512",
+  "key_tier": "18 U.S.C. 1512(c)(1)",
+  "paragraphs": "(c)(1), (j)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1512(c)(1)"
+  ],
+  "key_targets": [],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1512",
+  "key_tier": "18 U.S.C. 1512(c)(2)",
+  "paragraphs": "(c)(2), (j)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1512(c)(2)"
+  ],
+  "key_targets": [],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1512",
+  "key_tier": "18 U.S.C. 1512(d)",
+  "paragraphs": "(d), (j)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1512(d)"
+  ],
+  "key_targets": [],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1512",
+  "key_tier": "18 U.S.C. 1512(k)",
+  "paragraphs": "(k)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1512(k)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1512 (conduct)"
+  ],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "key_tier": "18 U.S.C. 1956(a)(1)(A)(i)",
+  "paragraphs": "(a)(1)(A)(i)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1956(a)(1)(A)(i)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1956(c)(7) (specified unlawful activity, incl. 18 U.S.C. 196 (predicate)",
+   "body of law: felony under State, Federal, or foreign law (some form of unlawful act (predicate)"
+  ],
+  "new_targets": [
+   "18:1956",
+   "33:1411",
+   "33:1412",
+   "33:1412a",
+   "33:1413",
+   "33:1414",
+   "33:1414a",
+   "33:1414b",
+   "33:1414c",
+   "33:1415",
+   "33:1416",
+   "33:1417",
+   "33:1418",
+   "33:1419",
+   "33:1420",
+   "33:1421",
+   "words:Act to Prevent Pollution from Ships",
+   "words:Chemical Diversion and Trafficking Act of 1988",
+   "words:Federal Water Pollution Control Act",
+   "words:Foreign Agents Registration Act of 1938",
+   "words:Foreign Corrupt Practices Act",
+   "words:Resources Conservation and Recovery Act",
+   "words:Safe Drinking Water Act"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "key_tier": "18 U.S.C. 1956(a)(1)(A)(ii)",
+  "paragraphs": "(a)(1)(A)(ii)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1956(a)(1)(A)(ii)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1956(c)(7) (specified unlawful activity, incl. 18 U.S.C. 196 (predicate)",
+   "body of law: felony under State, Federal, or foreign law (some form of unlawful act (predicate)",
+   "section: 26 U.S.C. 7201 (conduct)",
+   "section: 26 U.S.C. 7206 (conduct)"
+  ],
+  "new_targets": [
+   "18:1956",
+   "26:7201",
+   "26:7206",
+   "33:1411",
+   "33:1412",
+   "33:1412a",
+   "33:1413",
+   "33:1414",
+   "33:1414a",
+   "33:1414b",
+   "33:1414c",
+   "33:1415",
+   "33:1416",
+   "33:1417",
+   "33:1418",
+   "33:1419",
+   "33:1420",
+   "33:1421",
+   "words:Act to Prevent Pollution from Ships",
+   "words:Chemical Diversion and Trafficking Act of 1988",
+   "words:Federal Water Pollution Control Act",
+   "words:Foreign Agents Registration Act of 1938",
+   "words:Foreign Corrupt Practices Act",
+   "words:Resources Conservation and Recovery Act",
+   "words:Safe Drinking Water Act"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "key_tier": "18 U.S.C. 1956(a)(1)(B)(i)",
+  "paragraphs": "(a)(1)(B)(i), (a)(2)(B)(i)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1956(a)(1)(B)",
+   "18 U.S.C. 1956(a)(2)(B)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1956(c)(7) (specified unlawful activity, incl. 18 U.S.C. 196 (predicate)",
+   "body of law: felony under State, Federal, or foreign law (some form of unlawful act (predicate)"
+  ],
+  "new_targets": [
+   "18:1956",
+   "33:1411",
+   "33:1412",
+   "33:1412a",
+   "33:1413",
+   "33:1414",
+   "33:1414a",
+   "33:1414b",
+   "33:1414c",
+   "33:1415",
+   "33:1416",
+   "33:1417",
+   "33:1418",
+   "33:1419",
+   "33:1420",
+   "33:1421",
+   "words:Act to Prevent Pollution from Ships",
+   "words:Chemical Diversion and Trafficking Act of 1988",
+   "words:Federal Water Pollution Control Act",
+   "words:Foreign Agents Registration Act of 1938",
+   "words:Foreign Corrupt Practices Act",
+   "words:Resources Conservation and Recovery Act",
+   "words:Safe Drinking Water Act",
+   "words:State or Federal law"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "key_tier": "18 U.S.C. 1956(a)(1)(B)(ii)",
+  "paragraphs": "(a)(1)(B)(ii), (a)(2)(B)(ii)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1956(a)(1)(B)",
+   "18 U.S.C. 1956(a)(2)(B)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1956(c)(7) (specified unlawful activity, incl. 18 U.S.C. 196 (predicate)",
+   "body of law: felony under State, Federal, or foreign law (some form of unlawful act (predicate)",
+   "body of law: transaction reporting requirement under State or Federal law (conduct)"
+  ],
+  "new_targets": [
+   "18:1956",
+   "33:1411",
+   "33:1412",
+   "33:1412a",
+   "33:1413",
+   "33:1414",
+   "33:1414a",
+   "33:1414b",
+   "33:1414c",
+   "33:1415",
+   "33:1416",
+   "33:1417",
+   "33:1418",
+   "33:1419",
+   "33:1420",
+   "33:1421",
+   "words:Act to Prevent Pollution from Ships",
+   "words:Chemical Diversion and Trafficking Act of 1988",
+   "words:Federal Water Pollution Control Act",
+   "words:Foreign Agents Registration Act of 1938",
+   "words:Foreign Corrupt Practices Act",
+   "words:Resources Conservation and Recovery Act",
+   "words:Safe Drinking Water Act",
+   "words:State or Federal law"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "key_tier": "18 U.S.C. 1956(a)(2)(A)",
+  "paragraphs": "(a)(2)(A)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1956(a)(2)(A)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1956(c)(7) (specified unlawful activity, incl. 18 U.S.C. 196 (predicate)"
+  ],
+  "new_targets": [
+   "18:1956",
+   "33:1411",
+   "33:1412",
+   "33:1412a",
+   "33:1413",
+   "33:1414",
+   "33:1414a",
+   "33:1414b",
+   "33:1414c",
+   "33:1415",
+   "33:1416",
+   "33:1417",
+   "33:1418",
+   "33:1419",
+   "33:1420",
+   "33:1421",
+   "words:Act to Prevent Pollution from Ships",
+   "words:Chemical Diversion and Trafficking Act of 1988",
+   "words:Federal Water Pollution Control Act",
+   "words:Foreign Agents Registration Act of 1938",
+   "words:Foreign Corrupt Practices Act",
+   "words:Resources Conservation and Recovery Act",
+   "words:Safe Drinking Water Act"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "key_tier": "18 U.S.C. 1956(a)(3)(A)",
+  "paragraphs": "(a)(3)(A)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1956(a)(3)(A)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1956(c)(7) (specified unlawful activity, incl. 18 U.S.C. 196 (predicate)"
+  ],
+  "new_targets": [
+   "18:1956",
+   "33:1411",
+   "33:1412",
+   "33:1412a",
+   "33:1413",
+   "33:1414",
+   "33:1414a",
+   "33:1414b",
+   "33:1414c",
+   "33:1415",
+   "33:1416",
+   "33:1417",
+   "33:1418",
+   "33:1419",
+   "33:1420",
+   "33:1421",
+   "words:Act to Prevent Pollution from Ships",
+   "words:Chemical Diversion and Trafficking Act of 1988",
+   "words:Federal Water Pollution Control Act",
+   "words:Foreign Agents Registration Act of 1938",
+   "words:Foreign Corrupt Practices Act",
+   "words:Resources Conservation and Recovery Act",
+   "words:Safe Drinking Water Act"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "key_tier": "18 U.S.C. 1956(a)(3)(B)",
+  "paragraphs": "(a)(3)(B)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1956(a)(3)(B)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1956(c)(7) (specified unlawful activity, incl. 18 U.S.C. 196 (predicate)"
+  ],
+  "new_targets": [
+   "18:1956",
+   "33:1411",
+   "33:1412",
+   "33:1412a",
+   "33:1413",
+   "33:1414",
+   "33:1414a",
+   "33:1414b",
+   "33:1414c",
+   "33:1415",
+   "33:1416",
+   "33:1417",
+   "33:1418",
+   "33:1419",
+   "33:1420",
+   "33:1421",
+   "words:Act to Prevent Pollution from Ships",
+   "words:Chemical Diversion and Trafficking Act of 1988",
+   "words:Federal Water Pollution Control Act",
+   "words:Foreign Agents Registration Act of 1938",
+   "words:Foreign Corrupt Practices Act",
+   "words:Resources Conservation and Recovery Act",
+   "words:Safe Drinking Water Act"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "key_tier": "18 U.S.C. 1956(a)(3)(C)",
+  "paragraphs": "(a)(3)(C)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1956(a)(3)(C)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1956(c)(7) (specified unlawful activity, incl. 18 U.S.C. 196 (predicate)",
+   "body of law: transaction reporting requirement under State or Federal law (conduct)"
+  ],
+  "new_targets": [
+   "18:1956",
+   "33:1411",
+   "33:1412",
+   "33:1412a",
+   "33:1413",
+   "33:1414",
+   "33:1414a",
+   "33:1414b",
+   "33:1414c",
+   "33:1415",
+   "33:1416",
+   "33:1417",
+   "33:1418",
+   "33:1419",
+   "33:1420",
+   "33:1421",
+   "words:Act to Prevent Pollution from Ships",
+   "words:Chemical Diversion and Trafficking Act of 1988",
+   "words:Federal Water Pollution Control Act",
+   "words:Foreign Agents Registration Act of 1938",
+   "words:Foreign Corrupt Practices Act",
+   "words:Resources Conservation and Recovery Act",
+   "words:Safe Drinking Water Act",
+   "words:State or Federal law"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "key_tier": "18 U.S.C. 1956(h)",
+  "paragraphs": "(h)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1956(h)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1957 (conduct)"
+  ],
+  "new_targets": [
+   "18:1957"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1957",
+  "key_tier": "18 U.S.C. 1957(a)",
+  "paragraphs": "(a), (b)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1957(a)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1956(c)(7) (specified unlawful activity) (predicate)",
+   "body of law: any criminal offense (criminally derived property) (predicate)"
+  ],
+  "new_targets": [
+   "18:1956"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1952",
+  "key_tier": "18 U.S.C. 1952(a)(A)",
+  "paragraphs": "(a)(1), (a)(3), (a)(A), (d)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1952(a)(A)"
+  ],
+  "key_targets": [
+   "body of law: State law (gambling, untaxed liquor, narcotics, prostitution, extortio (predicate)",
+   "body of law: laws of the United States (same categories) (predicate)",
+   "unit: 31 U.S.C. ch. 53, subch. II (predicate)",
+   "section: 18 U.S.C. 1956 (predicate)",
+   "section: 18 U.S.C. 1957 (predicate)"
+  ],
+  "new_targets": [
+   "18:1952",
+   "18:1956",
+   "18:1957",
+   "words:laws of the State in which they are committed or of the Unit",
+   "words:subchapter II of chapter 53 of title 31, United States Code"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 1952",
+  "key_tier": "18 U.S.C. 1952(a)(B)",
+  "paragraphs": "(a)(2), (a)(B)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 1952(a)(B)"
+  ],
+  "key_targets": [
+   "body of law: State law (gambling, untaxed liquor, narcotics, prostitution, extortio (predicate)",
+   "body of law: laws of the United States (same categories) (predicate)",
+   "unit: 31 U.S.C. ch. 53, subch. II (predicate)",
+   "section: 18 U.S.C. 1956 (predicate)",
+   "section: 18 U.S.C. 1957 (predicate)"
+  ],
+  "new_targets": [
+   "18:1952",
+   "18:1956",
+   "18:1957",
+   "words:laws of the State in which they are committed or of the Unit",
+   "words:subchapter II of chapter 53 of title 31, United States Code"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(a)(1)",
+  "paragraphs": "(a)(1)(A), (a)(1)(B), (a)(1)(C), (f)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(a)(1)",
+   "18 U.S.C. 924(f)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 922(a)(4) (conduct)",
+   "section: 18 U.S.C. 922(f) (conduct)",
+   "section: 18 U.S.C. 922(k) (conduct)",
+   "section: 18 U.S.C. 922(q) (conduct)",
+   "section: 18 U.S.C. 922(l) (conduct)",
+   "section: 18 U.S.C. 922(p) (conduct)"
+  ],
+  "new_targets": [
+   "18:922",
+   "words:this chapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(a)(1)(D)",
+  "paragraphs": "(a)(1)(D)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(a)(1)(D)"
+  ],
+  "key_targets": [
+   "unit: 18 U.S.C. ch. 44 (conduct)"
+  ],
+  "new_targets": [
+   "words:this chapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(a)(2)",
+  "paragraphs": "(a)(2), (i)(1)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(a)(2)",
+   "18 U.S.C. 924(i)(1)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 922(a)(6) (conduct)",
+   "section: 18 U.S.C. 922(h) (conduct)",
+   "section: 18 U.S.C. 922(i) (conduct)",
+   "section: 18 U.S.C. 922(j) (conduct)",
+   "section: 18 U.S.C. 922(o) (conduct)",
+   "section: 18 U.S.C. 922(u) (conduct)"
+  ],
+  "new_targets": [
+   "18:922"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(a)(3)",
+  "paragraphs": "(a)(3), (a)(5), (a)(6)(B)(i)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(a)(3)",
+   "18 U.S.C. 924(a)(5)",
+   "18 U.S.C. 924(a)(6)(B)(i)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 922(m) (conduct)",
+   "section: 18 U.S.C. 922(s) (conduct)",
+   "section: 18 U.S.C. 922(t) (conduct)",
+   "section: 18 U.S.C. 922(x) (conduct)"
+  ],
+  "new_targets": [
+   "18:922",
+   "words:this chapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(a)(4)",
+  "paragraphs": "(a)(4)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(a)(4) clause 1",
+   "18 U.S.C. 924(a)(4) clause 2"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 922(q) (conduct)"
+  ],
+  "new_targets": [
+   "18:922"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(a)(6)(A)",
+  "paragraphs": "(a)(6)(A)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(a)(6)(A)(i) clause 1",
+   "18 U.S.C. 924(a)(6)(A)(i) clause 2"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 922(x) (conduct)"
+  ],
+  "new_targets": [
+   "18:922"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(a)(6)(B)(ii)",
+  "paragraphs": "(a)(6)(B)(ii)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(a)(6)(B)(ii)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 922(x) (conduct)"
+  ],
+  "new_targets": [
+   "18:922",
+   "18:924"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(a)(7)",
+  "paragraphs": "(a)(7)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(a)(7)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 931 (conduct)"
+  ],
+  "new_targets": [
+   "18:931"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(a)(8)",
+  "paragraphs": "(a)(8), (e)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(a)(8)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 922(d) (conduct)",
+   "section: 18 U.S.C. 922(g) (conduct)"
+  ],
+  "new_targets": [
+   "18:922"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(b)",
+  "paragraphs": "(b)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(b)"
+  ],
+  "key_targets": [
+   "body of law: any offense punishable by imprisonment for a term exceeding one year (conduct)"
+  ],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(c)(1)",
+  "paragraphs": "(c)(1)(A)-(D), (j)(2)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(c)(1)(A)",
+   "18 U.S.C. 924(j)(2)"
+  ],
+  "key_targets": [
+   "body of law: any crime of violence prosecutable in a court of the United States (conduct)",
+   "act: Controlled Substances Act (21 U.S.C. 801 et seq.) (conduct)",
+   "act: Controlled Substances Import and Export Act (21 U.S.C. 951 et seq.) (conduct)",
+   "unit: 46 U.S.C. ch. 705 (conduct)"
+  ],
+  "new_targets": [
+   "18:924",
+   "21:801",
+   "21:801a",
+   "21:802",
+   "21:803",
+   "21:811",
+   "21:812",
+   "21:813",
+   "21:814",
+   "21:821",
+   "21:822",
+   "21:822a",
+   "21:823",
+   "21:824",
+   "21:825",
+   "21:826",
+   "21:826a",
+   "21:827",
+   "21:828",
+   "21:829",
+   "21:829a",
+   "21:830",
+   "21:831",
+   "21:832",
+   "21:841",
+   "21:842",
+   "21:843",
+   "21:844",
+   "21:844a",
+   "21:845",
+   "21:845a",
+   "21:845b",
+   "21:846",
+   "21:847",
+   "21:848",
+   "21:849",
+   "21:850",
+   "21:851",
+   "21:852",
+   "21:853",
+   "21:853a",
+   "21:854",
+   "21:855",
+   "21:856",
+   "21:857",
+   "21:858",
+   "21:859",
+   "21:860",
+   "21:860a",
+   "21:861",
+   "21:862",
+   "21:862a",
+   "21:862b",
+   "21:863",
+   "21:864",
+   "21:864a",
+   "21:865",
+   "21:871",
+   "21:871a",
+   "21:872",
+   "21:872a",
+   "21:873",
+   "21:874",
+   "21:875",
+   "21:876",
+   "21:877",
+   "21:878",
+   "21:879",
+   "21:880",
+   "21:881",
+   "21:881-1",
+   "21:881a",
+   "21:882",
+   "21:883",
+   "21:884",
+   "21:885",
+   "21:886",
+   "21:886a",
+   "21:887",
+   "21:888",
+   "21:889",
+   "21:890",
+   "21:901",
+   "21:902",
+   "21:903",
+   "21:904",
+   "21:951",
+   "21:952",
+   "21:953",
+   "21:954",
+   "21:955",
+   "21:955a_to_955d",
+   "21:956",
+   "21:957",
+   "21:958",
+   "21:959",
+   "21:960",
+   "21:960a",
+   "21:961",
+   "21:962",
+   "21:963",
+   "21:964",
+   "21:965",
+   "21:966",
+   "21:967",
+   "21:968",
+   "21:969",
+   "21:970",
+   "21:971",
+   "words:chapter 705 of title 46"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(c)(5)",
+  "paragraphs": "(c)(5)(A), (c)(5)(B)(ii)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(c)(5)"
+  ],
+  "key_targets": [
+   "body of law: any crime of violence prosecutable in a court of the United States (conduct)",
+   "act: Controlled Substances Act (21 U.S.C. 801 et seq.) (conduct)",
+   "act: Controlled Substances Import and Export Act (21 U.S.C. 951 et seq.) (conduct)",
+   "unit: 46 U.S.C. ch. 705 (conduct)"
+  ],
+  "new_targets": [
+   "18:924",
+   "21:801",
+   "21:801a",
+   "21:802",
+   "21:803",
+   "21:811",
+   "21:812",
+   "21:813",
+   "21:814",
+   "21:821",
+   "21:822",
+   "21:822a",
+   "21:823",
+   "21:824",
+   "21:825",
+   "21:826",
+   "21:826a",
+   "21:827",
+   "21:828",
+   "21:829",
+   "21:829a",
+   "21:830",
+   "21:831",
+   "21:832",
+   "21:841",
+   "21:842",
+   "21:843",
+   "21:844",
+   "21:844a",
+   "21:845",
+   "21:845a",
+   "21:845b",
+   "21:846",
+   "21:847",
+   "21:848",
+   "21:849",
+   "21:850",
+   "21:851",
+   "21:852",
+   "21:853",
+   "21:853a",
+   "21:854",
+   "21:855",
+   "21:856",
+   "21:857",
+   "21:858",
+   "21:859",
+   "21:860",
+   "21:860a",
+   "21:861",
+   "21:862",
+   "21:862a",
+   "21:862b",
+   "21:863",
+   "21:864",
+   "21:864a",
+   "21:865",
+   "21:871",
+   "21:871a",
+   "21:872",
+   "21:872a",
+   "21:873",
+   "21:874",
+   "21:875",
+   "21:876",
+   "21:877",
+   "21:878",
+   "21:879",
+   "21:880",
+   "21:881",
+   "21:881-1",
+   "21:881a",
+   "21:882",
+   "21:883",
+   "21:884",
+   "21:885",
+   "21:886",
+   "21:886a",
+   "21:887",
+   "21:888",
+   "21:889",
+   "21:890",
+   "21:901",
+   "21:902",
+   "21:903",
+   "21:904",
+   "21:951",
+   "21:952",
+   "21:953",
+   "21:954",
+   "21:955",
+   "21:955a_to_955d",
+   "21:956",
+   "21:957",
+   "21:958",
+   "21:959",
+   "21:960",
+   "21:960a",
+   "21:961",
+   "21:962",
+   "21:963",
+   "21:964",
+   "21:965",
+   "21:966",
+   "21:967",
+   "21:968",
+   "21:969",
+   "21:970",
+   "21:971",
+   "words:chapter 705 of title 46"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(j)(1)",
+  "paragraphs": "(c)(5)(B)(i), (j)(1)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(c)(5)(B)(i)",
+   "18 U.S.C. 924(j)(1)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 924(c) (conduct)"
+  ],
+  "new_targets": [
+   "18:924",
+   "21:801",
+   "21:801a",
+   "21:802",
+   "21:803",
+   "21:811",
+   "21:812",
+   "21:813",
+   "21:814",
+   "21:821",
+   "21:822",
+   "21:822a",
+   "21:823",
+   "21:824",
+   "21:825",
+   "21:826",
+   "21:826a",
+   "21:827",
+   "21:828",
+   "21:829",
+   "21:829a",
+   "21:830",
+   "21:831",
+   "21:832",
+   "21:841",
+   "21:842",
+   "21:843",
+   "21:844",
+   "21:844a",
+   "21:845",
+   "21:845a",
+   "21:845b",
+   "21:846",
+   "21:847",
+   "21:848",
+   "21:849",
+   "21:850",
+   "21:851",
+   "21:852",
+   "21:853",
+   "21:853a",
+   "21:854",
+   "21:855",
+   "21:856",
+   "21:857",
+   "21:858",
+   "21:859",
+   "21:860",
+   "21:860a",
+   "21:861",
+   "21:862",
+   "21:862a",
+   "21:862b",
+   "21:863",
+   "21:864",
+   "21:864a",
+   "21:865",
+   "21:871",
+   "21:871a",
+   "21:872",
+   "21:872a",
+   "21:873",
+   "21:874",
+   "21:875",
+   "21:876",
+   "21:877",
+   "21:878",
+   "21:879",
+   "21:880",
+   "21:881",
+   "21:881-1",
+   "21:881a",
+   "21:882",
+   "21:883",
+   "21:884",
+   "21:885",
+   "21:886",
+   "21:886a",
+   "21:887",
+   "21:888",
+   "21:889",
+   "21:890",
+   "21:901",
+   "21:902",
+   "21:903",
+   "21:904",
+   "21:951",
+   "21:952",
+   "21:953",
+   "21:954",
+   "21:955",
+   "21:955a_to_955d",
+   "21:956",
+   "21:957",
+   "21:958",
+   "21:959",
+   "21:960",
+   "21:960a",
+   "21:961",
+   "21:962",
+   "21:963",
+   "21:964",
+   "21:965",
+   "21:966",
+   "21:967",
+   "21:968",
+   "21:969",
+   "21:970",
+   "21:971",
+   "words:chapter 705 of title 46"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [
+   "21:801",
+   "21:951"
+  ],
+  "pass": false
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(g)",
+  "paragraphs": "(g)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(g)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 1961(1) (conduct)",
+   "act: Controlled Substances Act (21 U.S.C. 801 et seq.) (conduct)",
+   "act: Controlled Substances Import and Export Act (21 U.S.C. 951 et seq.) (conduct)",
+   "unit: 46 U.S.C. ch. 705 (conduct)",
+   "body of law: State law relating to controlled substances (conduct)"
+  ],
+  "new_targets": [
+   "18:1961",
+   "18:924",
+   "21:801",
+   "21:801a",
+   "21:802",
+   "21:803",
+   "21:811",
+   "21:812",
+   "21:813",
+   "21:814",
+   "21:821",
+   "21:822",
+   "21:822a",
+   "21:823",
+   "21:824",
+   "21:825",
+   "21:826",
+   "21:826a",
+   "21:827",
+   "21:828",
+   "21:829",
+   "21:829a",
+   "21:830",
+   "21:831",
+   "21:832",
+   "21:841",
+   "21:842",
+   "21:843",
+   "21:844",
+   "21:844a",
+   "21:845",
+   "21:845a",
+   "21:845b",
+   "21:846",
+   "21:847",
+   "21:848",
+   "21:849",
+   "21:850",
+   "21:851",
+   "21:852",
+   "21:853",
+   "21:853a",
+   "21:854",
+   "21:855",
+   "21:856",
+   "21:857",
+   "21:858",
+   "21:859",
+   "21:860",
+   "21:860a",
+   "21:861",
+   "21:862",
+   "21:862a",
+   "21:862b",
+   "21:863",
+   "21:864",
+   "21:864a",
+   "21:865",
+   "21:871",
+   "21:871a",
+   "21:872",
+   "21:872a",
+   "21:873",
+   "21:874",
+   "21:875",
+   "21:876",
+   "21:877",
+   "21:878",
+   "21:879",
+   "21:880",
+   "21:881",
+   "21:881-1",
+   "21:881a",
+   "21:882",
+   "21:883",
+   "21:884",
+   "21:885",
+   "21:886",
+   "21:886a",
+   "21:887",
+   "21:888",
+   "21:889",
+   "21:890",
+   "21:901",
+   "21:902",
+   "21:903",
+   "21:904",
+   "21:951",
+   "21:952",
+   "21:953",
+   "21:954",
+   "21:955",
+   "21:955a_to_955d",
+   "21:956",
+   "21:957",
+   "21:958",
+   "21:959",
+   "21:960",
+   "21:960a",
+   "21:961",
+   "21:962",
+   "21:963",
+   "21:964",
+   "21:965",
+   "21:966",
+   "21:967",
+   "21:968",
+   "21:969",
+   "21:970",
+   "21:971",
+   "words:any State law relating to any controlled substance",
+   "words:chapter 705 of title 46"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(h)",
+  "paragraphs": "(h)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(h)"
+  ],
+  "key_targets": [
+   "body of law: any felony, Federal crime of terrorism or drug trafficking crime (as d (conduct)",
+   "act: Arms Export Control Act (22 U.S.C. 2751 et seq.) (conduct)",
+   "act: Export Control Reform Act of 2018 (50 U.S.C. 4801 et seq.) (conduct)",
+   "act: International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.) (conduct)",
+   "act: Foreign Narcotics Kingpin Designation Act (21 U.S.C. 1901 et seq.) (conduct)"
+  ],
+  "new_targets": [
+   "18:932",
+   "21:1901",
+   "21:1902",
+   "21:1903",
+   "21:1904",
+   "21:1905",
+   "21:1906",
+   "21:1907",
+   "21:1908",
+   "22:2751",
+   "50:1701",
+   "50:1702",
+   "50:1703",
+   "50:1704",
+   "50:1705",
+   "50:1706",
+   "50:1707",
+   "50:1708",
+   "50:1709",
+   "50:1710",
+   "50:4801",
+   "50:4811",
+   "50:4812",
+   "50:4813",
+   "50:4814",
+   "50:4815",
+   "50:4816",
+   "50:4817",
+   "50:4818",
+   "50:4819",
+   "50:4820",
+   "50:4821",
+   "50:4822",
+   "50:4823",
+   "50:4824",
+   "50:4825",
+   "50:4826",
+   "50:4841",
+   "50:4842",
+   "50:4843",
+   "50:4851",
+   "50:4852"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(k)",
+  "paragraphs": "(k)(1), (k)(2)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(k)(1)",
+   "18 U.S.C. 924(k)(2)"
+  ],
+  "key_targets": [
+   "act: Controlled Substances Import and Export Act (21 U.S.C. 951 et seq.) (conduct)",
+   "unit: 46 U.S.C. ch. 705 (conduct)",
+   "body of law: any felony, Federal crime of terrorism or drug trafficking crime (as d (conduct)"
+  ],
+  "new_targets": [
+   "18:932",
+   "21:951",
+   "21:952",
+   "21:953",
+   "21:954",
+   "21:955",
+   "21:955a_to_955d",
+   "21:956",
+   "21:957",
+   "21:958",
+   "21:959",
+   "21:960",
+   "21:960a",
+   "21:961",
+   "21:962",
+   "21:963",
+   "21:964",
+   "21:965",
+   "21:966",
+   "21:967",
+   "21:968",
+   "21:969",
+   "21:970",
+   "21:971",
+   "words:chapter 705 of title 46"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(l)",
+  "paragraphs": "(l), (m)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(l)"
+  ],
+  "key_targets": [],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(n)",
+  "paragraphs": "(n)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(n)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 922(a)(1)(A) (conduct)"
+  ],
+  "new_targets": [
+   "18:922"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "18 U.S.C. 924",
+  "key_tier": "18 U.S.C. 924(o)",
+  "paragraphs": "(o)",
+  "overlapping_new_tiers": [
+   "18 U.S.C. 924(o)"
+  ],
+  "key_targets": [
+   "section: 18 U.S.C. 924(c) (conduct)"
+  ],
+  "new_targets": [],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ },
+ {
+  "statute": "8 U.S.C. 1326",
+  "key_tier": "8 U.S.C. 1326(a)",
+  "paragraphs": "(a), (b)(1)-(4), (c)",
+  "overlapping_new_tiers": [
+   "8 U.S.C. 1326(a)"
+  ],
+  "key_targets": [
+   "instrument: Attorney General's express consent to reapply for admission (or permis (authorization)"
+  ],
+  "new_targets": [
+   "words:Attorney General's express consent to reapplying for admissi",
+   "words:Attorney General's permission or express consent to reentry",
+   "words:this chapter"
+  ],
+  "missing_key_sections": [],
+  "cross_attached": [],
+  "pass": true
+ }
+]

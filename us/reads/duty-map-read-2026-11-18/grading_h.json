@@ -1,0 +1,1364 @@
+{
+ "1": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "2": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "3": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "4": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "5": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "6": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "7": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "9": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "11": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "12": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "13": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "14": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "17": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "19": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "47": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "59": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "61": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "62": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "63": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "67": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "71": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "72": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "128": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "129": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "130": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "132": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "133": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "134": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "136": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "137": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "138": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "139": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "140": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "141": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "142": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "143": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "144": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "145": {
+  "A": "no_duty",
+  "B": "wrong_statute",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "146": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "150": {
+  "A": "wrong_statute",
+  "B": "both",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "153": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "166": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "187": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "188": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "189": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "190": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "192": {
+  "A": "no_duty",
+  "B": "wrong_statute",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "193": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "194": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "195": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "196": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "199": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "200": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "204": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "205": {
+  "A": "no_duty",
+  "B": "wrong_statute",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "207": {
+  "A": "wrong_statute",
+  "B": "both",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "209": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "213": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "222": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "224": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "225": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "248": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "249": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "254": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "255": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "256": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "260": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "267": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "268": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "269": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "270": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "273": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "274": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "275": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "276": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "278": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "283": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "284": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "285": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "286": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "287": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "311": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "312": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "313": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "315": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "316": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "318": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "319": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "321": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "322": {
+  "A": "no_duty",
+  "B": "wrong_statute",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "323": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "324": {
+  "A": "both",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "325": {
+  "A": "wrong_statute",
+  "B": "both",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "326": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "327": {
+  "A": "wrong_statute",
+  "B": "both",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "329": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "330": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "331": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "374": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "375": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "376": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "377": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "378": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "379": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "380": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "385": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "386": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "389": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "390": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "391": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "392": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "422": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "423": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "424": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "425": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "426": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "427": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "428": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "429": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "430": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "431": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "433": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "434": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "435": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "436": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "437": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "438": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "439": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "440": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "465": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "546": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "548": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "551": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "555": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "558": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "607": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "609": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "610": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "611": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "612": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "613": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "614": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "615": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "616": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "617": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "618": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "619": {
+  "A": "wrong_statute",
+  "B": "both",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "620": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "621": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "622": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "623": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "624": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "625": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "626": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "628": {
+  "A": "both",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "630": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "632": {
+  "A": "wrong_statute",
+  "B": "both",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "633": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "634": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "635": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "636": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "639": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "642": {
+  "A": "wrong_statute",
+  "B": "both",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "644": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "645": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "646": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "667": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "668": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "669": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "670": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "671": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "672": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "673": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "674": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "675": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "676": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "677": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "678": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "679": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "680": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "681": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "682": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "683": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "684": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "685": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "686": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "708": {
+  "A": "both",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "712": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "715": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "717": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "718": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "719": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "720": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "721": {
+  "A": "no_duty",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "723": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "724": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "725": {
+  "A": "no_duty",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "726": {
+  "A": "wrong_statute",
+  "B": "wrong_statute",
+  "no_duty": false,
+  "how": "agreed"
+ },
+ "728": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "730": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "732": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "735": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "739": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "740": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "743": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "761": {
+  "A": "both",
+  "B": "both",
+  "no_duty": true,
+  "how": "agreed"
+ },
+ "840": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "841": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "842": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "843": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "844": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "845": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "846": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "847": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "848": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "849": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "850": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "851": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "852": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "853": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "854": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "855": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "856": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "857": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "858": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "859": {
+  "A": "other",
+  "B": "no_duty",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ },
+ "946": {
+  "A": "wrong_statute",
+  "B": "both",
+  "no_duty": true,
+  "how": "The cited section concerns procedure, organization, definitions or scope, or it's reserved."
+ }
+}

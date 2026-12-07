@@ -1,0 +1,365 @@
+{
+ "seed": 20261123,
+ "sections": 20,
+ "answered": 20,
+ "conduct agree with key": "17 of 20",
+ "pairs": 20,
+ "disputed pairs adjudicated": 3,
+ "raw (against the key)": {
+  "criminal": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 0,
+   "tn": 6,
+   "unclear": 0,
+   "precision": 0.786,
+   "precision 95%": [
+    0.524,
+    0.924
+   ],
+   "recall": 1.0,
+   "recall 95%": [
+    0.741,
+    1.0
+   ]
+  },
+  "civil": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0,
+   "unclear": 0,
+   "precision": null,
+   "precision 95%": null,
+   "recall": null,
+   "recall 95%": null
+  }
+ },
+ "adjudicated": {
+  "criminal": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 0,
+   "tn": 6,
+   "unclear": 0,
+   "precision": 0.929,
+   "precision 95%": [
+    0.685,
+    0.987
+   ],
+   "recall": 1.0,
+   "recall 95%": [
+    0.772,
+    1.0
+   ]
+  },
+  "civil": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0,
+   "unclear": 0,
+   "precision": null,
+   "precision 95%": null,
+   "recall": null,
+   "recall 95%": null
+  }
+ },
+ "adjudication": {
+  "15 CFR 971.205|criminal|30 U.S.C. 1463": {
+   "conduct": "yes",
+   "route": "yes",
+   "reason": "Beyond application contents, (a) \"All mining ships and at least one of the transport ships used by each permittee must be documented under the laws of the United States\" and (c) \"must submit the applicable certification for each vessel before the cruise\" bind permittees in operation; 30 U.S.C. 1461(1) makes violating any regulation under the chapter unlawful and 1463 punishes it, and the part rests on 30 U.S.C. 1401 et seq.",
+   "which_source_right": [
+    "reader"
+   ]
+  },
+  "9 CFR 101.5|criminal|21 U.S.C. 158": {
+   "conduct": "no",
+   "route": "yes",
+   "reason": "The section is a list of terms that \"shall mean\"; the \"shall be produced\" words in (q) define what counts as a qualifying serial and bind no one on their own. Assuming a duty, 21 U.S.C. 151 requires preparation in compliance with the Secretary's rules and 158 punishes violating any provision of chapter 5, under which the part is issued.",
+   "which_source_right": [
+    "answer key"
+   ]
+  },
+  "9 CFR 381.198|criminal|21 U.S.C. 461": {
+   "conduct": "yes",
+   "route": "yes",
+   "reason": "\"Import inspection applications for each consignment must be submitted ... no later than when the entry is filed with U.S. Customs and Border Protection\" is a mandatory filing binding importers of a regulated product, not an application for a benefit; 21 U.S.C. 466 bars importing poultry unless it complies with the Secretary's import rules, and 461 punishes violating 466.",
+   "which_source_right": [
+    "reader"
+   ]
+  }
+ },
+ "pair rows": [
+  {
+   "cite": "40 CFR 797.1950",
+   "kind": "criminal",
+   "statute": "15 U.S.C. 2615",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 2614 covers violations of testing and reporting duties issued under 15 U.S.C. 2603.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "9 CFR 381.198",
+   "kind": "criminal",
+   "statute": "21 U.S.C. 461",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 466 reaches mandatory advance filings for inspection of poultry offered for entry.",
+   "reader_positive": true,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": true
+  },
+  {
+   "cite": "40 CFR 704.175",
+   "kind": "criminal",
+   "statute": "15 U.S.C. 2615",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 2614(3)(B) covers required reports, and 2615 punishes knowing or willful violations.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "40 CFR 716.50",
+   "kind": "criminal",
+   "statute": "15 U.S.C. 2615",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 2614 covers failure to report qualifying studies required under section 2607(d).",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "40 CFR 705.5",
+   "kind": "criminal",
+   "statute": "15 U.S.C. 2615",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "This section defines the scope of PFAS reporting coverage.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "9 CFR 112.2",
+   "kind": "criminal",
+   "statute": "21 U.S.C. 158",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 151 requires licensed preparation to comply with product labeling rules.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "24 CFR 3280.803",
+   "kind": "criminal",
+   "statute": "42 U.S.C. 5410",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Noncompliant power supplies can trigger section 5409 when covered commerce threatens purchaser safety.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "15 CFR 970.100",
+   "kind": "criminal",
+   "statute": "30 U.S.C. 1463",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section states regulatory purposes and approach without imposing duties.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "15 CFR 970.510",
+   "kind": "criminal",
+   "statute": "30 U.S.C. 1463",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The filing and content requirements only govern acceptance of an optional objection.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "15 CFR 971.700",
+   "kind": "criminal",
+   "statute": "30 U.S.C. 1463",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section describes agency findings and authority to impose vessel safety terms.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "9 CFR 381.197",
+   "kind": "criminal",
+   "statute": "21 U.S.C. 461",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 466 requires compliance with certification rules verifying imported poultry meets statutory standards.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "9 CFR 113.122",
+   "kind": "criminal",
+   "statute": "21 U.S.C. 158",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 151 requires licensed preparation to comply with rules, including these bacterin standards.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "16 CFR 300.19",
+   "kind": "criminal",
+   "statute": "15 U.S.C. 68h",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Nonqualifying cashmere claims make wool products misbranded under sections 68a and 68b.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "29 CFR 520.505",
+   "kind": "criminal",
+   "statute": "29 U.S.C. 216",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section governs agency notices and identifies where reconsideration procedures appear.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "15 CFR 971.416",
+   "kind": "criminal",
+   "statute": "30 U.S.C. 1463",
+   "reader_conduct": "no",
+   "reader_route": "no",
+   "reader_why": "The section sets eligibility and application conditions for permit transfers.",
+   "reader_positive": false,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "9 CFR 101.5",
+   "kind": "criminal",
+   "statute": "21 U.S.C. 158",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 151 requires compliance with rules governing biological product preparation.",
+   "reader_positive": true,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": false
+  },
+  {
+   "cite": "24 CFR 3280.603",
+   "kind": "criminal",
+   "statute": "42 U.S.C. 5410",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 5409(a)(1) reaches plumbing violations in homes in commerce that threaten purchasers.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "15 CFR 971.205",
+   "kind": "criminal",
+   "statute": "30 U.S.C. 1463",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 1461 covers vessel documentation duties issued under the deep seabed mining chapter.",
+   "reader_positive": true,
+   "key_conduct": "no",
+   "key_route": "yes",
+   "key_positive": false,
+   "truth_positive": true
+  },
+  {
+   "cite": "9 CFR 327.8",
+   "kind": "criminal",
+   "statute": "21 U.S.C. 676",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Chapter 12 covers sanitation of equipment used to transport and handle imported meat.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  },
+  {
+   "cite": "24 CFR 3286.109",
+   "kind": "criminal",
+   "statute": "42 U.S.C. 5410",
+   "reader_conduct": "yes",
+   "reader_route": "yes",
+   "reader_why": "Section 5409(a)(7) reaches these federal installation inspection and certification duties.",
+   "reader_positive": true,
+   "key_conduct": "yes",
+   "key_route": "yes",
+   "key_positive": true,
+   "truth_positive": true
+  }
+ ],
+ "precision_check": {
+  "rule": "Compares criminal precision and its 95% confidence interval with the 85% threshold.",
+  "precision": 0.929,
+  "interval": [
+   0.685,
+   0.987
+  ],
+  "interval_entirely_below_threshold": false
+ }
+}

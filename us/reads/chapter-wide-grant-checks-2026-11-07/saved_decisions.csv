@@ -1,0 +1,453 @@
+target_id,penalty_statute,cfr_part,answer,sections
+us:usc:10:987#177,10 U.S.C. 987,us:cfr:12:1026,yes,us:usc:15:1604 | us:usc:15:1631 | us:usc:15:1639
+us:usc:10:987#177,10 U.S.C. 987,us:cfr:12:701,no,
+us:usc:10:987#177,10 U.S.C. 987,us:cfr:14:374,yes,us:usc:15:1607
+us:usc:15:1611#2,15 U.S.C. 1611,us:cfr:12:1026,yes,us:usc:15:1631 | us:usc:15:1637 | us:usc:15:1639
+us:usc:15:1611#2,15 U.S.C. 1611,us:cfr:12:701,no,
+us:usc:15:1611#2,15 U.S.C. 1611,us:cfr:14:374,yes,us:usc:15:1607
+us:usc:15:1693n!offense:1#2,15 U.S.C. 1693n,us:cfr:12:1026,no,
+us:usc:15:1693n!offense:1#2,15 U.S.C. 1693n,us:cfr:12:338,no,
+us:usc:15:1693n!offense:1#2,15 U.S.C. 1693n,us:cfr:12:626,no,
+us:usc:15:1693n!offense:1#2,15 U.S.C. 1693n,us:cfr:12:701,no,
+us:usc:15:1693n!offense:1#2,15 U.S.C. 1693n,us:cfr:14:374,unclear,
+us:usc:15:1693n!offense:1#2,15 U.S.C. 1693n,us:cfr:16:1,no,
+us:usc:15:1824a#1,15 U.S.C. 1824a,us:cfr:9:11,unclear,
+us:usc:16:117c!offense:2#4,16 U.S.C. 117c,us:cfr:36:18,no,
+us:usc:16:117c!offense:2#4,16 U.S.C. 117c,us:cfr:36:9,no,
+us:usc:16:123!offense:1#5,16 U.S.C. 123,us:cfr:36:18,no,
+us:usc:16:123!offense:1#5,16 U.S.C. 123,us:cfr:36:9,no,
+us:usc:16:127!offense:2#4,16 U.S.C. 127,us:cfr:36:18,no,
+us:usc:16:127!offense:2#4,16 U.S.C. 127,us:cfr:36:9,no,
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:15:904,yes,us:usc:16:1375 | us:usc:16:1377
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:10,unclear,
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:12,yes,us:usc:16:1376 | us:usc:16:1377
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:17,no,
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:18,yes,us:usc:16:1371 | us:usc:16:1373 | us:usc:16:1374
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:217,yes,us:usc:16:1371 | us:usc:16:1373
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:218,yes,us:usc:16:1371 | us:usc:16:1373
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:219,yes,us:usc:16:1371 | us:usc:16:1373
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:222,no,
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:223,no,
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:224,yes,us:usc:16:1372 | us:usc:16:1373
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:228,yes,us:usc:16:1373
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:229,yes,us:usc:16:1387
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:403,yes,us:usc:16:1379
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:404,no,
+us:usc:16:1375#3,16 U.S.C. 1375,us:cfr:50:82,yes,us:usc:16:1380
+us:usc:16:146#2,16 U.S.C. 146,us:cfr:36:18,no,
+us:usc:16:146#2,16 U.S.C. 146,us:cfr:36:9,no,
+us:usc:16:152#1,16 U.S.C. 152,us:cfr:36:18,no,
+us:usc:16:152#1,16 U.S.C. 152,us:cfr:36:9,no,
+us:usc:16:170!offense:2#4,16 U.S.C. 170,us:cfr:36:18,no,
+us:usc:16:170!offense:2#4,16 U.S.C. 170,us:cfr:36:9,no,
+us:usc:16:198c!offense:2#4,16 U.S.C. 198c,us:cfr:36:18,no,
+us:usc:16:198c!offense:2#4,16 U.S.C. 198c,us:cfr:36:9,no,
+us:usc:16:204c!offense:2#5,16 U.S.C. 204c,us:cfr:36:18,no,
+us:usc:16:204c!offense:2#5,16 U.S.C. 204c,us:cfr:36:9,no,
+us:usc:16:256b!offense:2#5,16 U.S.C. 256b,us:cfr:36:18,no,
+us:usc:16:256b!offense:2#5,16 U.S.C. 256b,us:cfr:36:9,no,
+us:usc:16:26!offense:1#6,16 U.S.C. 26,us:cfr:36:18,no,
+us:usc:16:26!offense:1#6,16 U.S.C. 26,us:cfr:36:9,no,
+us:usc:16:374!offense:1#1,16 U.S.C. 374,us:cfr:36:18,no,
+us:usc:16:374!offense:1#1,16 U.S.C. 374,us:cfr:36:9,no,
+us:usc:16:395c!offense:2#4,16 U.S.C. 395c,us:cfr:36:18,no,
+us:usc:16:395c!offense:2#4,16 U.S.C. 395c,us:cfr:36:9,no,
+us:usc:16:403c-3!offense:2#5,16 U.S.C. 403c-3,us:cfr:36:18,no,
+us:usc:16:403c-3!offense:2#5,16 U.S.C. 403c-3,us:cfr:36:9,no,
+us:usc:16:403h-3!offense:2#5,16 U.S.C. 403h-3,us:cfr:36:18,no,
+us:usc:16:403h-3!offense:2#5,16 U.S.C. 403h-3,us:cfr:36:9,no,
+us:usc:16:404c-3!offense:2#8,16 U.S.C. 404c-3,us:cfr:36:18,no,
+us:usc:16:404c-3!offense:2#8,16 U.S.C. 404c-3,us:cfr:36:9,no,
+us:usc:16:408k!offense:2#4,16 U.S.C. 408k,us:cfr:36:18,no,
+us:usc:16:408k!offense:2#4,16 U.S.C. 408k,us:cfr:36:9,no,
+us:usc:16:430v#1,16 U.S.C. 430v,us:cfr:36:18,no,
+us:usc:16:430v#1,16 U.S.C. 430v,us:cfr:36:9,no,
+us:usc:16:45e#6,16 U.S.C. 45e,us:cfr:36:18,no,
+us:usc:16:45e#6,16 U.S.C. 45e,us:cfr:36:9,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:10:205,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:11,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:131,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:141,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:1b,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:2,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:225,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:260,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:290,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:292,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:35,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:366,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:367,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:381,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:4,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:46,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:18:5,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:36:18,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:36:9,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:50:36,no,
+us:usc:16:460d#1,16 U.S.C. 460d,us:cfr:50:404,no,
+us:usc:16:460ddd#1,16 U.S.C. 460ddd,us:cfr:36:18,no,
+us:usc:16:460ddd#1,16 U.S.C. 460ddd,us:cfr:36:292,unclear,
+us:usc:16:460ddd#1,16 U.S.C. 460ddd,us:cfr:36:59,no,
+us:usc:16:460ddd#1,16 U.S.C. 460ddd,us:cfr:36:9,no,
+us:usc:16:460ddd#1,16 U.S.C. 460ddd,us:cfr:43:3590,unclear,
+us:usc:16:460ddd#1,16 U.S.C. 460ddd,us:cfr:50:36,unclear,
+us:usc:16:460ddd#1,16 U.S.C. 460ddd,us:cfr:50:38,unclear,
+us:usc:16:460ddd#1,16 U.S.C. 460ddd,us:cfr:50:404,unclear,
+us:usc:16:460k-3#1,16 U.S.C. 460k-3,us:cfr:36:18,no,
+us:usc:16:460k-3#1,16 U.S.C. 460k-3,us:cfr:36:9,no,
+us:usc:16:460k-3#1,16 U.S.C. 460k-3,us:cfr:50:36,yes,us:usc:16:460k | us:usc:16:460k-3
+us:usc:16:460k-3#1,16 U.S.C. 460k-3,us:cfr:50:38,unclear,
+us:usc:16:460n-5#1,16 U.S.C. 460n-5,us:cfr:36:18,no,
+us:usc:16:460n-5#1,16 U.S.C. 460n-5,us:cfr:36:59,no,
+us:usc:16:460n-5#1,16 U.S.C. 460n-5,us:cfr:36:9,no,
+us:usc:16:460n-5#1,16 U.S.C. 460n-5,us:cfr:50:36,no,
+us:usc:16:460n-5#1,16 U.S.C. 460n-5,us:cfr:50:38,no,
+us:usc:16:460n-5#1,16 U.S.C. 460n-5,us:cfr:50:404,no,
+us:usc:16:460xx-1#2,16 U.S.C. 460xx-1,us:cfr:36:18,no,
+us:usc:16:460xx-1#2,16 U.S.C. 460xx-1,us:cfr:36:59,no,
+us:usc:16:460xx-1#2,16 U.S.C. 460xx-1,us:cfr:36:9,no,
+us:usc:16:460xx-1#2,16 U.S.C. 460xx-1,us:cfr:43:3590,no,
+us:usc:16:460xx-1#2,16 U.S.C. 460xx-1,us:cfr:50:36,no,
+us:usc:16:460xx-1#2,16 U.S.C. 460xx-1,us:cfr:50:38,no,
+us:usc:16:460xx-1#2,16 U.S.C. 460xx-1,us:cfr:50:404,no,
+us:usc:16:63!offense:3#2,16 U.S.C. 63,us:cfr:36:18,no,
+us:usc:16:63!offense:3#2,16 U.S.C. 63,us:cfr:36:9,no,
+us:usc:16:666a#1,16 U.S.C. 666a,us:cfr:30:773,no,
+us:usc:16:668!offense:2#2,16 U.S.C. 668,us:cfr:30:773,no,
+us:usc:16:668!offense:2#2,16 U.S.C. 668,us:cfr:50:12,yes,us:usc:16:668b
+us:usc:16:668dd!offense:1#3,16 U.S.C. 668dd,us:cfr:30:773,no,
+us:usc:16:668dd!offense:1#3,16 U.S.C. 668dd,us:cfr:50:12,unclear,
+us:usc:16:668dd!offense:2#3,16 U.S.C. 668dd,us:cfr:30:773,no,
+us:usc:16:668dd!offense:2#3,16 U.S.C. 668dd,us:cfr:50:12,unclear,
+us:usc:16:707!offense:1#3,16 U.S.C. 707,us:cfr:30:773,no,
+us:usc:16:707!offense:1#3,16 U.S.C. 707,us:cfr:50:12,yes,us:usc:16:707
+us:usc:16:707!offense:1#3,16 U.S.C. 707,us:cfr:50:20,yes,us:usc:16:703 | us:usc:16:704 | us:usc:16:705
+us:usc:16:707!offense:2#3,16 U.S.C. 707,us:cfr:30:773,no,
+us:usc:16:707!offense:2#3,16 U.S.C. 707,us:cfr:50:12,yes,us:usc:16:707
+us:usc:16:707!offense:2#3,16 U.S.C. 707,us:cfr:50:20,yes,us:usc:16:703 | us:usc:16:704 | us:usc:16:705
+us:usc:16:718g#2,16 U.S.C. 718g,us:cfr:30:773,no,
+us:usc:16:718g#2,16 U.S.C. 718g,us:cfr:50:12,yes,us:usc:16:718f
+us:usc:16:718g#2,16 U.S.C. 718g,us:cfr:50:20,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:10:205,unclear,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:11,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:12,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:131,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:141,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:16,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:1b,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:1c,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:225,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:24,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:260,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:290,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:294,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:32,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:33,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:34,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:358,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:36,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:366,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:367,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:37,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:375,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:38,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:381,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:382,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:390,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:4,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:45,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:46,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:5,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:7,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:18:8,no,
+us:usc:16:811#1,16 U.S.C. 811,us:cfr:33:221,unclear,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:10:205,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:11,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:12,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:131,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:141,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:16,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:1b,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:1c,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:225,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:24,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:260,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:290,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:294,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:32,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:33,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:34,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:35,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:358,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:36,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:366,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:367,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:37,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:375,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:38,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:381,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:382,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:390,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:4,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:41,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:42,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:45,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:46,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:5,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:7,no,
+us:usc:16:825o!offense:2#5,16 U.S.C. 825o,us:cfr:18:8,no,
+us:usc:16:98!offense:2#4,16 U.S.C. 98,us:cfr:36:18,no,
+us:usc:16:98!offense:2#4,16 U.S.C. 98,us:cfr:36:9,no,
+us:usc:18:1922!offense:1#2,18 U.S.C. 1922,us:cfr:20:501,yes,us:usc:5:8128 | us:usc:5:8127 | us:usc:5:8124
+us:usc:19:1464#1,19 U.S.C. 1464,us:cfr:19:351,yes,us:usc:19:1671 | us:usc:19:1673 | us:usc:19:1675
+us:usc:30:820!offense:6#3,30 U.S.C. 820,us:cfr:20:801,unclear,
+us:usc:30:820!offense:6#3,30 U.S.C. 820,us:cfr:20:802,unclear,
+us:usc:30:820!offense:6#3,30 U.S.C. 820,us:cfr:29:2702,no,
+us:usc:31:5322!offense:1#2,31 U.S.C. 5322,us:cfr:12:261,no,
+us:usc:33:1#1,33 U.S.C. 1,us:cfr:33:320,no,
+us:usc:33:1#1,33 U.S.C. 1,us:cfr:33:325,no,
+us:usc:33:1#1,33 U.S.C. 1,us:cfr:33:326,unclear,
+us:usc:33:1#1,33 U.S.C. 1,us:cfr:33:329,unclear,
+us:usc:33:1#1,33 U.S.C. 1,us:cfr:33:330,no,
+us:usc:33:1#1,33 U.S.C. 1,us:cfr:33:331,unclear,
+us:usc:33:1#1,33 U.S.C. 1,us:cfr:33:332,no,
+us:usc:33:1#1,33 U.S.C. 1,us:cfr:33:333,no,
+us:usc:33:1415#2,33 U.S.C. 1415,us:cfr:2:1500,no,
+us:usc:33:1415#2,33 U.S.C. 1415,us:cfr:40:3,unclear,
+us:usc:33:1415#2,33 U.S.C. 1415,us:cfr:40:34,no,
+us:usc:33:410#1,33 U.S.C. 410,us:cfr:33:320,no,
+us:usc:33:410#1,33 U.S.C. 410,us:cfr:33:325,no,
+us:usc:33:410#1,33 U.S.C. 410,us:cfr:33:326,unclear,
+us:usc:33:410#1,33 U.S.C. 410,us:cfr:33:329,unclear,
+us:usc:33:410#1,33 U.S.C. 410,us:cfr:33:330,no,
+us:usc:33:410#1,33 U.S.C. 410,us:cfr:33:331,unclear,
+us:usc:33:410#1,33 U.S.C. 410,us:cfr:33:332,no,
+us:usc:33:410#1,33 U.S.C. 410,us:cfr:33:333,no,
+us:usc:33:419#1,33 U.S.C. 419,us:cfr:33:320,unclear,
+us:usc:33:419#1,33 U.S.C. 419,us:cfr:33:325,unclear,
+us:usc:33:419#1,33 U.S.C. 419,us:cfr:33:326,unclear,
+us:usc:33:419#1,33 U.S.C. 419,us:cfr:33:329,unclear,
+us:usc:33:419#1,33 U.S.C. 419,us:cfr:33:330,unclear,
+us:usc:33:419#1,33 U.S.C. 419,us:cfr:33:331,unclear,
+us:usc:33:419#1,33 U.S.C. 419,us:cfr:33:332,unclear,
+us:usc:33:419#1,33 U.S.C. 419,us:cfr:33:333,no,
+us:usc:33:499#1,33 U.S.C. 499,us:cfr:33:320,no,
+us:usc:33:499#1,33 U.S.C. 499,us:cfr:33:325,no,
+us:usc:33:499#1,33 U.S.C. 499,us:cfr:33:326,no,
+us:usc:33:499#1,33 U.S.C. 499,us:cfr:33:329,no,
+us:usc:33:499#1,33 U.S.C. 499,us:cfr:33:330,no,
+us:usc:33:499#1,33 U.S.C. 499,us:cfr:33:331,no,
+us:usc:33:499#1,33 U.S.C. 499,us:cfr:33:332,no,
+us:usc:33:499#1,33 U.S.C. 499,us:cfr:33:333,no,
+us:usc:42:1307!offense:1#5,42 U.S.C. 1307,us:cfr:38:17,no,
+us:usc:42:1320d-9#1,42 U.S.C. 1320d-9,us:cfr:38:17,no,
+us:usc:42:2273!offense:4#4,42 U.S.C. 2273,us:cfr:10:1047,unclear,
+us:usc:42:2273!offense:4#4,42 U.S.C. 2273,us:cfr:10:765,unclear,
+us:usc:42:2273!offense:4#4,42 U.S.C. 2273,us:cfr:10:960,no,
+us:usc:42:2273!offense:4#4,42 U.S.C. 2273,us:cfr:10:962,unclear,
+us:usc:42:2273!offense:4#4,42 U.S.C. 2273,us:cfr:10:963,no,
+us:usc:42:2273!offense:4#4,42 U.S.C. 2273,us:cfr:32:117,unclear,
+us:usc:42:2273!offense:4#4,42 U.S.C. 2273,us:cfr:37:5,no,
+us:usc:42:2273!offense:4#4,42 U.S.C. 2273,us:cfr:40:191,unclear,
+us:usc:42:2273!offense:4#4,42 U.S.C. 2273,us:cfr:40:194,no,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:40:122,no,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:40:123,no,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:40:124,unclear,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:40:145,unclear,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:40:270,no,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:40:271,no,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:40:3,unclear,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:40:34,no,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:42:67,unclear,
+us:usc:42:271#4,42 U.S.C. 271,us:cfr:45:96,unclear,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:2:1500,unclear,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:122,no,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:123,no,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:124,yes,us:usc:42:6925 | us:usc:42:6974
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:144,unclear,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:145,no,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:147,no,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:148,yes,us:usc:42:6924
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:278,yes,us:usc:42:6966b
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:3,unclear,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:34,no,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:35,unclear,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:40,yes,us:usc:42:6981 | us:usc:42:6984
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:451,no,
+us:usc:42:6928!offense:1#53,42 U.S.C. 6928,us:cfr:40:9,no,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:2:1500,no,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:122,no,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:123,no,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:124,yes,us:usc:42:6925
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:144,unclear,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:145,no,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:147,unclear,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:148,yes,us:usc:42:6924
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:3,unclear,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:34,no,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:35,unclear,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:40,unclear,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:451,no,
+us:usc:42:6928!offense:2#1,42 U.S.C. 6928,us:cfr:40:9,no,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:2:1500,no,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:122,no,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:123,no,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:124,yes,us:usc:42:6925
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:144,unclear,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:145,no,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:147,no,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:148,yes,us:usc:42:6924
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:3,unclear,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:34,no,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:35,unclear,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:40,no,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:451,no,
+us:usc:42:6928!offense:2#2,42 U.S.C. 6928,us:cfr:40:9,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:2:1500,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:122,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:123,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:124,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:144,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:145,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:146,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:147,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:148,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:270,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:271,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:278,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:3,unclear,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:34,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:35,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:40,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:451,no,
+us:usc:42:6992d!offense:1#2,42 U.S.C. 6992d,us:cfr:40:9,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:2:1500,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:122,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:123,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:124,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:144,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:145,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:146,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:147,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:148,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:270,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:271,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:278,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:3,unclear,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:34,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:35,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:40,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:451,no,
+us:usc:42:6992d!offense:2#2,42 U.S.C. 6992d,us:cfr:40:9,no,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:30:1202,unclear,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:30:1203,unclear,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:30:1206,unclear,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:30:1207,unclear,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:30:1208,unclear,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:30:1212,unclear,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:30:1218,unclear,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:30:1241,unclear,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:30:203,unclear,
+us:usc:43:1350#5,43 U.S.C. 1350,us:cfr:43:4,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:2360,unclear,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:2740,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:2910,unclear,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3000,yes,us:usc:43:1734 | us:usc:43:1732
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3120,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3140,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3200,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3280,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3420,yes,us:usc:43:1712 | us:usc:43:1732
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3430,unclear,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3450,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3460,yes,us:usc:43:1712 | us:usc:43:1732
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3470,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3500,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3600,yes,us:usc:43:1732 | us:usc:43:1733
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3830,yes,us:usc:43:1744 | us:usc:43:1734
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3833,yes,us:usc:43:1744
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3835,yes,us:usc:43:1744
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3836,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3860,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:3870,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:4300,yes,us:usc:43:1732 | us:usc:43:1734
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:5400,unclear,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:8200,yes,us:usc:43:1732 | us:usc:43:1740
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:8340,yes,us:usc:43:1732 | us:usc:43:1712 | us:usc:43:1733
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:8350,no,
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:8360,yes,us:usc:43:1732 | us:usc:43:1733 | us:usc:43:1740
+us:usc:43:1733#1,43 U.S.C. 1733,us:cfr:43:9210,yes,us:usc:43:1732 | us:usc:43:1733 | us:usc:43:1740
+us:usc:46:70052!offense:1#1,46 U.S.C. 70052,us:cfr:33:164,no,
+us:usc:46:70052!offense:2#1,46 U.S.C. 70052,us:cfr:33:164,no,
+us:usc:47:502#3,47 U.S.C. 502,us:cfr:47:97,yes,us:usc:47:301 | us:usc:47:303 | us:usc:47:307
+us:usc:49:521!offense:1#3,49 U.S.C. 521,us:cfr:49:386,unclear,
+us:usc:49:522#2,49 U.S.C. 522,us:cfr:49:386,yes,us:usc:49:502 | us:usc:49:507 | us:usc:49:521
+us:usc:49:522#2,49 U.S.C. 522,us:cfr:49:389,yes,us:usc:49:502 | us:usc:49:31502
+us:usc:49:524#10,49 U.S.C. 524,us:cfr:49:386,yes,us:usc:49:507 | us:usc:49:521 | us:usc:49:502
+us:usc:49:524#10,49 U.S.C. 524,us:cfr:49:389,yes,us:usc:49:502 | us:usc:49:31502
+us:usc:49:526#4,49 U.S.C. 526,us:cfr:49:386,yes,us:usc:49:507 | us:usc:49:521 | us:usc:49:506
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:10:217,yes,us:usc:50:4511
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:10:221,yes,us:usc:50:4511
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:15:700,yes,us:usc:50:4511
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:15:702,unclear,
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:44:321,unclear,
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:44:323,yes,us:usc:50:4511
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:44:327,unclear,
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:44:329,yes,us:usc:50:4511
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:44:330,yes,us:usc:50:4511
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:44:334,unclear,
+us:usc:50:4513#2,50 U.S.C. 4513,us:cfr:7:789,yes,us:usc:50:4511
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:730,yes,us:usc:50:4814 | us:usc:50:4815 | us:usc:50:4816
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:732,yes,us:usc:50:4814 | us:usc:50:4815 | us:usc:50:4816
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:734,yes,us:usc:50:4814 | us:usc:50:4815
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:736,yes,us:usc:50:4812 | us:usc:50:4814
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:738,yes,us:usc:50:4814 | us:usc:50:4815
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:740,yes,us:usc:50:4815 | us:usc:50:4814
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:742,yes,us:usc:50:4812 | us:usc:50:4814
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:743,yes,us:usc:50:4814 | us:usc:50:4820
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:744,yes,us:usc:50:4812 | us:usc:50:4814 | us:usc:50:4815
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:745,no,
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:746,yes,us:usc:50:4812 | us:usc:50:4814
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:748,yes,us:usc:50:4815 | us:usc:50:4814 | us:usc:50:4816
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:750,yes,us:usc:50:4815 | us:usc:50:4814
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:754,unclear,
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:756,yes,us:usc:50:4821
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:758,yes,us:usc:50:4814 | us:usc:50:4815 | us:usc:50:4820
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:760,unclear,
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:762,yes,us:usc:50:4814 | us:usc:50:4820
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:764,yes,us:usc:50:4819 | us:usc:50:4820
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:766,yes,us:usc:50:4819 | us:usc:50:4820 | us:usc:50:4821
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:770,yes,us:usc:50:4814 | us:usc:50:4816
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:772,yes,us:usc:50:4814
+us:usc:50:4819!offense:1#2,50 U.S.C. 4819,us:cfr:15:774,yes,us:usc:50:4812 | us:usc:50:4814
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:730,yes,us:usc:50:4814 | us:usc:50:4815 | us:usc:50:4816
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:732,yes,us:usc:50:4814 | us:usc:50:4815 | us:usc:50:4816
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:734,yes,us:usc:50:4812 | us:usc:50:4813 | us:usc:50:4814
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:736,yes,us:usc:50:4812 | us:usc:50:4813 | us:usc:50:4814
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:738,yes,us:usc:50:4814 | us:usc:50:4815
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:740,yes,us:usc:50:4813 | us:usc:50:4814 | us:usc:50:4815
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:742,yes,us:usc:50:4812 | us:usc:50:4814 | us:usc:50:4815
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:743,yes,us:usc:50:4814 | us:usc:50:4820
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:744,yes,us:usc:50:4812 | us:usc:50:4814 | us:usc:50:4815
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:745,no,
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:746,yes,us:usc:50:4812 | us:usc:50:4814 | us:usc:50:4815
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:748,yes,us:usc:50:4815 | us:usc:50:4814 | us:usc:50:4816
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:750,yes,us:usc:50:4815 | us:usc:50:4814
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:754,unclear,
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:756,yes,us:usc:50:4821
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:758,yes,us:usc:50:4814 | us:usc:50:4815 | us:usc:50:4820
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:760,unclear,
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:762,yes,us:usc:50:4814 | us:usc:50:4820
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:764,yes,us:usc:50:4819 | us:usc:50:4820
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:766,yes,us:usc:50:4819 | us:usc:50:4820 | us:usc:50:4821
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:770,yes,us:usc:50:4814
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:772,yes,us:usc:50:4814
+us:usc:50:4819!offense:2#2,50 U.S.C. 4819,us:cfr:15:774,yes,us:usc:50:4812 | us:usc:50:4814
+us:usc:7:1011#1,7 U.S.C. 1011,us:cfr:36:213,yes,us:usc:7:1010 | us:usc:7:1011
+us:usc:7:1011#1,7 U.S.C. 1011,us:cfr:7:601,unclear,
+us:usc:7:1011#1,7 U.S.C. 1011,us:cfr:7:613,unclear,
+us:usc:7:1011#1,7 U.S.C. 1011,us:cfr:7:654,unclear,
+us:usc:7:1379i!offense:1#2,7 U.S.C. 1379i,us:cfr:48:6100,no,
+us:usc:7:1379i!offense:1#2,7 U.S.C. 1379i,us:cfr:48:6102,no,
+us:usc:7:1379i!offense:1#2,7 U.S.C. 1379i,us:cfr:7:1437,no,
+us:usc:7:1379i!offense:1#2,7 U.S.C. 1379i,us:cfr:7:718,no,

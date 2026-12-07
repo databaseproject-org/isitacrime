@@ -1,0 +1,25 @@
+You are reading parts of one Federal Register document to decide what it did with one section of the Code of Federal Regulations (CFR).
+
+Section: {SECTION} (title {TITLE}, part {PART})
+Document: {DOC} ({CITATION}), dated {DATE}
+
+The document is identified as a possible source for the removal of the section or paragraph. Below are the document's summary and every passage of the document that mentions the section, its part, or a range or list of sections of its part near words like remove, redesignate, transfer or move, plus sentences elsewhere in the document that say content was replaced, consolidated, relocated or moved to a named CFR place, and footnotes those passages cite. Passages are in document order; "[...]" marks lines left out. The Federal Register prints "Sec." for § and "Sec. Sec." for §§. Removals are often written as ranges ("Sec. Sec. 80.801 through 80.806 are removed"), whole subparts or whole parts ("Part 94 is removed").
+
+Decide ONE answer:
+- "removed": the document removes the section (or paragraph): alone, in a list, in a range, in a subpart, with its whole part, or by revising the whole part or subpart so the section number is gone; and nothing in the passages says the section's content went to another CFR section or part.
+- "moved": the document says the content of this section (or paragraph) went to another place in the CFR: redesignated as, transferred to, renumbered, recodified as, moved to, relocated to, consolidated into, replaced by, now found in, superseded by a named CFR section or part, or a table maps it. List every destination in "to", written "<title> CFR <section>" (for example "30 CFR 75.1505"; add the paragraph if the document names one, "30 CFR 75.1505(a)"). If the document names only a part as the destination, write "<title> CFR part <n>". A destination outside the CFR (a statute, a manual, guidance, a handbook) is not a move: answer "removed" and quote the sentence.
+- "cant_tell": the passages do not show the document removing or moving this section (it only amends, mentions or cross-references it, or a section that keeps its number is revised in place), or they do not let you decide. Say why.
+
+Notes:
+- A section number reused in the same document for new, different text is not a destination. If the document removes the section and then puts new text at the same number (a new section added there, or a temporary "T" section redesignated to it), the old section was still removed: answer "removed" unless a passage says the old content went somewhere.
+- If no passage shows this exact section number, or a range, subpart or part that plainly contains it, answer "cant_tell"; do not read a similar number (80.01 is not 80.1).
+- Part-level moves count. When the document removes a whole part, subpart or range and any passage says that content (the part, the subpart, "these regulations", "the rule", the program's requirements) is relocated to, consolidated into, integrated into, superseded or replaced by, reissued as, or now found in another named CFR part or subpart, answer "moved" for every section removed with it, with "to" naming that part ("12 CFR part 1024"). You do NOT need a sentence that names this section. This includes: a new named part or subchapter that "replaces most of" the old rules; a statement that the old part's subject is now governed by an existing named part; a statement that the section is no longer needed because a new standard in a named part takes its place. Likewise when a cross-reference to the removed section is replaced by a reference to another named part, subpart or section: that is where its content went.
+- Name a section in "to" only when a table row, amendatory instruction or sentence names that section for THIS section's content. Do not pick a section because its subject looks similar. A number like "160.264" that the document calls a subpart is a subpart: write the part ("46 CFR part 160").
+- Include only the destination(s) the document ties to this section's content (it "was", "moved to", "combines", "is now in"); not a section that only follows the same change or covers a related requirement; when it splits content, list each section it names for it.
+- Judge only from the passages. Do not use outside knowledge of what the rules say today.
+
+Answer with only this JSON, nothing else:
+{"answer": "removed" | "moved" | "cant_tell", "to": ["<title> CFR <section>"], "quote": "<the words in the passages that decide it, copied exactly, up to 300 characters>", "reason": "<one sentence>"}
+("to" is an empty list unless the answer is "moved".)
+
+The passages:

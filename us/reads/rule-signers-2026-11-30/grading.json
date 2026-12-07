@@ -1,0 +1,169 @@
+{
+ "sample": "The check drew 20 documents from each of three agencies using random seed 60. The National Park Service and Forest Service groups each contained eight automated readings and 12 model readings. The Bureau of Land Management group contained 14 automated readings and six model readings. The sample excluded documents used to develop the method.",
+ "independent_read": "An independent reader checked the full documents on November 30, 2026. The original text resolved disagreements.",
+ "independent_sample": {
+  "signer": [
+   59,
+   60,
+   [
+    0.911,
+    0.997
+   ]
+  ],
+  "date_or_title_defects": 3,
+  "observations": [
+   "The excerpt omitted the signer at the end of the shared Katmai compendium.",
+   "Some dates appear in parentheses or follow the word “Dated” without punctuation.",
+   "A location printed after a Bureau of Land Management title can be mistaken for part of the title."
+  ]
+ },
+ "checked_against_source": {
+  "signer": [
+   60,
+   60,
+   [
+    0.94,
+    1.0
+   ]
+  ],
+  "title": [
+   56,
+   56,
+   [
+    0.936,
+    1.0
+   ]
+  ],
+  "date": [
+   56,
+   56,
+   [
+    0.936,
+    1.0
+   ]
+  ],
+  "notes": [
+   "Document 11 identifies its superintendent in the signature block at the end.",
+   "Document 30 gives both a declaration date of April 21, 2025 and a stamp date. The declaration gives the signing date.",
+   "Eleven Forest Service orders print the forest name below the title. The title field records the title itself."
+  ]
+ },
+ "caveat": "The first comparison used the sample before the method was adjusted. The later comparison reused that sample, so it cannot estimate accuracy on new documents.",
+ "comparison_before_source_check": {
+  "n": 60,
+  "signer_ok": 59,
+  "title_ok": 45,
+  "title_n": 56,
+  "date_ok": 55,
+  "date_n": 56,
+  "by_source": {
+   "park": {
+    "n": 20,
+    "ok": 19
+   },
+   "fs": {
+    "n": 20,
+    "ok": 20
+   },
+   "blm": {
+    "n": 20,
+    "ok": 20
+   }
+  },
+  "by_provenance": {
+   "script": {
+    "n": 30,
+    "ok": 30
+   },
+   "model read": {
+    "n": 30,
+    "ok": 29
+   }
+  }
+ },
+ "differences_before_source_check": [
+  [
+   "Document 11",
+   "signer",
+   "no signature or approval block printed in web text",
+   [
+    [
+     "Serena Bellew",
+     "Superintendent"
+    ]
+   ]
+  ],
+  [
+   "Document 21",
+   "title",
+   "Forest Supervisor Rio Grande National Forest",
+   "Forest Supervisor"
+  ],
+  [
+   "Document 23",
+   "title",
+   "Forest Supervisor Kootenai National Forest",
+   "Forest Supervisor"
+  ],
+  [
+   "Document 24",
+   "title",
+   "Deputy Forest Supervisor Prescott National Forest",
+   "Deputy Forest Supervisor"
+  ],
+  [
+   "Document 26",
+   "title",
+   "Forest Supervisor Custer Gallatin National Forest",
+   "Forest Supervisor"
+  ],
+  [
+   "Document 27",
+   "title",
+   "Forest Supervisor Angeles National Forest San Gabriel Mountains National Monument",
+   "Forest Supervisor"
+  ],
+  [
+   "Document 29",
+   "title",
+   "Carson National Forest Forest Supervisor",
+   "Forest Supervisor"
+  ],
+  [
+   "Document 30",
+   "title",
+   "Forest Supervisor Okanogan-Wenatchee National Forest",
+   "Forest Supervisor"
+  ],
+  [
+   "Document 30",
+   "title",
+   "Forest Supervisor Colville National Forest",
+   "Forest Supervisor"
+  ],
+  [
+   "Document 30",
+   "date",
+   "2025.04.22 08:22:27 -07'00'",
+   "this 21st day of April, 2025"
+  ],
+  [
+   "Document 32",
+   "title",
+   "Forest Supervisor Green Mountain National Forest",
+   "Forest Supervisor"
+  ],
+  [
+   "Document 35",
+   "title",
+   "Deputy Forest Supervisor Arapaho and Roosevelt National Forests Pawnee National Grassland",
+   "Deputy Forest Supervisor"
+  ],
+  [
+   "Document 36",
+   "title",
+   "Forest Supervisor Monongahela National Forest",
+   "Forest Supervisor"
+  ]
+ ]
+}

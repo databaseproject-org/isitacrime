@@ -1,0 +1,73 @@
+{
+  "penalty": {
+    "statute": "us:usc:42:7413",
+    "targets": [
+      "us:usc:42:7413!offense:1#16"
+    ]
+  },
+  "links_reviewed": [
+    {
+      "cfr_section_id": "us:cfr:40:61.108",
+      "statute_id": "us:usc:42:7413",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section grants a reporting exemption."
+    },
+    {
+      "cfr_section_id": "us:cfr:40:61.127",
+      "statute_id": "us:usc:42:7413",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The reporting exemption imposes no duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:40:61.193",
+      "statute_id": "us:usc:42:7413",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section only grants a reporting exemption."
+    },
+    {
+      "cfr_section_id": "us:cfr:40:61.210",
+      "statute_id": "us:usc:42:7413",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The reporting exemption imposes no duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:40:61.225",
+      "statute_id": "us:usc:42:7413",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The reporting exemption imposes no duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:40:61.256",
+      "statute_id": "us:usc:42:7413",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section grants a reporting exemption and imposes no duty."
+    },
+    {
+      "cfr_section_id": "us:cfr:40:61.26",
+      "statute_id": "us:usc:42:7413",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section exempts facilities from reporting requirements."
+    },
+    {
+      "cfr_section_id": "us:cfr:40:61.97",
+      "statute_id": "us:usc:42:7413",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The section only exempts facilities from reporting."
+    },
+    {
+      "cfr_section_id": "us:cfr:40:82.86",
+      "statute_id": "us:usc:42:7413",
+      "penalty_kind": "criminal",
+      "link_check": "no duty",
+      "reason": "The reporting language covers certification. The source extract leaves federal agency liability unresolved."
+    }
+  ]
+}

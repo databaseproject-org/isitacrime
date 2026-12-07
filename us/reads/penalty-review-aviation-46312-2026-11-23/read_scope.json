@@ -1,0 +1,14 @@
+{
+  "penalty": {
+    "statute": "us:usc:49:46312"
+  },
+  "links_reviewed": [
+    {
+      "cfr_section_id": "us:cfr:14:121.1007",
+      "statute_id": "us:usc:49:46312",
+      "penalty_kind": "criminal",
+      "link_check": "disputed",
+      "reason": "Training record omissions alone neither deliver hazardous materials nor cause their transportation."
+    }
+  ]
+}

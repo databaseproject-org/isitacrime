@@ -1,0 +1,105 @@
+load_id	script	related_scripts
+action-case-links-2026-12-03	us/build/loaders/enforcement/action_case_links.py	
+action-datasets-2026-12-03	us/build/loaders/enforcement/table_shapes.py	
+agency-actions-2026-12-03	us/build/loaders/enforcement/rebuild_records.py	
+agency-coverage-rollups-2026-12-03	us/build/loaders/enforcement/agency_coverage.py	
+agency-coverages-2026-12-03	us/build/loaders/enforcement/agency_coverage.py	
+agency-enforcement-paths-2026-12-03	us/build/loaders/enforcement/agency_coverage.py	
+archive-files-2026-12-03	us/build/loaders/enforcement/archive_records.py	
+bis-details-2026-12-03	us/build/loaders/enforcement/bis.py	
+case-number-schemes-2026-12-03	us/build/loaders/enforcement/initialize.py	
+case-relevances-2026-12-03	us/build/loaders/enforcement/case_relevance.py	
+case-source-methods-2026-12-03	us/build/loaders/enforcement/initialize.py	us/build/loaders/enforcement/fjc_charges.py, us/build/loaders/enforcement/table_shapes.py
+case-sources-2026-12-03	us/build/loaders/enforcement/initialize.py	us/build/loaders/enforcement/fjc_charges.py, us/build/loaders/enforcement/wyoming_federal_cases.py
+caseload-measures-2026-12-03	us/build/loaders/enforcement/opinions_and_caseload.py	
+cases-2026-12-03	us/build/loaders/enforcement/initialize.py	us/build/loaders/enforcement/fjc_charges.py, us/build/loaders/enforcement/wyoming_federal_cases.py
+cfr-cite-crosswalks-2026-12-03	us/build/loaders/enforcement/citation_crosswalks.py	
+cfr-cite-successors-2026-12-03	us/build/loaders/enforcement/cfr_citation_successors.py	
+cfr-part-cite-resolutions-2026-12-03	us/build/loaders/enforcement/cfr_part_resolutions.py	
+charge-counts-2026-12-03	us/build/loaders/enforcement/fmcsa_violations.py	
+charge-doubts-2026-12-03	us/build/loaders/enforcement/charge_doubts.py	
+charge-paragraphs-2026-12-03	us/build/loaders/enforcement/charge_paragraphs.py	
+charge-wrapper-objects-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	
+charges-2026-12-03	us/build/loaders/enforcement/rebuild_records.py	
+cite-readings-2026-12-03	us/build/loaders/enforcement/resolve_citations.py	
+cited-ids-not-in-rules-2026-12-03	us/build/loaders/enforcement/resolve_citations.py	us/build/loaders/enforcement/cite_resolution.py
+cpi-annual-averages-2026-12-03	us/build/loaders/enforcement/penalty_amounts.py	
+cpsc-nov-details-2026-12-03	us/build/loaders/enforcement/cpsc.py	
+document-agencies-2026-12-03	us/build/loaders/enforcement/document_agencies.py	
+document-agency-codes-2026-12-03	us/build/loaders/enforcement/document_agencies.py	us/build/loaders/enforcement/table_shapes.py
+document-cases-2026-12-03	us/build/loaders/enforcement/opinion_charges.py	us/build/loaders/enforcement/justice_releases.py, us/build/loaders/enforcement/release_links.py
+document-kinds-2026-12-03	us/build/loaders/enforcement/table_shapes.py	
+documents-2026-12-03	us/build/loaders/enforcement/wyoming_federal_cases.py	us/build/loaders/enforcement/opinion_charges.py, us/build/loaders/enforcement/justice_releases.py, us/build/loaders/enforcement/document_agencies.py, us/build/loaders/enforcement/opinions_and_caseload.py
+ed-clery-documents-2026-12-03	us/build/loaders/enforcement/fec_tsa_clery.py	
+enforcement-benchmarks-2026-12-03	us/build/loaders/enforcement/enforcement_benchmarks.py	
+enforcement-coverage-matches-2026-12-03	us/build/loaders/enforcement/enforcement_benchmarks.py	
+enforcement-release-export-2026-12-04	us/build/export_database.py	
+enforcement-tier-rules-2026-12-03	us/build/loaders/enforcement/table_shapes.py	
+entities-2026-12-03	us/build/loaders/enforcement/respondent_entities.py	
+entity-identifiers-2026-12-03	us/build/loaders/enforcement/respondent_entities.py	
+epa-case-details-2026-12-03	us/build/loaders/enforcement/epa.py	
+epa-law-section-crosswalks-2026-12-03	us/build/loaders/enforcement/epa.py	us/build/loaders/enforcement/epa_crosswalk.py
+event-group-members-2026-12-03	us/build/loaders/enforcement/event_groups.py	
+fda-warning-letter-subjects-2026-12-03	us/build/loaders/enforcement/fda_warning_letters.py	
+fda-warning-letters-2026-12-03	us/build/loaders/enforcement/fda_warning_letters.py	
+fdic-orders-2026-12-03	us/build/loaders/enforcement/parsed_actions.py	
+fec-mur-details-2026-12-03	us/build/loaders/enforcement/fec_tsa_clery.py	
+fec-mur-respondents-2026-12-03	us/build/loaders/enforcement/fec_tsa_clery.py	
+ferc-actions-2026-12-03	us/build/loaders/enforcement/ferc.py	
+ferc-cite-bases-2026-12-03	us/build/loaders/enforcement/ferc.py	
+ferc-procedure-cites-2026-12-03	us/build/loaders/enforcement/ferc.py	
+fmcsa-cases-2026-12-03	us/build/loaders/enforcement/parsed_actions.py	
+fmcsa-closed-case-summaries-2026-12-03	us/build/loaders/enforcement/fmcsa_case_summary.py	
+fra-case-links-2026-12-03	us/build/loaders/enforcement/fra.py	
+fra-cases-2026-12-03	us/build/loaders/enforcement/fra.py	
+fra-family-legends-2026-12-03	us/build/loaders/enforcement/fra.py	
+fra-family-maps-2026-12-03	us/build/loaders/enforcement/fra.py	
+fra-report-facts-2026-12-03	us/build/loaders/enforcement/fra.py	us/build/loaders/enforcement/fra_facts.py
+fsis-admin-actions-2026-12-03	us/build/loaders/enforcement/fsis.py	
+fsis-basis-codes-2026-12-03	us/build/loaders/enforcement/fsis.py	
+fsis-court-actions-2026-12-03	us/build/loaders/enforcement/fsis.py	
+fsis-notices-2026-12-03	us/build/loaders/enforcement/fsis.py	
+fsis-report-facts-2026-12-03	us/build/loaders/enforcement/fsis.py	
+id-changes-2026-12-03	us/build/loaders/enforcement/table_shapes.py	us/build/loaders/enforcement/opinions_and_caseload.py
+magistrate-case-links-2026-12-03	us/build/loaders/enforcement/magistrate_case_links.py	
+method-definitions-2026-12-03	us/build/loaders/enforcement/citation_crosswalks.py	us/build/loaders/enforcement/case_relevance.py, us/build/loaders/enforcement/charge_doubts.py, us/build/loaders/enforcement/charge_link_levels.py, us/build/loaders/enforcement/charge_paragraphs.py, us/build/loaders/enforcement/charge_penalty_links.py, us/build/loaders/enforcement/cfr_citation_successors.py, us/build/loaders/enforcement/cfr_part_resolutions.py, us/build/loaders/enforcement/record_corrections.py, us/build/loaders/enforcement/resolve_citations.py, us/build/loaders/enforcement/penalty_amounts.py, us/build/loaders/enforcement/penalty_deduplication.py, us/build/loaders/enforcement/respondent_entities.py, us/build/loaders/enforcement/action_case_links.py, us/build/loaders/enforcement/event_groups.py, us/build/loaders/enforcement/source_coverage.py, us/build/loaders/enforcement/document_agencies.py, us/build/loaders/enforcement/table_shapes.py, us/build/loaders/enforcement/fec_tsa_clery.py, us/build/loaders/enforcement/msha.py, us/build/loaders/enforcement/epa.py, us/build/loaders/enforcement/ofac.py, us/build/loaders/enforcement/bis.py, us/build/loaders/enforcement/cpsc.py, us/build/loaders/enforcement/fra.py
+msha-details-2026-12-03	us/build/loaders/enforcement/msha.py	
+nhtsa-cite-roles-2026-12-03	us/build/loaders/enforcement/nhtsa_consent_orders.py	
+nhtsa-orders-2026-12-03	us/build/loaders/enforcement/nhtsa_consent_orders.py	
+noaa-cases-2026-12-03	us/build/loaders/enforcement/noaa.py	us/build/loaders/enforcement/noaa_earlier_reports.py
+noaa-statute-maps-2026-12-03	us/build/loaders/enforcement/noaa.py	
+nrc-actions-2026-12-03	us/build/loaders/enforcement/parsed_actions.py	
+nrc-search-actions-2026-12-03	us/build/loaders/enforcement/parsed_actions.py	
+ofac-details-2026-12-03	us/build/loaders/enforcement/ofac.py	
+opinion-links-2026-12-03	us/build/loaders/enforcement/opinions_and_caseload.py	
+opinion-links-dropped-2026-12-03	us/build/loaders/enforcement/check_opinion_links.py	
+opinion-panels-2026-12-03	us/build/loaders/enforcement/opinions_and_caseload.py	
+opinions-2026-12-03	us/build/loaders/enforcement/opinions_and_caseload.py	
+penalty-definitions-2026-12-03	us/build/loaders/enforcement/penalty_amounts.py	
+penalty-owners-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	us/build/loaders/enforcement/table_shapes.py
+phmsa-cases-2026-12-03	us/build/loaders/enforcement/phmsa_pipeline.py	
+phmsa-hazmat-cases-2026-12-03	us/build/loaders/enforcement/phmsa_hazmat.py	
+phmsa-hazmat-orders-2026-12-03	us/build/loaders/enforcement/phmsa_hazmat_parse.py	
+phmsa-hazmat-other-cites-2026-12-03	us/build/loaders/enforcement/phmsa_hazmat.py	
+rule-civil-penalties-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	
+rule-penalty-tiers-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	
+rules-import-786	us/build/structural_cleanup.py	
+sec-admin-documents-2026-12-03	us/build/loaders/enforcement/sec_administrative.py	
+sec-admin-litigation-links-2026-12-03	us/build/loaders/enforcement/sec_administrative.py	
+sec-admin-proceedings-2026-12-03	us/build/loaders/enforcement/sec_administrative.py	
+source-coverage-years-2026-12-03	us/build/loaders/enforcement/source_coverage.py	
+source-discrepancies-2026-12-03	us/build/loaders/enforcement/case_count_checks.py	
+sources-2026-12-03	us/build/loaders/enforcement/source_register.py	us/build/loaders/enforcement/source_catalog.py
+statute-caseload-statuses-2026-12-03	us/build/loaders/enforcement/opinions_and_caseload.py	
+statute-caseloads-2026-12-03	us/build/loaders/enforcement/opinions_and_caseload.py	
+statute-cite-crosswalks-2026-12-03	us/build/loaders/enforcement/citation_crosswalks.py	
+statute-civil-penalty-sections-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	
+statute-id-respellings-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	
+statute-key-penalties-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	
+statute-key-tiers-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	
+statute-punishing-sections-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	
+tier-rungs-2026-12-03	us/build/loaders/enforcement/charge_penalty_links.py	
+tsa-summary-rows-2026-12-03	us/build/loaders/enforcement/fec_tsa_clery.py	
+unresolved-case-candidates-2026-12-03	us/build/loaders/enforcement/justice_caseload.py	
+us-party-civil-cases-2026-12-03	us/build/loaders/enforcement/fjc_charges.py	
+uscg-deficiencies-2026-12-03	us/build/loaders/enforcement/coast_guard.py	

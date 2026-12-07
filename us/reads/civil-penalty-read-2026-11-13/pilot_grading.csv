@@ -1,0 +1,41 @@
+statute,answered,kind,entries,kind_agrees,targets_precision,targets_recall
+10 U.S.C. 2674,True,civil penalty section,1,True,1.0,1.0
+8 U.S.C. 1324a,True,civil penalty section,3,True,1.0,1.0
+16 U.S.C. 1437,True,civil penalty section,1,True,1.0,1.0
+42 U.S.C. 263a,True,civil penalty section,1,True,1.0,1.0
+33 U.S.C. 1514,True,civil penalty section,1,True,0.8,0.8
+42 U.S.C. 17304,True,civil penalty section,1,True,1.0,1.0
+7 U.S.C. 86,True,civil penalty section,1,True,0.5,0.5
+16 U.S.C. 1540,True,civil penalty section,3,True,0.944,0.944
+15 U.S.C. 45f,True,points elsewhere,0,True,,
+7 U.S.C. 3805,True,civil penalty section,1,True,1.0,1.0
+46 U.S.C. 11101,True,civil penalty section,1,True,1.0,1.0
+21 U.S.C. 335b,True,civil penalty section,8,True,0.75,0.857
+12 U.S.C. 1884,True,civil penalty section,1,True,0.0,0.0
+15 U.S.C. 7710,True,no civil penalty,0,True,,
+49 U.S.C. 20138,True,points elsewhere,0,True,,
+49 U.S.C. 20111,True,no civil penalty,0,True,,
+46 U.S.C. 70120,True,points elsewhere,0,True,,
+39 U.S.C. 3017,True,civil penalty section,3,True,1.0,1.0
+19 U.S.C. 1627a,True,civil penalty section,2,True,0.0,0.0
+20 U.S.C. 1099c-1,True,no civil penalty,0,True,,
+15 U.S.C. 80a-41,True,civil penalty section,1,,,
+12 U.S.C. 3110,True,civil penalty section,4,,,
+12 U.S.C. 505,True,civil penalty section,3,,,
+15 U.S.C. 1681s,True,civil penalty section,1,,,
+49 U.S.C. 14906,True,civil penalty section,1,,,
+16 U.S.C. 7009,True,points elsewhere,0,,,
+22 U.S.C. 2778,True,civil penalty section,1,,,
+49 U.S.C. 14711,True,points elsewhere,0,,,
+16 U.S.C. 3606,True,points elsewhere,0,,,
+7 U.S.C. 13a-1,True,civil penalty section,2,,,
+42 U.S.C. 4852d,True,civil penalty section,1,,,
+42 U.S.C. 7661a,True,civil penalty section,2,,,
+8 U.S.C. 1184,True,civil penalty section,1,,,
+31 U.S.C. 5330,True,civil penalty section,1,,,
+29 U.S.C. 2005,True,civil penalty section,1,,,
+33 U.S.C. 1321,True,civil penalty section,7,,,
+31 U.S.C. 5318,True,civil penalty section,3,,,
+33 U.S.C. 2716,True,no civil penalty,0,,,
+8 U.S.C. 1182,True,civil penalty section,10,,,
+30 U.S.C. 820,True,civil penalty section,8,,,

@@ -1,0 +1,25 @@
+You read excerpts of U.S. federal land-management rule documents and report who signed each one: National Park Service superintendent's compendia (web pages or PDFs), Forest Service closure orders, and Bureau of Land Management Federal Register notices.
+
+For each document in the JSON list at the end, the excerpt ("window") holds the parts of the document most likely to carry the signature (its top, its end, and lines near words like "approved", "signed", "superintendent"). Numbers at the start of park lines are line numbers. "[...]" marks skipped text. "[image: ...]" is an image's alt text.
+
+Report the official who signed or approved the document, exactly as printed:
+- official_name_printed: the person's name exactly as printed (keep its capitals, initials and punctuation; do not correct spelling). If two or more officials signed (a joint order), list each as its own signer.
+- official_title_printed: the title printed with that name, exactly as printed (e.g. "Superintendent", "Acting Superintendent", "Forest Supervisor", "District Ranger", "Field Manager, Ashland Field Office"). null if no title is printed with the name.
+- signed_date_printed: the signing or approval date printed with the signature, exactly as printed (e.g. "December 24, 2025", "12/23/2025", "this 15th day of July 2026", "Date: 2026.04.28" from a digital signature stamp -> "2026.04.28"). Prefer a written signing statement over a digital stamp when both are printed; null if no date is printed with the signature. Do NOT use a "last updated" page date, a Federal Register "Filed" date, or an effective date unless the text says it is the approval or signing date.
+- where_found: one of "approval line" (an "Approved:" / "Approved by:" / "Updated and approved" line), "signature block" (typed name and title under a signature line or signing statement), "digital signature stamp" ("Digitally signed by ... Date: ..."), "/s/ signature line", "Federal Register signature lines", "image alt text", "statement in text" (e.g. "This compendium was signed by Superintendent X on ...").
+- quote: a short quote (under 30 words) of the text that shows it.
+
+Rules:
+- Only a person shown as signing or approving the document counts. Do NOT report a person named only as a contact ("For further information contact"), a person to whom comments are sent, a staff member who prepared it, a "Superintendent" with no name, or a person who signed a different document mentioned in the text (an earlier order it supersedes, a permit, a regional delegation).
+- A title alone ("Superintendent", "Forest Supervisor", "X" over a blank line) with no name is not a signer: report status "not printed" and say in note that only the title is printed.
+- "Signed copy on file", "Signature on file", "(original signed)" with no name: status "not printed", note what is printed.
+- If the name is printed only in a digital signature stamp, use the title printed next to it if any.
+- If someone signs on behalf of another official ("/s/ Jane Roe for JOHN DOE, Regional Forester"), the signer is the person who signed (Jane Roe); put the printed "for ..." words and title in official_title_printed ("for JOHN DOE, Regional Forester").
+- An order's attachments (maps, exhibits, enforcement plans) may carry other signatures; report the signer of the order or compendium itself.
+- Name no one except the signing official(s).
+
+Answer with JSON only, no prose, in this shape:
+{"docs": [{"doc_id": "...", "status": "named" | "not printed", "signers": [{"official_name_printed": "...", "official_title_printed": "..." or null, "signed_date_printed": "..." or null, "where_found": "...", "quote": "..."}], "note": "short, only if useful"}]}
+Give one entry per document, in the order given; "signers" is [] when status is "not printed".
+
+Documents:

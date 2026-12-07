@@ -1,0 +1,3007 @@
+[
+ {
+  "statute": "10 U.S.C. 2783",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "10 U.S.C. 4754",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "10 U.S.C. 882",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 1,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "10 U.S.C. 919a",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 1",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 7,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "10 U.S.C. 919a(a)(1) clause 5",
+    "max_term": "as a court-martial may direct",
+    "fine": "not stated",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "10 U.S.C. 919a(a)(1): punishment other than death, consistent with presidentially prescribed punishment had the injury or death occurred to the mother"
+   }
+  ]
+ },
+ {
+  "statute": "15 U.S.C. 1338",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "15 U.S.C. 1338",
+    "max_term": "no imprisonment stated",
+    "fine": "not more than $10,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "15 U.S.C. 24",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "15 U.S.C. 293",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "15 U.S.C. 7202",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "15 U.S.C. 7202(b)(1)",
+    "max_term": "as provided in 15 U.S.C. 78a et seq.",
+    "fine": "as provided in 15 U.S.C. 78a et seq.",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "15 U.S.C. 7202(b)(1): same penalties, and to the same extent, as violations of the Securities Exchange Act of 1934 or its rules or regulations"
+   }
+  ]
+ },
+ {
+  "statute": "15 U.S.C. 78ff",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 3,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 3,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "15 U.S.C. 78ff(c)(1)(A)",
+    "max_term": "none (fine only)",
+    "fine": "not more than $2,000,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 1437",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 1437(c)(1)",
+    "max_term": "6 months",
+    "fine": "under title 18",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "16 U.S.C. 1437(c)(2)(A)"
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 1826g",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 2,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "16 U.S.C. 2438",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 2438(a)",
+    "max_term": "10 years",
+    "fine": "$50,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "16 U.S.C. 2438(b)"
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 354",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 354",
+    "max_term": "6 months",
+    "fine": "not more than $500",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 3606",
+  "taken": false,
+  "why": "The existing reading follows the statutory text.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "16 U.S.C. 364",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 364",
+    "max_term": "as provided in the statutes of the United States governing perjury",
+    "fine": "as provided in the statutes of the United States governing perjury",
+    "act": "none stated",
+    "notes_or_basis": "Federal perjury statutes, not specifically identified in the section"
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 45e",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "16 U.S.C. 460ddd",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "16 U.S.C. 460xx-1",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "16 U.S.C. 5508",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 5508(a)",
+    "max_term": "1 year",
+    "fine": "under title 18",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "16 U.S.C. 5508(b)"
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 63",
+  "taken": false,
+  "why": "The existing reading follows the statutory text.",
+  "before": {
+   "tiers": 3,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 3,
+   "as provided tiers": 3,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 63 clause 1",
+    "max_term": "as provided in 16 U.S.C. 3",
+    "fine": "as provided in 16 U.S.C. 3",
+    "act": "negligent",
+    "notes_or_basis": "Section 3 of the Act of August 25, 1916, formerly codified at 16 U.S.C. 3"
+   },
+   {
+    "id": "16 U.S.C. 63 clause 2",
+    "max_term": "as provided in 16 U.S.C. 3",
+    "fine": "as provided in 16 U.S.C. 3",
+    "act": "none stated",
+    "notes_or_basis": "Section 3 of the Act of August 25, 1916, formerly codified at 16 U.S.C. 3"
+   },
+   {
+    "id": "16 U.S.C. 63 clause 2 clause 2",
+    "max_term": "as provided in 16 U.S.C. 3",
+    "fine": "as provided in 16 U.S.C. 3",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "Section 3 of the Act of August 25, 1916, formerly codified at 16 U.S.C. 3"
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 7009",
+  "taken": false,
+  "why": "The existing reading follows the statutory text.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 7009(b)",
+    "max_term": "as provided in 16 U.S.C. 1801 et seq.",
+    "fine": "as provided in 16 U.S.C. 1801 et seq.",
+    "act": "none stated",
+    "notes_or_basis": "16 U.S.C. 7009(c) incorporates applicable penalties of the Magnuson-Stevens Fishery Conservation and Management Act; subsection (d) treats violations as violations of 16 U.S.C. 1857."
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 707",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 5,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 5,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "16 U.S.C. 730",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 730",
+    "max_term": "6 months",
+    "fine": "not more than $500",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 7705",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 5,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "16 U.S.C. 773g",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 773g(a)",
+    "max_term": "6 months",
+    "fine": "not more than $200,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 7805",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 5,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "16 U.S.C. 783",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 783",
+    "max_term": "no imprisonment stated",
+    "fine": "not more than $500",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 973e",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 973e(a)",
+    "max_term": "6 months",
+    "fine": "not more than $50,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "16 U.S.C. 973e(b)"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 1153",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 20 and 20)",
+  "before": {
+   "tiers": 18,
+   "as provided tiers": 10,
+   "as provided steps": 0,
+   "can't tell": 10,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 21,
+   "as provided tiers": 10,
+   "as provided steps": 0,
+   "can't tell": 10,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 1153(a) clause 1",
+    "max_term": "as provided in the law incorporated by 18 U.S.C. 1153(a) and (b)",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates the applicable Federal punishment; (b) supplies State law when the offense is not federally defined and punished."
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 2",
+    "max_term": "as provided in the law incorporated by 18 U.S.C. 1153(a) and (b)",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates the applicable Federal punishment; (b) supplies State law when the offense is not federally defined and punished."
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 3",
+    "max_term": "as provided in the law incorporated by 18 U.S.C. 1153(a) and (b)",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates the applicable Federal punishment; (b) supplies State law when the offense is not federally defined and punished."
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 4",
+    "max_term": "as provided in the law incorporated by 18 U.S.C. 1153(a) and (b)",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates the applicable Federal punishment; (b) supplies State law when the offense is not federally defined and punished."
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 8",
+    "max_term": "as provided in chapter 109A of title 18",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates penalties for felonies under chapter 109A."
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 9",
+    "max_term": "as provided in the law incorporated by 18 U.S.C. 1153(a) and (b)",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates the applicable Federal punishment; (b) supplies State law when the offense is not federally defined and punished."
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 17",
+    "max_term": "as provided in the law incorporated by 18 U.S.C. 1153(a) and (b)",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates the applicable Federal punishment; (b) supplies State law when the offense is not federally defined and punished."
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 18",
+    "max_term": "as provided in the law incorporated by 18 U.S.C. 1153(a) and (b)",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates the applicable Federal punishment; (b) supplies State law when the offense is not federally defined and punished."
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 19",
+    "max_term": "as provided in the law incorporated by 18 U.S.C. 1153(a) and (b)",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates the applicable Federal punishment; (b) supplies State law when the offense is not federally defined and punished."
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 20",
+    "max_term": "as provided in the law incorporated by 18 U.S.C. 1153(a) and (b)",
+    "fine": "not stated in the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) incorporates the applicable Federal punishment; (b) supplies State law when the offense is not federally defined and punished."
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 1166",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 1166(b)",
+    "max_term": "as provided in the applicable State gambling law",
+    "fine": "as provided in the applicable State gambling law",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1166(b): incorporates the punishment under applicable State laws governing the licensing, regulation, or prohibition of gambling"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 13",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 13(a)",
+    "max_term": "as provided in applicable State, Territory, Possession, or District law",
+    "fine": "as provided in applicable State, Territory, Possession, or District law",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 13(a): assimilates the applicable law in force at the time of the act or omission"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 1349",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 1593A",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 1593A",
+    "max_term": "as provided in the section of chapter 77 violated by the venture",
+    "fine": "under title 18",
+    "act": "reckless",
+    "notes_or_basis": "18 U.S.C. 1593A: imprisonment in the same manner as a completed violation of the section violated by the venture"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 1692",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 1841",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 11,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 22,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 1841(a)(1) clause 1",
+    "max_term": "as provided in the unprovided provisions listed in 18 U.S.C. 1841(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1841(a)(2)(A): punishment for the underlying conduct had the injury or death occurred to the mother"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 1865",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 6,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 6,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 1866",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 1956",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 9,
+   "as provided tiers": 0,
+   "as provided steps": 1,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 9,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 203",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 2,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 3,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 205",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 2261",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 2,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 2,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 2261A",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 4)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 2,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 4,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 2262",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 2,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 2,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 2441",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 7,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 7,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 2441(c)(1)",
+    "max_term": "life",
+    "fine": "under title 18",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 2441(a)"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 3261",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 3261(a)",
+    "max_term": "as provided for the underlying offense",
+    "fine": "as provided for the underlying offense",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 3261(a): shall be punished as provided for that offense"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 3271",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 3271(a)",
+    "max_term": "as provided in 18 U.S.C. chapters 77 or 117",
+    "fine": "as provided for the offense under 18 U.S.C. chapters 77 or 117",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 3271(a): punishment provided for the underlying offense under chapter 77 or 117"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 3273",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 3273(a)",
+    "max_term": "as provided for the underlying offense",
+    "fine": "as provided for the underlying offense",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 3273(a): punishment as provided for the underlying offense."
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 4082",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 4082(a)",
+    "max_term": "as provided in chapter 35 of title 18",
+    "fine": "not clear from the cited text",
+    "act": "willful",
+    "notes_or_basis": "18 U.S.C. chapter 35"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 470",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 4 and 6)",
+  "before": {
+   "tiers": 6,
+   "as provided tiers": 4,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 8,
+   "as provided tiers": 6,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 470(2) clause 1",
+    "max_term": "as provided in 18 U.S.C. 474(a)",
+    "fine": "not stated",
+    "act": "none stated",
+    "notes_or_basis": "18 U.S.C. 474(a): class B felony; the cited section gives no Class B punishment range"
+   },
+   {
+    "id": "18 U.S.C. 470(1) clause 3",
+    "max_term": "as provided in 18 U.S.C. 474(a)",
+    "fine": "not stated",
+    "act": "none stated",
+    "notes_or_basis": "18 U.S.C. 474(a): class B felony; the cited section gives no Class B punishment range"
+   },
+   {
+    "id": "18 U.S.C. 470(2) clause 2",
+    "max_term": "as provided in 18 U.S.C. 474(a)",
+    "fine": "not stated",
+    "act": "none stated",
+    "notes_or_basis": "18 U.S.C. 474(a): class B felony; the cited section gives no Class B punishment range"
+   },
+   {
+    "id": "18 U.S.C. 470(2) clause 3",
+    "max_term": "as provided in 18 U.S.C. 474(a)",
+    "fine": "not stated",
+    "act": "none stated",
+    "notes_or_basis": "18 U.S.C. 474(a): class B felony; the cited section gives no Class B punishment range"
+   },
+   {
+    "id": "18 U.S.C. 470(2) clause 4",
+    "max_term": "as provided in 18 U.S.C. 474(a)",
+    "fine": "not stated",
+    "act": "none stated",
+    "notes_or_basis": "18 U.S.C. 474(a): class B felony; the cited section gives no Class B punishment range"
+   },
+   {
+    "id": "18 U.S.C. 470(1) clause 4",
+    "max_term": "as provided in 18 U.S.C. 474(a)",
+    "fine": "not stated",
+    "act": "none stated",
+    "notes_or_basis": "18 U.S.C. 474(a): class B felony; the cited section gives no Class B punishment range"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 49",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 3 to 0",
+  "before": {
+   "tiers": 3,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 3,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 5,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 798B",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "21 U.S.C. 143",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "21 U.S.C. 143 sentence 3",
+    "max_term": "as provided in this subchapter",
+    "fine": "as prescribed by this subchapter",
+    "act": "none stated",
+    "notes_or_basis": "21 U.S.C. 143 refers to the penalty prescribed by this subchapter."
+   }
+  ]
+ },
+ {
+  "statute": "21 U.S.C. 158",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "21 U.S.C. 158",
+    "max_term": "1 year",
+    "fine": "not exceeding $1,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "21 U.S.C. 212",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "21 U.S.C. 212",
+    "max_term": "60 days",
+    "fine": "$50 to $100",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "21 U.S.C. 63",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "21 U.S.C. 63",
+    "max_term": "1 year",
+    "fine": "not more than $1,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "21 U.S.C. 675",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "21 U.S.C. 676",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 2,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 2,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "21 U.S.C. 676(a) clause 1",
+    "max_term": "1 year",
+    "fine": "not more than $1,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   },
+   {
+    "id": "21 U.S.C. 676(a) clause 2",
+    "max_term": "3 years",
+    "fine": "not more than $10,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "21 U.S.C. 846",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "21 U.S.C. 849",
+  "taken": false,
+  "why": "The two readings differ on whether the section establishes penalties or increases an existing sentence.",
+  "before": {
+   "tiers": 3,
+   "as provided tiers": 0,
+   "as provided steps": 1,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 0,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "sentencing enhancement"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "21 U.S.C. 859",
+  "taken": false,
+  "why": "The two readings differ on whether the section establishes penalties or increases an existing sentence.",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 1,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 0,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "sentencing enhancement"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "21 U.S.C. 860",
+  "taken": false,
+  "why": "One reading identifies five penalty tiers and 135 steps. The other identifies one tier and 22 steps. The readings differ on how the section structures its penalties.",
+  "before": {
+   "tiers": 5,
+   "as provided tiers": 0,
+   "as provided steps": 1,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "22 U.S.C. 1741d",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "22 U.S.C. 4221",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "22 U.S.C. 4221 sentence 4 clause 1",
+    "max_term": "as provided in the applicable Act of Congress for the offense",
+    "fine": "as provided in the applicable Act of Congress for the offense",
+    "act": "none stated",
+    "notes_or_basis": "Sentence 4 incorporates the punishment prescribed by an applicable Act of Congress for the corresponding offense."
+   }
+  ]
+ },
+ {
+  "statute": "22 U.S.C. 455",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "22 U.S.C. 455",
+    "max_term": "2 years",
+    "fine": "not more than $10,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "22 U.S.C. 6009",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "22 U.S.C. 7207",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "22 U.S.C. 7207(b)(1)",
+    "max_term": "as provided in the Trading With the Enemy Act (50 U.S.C. 4301 et seq.)",
+    "fine": "as provided in the Trading With the Enemy Act (50 U.S.C. 4301 et seq.)",
+    "act": "none stated",
+    "notes_or_basis": "22 U.S.C. 7207(b)(2): penalties provided in the Trading With the Enemy Act for violations under that Act"
+   }
+  ]
+ },
+ {
+  "statute": "22 U.S.C. 9221b",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "22 U.S.C. 9403",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "22 U.S.C. 9405",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "22 U.S.C. 9406",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "22 U.S.C. 9423",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "26 U.S.C. 5687",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "26 U.S.C. 5687",
+    "max_term": "1 year",
+    "fine": "not more than $1,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "26 U.S.C. 5871",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "26 U.S.C. 5871",
+    "max_term": "10 years",
+    "fine": "not more than $10,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "26 U.S.C. 7208",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 4,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 4,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "26 U.S.C. 7208(5)",
+    "max_term": "5 years",
+    "fine": "not more than $10,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "29 U.S.C. 1131",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "30 U.S.C. 1423",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "31 U.S.C. 5366",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "33 U.S.C. 403a",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "33 U.S.C. 403a sentence 3 clause 2",
+    "max_term": "1 year",
+    "fine": "not exceeding $5,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "40 U.S.C. 6137",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "40 U.S.C. 6137(a)",
+    "max_term": "60 days",
+    "fine": "under title 18",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "40 U.S.C. 6307",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 1 to 0",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "42 U.S.C. 6382",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "42 U.S.C. 6382(e)(2)",
+    "max_term": "as provided in 15 U.S.C. 754(a)(3)(B) and (4)",
+    "fine": "as provided in 15 U.S.C. 754(a)(3)(B) and (4)",
+    "act": "knowing",
+    "notes_or_basis": "42 U.S.C. 6382(e)(2) incorporates 15 U.S.C. 754(a)(3)(B) and (4)"
+   }
+  ]
+ },
+ {
+  "statute": "43 U.S.C. 1064",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "43 U.S.C. 1064",
+    "max_term": "1 year",
+    "fine": "not exceeding $1,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "45 U.S.C. 359",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 5,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 5,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "45 U.S.C. 359(c)",
+    "max_term": "1 year",
+    "fine": "not more than $1,000 for each violation",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "46 U.S.C. 30707",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "46 U.S.C. 30707(a)",
+    "max_term": "no imprisonment stated",
+    "fine": "under title 18",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "46 U.S.C. 3503",
+  "taken": false,
+  "why": "The two readings differ on whether the section establishes penalties or defines conduct punished elsewhere.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 0,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "conduct punished elsewhere"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "46 U.S.C. 58109",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "46 U.S.C. 58109(b)",
+    "max_term": "no imprisonment stated",
+    "fine": "under title 18",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "46 U.S.C. 70506",
+  "taken": false,
+  "why": "The existing reading follows the statutory text.",
+  "before": {
+   "tiers": 4,
+   "as provided tiers": 0,
+   "as provided steps": 4,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 4,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "48 U.S.C. 1912",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "48 U.S.C. 1912(b)(2)",
+    "max_term": "as provided in the applicable laws of the State of Hawaii",
+    "fine": "as provided in the applicable laws of the State of Hawaii",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "48 U.S.C. 1912(b)(2): incorporates Hawaii offenses and punishments in force at the time of the act or omission"
+   }
+  ]
+ },
+ {
+  "statute": "48 U.S.C. 1934",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "48 U.S.C. 1934(c)(1)",
+    "max_term": "as provided in the laws of Guam",
+    "fine": "as provided in the laws of Guam",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "48 U.S.C. 1934(c)(1): like punishment under the laws of Guam in force at the time of the act or omission"
+   }
+  ]
+ },
+ {
+  "statute": "49 U.S.C. 46502",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "49 U.S.C. 46502(b)(1)",
+    "max_term": "no maximum stated",
+    "fine": "none stated",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "49 U.S.C. 46506",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 4 and 4)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 2,
+   "as provided steps": 0,
+   "can't tell": 2,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 2,
+   "as provided steps": 0,
+   "can't tell": 2,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "49 U.S.C. 46506(1)",
+    "max_term": "as provided in 18 U.S.C. 113, 114, 661, 662, 1111, 1112, 1113, or 2111 or chapter 109A",
+    "fine": "under title 18",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "49 U.S.C. 46506(1): imprisonment under the applicable section or chapter of title 18"
+   },
+   {
+    "id": "49 U.S.C. 46506(2)",
+    "max_term": "as provided in section 9 of the Act of July 29, 1892 (D.C. Code §22-1112)",
+    "fine": "under title 18",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "49 U.S.C. 46506(2): imprisonment under section 9 of the Act of July 29, 1892"
+   }
+  ]
+ },
+ {
+  "statute": "49 U.S.C. 80116",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "49 U.S.C. 80116(1)",
+    "max_term": "5 years",
+    "fine": "under title 18",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "50 U.S.C. 1709",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "50 U.S.C. 3996",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "7 U.S.C. 1445-3",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 2 and 2)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "7 U.S.C. 1445-3(e)",
+    "max_term": "as provided in 7 U.S.C. 1314g(c)(4)",
+    "fine": "as provided in 7 U.S.C. 1314g(c)(4)",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "7 U.S.C. 1445-3(e) incorporates the penalties in 7 U.S.C. 1314g(c)(4)."
+   }
+  ]
+ },
+ {
+  "statute": "7 U.S.C. 2158",
+  "taken": true,
+  "why": "Accepted: unresolved questions fell from 2 to 0",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 1,
+   "as provided steps": 1,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "7 U.S.C. 473c-2",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "7 U.S.C. 473c-2",
+    "max_term": "1 year",
+    "fine": "not more than $1,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "7 U.S.C. 596",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "7 U.S.C. 596 sentence 2",
+    "max_term": "no imprisonment stated",
+    "fine": "not less than $100 nor more than $10,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "7 U.S.C. 87c",
+  "taken": false,
+  "why": "Retained the existing reading (unresolved questions before and after: 1 and 1)",
+  "before": {
+   "tiers": 3,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 3,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "7 U.S.C. 87c(a) clause 3",
+    "max_term": "5 years",
+    "fine": "not more than $20,000",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "7 U.S.C. 87c(a)"
+   }
+  ]
+ },
+ {
+  "statute": "10 U.S.C. 920b",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 4,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 9,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 5,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "15 U.S.C. 1176",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "15 U.S.C. 54",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 2,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 4,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 4,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "16 U.S.C. 123",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 2,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 3,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 1,
+   "none stated": 2,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "16 U.S.C. 123 sentence 1 clause 3",
+    "max_term": "1 year",
+    "fine": "not more than $500, as an alternative to imprisonment",
+    "act": "not clear from the cited text",
+    "notes_or_basis": ""
+   }
+  ]
+ },
+ {
+  "statute": "16 U.S.C. 371",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 1117",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 113",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 8,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 7,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 8,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 7,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 1153",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 18,
+   "as provided tiers": 10,
+   "as provided steps": 0,
+   "can't tell": 10,
+   "none stated": 7,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 21,
+   "as provided tiers": 10,
+   "as provided steps": 0,
+   "can't tell": 10,
+   "none stated": 8,
+   "kind": "penalty section"
+  },
+  "still_open": [
+   {
+    "id": "18 U.S.C. 1153(a) clause 1",
+    "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 2",
+    "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 3",
+    "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 4",
+    "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 8",
+    "max_term": "as provided in 18 U.S.C. chapter 109A",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a), incorporating felonies under chapter 109A"
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 9",
+    "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 17",
+    "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 18",
+    "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 19",
+    "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+   },
+   {
+    "id": "18 U.S.C. 1153(a) clause 20",
+    "max_term": "as provided in applicable Federal law or state law under 18 U.S.C. 1153(b)",
+    "fine": "not clear from the cited text",
+    "act": "not clear from the cited text",
+    "notes_or_basis": "18 U.S.C. 1153(a) and (b)"
+   }
+  ]
+ },
+ {
+  "statute": "18 U.S.C. 1791",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 219",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 2340A",
+  "taken": true,
+  "why": "The definition of torture in 18 U.S.C. 2340 requires specific intent.",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 2,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 596",
+  "taken": false,
+  "why": "The definition of poll requires a purpose, the intent to compile the answers. Knowledge alone does not meet that definition.",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 2,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 878",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "18 U.S.C. 929",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "22 U.S.C. 8142",
+  "taken": true,
+  "why": "The conduct described in 22 U.S.C. 8124 requires willfulness.",
+  "before": {
+   "tiers": 2,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 0,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "42 U.S.C. 271",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "7 U.S.C. 228b-4",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ },
+ {
+  "statute": "7 U.S.C. 6519",
+  "taken": false,
+  "why": "The comparison found the same mental state.",
+  "before": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "after": {
+   "tiers": 1,
+   "as provided tiers": 0,
+   "as provided steps": 0,
+   "can't tell": 0,
+   "none stated": 1,
+   "kind": "penalty section"
+  },
+  "still_open": []
+ }
+]

@@ -1,0 +1,20 @@
+You check which regulations fall within a penalty statute's reach over regulations issued under a group of federal statute sections.
+
+Below is one penalty target (the UNIT): the penalty statute, the words by which it reaches regulations (for example "any regulation issued under this chapter"), the rule that set the unit, and the U.S. Code sections in the unit with their headings. Then a list of CFR parts. Each part's authority line reaches some sections of the unit only through a broad cite, such as "42 U.S.C. 7401 et seq.", a range, or a whole chapter, and that cite also reaches sections outside the unit, so it is not yet known whether the part was issued under the unit.
+
+For each CFR part, answer one question: was this part (or a substantial share of its rules) issued under one or more sections of the UNIT, so that the penalty statute's words reach its rules?
+
+Rules:
+- Use the unit's words, its sections and headings, and the part's heading, agency, authority line, section headings and the unit sections its line reaches. Use general knowledge of federal law only to read them, never to supply facts the material does not show.
+- "yes": the part's rules carry out powers, duties or programs set by sections of the unit, and its subject matches them.
+- "no": the part's rules rest on sections outside the unit (another subchapter, chapter or Act its line also cites), or the unit sections it reaches are only definitions, findings, appropriations or reporting provisions.
+- "unclear": the material does not let you decide. Do not guess.
+- A broad "et seq." or chapter cite is not evidence by itself either way.
+- "sections" names the unit sections the part is most likely issued under (up to 3 ids), or [] for "no" and "unclear".
+- Keep "basis" to one sentence. "quote" is up to 20 words copied exactly from the material, or "" if none.
+
+Reply with JSON only, no prose, in this form:
+{"target": "<target id>", "parts": [{"part": "<part id>", "issued_under": "yes|no|unclear", "sections": ["<id>"], "basis": "<one sentence>", "quote": "<up to 20 words>"}]}
+Answer every part in the list, in the same order.
+
+The pack:

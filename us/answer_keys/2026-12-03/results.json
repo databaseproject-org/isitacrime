@@ -1,0 +1,50 @@
+{
+  "67": {
+    "drawn": 200,
+    "decided": 199,
+    "missed": 16,
+    "miss_percent": 8.04,
+    "interval_95_percent": [
+      5.01,
+      12.66
+    ],
+    "limit_percent": 15.0,
+    "passed": true
+  },
+  "68": {
+    "drawn": 200,
+    "decided": 199,
+    "missed": 17,
+    "miss_percent": 8.54,
+    "interval_95_percent": [
+      5.4,
+      13.25
+    ],
+    "limit_percent": 15.0,
+    "passed": true
+  },
+  "69": {
+    "drawn": 200,
+    "decided": 199,
+    "missed": 17,
+    "miss_percent": 8.54,
+    "interval_95_percent": [
+      5.4,
+      13.25
+    ],
+    "limit_percent": 15.0,
+    "passed": true
+  },
+  "70": {
+    "drawn": 200,
+    "decided": 199,
+    "missed": 17,
+    "miss_percent": 8.54,
+    "interval_95_percent": [
+      5.4,
+      13.25
+    ],
+    "limit_percent": 15.0,
+    "passed": true
+  }
+}

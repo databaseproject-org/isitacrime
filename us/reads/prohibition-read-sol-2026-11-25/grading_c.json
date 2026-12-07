@@ -1,0 +1,22 @@
+{
+"12 CFR 1010.11":{"duty":"yes","quote":"The sale of a lot is exempt ... when the following eligibility requirements are met","note":"conditions a person must meet for the exemption (escrow, title, utilities)"},
+"40 CFR 407.84":{"duty":"yes","quote":"must comply with 40 CFR part 403","note":"pretreatment duty on existing sources"},
+"40 CFR 60.2992":{"duty":"no","quote":"","note":"defines existing incineration unit; applicability transitions only"},
+"46 CFR 52.05-20":{"duty":"yes","quote":"must be nondestructively examined as required by § 56.95-10","note":"examination duty on welded joints"},
+"36 CFR 242.14":{"duty":"no","quote":"","note":"state relationship, Board powers, State petition procedure"},
+"17 CFR 30.2":{"duty":"no","quote":"","note":"applicability cross-reference list; no stated duty itself"},
+"42 CFR 493.20":{"duty":"yes","quote":"must meet the applicable requirements in subpart C or subpart D","note":"labs must comply with listed subparts"},
+"40 CFR 445.24":{"duty":"yes","quote":"Any new source subject to this subpart must achieve the following performance standards","note":""},
+"31 CFR 1023.670":{"duty":"no","quote":"","note":"points to 1010.670 only"},
+"40 CFR 721.1000":{"duty":"yes","quote":"is subject to reporting under this section for the significant new uses","note":"SNUR reporting, recordkeeping, hazard communication"},
+"29 CFR 1926.1084":{"duty":"no","quote":"","note":"note only says requirements identical to 1910.424"},
+"40 CFR 273.20":{"duty":"yes","quote":"is subject to the requirements of 40 CFR part 262, subpart H","note":"borderline: pointer, but binds handler to export duties"},
+"50 CFR 217.310":{"duty":"no","quote":"","note":"scope and region description"},
+"40 CFR 60.2991":{"duty":"no","quote":"","note":"which units a state plan must cover; applicability"},
+"21 CFR 117.8":{"duty":"yes","quote":"subpart B of this part applies to the off-farm packaging, packing, and holding of raw agricultural commodities","note":"borderline: applicability that extends a duty to packers"},
+"49 CFR 193.2005":{"duty":"yes","quote":"the facility must comply with the applicable requirements of this part","note":"replaced/relocated LNG facilities"},
+"7 CFR 1006.77":{"duty":"no","quote":"","note":"See 1000.77 only"},
+"40 CFR 406.86":{"duty":"yes","quote":"must comply with 40 CFR part 403","note":"pretreatment standard for new sources"},
+"7 CFR 1032.85":{"duty":"no","quote":"","note":"See 1000.85 only"},
+"18 CFR 12.2":{"duty":"yes","quote":"the licensee must comply with the relevant provision of this part","note":""}
+}

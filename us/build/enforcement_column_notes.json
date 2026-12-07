@@ -1,0 +1,320 @@
+{
+ "agency_actions": {
+  "action_id": "<agency>:<dataset>:<native id>",
+  "action_type": "administrative, judicial referral, consent, settlement ... as the source says",
+  "respondent_org": "Name of the respondent as printed by the source. The public release withholds the name.",
+  "state": "U.S. state or territory of the respondent or the facility, as the source prints it (a two-letter code in most sources)",
+  "source_id": "Identifier of the agency dataset in the source register.",
+  "opened_date": "partial",
+  "opened_date_precision": "precision of opened_date",
+  "closed_date": "partial",
+  "closed_date_precision": "precision of closed_date",
+  "is_respondent_individual": "True for a person, false for an organization and null when the source gives no clear answer."
+ },
+ "bis_details": {
+  "action_id": "bis:order:<case id>",
+  "bis_case_number": "'Case ID' on https://www.bis.gov/enforcement/export-violations (E3059, CWCR-1 ...)",
+  "order_date": "'Order Date' as the page prints it (mdy)",
+  "order_kind": "denial_order_conviction, temporary_denial_order, order_relating_to_respondent, charging_letter, decision_and_order, other_order, no_text",
+  "penalty_in_text_usd": "first 'civil penalty of $N' in the order text, settlement or decision orders only",
+  "text_status": "text_ok, no_text (scan or empty), no_pdf"
+ },
+ "charges": {
+  "charge_text": "offense wording as the source gives it, no names",
+  "offense_level": "felony, misdemeanor (class A), petty, as the source says",
+  "party_key": "non-name defendant key where the source has one (FJC DEFLGKY); else null",
+  "penalty_text": "by source: FJC special-sentence code (life, sealed ...); doj_release the release's sentence,",
+  "seq": "position within the source record (FJC 1 to 5, most severe first; the FJC coded offenses of a defendant, at most five)",
+  "source_id": "Identifier of the source in the source register. The Federal Judicial Center records coded filing and termination offenses for each defendant.",
+  "stage": "filing (the FJC coded filing offenses, at most five per defendant, from the latest FJC record, which can reflect a superseding indictment), termination, pending, terminated, payment, offense_update, release, holding",
+  "subject_kind": "case, agency_action, document",
+  "statute_printed": "the U.S. Code cite as the source prints it ('' and 'n/a' are NULL); EPA program, rule and violation codes are not cites and sit in source_rule_code",
+  "cfr_part_id": "'40 CFR Part 63' -> us:cfr:40:63; a bare part number takes the title of the CFR section",
+  "charge_date": "partial",
+  "charge_date_precision": "precision of charge_date",
+  "source_rule_code": "EPA program, rule, violation type or law-section code. Examples include RULE_CODE 111, 262.A, CAASIP and TSCA TSCA. These codes identify agency categories. Where a code resolves to a federal regulation, the citation method gives the kind of link."
+ },
+ "cpsc_nov_details": {
+  "action_id": "cpsc:nov:<row number in the 'NOV Data' sheet of the downloaded file>",
+  "nov_date": "month (the sheet prints 'July, 2026') or day (Excel serial date) (Excel serial day, or \"June, 2026\" (first of the month))",
+  "violation_cite_printed": "'VIO 1 CITATION' as printed",
+  "violation_description": "'VIO 1 DESC'",
+  "nov_date_precision": "precision"
+ },
+ "documents": {
+  "document_id": "doj:<uuid>, cl-opinion:<cluster id>, pacer-docket:<hash>, recap-doc:<cl docket id>:<entry>",
+  "document_kind": "press_release, opinion, docket, court_filing",
+  "is_regulatory": "Whether the press release concerns regulatory enforcement.",
+  "reporter_cite": "opinions: reporter citation without the case name",
+  "stage": "press releases: charged, pleaded, convicted, sentenced ...",
+  "document_date": "partial",
+  "document_date_precision": "precision of document_date"
+ },
+ "epa_case_details": {
+  "action_id": "epa:icis:<ACTIVITY_ID>",
+  "icis_activity_id": "JDC judicial, AFR administrative formal",
+  "doj_docket_printed": "kind: court_docket, doj_matter_number, none, other",
+  "status_date": "iso",
+  "referred_doj_date": "iso",
+  "complaint_filed_date": "iso",
+  "concluded_date": "iso"
+ },
+ "msha_details": {
+  "action_id": "msha:violation:<VIOLATION_NO>",
+  "docket_decision_type": "CivilPenaltyDocketsDecisions (latest decision)",
+  "mine_id": "mine facts from Mines.txt (state), Violations.txt (type, coal/metal)",
+  "proposed_penalty_usd": "from AssessedViolations",
+  "section_of_act": "Mine Act section under which the citation or order issued (104(a), 104(d)(1) ...)",
+  "is_significant_and_substantial": "Y/N: inspector marked the violation significant and substantial",
+  "violator_id": "MSHA operator/contractor id (not a name); Operator or Contractor",
+  "assessment_status_date": "iso"
+ },
+ "ofac_details": {
+  "action_id": "ofac:release:<media id>:<n>",
+  "amount_usd": "'Penalties/Settlements Total in USD' on the year page",
+  "media_id": "/media/<id>/download on ofac.treasury.gov (the release PDF; monthly listing PDFs before 2009 are shared by many rows)",
+  "n_penalties": "'Aggregate Number of Penalties, Settlements, or Findings of Violation' on the year page",
+  "n_pdf_rows_sharing": "how many year-page rows point at this PDF (1 = one release per row)",
+  "release_date": "as the year page prints it (a letter suffix separates same-day releases) (mdy, the leading date)",
+  "release_date_note": "as the year page prints it (a letter suffix separates same-day releases) (what OFAC prints after the date ('(Revised 09/13/2018)'), 26 rows)",
+  "release_kind": "settlement, penalty_notice, finding_of_violation, enforcement_release, monthly_listing_pdf",
+  "text_status": "text_ok, no_text (scan or empty), no_pdf, shared_pdf_charges_skipped"
+ },
+ "enforcement_benchmarks": {
+  "benchmark_id": "<agency_id>:<fiscal year>:<running number>",
+  "agency_id": "agency id (federal_reference.agencies); the Administrative Office of United States Courts for court tables; justice-department for the Tax Division",
+  "fiscal_year": "the year the source labels the figure with (see year_basis)",
+  "year_basis": "fiscal (October to September) or calendar",
+  "measure": "what is counted, in plain words",
+  "measure_group": "grouping of measures from one source family",
+  "n_benchmark": "the published number (cases, defendants, citations, actions; see unit_notes)",
+  "benchmark_usd": "published money amount where the same table has one, in dollars (converted from thousands or millions as the sheet states)",
+  "unit_notes": "what the count is a count of and how the source counts it",
+  "definition_quoted": "the source's own definition, short",
+  "source_title": "title of the report, table or page",
+  "source_url": "exact address read",
+  "table_or_page": "the table, page or row the number was read from",
+  "retrieved_date": "date the source was read (iso)",
+  "comparable_to": "Enforcement categories that measure the same population.",
+  "match_quality": "same definition, close or loose",
+  "match_why": "why that rating",
+  "reading": "set when the figure has two readings (calendar for fiscal)"
+ },
+ "enforcement_coverage_matches": {
+  "match_id": "match number",
+  "agency_id": "agency id",
+  "measure": "benchmark measure it counts",
+  "loaded_measure": "What the corresponding database count measures.",
+  "loaded_measure_kind": "existence (the action or case is in the database) or charges (it carries a charge)",
+  "rollup_tier": "tier for the roll-up: criminal court, civil court, administrative penalty or administrative order; empty when the match is kept out of the roll-up",
+  "is_independent": "False when the database count and published total come from the same report.",
+  "loaded_year_basis": "docket year, fiscal year, calendar year or report year of the loaded count",
+  "is_in_rollup": "true when the match counts in enforcement_coverage_by_tier (no overlap with another measure of the same population)",
+  "note": "how the loaded count differs from the published definition",
+  "loaded_sql": "SQL returning fy and n"
+ },
+ "sec_admin_proceedings": {
+  "action_id": "Identifier of the linked agency action. A proceeding with no institution order may have a file number without an action identifier.",
+  "file_number": "SEC administrative proceeding file number (3-xxxxx); empty when the document prints none",
+  "proceeding_type": "settled order, litigated proceeding, follow-on bar or suspension, 12(j) revocation or suspension, Rule 102(e), Rule 102(e)(2), stop order, or the kind of later document",
+  "sec_category": "standalone, follow_on, delinquent_filings or post_order_only: read from the order by rule, to line up with the SEC's own published categories",
+  "settlement": "settled when the order records an Offer of Settlement, else litigated or default",
+  "order_date": "date printed in the order's release header (the index date is kept beside it) (iso)",
+  "index_date": "date the SEC listing shows (iso)",
+  "fiscal_year": "federal fiscal year (October to September) of the order date",
+  "n_documents": "Number of documents associated with the file number.",
+  "release_numbers": "release numbers of those documents (; or ,)",
+  "n_respondents_listed": "respondents counted in the listing's name field",
+  "is_caption_plural": "True when the caption refers to respondents in the plural.",
+  "respondents_listed": "Names in the source listing. The public release withholds the names.",
+  "civil_penalty_amounts_usd": "Distinct civil penalty amounts in the order.",
+  "disgorgement_amounts_usd": "Distinct disgorgement amounts in the order.",
+  "prejudgment_interest_amounts_usd": "Distinct prejudgment interest amounts in the order."
+ },
+ "sec_admin_documents": {
+  "action_id": "proceeding the document belongs to (the agency action; NULL where the proceeding is not an action (file_number links it to sec_admin_proceedings))",
+  "file_number": "proceeding the document belongs to (the SEC file number of the proceeding ('3-10828'))",
+  "release_number": "release number as the listing prints it (can list several)",
+  "title": "document title read from the PDF",
+  "document_type": "institution, order_after_institution, commission_opinion, initial_decision, distribution_or_fund_administration, application_or_procedural_order, notice or other",
+  "local_file": "Name of the local copy used for the import. The public release omits this field.",
+  "sha256": "SHA-256 checksum of the source document.",
+  "order_date": "iso",
+  "index_date": "iso"
+ },
+ "sec_admin_litigation_links": {
+  "admin_action_id": "administrative proceeding (agency_action.action_id)",
+  "litigation_action_id": "litigation release row (agency_action.action_id) for the court case the order names",
+  "docket": "court docket number the order names",
+  "method": "office_year_type_number or year_type_number, unique match only"
+ },
+ "charge_statute": {
+  "charge_id": "charge.charge_id",
+  "statute_id": "U.S. Code section id (us:usc:<title>:<section>, spelled as the Code spells it)",
+  "role": "conduct, wrapper, forfeiture (the section as charged); penalty (the penalty section that punishes the charged section); regulation (for a CFR cite: a penalty section whose regulation target reaches it)",
+  "method": "Records whether the statute was cited directly, identified as the penalty for the cited conduct or linked through a regulation. The method also records how the citation or penalty link was resolved.",
+  "provenance": "provenance: where the row came from in plain words (source and method)"
+ },
+ "charge_penalty_tier": {
+  "charge_id": "charge.charge_id",
+  "tier_id": "penalty tier (rules penalty_tiers.tier_id, <statute id>!tier:<n>)",
+  "penalty_section": "the tier's section",
+  "route": "as_charged (the cited section is the penalty section), reach (a tier of another section reaches the cited section), regulation (the cited CFR section)",
+  "match_basis": "how the tier was settled (method_def, table charge_penalty_tier.match_basis); civil records have no row",
+  "candidates": "tiers the same charge and route settled into; more than 1 means the cite does not single one out",
+  "reach_status": "regulation route only: settled or unsettled (rule_statute_chain)",
+  "provenance": "provenance: where the row came from in plain words (source and method)"
+ },
+ "statute_punishing_sections": {
+  "conduct_statute_id": "a U.S. Code section a penalty target reaches as conduct",
+  "conduct_subsection": "the subsection the target words name, when they name one (\"(b)\")",
+  "owner_id": "the offense or section owning the target",
+  "target_id": "penalty_targets.target_id",
+  "match_basis": "named_section, act_member, unit_member, title_member (method_def)",
+  "scope_id": "the linking layer's scope decision (penalty_scopes.scope_id), when one decided the members",
+  "scope_rule": "the rule that decided the scope",
+  "quote": "the statute words naming the target"
+ },
+ "rule_statute_chain": {
+  "rule_node_id": "CFR section id",
+  "penalty_section": "the section whose regulation target reaches the CFR section",
+  "owner_id": "offense or section owning the target",
+  "target_id": "penalty_targets.target_id (a regulation or a regulation-like instrument)",
+  "grant_statute": "the section the regulation is issued under (from the target's issued_under or the scope decision)",
+  "authority_how": "how the authority line names the grant (section, range, etseq, chapter, note, transferred)",
+  "precision_rank": "authorizes link precision rank, 1 (best) to 7",
+  "link_precision": "its name (authorizes attrs.precision)",
+  "pair_check": "model grant check on the (part, grant) pair: yes, no, unclear, or empty when never asked",
+  "unit_check": "model check on the (target, part) pair of the linking layer (grant_unit_checks)",
+  "scope_id": "the linking layer scope decision the grant came from (penalty_scopes.scope_id), when it came from one",
+  "in_agency_chapters": "the CFR section sits in a chapter of the agency the target names",
+  "reach_status": "settled, unsettled, excluded (method_def)",
+  "provenance": "provenance: where the row came from in plain words (source and method)",
+  "grant_basis": "Identifies whether the penalty names the rulemaking statute or its scope supplies the link."
+ },
+ "case_relevances": {
+  "case_id": "court case id",
+  "reason": "reg_clause, all_reach, ambiguous, not_reg_clause: the best class of the case's FJC filing charges",
+  "statute_ids": "the charged sections that gave the class"
+ },
+ "section_penalty_regimes": {
+  "cfr_section_id": "CFR section id",
+  "agency_id": "the section's agency (rules view section_agency)",
+  "regime_statute_id": "penalty section id whose regulation target reaches the section",
+  "regime_cite": "its cite",
+  "reach_status": "best reach status of the links (settled, unsettled)"
+ },
+ "agency_enforcement_paths": {
+  "regime": "penalty section cite, or a placeholder row label",
+  "regime_statute_id": "penalty section id (us:usc:30:820); empty on the two placeholder kinds",
+  "path": "criminal for a penalty-map regime (the map holds criminal tiers only); empty otherwise",
+  "summary_label": "criminal (penalty map) or other",
+  "n_paper_sections": "CFR sections of the agency the regime reaches (or, on the no_statute row, the sections no regime reaches)",
+  "n_paper_sections_settled": "of those, through a settled link",
+  "n_paper_sections_unsettled": "through an unsettled link",
+  "row_kind": "regime, no_statute (sections no penalty section reaches), no_rule (actions linked to no penalty section)",
+  "used_in_practice": ";",
+  "practice_sources": ";",
+  "court_sources": ";"
+ },
+ "agency_coverages": {
+  "n_sections": "CFR sections of the agency (section_agency)",
+  "n_sections_reached": "of those, sections a penalty section reaches (section_penalty_regime)",
+  "n_agency_source_charges_citing_its_rules": "agency-source charge rows citing any CFR section of the agency",
+  "n_court_charges_citing_its_rules": "court-source charge rows citing any CFR section of the agency",
+  "own_sources": ";",
+  "enforcing_sources_citing_its_rules": ";"
+ },
+ "agency_coverage_rollups": {
+  "population": "all agencies, with sections, with sections a penalty section reaches",
+  "n_sections_reached": "Number of regulation sections that a penalty section reaches.",
+  "share_sections_reached_agency_data": "share of sections_reached held by agencies with agency data"
+ },
+ "charge_branch": {
+  "provenance": "provenance: where the row came from in plain words (source and method)"
+ },
+ "statute_id_respellings": {},
+ "statute_key_penalties": {
+  "statute_id": "the charged U.S. Code section, as respelled (statute_id_respelling.statute_id)",
+  "statute_sub": "the charged subsection as the charge gives it ('' for none)",
+  "penalty_statute_id": "the penalty section that punishes the cite",
+  "match_basis": "own_section, named_section, act_member, unit_member, title_member (charge_statute.method penalty_map:<match_basis>)",
+  "is_mental_state_needed": "True when each applicable penalty tier states a mental-state requirement."
+ },
+ "statute_key_tiers": {
+  "statute_id": "the charged U.S. Code section, as respelled",
+  "statute_sub": "the charged subsection ('' for none)",
+  "tier_id": "penalty tier (rules penalty_tiers.tier_id)",
+  "route": "as_charged (the charged section is the penalty section) or reach (a tier names the charged section)",
+  "match_basis": "own_section_subsection, own_section_single_tier, reach_named_subsection, reach_named_section (method_def charge_penalty_tier.match_basis)",
+  "n_candidates": "tiers the cite leaves open (1 = settled to one tier)",
+  "is_mental_state_needed": "true when the tier states a mental state"
+ },
+ "rule_penalty_sections": {
+  "cfr_section_id": "CFR section id",
+  "penalty_statute_id": "penalty section whose regulation target reaches the section",
+  "reach_status": "settled or unsettled, the best over the grants (rule_statute_chain.reach_status)"
+ },
+ "rule_penalty_tiers": {
+  "cfr_section_id": "CFR section id",
+  "tier_id": "penalty tier of that penalty section",
+  "reach_status": "settled or unsettled, the best over the grants",
+  "n_candidates": "tiers that reach the CFR section"
+ },
+ "cited_ids_not_in_rules": {
+  "cited_id": "a CFR section id (charge.rule_node_id) or U.S. Code section id (as statute_id_respelling spells it) that a charge cites and that has no node in the rules database; the key the charge rows join on",
+  "id_kind": "cfr_section or statute",
+  "outcome": "removed (the records show it existed and was removed), moved (removed, and a current section took its place: successor_ids), renumbered (a former U.S. Code section; the title was re-enacted and its successors are named), repealed (a former section the disposition table marks repealed), not_found (no record shows it ever existed: reason says why), outside_rules (a state statute; the rules database holds federal law)",
+  "rule": "the rule that decided the outcome (cite_resolution.py): ecfr_versioner_removed, lsa_removed, lsa_redesignated, lsa_listed_no_removal, lsa_part_removed, lsa_part_revised, subpart_sections_removed, subchapter_t_before_1996, former_section_disposition, and for not_found: no_record_part_current, no_record_part_absent, no_record_dash_numbered, charged_before_lsa_record, not_a_section_number, former_number_cited_long_after, no_section_positive_law_title, no_section_or_placeholder, lookalike_ambiguous, not_a_code_title. +same_heading: the successor was found by its heading",
+  "removed_date": "date the section left the CFR or the U.S. Code as the record gives it (ISO date; an LSA issue month YYYY-MM when no document date is known); null when the record gives none (iso)",
+  "date_basis": "what removed_on is: eCFR versioner removal date, the Federal Register document's effective or publication date, the LSA issue month, the date the 1996 subchapter T rules took effect, or the date the title was enacted as positive law",
+  "successor_ids": "current node ids that took the section's place, separated by semicolons (a former U.S. Code section can go to several); null when none is known",
+  "applies_through_cfr_section_id": "a current section that keeps the old rule in force for some cases (46 CFR 183.115: the rules applicable on March 10, 1996 still bind existing small passenger vessels); null otherwise",
+  "heading": "the section's last heading, from the eCFR versioner, when known",
+  "reason": "the outcome in plain words, hedged where the record does not prove it",
+  "evidence": "the record itself: the LSA line, the versioner row, the disposition table row or the quoted current text",
+  "evidence_source": "where the evidence comes from (source name, issue, release, URL)",
+  "n_charge_rows": "Number of source charge records that cite this identifier."
+ },
+ "charge_cite_not_in_rules": {
+  "charge_id": "the charge",
+  "id_kind": "cfr_section or statute",
+  "cited_id": "the id the charge cites (cited_id_not_in_rules.cited_id)",
+  "outcome": "cited_id_not_in_rules.outcome",
+  "rule": "cited_id_not_in_rules.rule",
+  "charge_date": "charge.date (first 10 characters), else the filing year of the case (case_index.year) for FJC rows",
+  "removed_on": "cited_id_not_in_rules.removed_on",
+  "charged_before_removal": "true when the charge date falls before removed_on (the cite named a section then in force); null when either date is missing or a charge year equals the removal year",
+  "successor_ids": "cited_id_not_in_rules.successor_ids",
+  "applies_through": "cited_id_not_in_rules.applies_through"
+ },
+ "enforcement_tier_rules": {
+  "record_table": "agency_actions, cases or documents: the table the rule tiers",
+  "enforcement_tier": "the tier of a record with no penalty on file: inspection_finding, warning, administrative_order, administrative_penalty, exclusion_debarment, civil_judicial, criminal, no_violation_found (an inspection that recorded no violation; not enforcement), other",
+  "enforcement_tier_with_penalty": "the tier when the penalty test is met (penalty_test)",
+  "tier_rule": "Classification rule for criminal court proceedings, civil court proceedings, bans, money penalties, orders, warnings, inspection findings or other records.",
+  "source_definition": "the agency's own definition of the instrument, quoted verbatim, or 'not found'"
+ },
+ "case_sources": {
+  "case_id": "Court case identifier. Joins to the case and its docket details",
+  "source_office": "Office code from the Federal Judicial Center record. Some courts number cases across all offices"
+ },
+ "fec_mur_respondents": {
+  "is_penalty_counted": "TRUE on one conciliated respondent row per distinct amount of a matter (the API repeats the agreement's amount on each), FALSE on the other rows with a penalty, NULL where none; sum the TRUE rows"
+ },
+ "date_corrections": {
+  "action_id": "the action whose date was set to NULL",
+  "column_name": "opened_date, closed_date (agency_actions) or charge_date (the charge rows of the action that carried the same date)",
+  "loaded_date": "the date as loaded",
+  "rule": "date_before_program or date_after_2030 (method_definitions)"
+ },
+ "cite_readings": {
+  "source_id": "the source of the charge rows the reading applies to",
+  "action_id": "the action whose page was read",
+  "statute_printed": "the cite as the charge row prints it",
+  "statute_id": "the U.S. Code section the page names",
+  "statute_sub": "the subsection the page names",
+  "quote": "Sentence from the source that supports the citation.",
+  "source_file": "Source document that contains the quotation."
+ }
+}

@@ -1,0 +1,8 @@
+A preliminary sample compared GPT-6-Astra’s readings with answers checked against the statute.
+Sample: 11 previously missed limits (16 U.S.C. 146; 33 U.S.C. 1; 43 U.S.C. 315a; 46 U.S.C. 70052; 22 U.S.C. 3105 tier 1; 33 U.S.C. 443; 21 U.S.C. 1906; 16 U.S.C. 670j tier 2; 43 U.S.C. 1350; 40 U.S.C. 1315; 50 U.S.C. 210 tier 2).
+Five controls drawn at random with seed 20261115 from 34 correctly read tiers: 15 U.S.C. 77x, 16 U.S.C. 1387 tier 1, 50 U.S.C. 4513, 16 U.S.C. 825f, 26 U.S.C. 5601 tier 7.
+Additional checks covered 16 U.S.C. 117c tier 3 and three statutory elements (15 U.S.C. 78u tier 2, "without just cause", 26 U.S.C. 7210, "duly summoned", and 18 U.S.C. 1902 tier 2, "before made public").
+
+The model named the place governed by 16 U.S.C. 117c and correctly treated all three statutory elements.
+
+The final reading found all 11 omissions and retained each control case. It limited the Outer Continental Shelf provision in section 1350 to subsections (c)(1) and (d).

@@ -1,0 +1,407 @@
+{
+ "scores": {
+  "pages": {
+   "n": 282,
+   "unanswered": 0,
+   "nc_precision": [
+    28,
+    29,
+    96.6,
+    [
+     82.8,
+     99.4
+    ]
+   ],
+   "nc_miss": [
+    0,
+    215,
+    0.0,
+    [
+     0.0,
+     1.8
+    ]
+   ],
+   "relation": [
+    253,
+    282,
+    89.7,
+    [
+     85.6,
+     92.7
+    ]
+   ],
+   "binds": [
+    271,
+    282,
+    96.1,
+    [
+     93.2,
+     97.8
+    ]
+   ],
+   "reference_nc": 28
+  },
+  "all": {
+   "n": 282,
+   "unanswered": 0,
+   "nc_precision": [
+    28,
+    29,
+    96.6,
+    [
+     82.8,
+     99.4
+    ]
+   ],
+   "nc_miss": [
+    0,
+    215,
+    0.0,
+    [
+     0.0,
+     1.8
+    ]
+   ],
+   "relation": [
+    253,
+    282,
+    89.7,
+    [
+     85.6,
+     92.7
+    ]
+   ],
+   "binds": [
+    271,
+    282,
+    96.1,
+    [
+     93.2,
+     97.8
+    ]
+   ],
+   "reference_nc": 28
+  }
+ },
+ "disagreements": [
+  {
+   "id": "fwsdoc:5cb5bd7a2af0:0008",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Property destruction and artifact/metal detector ban copied with nothing added.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.61"
+  },
+  {
+   "id": "fwsdoc:9a1246a6e628:0033",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "Bare permission for motorboats, no only or ban.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.32"
+  },
+  {
+   "id": "fwsdoc:224846788082:0008",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Bait distribution and hunting over bait: 32.2(h) copied.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:12f94eaf2f40:0005",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Nontoxic shot required: 32.2(k) copied.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:e15530773f21:0091",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "Custody of catch is a condition on cast-net fishing.",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.37"
+  },
+  {
+   "id": "fwsdoc:9a1246a6e628:0013",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Repeats the refuge's own 50 CFR 32.63 opening (only these species) with nothing of its own; pages rule makes a repeat 'restates'.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:8457c355e7ac:0005",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "Bear-viewing advice; describes law, no act of its own.",
+   "got": "new conduct",
+   "got_restriction": "yes",
+   "new_conduct": "Feeding wild animals",
+   "nc_check": "50 CFR 27.51 names disturbing, injuring, and damaging wildlife. It does not name feeding.",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:b6a8977bf6b6:0002",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Activities not opened are prohibited: the refuge-wide closed-unless-opened rule (26.21), which needs no posting; a copy restates.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:77d714652c35:0011",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "Explains special use permits: procedure.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 26.22"
+  },
+  {
+   "id": "fwsdoc:69ec4dcd19c8:0004",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Do not disturb wildlife: disturbance ban copied.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  },
+  {
+   "id": "fwsdoc:491d460ef7a8:0010",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Searching for or removing natural and historic items copied.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.62"
+  },
+  {
+   "id": "fwsdoc:78d900c368ac:0012",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Artifacts, fossils, rocks, metal detectors: refuge-wide bans copied.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.62"
+  },
+  {
+   "id": "fwsdoc:14041214ae1e:0061",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "A bare list of dates with no act or heading that states one.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:92566c9def65:0002",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "Says when service road gates are open, with no only or ban: an open-area designation.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:04a7279e55b8:0002",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "leaving property, or plants, trees and ground",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.93"
+  },
+  {
+   "id": "fwsdoc:14041214ae1e:0063",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "A bare list of dates with no act.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:5cb5bd7a2af0:0007",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Plain restatement of the take and disturb ban.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  },
+  {
+   "id": "fwsdoc:a08923717c62:0003",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Non-motorized boats only for fishing repeats the refuge's own 32.65 paragraph; a repeat restates.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.5"
+  },
+  {
+   "id": "fwsdoc:78d900c368ac:0010",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Copies the collect and destroy ban.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  },
+  {
+   "id": "fwsdoc:43b067d75278:0017",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "Map legend fragment; a map label, not a stated rule.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:fbac588353f9:0006",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "Caution and yield lines are safety advice.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:7ef7c8420e8d:0012",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "Item in prohibited list; devices shooting projectiles at people or wildlife are weapons other than firearms.",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.43"
+  },
+  {
+   "id": "fwsdoc:5a9cfe2d2149:0015",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Illegal drug use or possession ban with nothing of its own; controlled substances rule.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.82"
+  },
+  {
+   "id": "fwsdoc:51ee600681b8:0007",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "Map legend label for a zone; map content, not a stated rule.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:14041214ae1e:0011",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "Describes how to apply for a hunt; process, not a violation.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:0f76087250e6:0001",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Nontoxic shot, firearms under State law, no off-road vehicles or collecting: all refuge-wide copies.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.41"
+  },
+  {
+   "id": "fwsdoc:fd9b9bd78d50:0016",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "Description of the refuge, history and access.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:23dfae743dae:0021",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Illegal drug use or possession ban with nothing of its own.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.82"
+  },
+  {
+   "id": "fwsdoc:50d82507d30e:0016",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "Prohibited list item: marijuana and controlled substance possession, same as refuge-wide ban.",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.82"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+# Reading U.S. Code sections for crimes: instructions
+
+You read sections of the United States Code (release point 119-142) and record, for each one, whether it creates a federal
+crime. Work only from the section text in your pack. Do not look anything up.
+
+For EVERY section in the pack, write exactly one JSON object on its own line (JSON Lines) as your whole reply. No commentary,
+no code fences, only JSON lines.
+
+## Fields
+
+```
+{"id": "<the id after SECTION, e.g. 18:39A>",
+ "creates_crime": "yes" | "penalty_only" | "no",
+ "crime_quote": "<short exact quote from the section that shows the answer>",
+ "penalizes_sections": ["<U.S.C. cites whose violation this section punishes, e.g. '18 U.S.C. 922(g)', 'this chapter'>"],
+ "penalizes_regulations": true | false,
+ "regulation_quote": "<exact quote, e.g. 'violates any regulation issued under this section', or empty>",
+ "offenses": [
+   {"label": "<subsection label such as (a) or (b)(1), or '' if the whole section>",
+    "conduct": "<plain-English summary of the forbidden act, 5 to 20 words, starting with a verb, e.g. 'Aim a laser pointer at an aircraft or its flight path'>",
+    "conduct_quote": "<exact quote of the words that define the act>",
+    "acts": <number of distinct forbidden acts in this offense under the finer rule below>,
+    "max_prison": "<as written: '5 years', '1 year', '6 months', 'life', 'death', 'any term of years', 'none stated'>",
+    "max_prison_months": <number: months; life = 9999; death = 99999; none stated = 0>,
+    "prison_quote": "<exact quote of the prison words, or empty>",
+    "fine": "<as written: 'under this title', '$10,000', 'not more than $250,000', 'none stated'>",
+    "fine_quote": "<exact quote, or empty>",
+    "mens_rea": ["<mental-state words exactly as written: knowingly, willfully, intentionally, with intent to, recklessly, fraudulently, maliciously, corruptly, negligently ... ; empty list if none>"],
+    "mens_rea_quote": "<exact quote, or empty>"}
+ ],
+ "baker_count": <number of crimes under Baker's rule below; 0 if creates_crime is not yes>,
+ "finer_count": <sum of acts over offenses; 0 if creates_crime is not yes>,
+ "activity": "<one slug from the activity list if the conduct plainly is that everyday activity, else ''>",
+ "confidence": "high" | "medium" | "low",
+ "note": "<one line on any hard call, or ''>"}
+```
+
+## creates_crime
+
+- **yes**: the section itself defines conduct that is a federal crime, whether the punishment is in this section or in
+  another one. Signs: "Whoever ... shall be fined under this title or imprisoned"; "It shall be unlawful for any person to
+  ..." where the section or a cited section attaches a fine or imprisonment; "shall be guilty of a misdemeanor"; Uniform Code
+  of Military Justice articles ("shall be punished as a court-martial may direct") count as yes.
+- **penalty_only**: the section only sets the punishment for conduct defined in other sections ("Whoever knowingly violates
+  section 922(a)(4) shall be fined ..."; "Any person who violates any provision of this chapter shall be ..."), or only sets
+  grades or enhancements for offenses defined elsewhere. If the section defines even one act of its own (beyond "violates
+  section X / this chapter / a regulation"), use **yes** and count only its own acts. A section that punishes violating a
+  regulation or an order ("violates any regulation issued under this Act") is penalty_only unless it also defines its own
+  act.
+- **no**: no crime here: civil penalties only (money penalties assessed by an agency or in a civil action), contempt power
+  of a court, sentencing procedure, definitions, jurisdiction, statutes of limitation, grants, reports, references to
+  crimes in other laws (for example "a person convicted of a felony is not eligible"), the general sentencing classes in 18
+  U.S.C. 3559 and fine amounts in 3571 themselves.
+
+For penalty_only and no, still give `offenses: []` but fill `penalizes_sections`, `penalizes_regulations` and the quotes.
+For penalty_only, put the punishment in a single offenses entry ONLY if you want to record the prison and fine: use label
+'' and conduct 'Violate the cited provisions' with acts 0. (Optional.)
+
+## Counting
+
+**Baker's rule** (used in published statutory counts, including Count the Code, 2022): each distinct crime defined in the section
+counts once. Variants of one crime listed together in one section or subsection count as one (for example "steals,
+embezzles, or knowingly converts" in one sentence = 1). The same crime in separate subsections counts once in each. A
+separate subsection that defines a different act, or grades the act with a different element and penalty (for example a
+more serious offense "if death results" written as its own offense), counts as another crime. Attempt or conspiracy written
+into the section as its own sentence counts as one more. Penalty tiers in one sentence do not add crimes.
+
+**Finer rule** (our count of forbidden acts, `acts`): count each distinct forbidden act. Distinct verbs joined by "and" or
+"or" count once each ("steals, embezzles, or knowingly converts" = 3; "manufacture, distribute, or dispense" = 3). Do not
+split objects, places, times, or legal doublets ("alter or modify", "aid or abet" counts once, "make or cause to be made"
+counts once). Each separately numbered item that states its own act counts once. Definitions, exceptions and defenses do
+not count. Minimum 1 for any offense.
+
+## Prison and fine
+
+Use the highest prison term this section states for the offense (ignore enhancements that depend on a prior conviction
+only if a plain base term exists; record the base term and mention the enhancement in note). "Fined under this title" is the
+fine words in Title 18: record fine = "under this title". If the section says the punishment is "as provided in section X",
+put max_prison "as provided in <X>", max_prison_months 0.
+
+## Activity list
+
+The activity list is given at the end of this prompt. Use a slug only for a plain everyday match (aiming a laser pointer at
+an aircraft = laser-pointers; carrying a gun = firearms; bringing cash over the border = carrying-cash). Most sections get ''.
+
+## Confidence
+
+high = the text is plain; medium = some judgement; low = unsure whether it is a crime, or the shown text is cut and the
+answer depends on the missing part. Every non-empty answer needs its quote copied exactly from the section (short is fine,
+up to about 30 words).

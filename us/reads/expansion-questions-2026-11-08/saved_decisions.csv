@@ -1,0 +1,7 @@
+question_number,targets,answer,grant
+1,us:usc:15:78m-2#3,chosen,['us:usc:15:78m']
+2,us:usc:18:1711#3 | us:usc:18:1712!offense:1#2 | us:usc:18:1721!offense:1#2,chosen,['us:usc:39:401']
+3,us:usc:18:1917!offense:1#1,chosen,['us:usc:5:3302']
+4,us:usc:49:46306!offense:2#1 | us:usc:49:46306!offense:2#2,chosen,['us:usc:49:44701']
+5,us:usc:49:46315#1 | us:usc:49:46315#2,chosen,['us:usc:49:44701']
+6,us:usc:18:1542!offense:1#2 | us:usc:18:1542!offense:2#2 | us:usc:18:1542!offense:3#2 | us:usc:18:1544!offense:1#2 | us:usc:18:1544!offense:2#2 | us:usc:18:1544!offense:3#2,chosen,['us:usc:22:ch:4']

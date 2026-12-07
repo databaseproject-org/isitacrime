@@ -1,0 +1,18 @@
+# Checking incorporation by reference
+
+A database of federal crimes links regulations (CFR sections) to the private or government standards they incorporate by reference.
+Each packet gives one regulation’s text and one standard it may incorporate.
+
+For each packet, from the packet text only, answer:
+
+1. `incorporates`: does THIS regulation section require, adopt or apply the named standard (or the specific document the name
+   refers to)? `yes`, `no` (the section does not mention or rely on it; for example the link only comes from the part's list of
+   incorporated material and this section never uses it), or `unclear` (the section's text is missing or cut, or the name is too
+   vague to match).
+2. `binding`: where incorporates is yes, is compliance with the standard mandatory for someone the regulation governs (`mandatory`:
+   "shall meet", "must be tested in accordance with", "conforming to"), one permitted option among others (`optional`: "or an
+   equivalent method", "may use", one of several acceptable methods), or only informational (`informational`: a reference, a
+   definition source, guidance, a note)? Leave empty when incorporates is not yes.
+3. `quote`: the words in the regulation that show your answer (under 30 words), or empty.
+
+Return a JSON object keyed by packet identifier with the fields "incorporates", "binding", "quote" and "note". Include all 30 packets. Use the text in the supplied packets.

@@ -1,0 +1,304 @@
+{
+ "sample": 40,
+ "scored": 40,
+ "correct": 40,
+ "percent": 100.0,
+ "passing_score_percent": 85,
+ "strata": {
+  "yes": {
+   "correct": 1,
+   "n": 1,
+   "percent": 100.0
+  },
+  "no": {
+   "correct": 39,
+   "n": 39,
+   "percent": 100.0
+  }
+ },
+ "key_splits": 0,
+ "passed": true,
+ "positive_outputs_in_audit": 1,
+ "details": [
+  {
+   "cite": "18 CFR 158.10",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 158.11",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 1c.2",
+   "reader": "yes",
+   "truth": "yes",
+   "correct": true,
+   "basis": "16 U.S.C. 824v(a) prohibits manipulative or deceptive conduct involving regulated electricity or transmission transactions when it violates a Commission rule. 18 CFR 1c.2 specifies the covered fraud, omissions and practices. The criminal penalty under 16 U.S.C. 825o(a) requires willfulness and knowledge. The readers identified the same legal basis."
+  },
+  {
+   "cite": "18 CFR 260.8",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 260.9",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.1",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.106",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.11",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.1430",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.1450",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.1823",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.2230",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.24",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.2420",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.2430",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.26",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.3010",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.3900",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.3990",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4040",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4111",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4180",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4181",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4191",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4211",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4262",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4280",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4300",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4370",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4581",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.4584",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.56",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.80",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.83",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.9040",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.9050",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.9070",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.9130",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.9160",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  },
+  {
+   "cite": "18 CFR 367.9310",
+   "reader": "no",
+   "truth": "no",
+   "correct": true,
+   "basis": "Both readers agree that the penalty does not reach this provision."
+  }
+ ]
+}

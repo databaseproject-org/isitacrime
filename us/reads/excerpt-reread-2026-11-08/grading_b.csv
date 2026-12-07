@@ -1,0 +1,28 @@
+section,graded_tier,key,opus_answer,grade,note
+18 U.S.C. 1343,1343 (one tier),"20 yrs, fine under title 18; 30 yrs / $1,000,000 if disaster benefit or affects a financial institution","1 tier: 20 yrs, title 18; one 30-yr/$1,000,000 step covering both branches; act none stated, fi 'for the purpose of executing such scheme'",pass,Single tier kept single; both scheme types as alternatives.
+26 U.S.C. 6051,conduct entries,conduct punished elsewhere; one entry per act; 7204 named only via (f)(1)(B)(ii),"0 tiers, 7 entries ((a), (c), (d), notice, (e), (f)(1)(A), (f)(2)); 7204 named where (f)(1)(B)(ii) reaches, else 'not named'; 6674 noted as civil",pass,Punished_by attributions follow the text's own pointer.
+26 U.S.C. 7203,sentence 1 willful failure,"1 yr misdemeanor, $25,000 ($100,000 corp) plus costs; 5-yr felony for willful 6050I violations; Cheek","base 1 yr, fine as stated plus costs; step 5 yrs for 6050I; act willful; kol specific (Cheek); sentence 2 treated as an exception",pass,
+26 U.S.C. 7203,sentence 3 (6050I(f) structuring),willful 6050I(f) violations carry 'for the purpose of evading the return requirements',"own tier: 5 yrs, willful, fi 'for the purpose of evading'",pass,A split the nested-intent rule calls for; defensible.
+33 U.S.C. 1319,(c)(1) negligent,"1 yr, $2,500-$25,000/day; prior 2 yrs, $50,000/day",as text; act negligent,pass,
+33 U.S.C. 1319,(c)(2) knowing,"3 yrs, $5,000-$50,000/day; prior 6 yrs, $100,000/day",as text; act knowing; (c)(2)(A) and (B) second branch,pass,
+33 U.S.C. 1319,(c)(2) clause 2,(c)(2)(B) first branch: 'knowingly introduces ... which such person knew or reasonably should have known could cause personal injury',"split off as act negligent, knowing as alternative; same rungs",pass,"The answer splits the paragraph by the standard for knowledge of the circumstance."
+33 U.S.C. 1319,(c)(3) knowing endangerment,"15 yrs, $250,000 (org $1,000,000); prior: maximum doubled","base 15 yrs; step 30 yrs, $500,000 (org $2,000,000); act knowing",pass,Doubling computed from the text.
+33 U.S.C. 1319,(c)(4) false statements / tampering,"2 yrs, $10,000; prior 4 yrs, $20,000/day",as text; act knowing; both prohibitions on one tier (both 'knowingly'),pass,
+33 U.S.C. 1319,(g)(10) contempt,'failure to obey such order of the court may be punished ... as a contempt',tier: no maximum stated,pass,Same treatment as 405(e).
+18 U.S.C. 1956,(a)(1)(A)(i) promote,"20 yrs; $500,000 or twice value; act knowing (proceeds); fi intent to promote",as text,pass,
+18 U.S.C. 1956,(a)(1)(A)(ii) tax,same; fi intent to violate 7201/7206,as text,pass,
+18 U.S.C. 1956,(a)(1)(B) conceal / avoid reporting,same; 'knowing that the transaction is designed ... to conceal ... or to avoid a reporting requirement',"one tier, act knowing, no further intent, (i) and (ii) as alternatives",pass,"The knowledge requirement describes the mental state. The elements of the two alternatives match."
+18 U.S.C. 1956,(a)(2)(A) promote,"20 yrs; $500,000 or twice value; act none stated; fi intent to promote",as text,pass,
+18 U.S.C. 1956,(a)(2)(B) conceal / avoid reporting,same; act knowing,as text,pass,
+18 U.S.C. 1956,(a)(3)(A)-(C) sting,"20 yrs, fine under title 18; three listed purposes","three tiers, act none stated, each its own fi; fine under title 18",pass,"Lettered purposes split, consistent with 1512."
+18 U.S.C. 1956,(h) conspiracy,same penalties as object (1956 and 1957),base 10 yrs (1957 lowest object rung); steps 20 yrs for 1956(a) objects; 1957 medical-product rung 'as provided in 670' (the source extract omitted 18 U.S.C. 670),pass,
+18 U.S.C. 2252A,"(a)(1), (2), (3)(B) reflects-belief, (4) sells","(b)(1): 5-20 yrs, fine and prison; prior 15-40","one tier, act knowing; steps as text",pass,
+18 U.S.C. 2252A,(a)(3)(A) reproduces for distribution,(b)(1),"own tier, fi 'for distribution'",pass,The penalty steps are correct. The separate tier is debatable.
+18 U.S.C. 2252A,(a)(3)(B) intended-to-cause-belief branch,(b)(1),"own tier, nested intent",pass,Nested-intent rule applied as designed.
+18 U.S.C. 2252A,(a)(4) possesses with intent to sell,(b)(1),"own tier, fi 'with the intent to sell'",pass,
+18 U.S.C. 2252A,(a)(6) to a minor,(b)(1); 'for purposes of inducing or persuading a minor',own tier with that fi,pass,
+18 U.S.C. 2252A,(a)(5) possesses,(b)(2): 10 yrs; prepubescent/under 12: 20; prior 10-20,as text,pass,
+18 U.S.C. 2252A,(a)(5) accesses with intent to view,(b)(2),"own tier, fi 'with intent to view', same rungs",pass,
+18 U.S.C. 2252A,(a)(7) produces with intent to distribute,(b)(3): 15 yrs,"own tier, fi",pass,
+18 U.S.C. 2252A,(a)(7) distributes,(b)(3): 15 yrs,"own tier, no fi",pass,
+18 U.S.C. 2252A,(g)(1) child exploitation enterprise,"20 yrs to life, fine under title 18","base life, min 20; the answer gives the act as undetermined",pass,"The source extract omitted chapters 109A, 110 and 117, which define predicate offenses."

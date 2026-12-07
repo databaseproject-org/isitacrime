@@ -1,0 +1,6021 @@
+{
+"base": [
+"abandon",
+"abate",
+"abide",
+"abort",
+"abrogate",
+"absorb",
+"abstain",
+"accelerate",
+"accept",
+"access",
+"accommodate",
+"accompany",
+"accomplish",
+"accord",
+"account",
+"accrue",
+"accumulate",
+"achieve",
+"acknowledge",
+"acquaint",
+"acquire",
+"act",
+"activate",
+"actuate",
+"add",
+"address",
+"adhere",
+"adjoin",
+"adjourn",
+"adjudicate",
+"adjust",
+"administer",
+"admit",
+"adopt",
+"advance",
+"advertise",
+"advise",
+"advocate",
+"affect",
+"affirm",
+"affix",
+"afford",
+"aggregate",
+"agree",
+"aid",
+"air",
+"alarm",
+"alert",
+"align",
+"allege",
+"alleviate",
+"allocate",
+"allow",
+"alter",
+"alternate",
+"amend",
+"amortize",
+"amount",
+"analyze",
+"anchor",
+"annotate",
+"announce",
+"annualize",
+"annunciate",
+"answer",
+"anticipate",
+"appeal",
+"appear",
+"append",
+"appoint",
+"apportion",
+"appraise",
+"apprise",
+"approach",
+"approve",
+"approximate",
+"argue",
+"arise",
+"arrange",
+"arrive",
+"articulate",
+"ascertain",
+"ask",
+"assemble",
+"assert",
+"assess",
+"assign",
+"assist",
+"associate",
+"assume",
+"assure",
+"attach",
+"attain",
+"attempt",
+"attend",
+"attenuate",
+"attest",
+"attribute",
+"audit",
+"augment",
+"authenticate",
+"authorize",
+"avail",
+"average",
+"avoid",
+"await",
+"award",
+"back",
+"backup",
+"balance",
+"band",
+"bar",
+"base",
+"bear",
+"become",
+"begin",
+"belong",
+"benefit",
+"bid",
+"bill",
+"bind",
+"blend",
+"block",
+"blood",
+"board",
+"borrow",
+"break",
+"breathe",
+"brief",
+"bring",
+"broadcast",
+"budget",
+"build",
+"burn",
+"burst",
+"buy",
+"calculate",
+"calibrate",
+"call",
+"camp",
+"cancel",
+"capitalize",
+"capture",
+"carry",
+"cast",
+"catch",
+"categorize",
+"cause",
+"caution",
+"cease",
+"certify",
+"chair",
+"challenge",
+"change",
+"characterize",
+"charge",
+"check",
+"choose",
+"circulate",
+"circumvent",
+"cite",
+"claim",
+"clarify",
+"classified",
+"classify",
+"clean",
+"clear",
+"close",
+"code",
+"coerce",
+"coexist",
+"coincide",
+"collaborate",
+"collapse",
+"collect",
+"combine",
+"come",
+"command",
+"commence",
+"comment",
+"commingle",
+"commit",
+"communicate",
+"commute",
+"compare",
+"compel",
+"compensate",
+"compete",
+"compile",
+"complete",
+"comport",
+"comprise",
+"compromise",
+"compute",
+"concentrate",
+"concern",
+"conclude",
+"concur",
+"condition",
+"conduct",
+"confer",
+"configure",
+"confine",
+"confirm",
+"conflict",
+"conform",
+"connect",
+"consent",
+"consider",
+"consign",
+"consist",
+"consolidate",
+"constitute",
+"constrain",
+"construct",
+"construe",
+"consult",
+"consume",
+"consummate",
+"contact",
+"contain",
+"contaminate",
+"contest",
+"continue",
+"contract",
+"contrast",
+"contravene",
+"contribute",
+"control",
+"convene",
+"convert",
+"convey",
+"cooperate",
+"coordinate",
+"copy",
+"correct",
+"correlate",
+"correspond",
+"cost",
+"counsel",
+"count",
+"countersign",
+"covenant",
+"cover",
+"create",
+"credit",
+"critique",
+"cross",
+"cure",
+"cut",
+"damage",
+"date",
+"deactivate",
+"deal",
+"debar",
+"decay",
+"decide",
+"declare",
+"declassify",
+"decline",
+"decrease",
+"deduct",
+"deem",
+"deenergize",
+"default",
+"defeat",
+"defend",
+"defer",
+"define",
+"deflect",
+"deform",
+"defray",
+"degrade",
+"delay",
+"delegate",
+"delete",
+"delineate",
+"deliver",
+"demand",
+"demarcate",
+"demonstrate",
+"deny",
+"depart",
+"depend",
+"depict",
+"deploy",
+"deposit",
+"depreciate",
+"deprive",
+"derive",
+"descend",
+"describe",
+"design",
+"designate",
+"destroy",
+"detail",
+"detain",
+"detect",
+"deteriorate",
+"determine",
+"detonate",
+"detract",
+"develop",
+"deviate",
+"devise",
+"devote",
+"die",
+"differ",
+"differentiate",
+"digitize",
+"diminish",
+"direct",
+"disable",
+"disallow",
+"disappear",
+"disapprove",
+"disburse",
+"discard",
+"discharge",
+"disclaim",
+"disclose",
+"disconnect",
+"discontinue",
+"discount",
+"discourage",
+"discover",
+"discriminate",
+"discuss",
+"disengage",
+"disenroll",
+"dismantle",
+"dismiss",
+"dispatch",
+"dispense",
+"disperse",
+"displace",
+"display",
+"dispose",
+"dispute",
+"disqualify",
+"disregard",
+"disrupt",
+"disseminate",
+"dissolve",
+"distill",
+"distinguish",
+"distribute",
+"disturb",
+"divert",
+"divest",
+"divide",
+"divulge",
+"do",
+"docket",
+"document",
+"don",
+"donate",
+"draft",
+"drain",
+"draw",
+"drill",
+"drive",
+"drop",
+"dry",
+"duplicate",
+"earn",
+"eat",
+"educate",
+"effect",
+"effectuate",
+"efile",
+"elapse",
+"elect",
+"elicit",
+"eliminate",
+"email",
+"embody",
+"embrace",
+"emit",
+"emphasize",
+"employ",
+"empty",
+"enable",
+"enact",
+"enclose",
+"encode",
+"encompass",
+"encourage",
+"encumber",
+"end",
+"endanger",
+"endeavor",
+"endorse",
+"enforce",
+"engage",
+"enhance",
+"enjoy",
+"enlist",
+"enroll",
+"ensure",
+"entail",
+"enter",
+"entertain",
+"entitle",
+"enumerate",
+"equal",
+"equip",
+"erect",
+"escrow",
+"establish",
+"estimate",
+"evacuate",
+"evaluate",
+"evict",
+"evidence",
+"examine",
+"exceed",
+"except",
+"exchange",
+"exclude",
+"excuse",
+"execute",
+"exempt",
+"exercise",
+"exert",
+"exhaust",
+"exhibit",
+"exist",
+"exit",
+"expand",
+"expect",
+"expedite",
+"expend",
+"experience",
+"expire",
+"explain",
+"explore",
+"export",
+"expose",
+"express",
+"expunge",
+"extend",
+"extinguish",
+"extract",
+"face",
+"facilitate",
+"fail",
+"fall",
+"familiarize",
+"fasten",
+"favor",
+"fax",
+"feed",
+"field",
+"figure",
+"file",
+"fill",
+"finance",
+"find",
+"fire",
+"fish",
+"fit",
+"fix",
+"flash",
+"flex",
+"float",
+"flow",
+"flush",
+"focus",
+"follow",
+"foreclose",
+"forfeit",
+"form",
+"formulate",
+"forthwith",
+"forward",
+"foul",
+"fragment",
+"freeze",
+"fulfill",
+"function",
+"fund",
+"furnish",
+"garnish",
+"gather",
+"gauge",
+"generate",
+"get",
+"give",
+"go",
+"govern",
+"grade",
+"graduate",
+"grant",
+"group",
+"guarantee",
+"guard",
+"guide",
+"hand",
+"handle",
+"hang",
+"harass",
+"harm",
+"harvest",
+"have",
+"he",
+"head",
+"hear",
+"help",
+"highlight",
+"hinder",
+"hire",
+"hold",
+"honor",
+"humidify",
+"hunt",
+"identify",
+"ignite",
+"ignore",
+"illuminate",
+"impact",
+"impair",
+"impede",
+"implement",
+"import",
+"impose",
+"improve",
+"impute",
+"incorporate",
+"increase",
+"incur",
+"indemnify",
+"index",
+"indicate",
+"induce",
+"influence",
+"inform",
+"information",
+"inhibit",
+"initial",
+"initiate",
+"inject",
+"injure",
+"input",
+"inquire",
+"insert",
+"inspect",
+"install",
+"instead",
+"institute",
+"instruct",
+"insure",
+"integrate",
+"intend",
+"interact",
+"interfere",
+"interpret",
+"interrupt",
+"intersect",
+"intervene",
+"interview",
+"intimidate",
+"introduce",
+"inure",
+"invalidate",
+"inventory",
+"invest",
+"investigate",
+"invite",
+"invoice",
+"invoke",
+"involve",
+"is",
+"isolate",
+"issue",
+"itemize",
+"itself",
+"jeopardize",
+"join",
+"judge",
+"justify",
+"keep",
+"know",
+"label",
+"lack",
+"land",
+"lapse",
+"last",
+"later",
+"launch",
+"lay",
+"lead",
+"leak",
+"lease",
+"leave",
+"lend",
+"let",
+"levy",
+"license",
+"lie",
+"lift",
+"light",
+"likewise",
+"limit",
+"line",
+"link",
+"liquidate",
+"list",
+"live",
+"load",
+"loan",
+"locate",
+"lock",
+"lodge",
+"log",
+"loiter",
+"look",
+"lose",
+"lower",
+"made",
+"mail",
+"maintain",
+"make",
+"manage",
+"mandate",
+"maneuver",
+"manufacture",
+"map",
+"mark",
+"market",
+"match",
+"mature",
+"maximize",
+"measure",
+"meet",
+"memorialize",
+"merge",
+"minimize",
+"mitigate",
+"mix",
+"modify",
+"modulate",
+"monitor",
+"moor",
+"move",
+"my",
+"name",
+"navigate",
+"necessitate",
+"need",
+"negate",
+"negotiate",
+"neither",
+"net",
+"next",
+"nominate",
+"nonetheless",
+"normalize",
+"note",
+"notice",
+"notify",
+"number",
+"obey",
+"object",
+"obligate",
+"obscure",
+"observe",
+"obstruct",
+"obtain",
+"occupy",
+"occur",
+"offer",
+"offload",
+"offset",
+"omit",
+"open",
+"operate",
+"oppose",
+"opt",
+"optimize",
+"order",
+"organize",
+"original",
+"originate",
+"other",
+"outline",
+"overlap",
+"override",
+"oversee",
+"overtake",
+"owe",
+"own",
+"package",
+"parallel",
+"park",
+"participate",
+"pass",
+"patrol",
+"pay",
+"penalize",
+"penetrate",
+"perfect",
+"perform",
+"permit",
+"pertain",
+"petition",
+"place",
+"plan",
+"plead",
+"pledge",
+"plug",
+"point",
+"pose",
+"position",
+"possess",
+"post",
+"postmark",
+"postpone",
+"power",
+"practice",
+"precede",
+"preclude",
+"predominate",
+"preempt",
+"prejudice",
+"prepare",
+"prepay",
+"prescribe",
+"present",
+"preserve",
+"preside",
+"presume",
+"prevail",
+"prevent",
+"price",
+"print",
+"prior",
+"prioritize",
+"proceed",
+"process",
+"procure",
+"produce",
+"progress",
+"prohibit",
+"project",
+"promote",
+"promulgate",
+"propagate",
+"propose",
+"propound",
+"prorate",
+"prosecute",
+"protect",
+"protrude",
+"prove",
+"provide",
+"publicize",
+"publish",
+"pull",
+"purchase",
+"pursue",
+"put",
+"qualify",
+"quantify",
+"quarantine",
+"quash",
+"query",
+"question",
+"raise",
+"ramp",
+"range",
+"rank",
+"rate",
+"rattle",
+"reach",
+"react",
+"read",
+"readjudicate",
+"realize",
+"reallocate",
+"reassess",
+"reassign",
+"rebate",
+"rebut",
+"recalculate",
+"recalibrate",
+"recall",
+"recapture",
+"receive",
+"recertify",
+"recite",
+"reclaim",
+"reclassify",
+"recognize",
+"recommence",
+"recommend",
+"recompute",
+"reconcile",
+"reconfirm",
+"reconsider",
+"record",
+"records",
+"recoup",
+"recover",
+"recredit",
+"recruit",
+"recur",
+"recuse",
+"recycle",
+"redact",
+"redeem",
+"redelegate",
+"redeploy",
+"redetermine",
+"reduce",
+"reenroll",
+"reenter",
+"reestablish",
+"reevaluate",
+"reexamine",
+"reexport",
+"refer",
+"reference",
+"refile",
+"refinance",
+"reflect",
+"refrain",
+"refund",
+"refuse",
+"regard",
+"register",
+"regulate",
+"reimburse",
+"reinstate",
+"reinvest",
+"reissue",
+"reject",
+"relabel",
+"relate",
+"relay",
+"release",
+"relieve",
+"relinquish",
+"relocate",
+"remain",
+"remand",
+"remediate",
+"remedy",
+"remind",
+"remit",
+"remove",
+"render",
+"renegotiate",
+"renew",
+"rent",
+"reopen",
+"repack",
+"repair",
+"repay",
+"repeat",
+"replace",
+"replenish",
+"replicate",
+"report",
+"reporting",
+"represent",
+"reproduce",
+"republish",
+"repurchase",
+"requalify",
+"request",
+"requests",
+"require",
+"rerepresent",
+"reschedule",
+"rescind",
+"research",
+"reseat",
+"resell",
+"resemble",
+"reserve",
+"reside",
+"resist",
+"resolve",
+"respect",
+"respond",
+"rest",
+"restart",
+"restate",
+"restore",
+"restrain",
+"restrict",
+"resubmit",
+"result",
+"resume",
+"retain",
+"retake",
+"retaliate",
+"retest",
+"retire",
+"retrain",
+"retransmit",
+"retrieve",
+"return",
+"revalue",
+"reveal",
+"reverify",
+"reverse",
+"revert",
+"review",
+"revise",
+"revoke",
+"ride",
+"rise",
+"risk",
+"roll",
+"rotate",
+"round",
+"route",
+"rule",
+"run",
+"rupture",
+"safeguard",
+"salvage",
+"sample",
+"satisfy",
+"save",
+"say",
+"scan",
+"schedule",
+"score",
+"screen",
+"seal",
+"search",
+"seat",
+"secure",
+"see",
+"seek",
+"segment",
+"segregate",
+"seize",
+"select",
+"sell",
+"send",
+"separate",
+"serve",
+"service",
+"set",
+"settle",
+"sever",
+"share",
+"shift",
+"ship",
+"shoot",
+"short",
+"show",
+"shower",
+"shut",
+"shutdown",
+"sign",
+"signal",
+"signify",
+"simulate",
+"sit",
+"site",
+"slide",
+"slip",
+"slope",
+"slow",
+"smoke",
+"solicit",
+"sort",
+"sound",
+"span",
+"specify",
+"spend",
+"spill",
+"split",
+"sponsor",
+"stabilize",
+"stamp",
+"stand",
+"start",
+"state",
+"station",
+"stay",
+"steer",
+"stipulate",
+"stock",
+"stop",
+"store",
+"stow",
+"stress",
+"strike",
+"strive",
+"structure",
+"study",
+"subcontract",
+"subdivide",
+"subject",
+"submit",
+"subordinate",
+"subscribe",
+"subsistence",
+"substantiate",
+"substitute",
+"subtract",
+"succeed",
+"suffer",
+"suffice",
+"suggest",
+"sum",
+"summarize",
+"supersede",
+"supervise",
+"supplant",
+"supplement",
+"support",
+"suppress",
+"surrender",
+"surround",
+"survey",
+"survive",
+"suspend",
+"sustain",
+"swear",
+"switch",
+"synopsize",
+"tabulate",
+"tag",
+"tailor",
+"take",
+"talk",
+"target",
+"teach",
+"telephone",
+"tell",
+"tend",
+"tender",
+"terminate",
+"test",
+"testify",
+"thereupon",
+"they",
+"threaten",
+"thus",
+"tie",
+"tip",
+"tolerate",
+"toll",
+"total",
+"touch",
+"track",
+"trade",
+"train",
+"transact",
+"transfer",
+"transit",
+"transition",
+"translate",
+"transmit",
+"transport",
+"trap",
+"travel",
+"treat",
+"trigger",
+"truncate",
+"try",
+"turn",
+"unbundle",
+"undergo",
+"undermine",
+"understand",
+"undertake",
+"update",
+"uphold",
+"upload",
+"use",
+"utilize",
+"vacate",
+"validate",
+"value",
+"vary",
+"vent",
+"verify",
+"vest",
+"violate",
+"visit",
+"void",
+"vote",
+"wait",
+"waive",
+"walk",
+"warn",
+"warrant",
+"wash",
+"watch",
+"wear",
+"weigh",
+"weld",
+"withdraw",
+"withhold",
+"without",
+"withstand",
+"witness",
+"work",
+"write",
+"yield",
+"you"
+],
+"ambiguous": [
+"abandon",
+"accelerate",
+"access",
+"account",
+"act",
+"add",
+"address",
+"advance",
+"advocate",
+"aggregate",
+"aid",
+"air",
+"alarm",
+"alert",
+"alternate",
+"amount",
+"anchor",
+"answer",
+"appeal",
+"approach",
+"approximate",
+"associate",
+"attempt",
+"attribute",
+"audit",
+"average",
+"award",
+"back",
+"backup",
+"balance",
+"band",
+"bar",
+"base",
+"benefit",
+"bid",
+"bill",
+"blend",
+"block",
+"blood",
+"board",
+"break",
+"brief",
+"broadcast",
+"budget",
+"build",
+"burn",
+"burst",
+"buy",
+"call",
+"camp",
+"capture",
+"cast",
+"catch",
+"cause",
+"caution",
+"chair",
+"challenge",
+"change",
+"charge",
+"check",
+"claim",
+"classified",
+"clean",
+"clear",
+"close",
+"code",
+"collapse",
+"command",
+"comment",
+"complete",
+"compromise",
+"concentrate",
+"concern",
+"condition",
+"conduct",
+"conflict",
+"connect",
+"consent",
+"contact",
+"contest",
+"contract",
+"control",
+"copy",
+"correct",
+"cost",
+"counsel",
+"count",
+"covenant",
+"cover",
+"credit",
+"critique",
+"cross",
+"cure",
+"cut",
+"damage",
+"date",
+"decay",
+"decline",
+"decrease",
+"default",
+"defeat",
+"delay",
+"delegate",
+"demand",
+"deposit",
+"design",
+"detail",
+"devise",
+"die",
+"direct",
+"discard",
+"discharge",
+"disconnect",
+"discount",
+"dispatch",
+"display",
+"dispute",
+"disregard",
+"docket",
+"document",
+"don",
+"draft",
+"drain",
+"draw",
+"drill",
+"drive",
+"drop",
+"dry",
+"duplicate",
+"effect",
+"efile",
+"email",
+"employ",
+"empty",
+"end",
+"equal",
+"erect",
+"escrow",
+"estimate",
+"evidence",
+"except",
+"exchange",
+"exempt",
+"exercise",
+"exhaust",
+"exhibit",
+"exit",
+"experience",
+"export",
+"express",
+"extract",
+"face",
+"fall",
+"favor",
+"fax",
+"feed",
+"field",
+"figure",
+"fill",
+"finance",
+"fire",
+"fish",
+"fit",
+"flash",
+"flex",
+"float",
+"flow",
+"flush",
+"focus",
+"form",
+"forward",
+"foul",
+"freeze",
+"function",
+"fund",
+"gauge",
+"grade",
+"graduate",
+"grant",
+"group",
+"guarantee",
+"guard",
+"guide",
+"hand",
+"handle",
+"hang",
+"harm",
+"harvest",
+"he",
+"head",
+"help",
+"hire",
+"hunt",
+"impact",
+"import",
+"increase",
+"index",
+"influence",
+"information",
+"initial",
+"input",
+"institute",
+"interview",
+"inventory",
+"invoice",
+"is",
+"isolate",
+"issue",
+"judge",
+"label",
+"lack",
+"land",
+"lapse",
+"last",
+"later",
+"launch",
+"lay",
+"lead",
+"leak",
+"lease",
+"leave",
+"levy",
+"license",
+"lift",
+"light",
+"limit",
+"line",
+"link",
+"list",
+"live",
+"load",
+"loan",
+"lock",
+"lodge",
+"log",
+"look",
+"lower",
+"made",
+"mail",
+"mandate",
+"maneuver",
+"manufacture",
+"map",
+"mark",
+"market",
+"match",
+"mature",
+"measure",
+"merge",
+"mix",
+"move",
+"my",
+"name",
+"need",
+"net",
+"next",
+"note",
+"notice",
+"number",
+"object",
+"offer",
+"offload",
+"offset",
+"open",
+"opt",
+"order",
+"original",
+"other",
+"outline",
+"overlap",
+"override",
+"own",
+"package",
+"parallel",
+"park",
+"pass",
+"patrol",
+"perfect",
+"permit",
+"petition",
+"place",
+"plan",
+"pledge",
+"plug",
+"point",
+"position",
+"post",
+"postmark",
+"power",
+"practice",
+"predominate",
+"prejudice",
+"present",
+"price",
+"print",
+"prior",
+"process",
+"progress",
+"project",
+"pull",
+"purchase",
+"put",
+"quarantine",
+"query",
+"question",
+"ramp",
+"range",
+"rank",
+"rate",
+"rattle",
+"reach",
+"read",
+"rebate",
+"recall",
+"recapture",
+"record",
+"records",
+"recredit",
+"recycle",
+"reexport",
+"reference",
+"refinance",
+"refund",
+"refuse",
+"regard",
+"register",
+"reissue",
+"relay",
+"release",
+"remand",
+"remedy",
+"rent",
+"repair",
+"repeat",
+"replicate",
+"report",
+"reporting",
+"repurchase",
+"request",
+"requests",
+"research",
+"reserve",
+"respect",
+"rest",
+"result",
+"retest",
+"return",
+"reverse",
+"review",
+"rise",
+"risk",
+"roll",
+"round",
+"route",
+"rule",
+"run",
+"rupture",
+"safeguard",
+"salvage",
+"sample",
+"save",
+"scan",
+"schedule",
+"score",
+"screen",
+"seal",
+"search",
+"seat",
+"secure",
+"see",
+"segment",
+"select",
+"separate",
+"service",
+"set",
+"share",
+"shift",
+"ship",
+"shoot",
+"short",
+"shower",
+"shut",
+"shutdown",
+"sign",
+"signal",
+"site",
+"slide",
+"slip",
+"slope",
+"slow",
+"smoke",
+"sort",
+"sound",
+"span",
+"spill",
+"split",
+"sponsor",
+"stamp",
+"stand",
+"start",
+"state",
+"station",
+"stay",
+"steer",
+"stock",
+"stop",
+"store",
+"stow",
+"stress",
+"strike",
+"structure",
+"study",
+"subcontract",
+"subject",
+"subordinate",
+"subsistence",
+"substitute",
+"sum",
+"supplement",
+"support",
+"surrender",
+"survey",
+"switch",
+"tag",
+"talk",
+"target",
+"teach",
+"telephone",
+"tender",
+"test",
+"tie",
+"tip",
+"toll",
+"total",
+"touch",
+"track",
+"trade",
+"train",
+"transfer",
+"transit",
+"transition",
+"transport",
+"trap",
+"travel",
+"trigger",
+"turn",
+"update",
+"use",
+"value",
+"vent",
+"visit",
+"void",
+"vote",
+"wait",
+"walk",
+"warrant",
+"wash",
+"watch",
+"weigh",
+"weld",
+"without",
+"witness",
+"work",
+"write",
+"yield",
+"you"
+],
+"participle": [],
+"note": "Words appearing at least five times after a word such as \"must\" in the October 9, 2026 eCFR text. The ambiguous list covers words that follow a determiner at least half as often.",
+"freq": {
+"abandon": [
+20,
+35
+],
+"abate": [
+9,
+0
+],
+"abide": [
+117,
+0
+],
+"abort": [
+5,
+2
+],
+"abrogate": [
+18,
+0
+],
+"absorb": [
+10,
+0
+],
+"abstain": [
+10,
+0
+],
+"accelerate": [
+16,
+21
+],
+"accept": [
+1327,
+18
+],
+"access": [
+56,
+1633
+],
+"accommodate": [
+69,
+0
+],
+"accompany": [
+893,
+3
+],
+"accomplish": [
+72,
+0
+],
+"accord": [
+32,
+5
+],
+"account": [
+397,
+11284
+],
+"accrue": [
+217,
+0
+],
+"accumulate": [
+25,
+0
+],
+"achieve": [
+1512,
+0
+],
+"acknowledge": [
+168,
+0
+],
+"acquaint": [
+8,
+0
+],
+"acquire": [
+177,
+5
+],
+"act": [
+678,
+47357
+],
+"activate": [
+100,
+0
+],
+"actuate": [
+17,
+0
+],
+"add": [
+323,
+957
+],
+"address": [
+1177,
+3025
+],
+"adhere": [
+325,
+0
+],
+"adjoin": [
+7,
+0
+],
+"adjourn": [
+5,
+0
+],
+"adjudicate": [
+65,
+0
+],
+"adjust": [
+456,
+0
+],
+"administer": [
+348,
+0
+],
+"admit": [
+157,
+1
+],
+"adopt": [
+725,
+0
+],
+"advance": [
+43,
+2720
+],
+"advertise": [
+29,
+0
+],
+"advise": [
+1036,
+0
+],
+"advocate": [
+7,
+72
+],
+"affect": [
+1008,
+12
+],
+"affirm": [
+96,
+0
+],
+"affix": [
+121,
+0
+],
+"afford": [
+289,
+0
+],
+"aggregate": [
+167,
+7674
+],
+"agree": [
+969,
+12
+],
+"aid": [
+15,
+1297
+],
+"air": [
+10,
+5492
+],
+"alarm": [
+5,
+1301
+],
+"alert": [
+31,
+125
+],
+"align": [
+18,
+0
+],
+"allege": [
+48,
+0
+],
+"alleviate": [
+15,
+0
+],
+"allocate": [
+473,
+2
+],
+"allow": [
+1215,
+0
+],
+"alter": [
+117,
+0
+],
+"alternate": [
+7,
+3826
+],
+"amend": [
+308,
+0
+],
+"amortize": [
+21,
+0
+],
+"amount": [
+15,
+68223
+],
+"analyze": [
+131,
+0
+],
+"anchor": [
+120,
+275
+],
+"annotate": [
+35,
+0
+],
+"announce": [
+159,
+0
+],
+"annualize": [
+8,
+0
+],
+"annunciate": [
+7,
+0
+],
+"answer": [
+87,
+2691
+],
+"anticipate": [
+10,
+0
+],
+"appeal": [
+99,
+11335
+],
+"appear": [
+1374,
+1
+],
+"append": [
+25,
+0
+],
+"appoint": [
+336,
+1
+],
+"apportion": [
+94,
+0
+],
+"appraise": [
+8,
+0
+],
+"apprise": [
+32,
+0
+],
+"approach": [
+23,
+678
+],
+"approve": [
+1430,
+2
+],
+"approximate": [
+17,
+840
+],
+"argue": [
+5,
+0
+],
+"arise": [
+43,
+2
+],
+"arrange": [
+342,
+0
+],
+"arrive": [
+27,
+0
+],
+"articulate": [
+19,
+0
+],
+"ascertain": [
+102,
+0
+],
+"ask": [
+117,
+7
+],
+"assemble": [
+25,
+0
+],
+"assert": [
+67,
+0
+],
+"assess": [
+473,
+0
+],
+"assign": [
+844,
+0
+],
+"assist": [
+240,
+86
+],
+"associate": [
+7,
+2320
+],
+"assume": [
+454,
+1
+],
+"assure": [
+888,
+0
+],
+"attach": [
+550,
+5
+],
+"attain": [
+42,
+0
+],
+"attempt": [
+303,
+579
+],
+"attend": [
+116,
+0
+],
+"attenuate": [
+20,
+0
+],
+"attest": [
+172,
+27
+],
+"attribute": [
+38,
+92
+],
+"audit": [
+28,
+3305
+],
+"augment": [
+16,
+0
+],
+"authenticate": [
+18,
+0
+],
+"authorize": [
+383,
+1
+],
+"avail": [
+11,
+0
+],
+"average": [
+60,
+10459
+],
+"avoid": [
+113,
+2
+],
+"await": [
+21,
+0
+],
+"award": [
+211,
+7237
+],
+"back": [
+7,
+690
+],
+"backup": [
+9,
+162
+],
+"balance": [
+22,
+2803
+],
+"band": [
+5,
+1380
+],
+"bar": [
+61,
+552
+],
+"base": [
+258,
+3942
+],
+"bear": [
+1585,
+72
+],
+"become": [
+1607,
+2
+],
+"begin": [
+1434,
+6
+],
+"belong": [
+23,
+0
+],
+"benefit": [
+21,
+6803
+],
+"bid": [
+25,
+1844
+],
+"bill": [
+81,
+1132
+],
+"bind": [
+48,
+0
+],
+"blend": [
+6,
+252
+],
+"block": [
+16,
+708
+],
+"blood": [
+6,
+559
+],
+"board": [
+8,
+33989
+],
+"borrow": [
+24,
+6
+],
+"break": [
+55,
+497
+],
+"breathe": [
+9,
+0
+],
+"brief": [
+5,
+3478
+],
+"bring": [
+135,
+1
+],
+"broadcast": [
+40,
+422
+],
+"budget": [
+9,
+863
+],
+"build": [
+14,
+122
+],
+"burn": [
+32,
+95
+],
+"burst": [
+20,
+78
+],
+"buy": [
+24,
+484
+],
+"calculate": [
+1565,
+4
+],
+"calibrate": [
+59,
+0
+],
+"call": [
+87,
+1558
+],
+"camp": [
+7,
+179
+],
+"cancel": [
+165,
+1
+],
+"capitalize": [
+242,
+1
+],
+"capture": [
+59,
+1192
+],
+"carry": [
+781,
+43
+],
+"cast": [
+22,
+48
+],
+"catch": [
+5,
+700
+],
+"categorize": [
+18,
+0
+],
+"cause": [
+1398,
+1666
+],
+"caution": [
+5,
+35
+],
+"cease": [
+740,
+238
+],
+"certify": [
+2453,
+1
+],
+"chair": [
+6,
+629
+],
+"challenge": [
+38,
+526
+],
+"change": [
+449,
+15017
+],
+"characterize": [
+37,
+0
+],
+"charge": [
+779,
+2622
+],
+"check": [
+234,
+1999
+],
+"choose": [
+104,
+1
+],
+"circulate": [
+25,
+0
+],
+"circumvent": [
+14,
+0
+],
+"cite": [
+130,
+8
+],
+"claim": [
+252,
+17326
+],
+"clarify": [
+6,
+0
+],
+"classified": [
+6,
+506
+],
+"classify": [
+55,
+0
+],
+"clean": [
+42,
+3734
+],
+"clear": [
+46,
+1621
+],
+"close": [
+187,
+4745
+],
+"code": [
+5,
+6251
+],
+"coerce": [
+10,
+0
+],
+"coexist": [
+5,
+0
+],
+"coincide": [
+54,
+0
+],
+"collaborate": [
+15,
+0
+],
+"collapse": [
+7,
+23
+],
+"collect": [
+1001,
+22
+],
+"combine": [
+84,
+1
+],
+"come": [
+195,
+15
+],
+"command": [
+11,
+297
+],
+"commence": [
+609,
+1
+],
+"comment": [
+10,
+719
+],
+"commingle": [
+24,
+0
+],
+"commit": [
+79,
+0
+],
+"communicate": [
+204,
+0
+],
+"commute": [
+7,
+2
+],
+"compare": [
+168,
+0
+],
+"compel": [
+14,
+0
+],
+"compensate": [
+68,
+0
+],
+"compete": [
+26,
+0
+],
+"compile": [
+98,
+0
+],
+"complete": [
+2046,
+6851
+],
+"comport": [
+12,
+0
+],
+"comprise": [
+82,
+2
+],
+"compromise": [
+13,
+535
+],
+"compute": [
+377,
+1
+],
+"concentrate": [
+6,
+93
+],
+"concern": [
+54,
+1399
+],
+"conclude": [
+42,
+0
+],
+"concur": [
+76,
+0
+],
+"condition": [
+40,
+7094
+],
+"conduct": [
+4964,
+4151
+],
+"confer": [
+92,
+0
+],
+"configure": [
+11,
+0
+],
+"confine": [
+21,
+0
+],
+"confirm": [
+229,
+1
+],
+"conflict": [
+43,
+1420
+],
+"conform": [
+2194,
+0
+],
+"connect": [
+37,
+42
+],
+"consent": [
+106,
+3227
+],
+"consider": [
+3371,
+0
+],
+"consign": [
+8,
+0
+],
+"consist": [
+1976,
+33
+],
+"consolidate": [
+41,
+1
+],
+"constitute": [
+2285,
+14
+],
+"constrain": [
+10,
+0
+],
+"construct": [
+94,
+41
+],
+"construe": [
+18,
+0
+],
+"consult": [
+801,
+0
+],
+"consume": [
+7,
+0
+],
+"consummate": [
+5,
+0
+],
+"contact": [
+535,
+1152
+],
+"contain": [
+8683,
+11
+],
+"contaminate": [
+12,
+0
+],
+"contest": [
+17,
+174
+],
+"continue": [
+2673,
+3
+],
+"contract": [
+65,
+32436
+],
+"contrast": [
+36,
+12
+],
+"contravene": [
+8,
+0
+],
+"contribute": [
+185,
+55
+],
+"control": [
+314,
+14811
+],
+"convene": [
+64,
+0
+],
+"convert": [
+115,
+0
+],
+"convey": [
+67,
+0
+],
+"cooperate": [
+353,
+0
+],
+"coordinate": [
+430,
+23
+],
+"copy": [
+7,
+20534
+],
+"correct": [
+281,
+1182
+],
+"correlate": [
+9,
+0
+],
+"correspond": [
+139,
+1
+],
+"cost": [
+6,
+15596
+],
+"counsel": [
+7,
+375
+],
+"count": [
+407,
+666
+],
+"countersign": [
+7,
+0
+],
+"covenant": [
+5,
+362
+],
+"cover": [
+847,
+1651
+],
+"create": [
+329,
+0
+],
+"credit": [
+127,
+10235
+],
+"critique": [
+6,
+9
+],
+"cross": [
+48,
+954
+],
+"cure": [
+12,
+106
+],
+"cut": [
+14,
+364
+],
+"damage": [
+32,
+877
+],
+"date": [
+31,
+69511
+],
+"deactivate": [
+6,
+0
+],
+"deal": [
+17,
+4
+],
+"debar": [
+6,
+0
+],
+"decay": [
+13,
+12
+],
+"decide": [
+309,
+3
+],
+"declare": [
+190,
+1
+],
+"declassify": [
+8,
+0
+],
+"decline": [
+54,
+113
+],
+"decrease": [
+93,
+905
+],
+"deduct": [
+450,
+0
+],
+"deem": [
+102,
+0
+],
+"deenergize": [
+9,
+0
+],
+"default": [
+10,
+1940
+],
+"defeat": [
+16,
+42
+],
+"defend": [
+5,
+0
+],
+"defer": [
+70,
+2
+],
+"define": [
+202,
+2
+],
+"deflect": [
+27,
+0
+],
+"deform": [
+6,
+0
+],
+"defray": [
+7,
+0
+],
+"degrade": [
+18,
+0
+],
+"delay": [
+137,
+2115
+],
+"delegate": [
+106,
+351
+],
+"delete": [
+22,
+0
+],
+"delineate": [
+29,
+0
+],
+"deliver": [
+556,
+1
+],
+"demand": [
+42,
+1991
+],
+"demarcate": [
+9,
+0
+],
+"demonstrate": [
+3808,
+1
+],
+"deny": [
+483,
+1
+],
+"depart": [
+59,
+0
+],
+"depend": [
+69,
+0
+],
+"depict": [
+26,
+0
+],
+"deploy": [
+79,
+0
+],
+"deposit": [
+232,
+2462
+],
+"depreciate": [
+6,
+0
+],
+"deprive": [
+21,
+0
+],
+"derive": [
+33,
+1
+],
+"descend": [
+5,
+1
+],
+"describe": [
+2105,
+0
+],
+"design": [
+256,
+5946
+],
+"designate": [
+1269,
+24
+],
+"destroy": [
+67,
+0
+],
+"detail": [
+105,
+231
+],
+"detain": [
+10,
+0
+],
+"detect": [
+131,
+0
+],
+"deteriorate": [
+11,
+0
+],
+"determine": [
+5422,
+18
+],
+"detonate": [
+16,
+0
+],
+"detract": [
+8,
+0
+],
+"develop": [
+2069,
+0
+],
+"deviate": [
+43,
+0
+],
+"devise": [
+13,
+14
+],
+"devote": [
+24,
+0
+],
+"die": [
+13,
+47
+],
+"differ": [
+60,
+1
+],
+"differentiate": [
+7,
+0
+],
+"digitize": [
+5,
+0
+],
+"diminish": [
+35,
+0
+],
+"direct": [
+361,
+7031
+],
+"disable": [
+10,
+1
+],
+"disallow": [
+22,
+0
+],
+"disappear": [
+9,
+0
+],
+"disapprove": [
+49,
+0
+],
+"disburse": [
+81,
+0
+],
+"discard": [
+27,
+23
+],
+"discharge": [
+338,
+3894
+],
+"disclaim": [
+10,
+0
+],
+"disclose": [
+1471,
+2
+],
+"disconnect": [
+17,
+55
+],
+"discontinue": [
+83,
+0
+],
+"discount": [
+12,
+779
+],
+"discourage": [
+10,
+0
+],
+"discover": [
+5,
+0
+],
+"discriminate": [
+437,
+0
+],
+"discuss": [
+173,
+0
+],
+"disengage": [
+6,
+0
+],
+"disenroll": [
+27,
+0
+],
+"dismantle": [
+18,
+0
+],
+"dismiss": [
+133,
+0
+],
+"dispatch": [
+6,
+147
+],
+"dispense": [
+8,
+0
+],
+"disperse": [
+5,
+0
+],
+"displace": [
+22,
+0
+],
+"display": [
+359,
+387
+],
+"dispose": [
+181,
+0
+],
+"dispute": [
+8,
+1832
+],
+"disqualify": [
+145,
+0
+],
+"disregard": [
+64,
+43
+],
+"disrupt": [
+37,
+0
+],
+"disseminate": [
+50,
+0
+],
+"dissolve": [
+6,
+0
+],
+"distill": [
+8,
+0
+],
+"distinguish": [
+25,
+0
+],
+"distribute": [
+337,
+1
+],
+"disturb": [
+26,
+0
+],
+"divert": [
+15,
+1
+],
+"divest": [
+33,
+0
+],
+"divide": [
+85,
+10
+],
+"divulge": [
+13,
+0
+],
+"do": [
+1174,
+111
+],
+"docket": [
+8,
+949
+],
+"document": [
+1651,
+8281
+],
+"don": [
+10,
+102
+],
+"donate": [
+9,
+1
+],
+"draft": [
+15,
+2015
+],
+"drain": [
+11,
+238
+],
+"draw": [
+45,
+1472
+],
+"drill": [
+5,
+246
+],
+"drive": [
+63,
+243
+],
+"drop": [
+31,
+403
+],
+"dry": [
+5,
+1149
+],
+"duplicate": [
+47,
+429
+],
+"earn": [
+24,
+3
+],
+"eat": [
+7,
+1
+],
+"educate": [
+11,
+0
+],
+"effect": [
+50,
+4105
+],
+"effectuate": [
+11,
+0
+],
+"efile": [
+6,
+3
+],
+"elapse": [
+19,
+4
+],
+"elect": [
+248,
+1
+],
+"elicit": [
+5,
+0
+],
+"eliminate": [
+66,
+0
+],
+"email": [
+17,
+651
+],
+"embody": [
+7,
+0
+],
+"embrace": [
+6,
+0
+],
+"emit": [
+98,
+0
+],
+"emphasize": [
+21,
+0
+],
+"employ": [
+343,
+253
+],
+"empty": [
+13,
+207
+],
+"enable": [
+105,
+2
+],
+"enact": [
+6,
+0
+],
+"enclose": [
+49,
+0
+],
+"encode": [
+9,
+0
+],
+"encompass": [
+93,
+0
+],
+"encourage": [
+66,
+0
+],
+"encumber": [
+8,
+0
+],
+"end": [
+196,
+17182
+],
+"endanger": [
+89,
+0
+],
+"endeavor": [
+54,
+8
+],
+"endorse": [
+49,
+0
+],
+"enforce": [
+65,
+1
+],
+"engage": [
+467,
+3
+],
+"enhance": [
+13,
+0
+],
+"enjoy": [
+8,
+0
+],
+"enlist": [
+9,
+0
+],
+"enroll": [
+88,
+1
+],
+"ensure": [
+7165,
+1
+],
+"entail": [
+7,
+0
+],
+"enter": [
+1378,
+7
+],
+"entertain": [
+27,
+0
+],
+"entitle": [
+70,
+0
+],
+"enumerate": [
+15,
+0
+],
+"equal": [
+599,
+1727
+],
+"equip": [
+137,
+0
+],
+"erect": [
+6,
+3
+],
+"escrow": [
+21,
+694
+],
+"establish": [
+5119,
+1
+],
+"estimate": [
+176,
+2288
+],
+"evacuate": [
+9,
+0
+],
+"evaluate": [
+672,
+0
+],
+"evict": [
+7,
+0
+],
+"evidence": [
+29,
+5032
+],
+"examine": [
+237,
+0
+],
+"exceed": [
+9637,
+2
+],
+"except": [
+7,
+7
+],
+"exchange": [
+78,
+6850
+],
+"exclude": [
+508,
+3
+],
+"excuse": [
+80,
+8
+],
+"execute": [
+506,
+0
+],
+"exempt": [
+51,
+1885
+],
+"exercise": [
+433,
+2849
+],
+"exert": [
+7,
+0
+],
+"exhaust": [
+72,
+1690
+],
+"exhibit": [
+135,
+983
+],
+"exist": [
+119,
+7
+],
+"exit": [
+78,
+696
+],
+"expand": [
+21,
+0
+],
+"expect": [
+8,
+2
+],
+"expedite": [
+22,
+0
+],
+"expend": [
+92,
+0
+],
+"experience": [
+8,
+481
+],
+"expire": [
+299,
+0
+],
+"explain": [
+904,
+0
+],
+"explore": [
+12,
+2
+],
+"export": [
+70,
+2234
+],
+"expose": [
+14,
+0
+],
+"express": [
+66,
+863
+],
+"expunge": [
+10,
+0
+],
+"extend": [
+904,
+6
+],
+"extinguish": [
+15,
+0
+],
+"extract": [
+6,
+66
+],
+"face": [
+7,
+1452
+],
+"facilitate": [
+79,
+0
+],
+"fail": [
+307,
+96
+],
+"fall": [
+124,
+303
+],
+"familiarize": [
+16,
+0
+],
+"fasten": [
+6,
+0
+],
+"favor": [
+7,
+6
+],
+"fax": [
+9,
+52
+],
+"feed": [
+12,
+461
+],
+"field": [
+5,
+3011
+],
+"figure": [
+5,
+256
+],
+"file": [
+7097,
+1560
+],
+"fill": [
+72,
+376
+],
+"finance": [
+30,
+559
+],
+"find": [
+240,
+2
+],
+"fire": [
+10,
+2306
+],
+"fish": [
+140,
+1495
+],
+"fit": [
+59,
+106
+],
+"fix": [
+126,
+10
+],
+"flash": [
+14,
+202
+],
+"flex": [
+8,
+12
+],
+"float": [
+28,
+168
+],
+"flow": [
+25,
+2852
+],
+"flush": [
+5,
+53
+],
+"focus": [
+56,
+107
+],
+"follow": [
+2673,
+465
+],
+"foreclose": [
+23,
+0
+],
+"forfeit": [
+46,
+0
+],
+"form": [
+75,
+19513
+],
+"formulate": [
+22,
+0
+],
+"forthwith": [
+56,
+0
+],
+"forward": [
+817,
+839
+],
+"foul": [
+7,
+4
+],
+"fragment": [
+11,
+3
+],
+"freeze": [
+6,
+66
+],
+"fulfill": [
+167,
+0
+],
+"function": [
+108,
+1467
+],
+"fund": [
+47,
+4835
+],
+"furnish": [
+2444,
+10
+],
+"garnish": [
+12,
+0
+],
+"gather": [
+30,
+0
+],
+"gauge": [
+20,
+303
+],
+"generate": [
+136,
+2
+],
+"get": [
+61,
+1
+],
+"give": [
+2490,
+6
+],
+"go": [
+72,
+33
+],
+"govern": [
+385,
+0
+],
+"grade": [
+5,
+1192
+],
+"graduate": [
+5,
+288
+],
+"grant": [
+627,
+8267
+],
+"group": [
+28,
+11889
+],
+"guarantee": [
+85,
+2412
+],
+"guard": [
+5,
+314
+],
+"guide": [
+7,
+422
+],
+"hand": [
+6,
+517
+],
+"handle": [
+144,
+125
+],
+"hang": [
+7,
+33
+],
+"harass": [
+5,
+0
+],
+"harm": [
+18,
+186
+],
+"harvest": [
+14,
+469
+],
+"have": [
+22655,
+204
+],
+"he": [
+10,
+5
+],
+"head": [
+6,
+4461
+],
+"hear": [
+23,
+0
+],
+"help": [
+21,
+33
+],
+"highlight": [
+7,
+0
+],
+"hinder": [
+45,
+0
+],
+"hire": [
+22,
+58
+],
+"hold": [
+960,
+356
+],
+"honor": [
+100,
+3
+],
+"humidify": [
+7,
+0
+],
+"hunt": [
+41,
+221
+],
+"identify": [
+3720,
+16
+],
+"ignite": [
+41,
+0
+],
+"ignore": [
+9,
+0
+],
+"illuminate": [
+16,
+0
+],
+"impact": [
+21,
+2051
+],
+"impair": [
+117,
+0
+],
+"impede": [
+33,
+0
+],
+"implement": [
+1368,
+19
+],
+"import": [
+61,
+834
+],
+"impose": [
+553,
+5
+],
+"improve": [
+20,
+0
+],
+"impute": [
+10,
+0
+],
+"incorporate": [
+703,
+1
+],
+"increase": [
+339,
+4353
+],
+"incur": [
+108,
+3
+],
+"indemnify": [
+76,
+0
+],
+"index": [
+7,
+1486
+],
+"indicate": [
+1725,
+2
+],
+"induce": [
+11,
+0
+],
+"influence": [
+12,
+299
+],
+"inform": [
+1940,
+0
+],
+"information": [
+7,
+45687
+],
+"inhibit": [
+11,
+0
+],
+"initial": [
+6,
+21879
+],
+"initiate": [
+544,
+0
+],
+"inject": [
+20,
+9
+],
+"injure": [
+9,
+0
+],
+"input": [
+10,
+478
+],
+"inquire": [
+50,
+0
+],
+"insert": [
+1392,
+27
+],
+"inspect": [
+483,
+0
+],
+"install": [
+1236,
+0
+],
+"instead": [
+150,
+7
+],
+"institute": [
+207,
+299
+],
+"instruct": [
+154,
+0
+],
+"insure": [
+173,
+0
+],
+"integrate": [
+37,
+0
+],
+"intend": [
+14,
+0
+],
+"interact": [
+12,
+0
+],
+"interfere": [
+335,
+0
+],
+"interpret": [
+14,
+0
+],
+"interrupt": [
+37,
+0
+],
+"intersect": [
+5,
+0
+],
+"intervene": [
+9,
+0
+],
+"interview": [
+14,
+569
+],
+"intimidate": [
+61,
+0
+],
+"introduce": [
+69,
+0
+],
+"inure": [
+16,
+0
+],
+"invalidate": [
+62,
+0
+],
+"inventory": [
+10,
+1735
+],
+"invest": [
+58,
+1
+],
+"investigate": [
+199,
+0
+],
+"invite": [
+92,
+0
+],
+"invoice": [
+8,
+992
+],
+"invoke": [
+13,
+0
+],
+"involve": [
+190,
+2
+],
+"is": [
+17,
+5444
+],
+"isolate": [
+19,
+11
+],
+"issue": [
+2838,
+4978
+],
+"itemize": [
+52,
+0
+],
+"itself": [
+38,
+2
+],
+"jeopardize": [
+66,
+0
+],
+"join": [
+34,
+0
+],
+"judge": [
+6,
+2785
+],
+"justify": [
+63,
+0
+],
+"keep": [
+3252,
+11
+],
+"know": [
+47,
+4
+],
+"label": [
+88,
+4801
+],
+"lack": [
+11,
+842
+],
+"land": [
+33,
+5247
+],
+"lapse": [
+31,
+273
+],
+"last": [
+83,
+11083
+],
+"later": [
+40,
+3121
+],
+"launch": [
+5,
+494
+],
+"lay": [
+14,
+51
+],
+"lead": [
+59,
+2789
+],
+"leak": [
+40,
+2618
+],
+"lease": [
+14,
+7631
+],
+"leave": [
+221,
+806
+],
+"lend": [
+7,
+0
+],
+"let": [
+7,
+2
+],
+"levy": [
+7,
+621
+],
+"license": [
+13,
+8684
+],
+"lie": [
+119,
+12
+],
+"lift": [
+10,
+593
+],
+"light": [
+7,
+1154
+],
+"likewise": [
+59,
+2
+],
+"limit": [
+577,
+1690
+],
+"line": [
+5,
+5326
+],
+"link": [
+8,
+355
+],
+"liquidate": [
+27,
+0
+],
+"list": [
+409,
+8783
+],
+"live": [
+14,
+683
+],
+"load": [
+36,
+1727
+],
+"loan": [
+12,
+17622
+],
+"locate": [
+49,
+2
+],
+"lock": [
+29,
+983
+],
+"lodge": [
+6,
+20
+],
+"log": [
+56,
+550
+],
+"loiter": [
+6,
+0
+],
+"look": [
+43,
+635
+],
+"lose": [
+116,
+0
+],
+"lower": [
+14,
+4099
+],
+"made": [
+5,
+67
+],
+"mail": [
+327,
+627
+],
+"maintain": [
+7052,
+7
+],
+"make": [
+9722,
+376
+],
+"manage": [
+145,
+0
+],
+"mandate": [
+9,
+47
+],
+"maneuver": [
+18,
+62
+],
+"manufacture": [
+55,
+2240
+],
+"map": [
+5,
+2002
+],
+"mark": [
+212,
+713
+],
+"market": [
+14,
+4275
+],
+"match": [
+68,
+184
+],
+"mature": [
+28,
+27
+],
+"maximize": [
+5,
+0
+],
+"measure": [
+556,
+1482
+],
+"meet": [
+10683,
+31
+],
+"memorialize": [
+6,
+0
+],
+"merge": [
+5,
+4
+],
+"minimize": [
+123,
+0
+],
+"mitigate": [
+12,
+0
+],
+"mix": [
+8,
+134
+],
+"modify": [
+232,
+0
+],
+"modulate": [
+5,
+0
+],
+"monitor": [
+1389,
+491
+],
+"moor": [
+21,
+0
+],
+"move": [
+196,
+330
+],
+"my": [
+16,
+65
+],
+"name": [
+78,
+17681
+],
+"navigate": [
+22,
+0
+],
+"necessitate": [
+10,
+0
+],
+"need": [
+49,
+4414
+],
+"negate": [
+5,
+0
+],
+"negotiate": [
+118,
+0
+],
+"neither": [
+61,
+7
+],
+"net": [
+11,
+7733
+],
+"next": [
+11,
+6558
+],
+"nominate": [
+44,
+0
+],
+"nonetheless": [
+46,
+0
+],
+"normalize": [
+16,
+1
+],
+"note": [
+197,
+1619
+],
+"notice": [
+18,
+37361
+],
+"notify": [
+8336,
+3
+],
+"number": [
+9,
+20224
+],
+"obey": [
+30,
+0
+],
+"object": [
+42,
+405
+],
+"obligate": [
+224,
+0
+],
+"obscure": [
+21,
+1
+],
+"observe": [
+410,
+0
+],
+"obstruct": [
+37,
+0
+],
+"obtain": [
+3277,
+1
+],
+"occupy": [
+79,
+0
+],
+"occur": [
+1078,
+4
+],
+"offer": [
+657,
+3109
+],
+"offload": [
+5,
+38
+],
+"offset": [
+72,
+1229
+],
+"omit": [
+120,
+0
+],
+"open": [
+1049,
+3137
+],
+"operate": [
+2004,
+3
+],
+"oppose": [
+8,
+0
+],
+"opt": [
+8,
+784
+],
+"optimize": [
+7,
+0
+],
+"order": [
+236,
+16383
+],
+"organize": [
+41,
+0
+],
+"original": [
+5,
+12717
+],
+"originate": [
+52,
+0
+],
+"other": [
+7,
+56796
+],
+"outline": [
+41,
+210
+],
+"overlap": [
+27,
+165
+],
+"override": [
+14,
+29
+],
+"oversee": [
+55,
+0
+],
+"overtake": [
+6,
+0
+],
+"owe": [
+5,
+0
+],
+"own": [
+119,
+105
+],
+"package": [
+12,
+2299
+],
+"parallel": [
+11,
+206
+],
+"park": [
+12,
+721
+],
+"participate": [
+628,
+3
+],
+"pass": [
+489,
+741
+],
+"patrol": [
+6,
+147
+],
+"pay": [
+3547,
+1302
+],
+"penalize": [
+6,
+0
+],
+"penetrate": [
+26,
+0
+],
+"perfect": [
+20,
+10
+],
+"perform": [
+2056,
+3
+],
+"permit": [
+1265,
+14177
+],
+"pertain": [
+29,
+0
+],
+"petition": [
+72,
+13337
+],
+"place": [
+556,
+4203
+],
+"plan": [
+49,
+42761
+],
+"plead": [
+5,
+0
+],
+"pledge": [
+36,
+259
+],
+"plug": [
+15,
+157
+],
+"point": [
+9,
+8632
+],
+"pose": [
+65,
+0
+],
+"position": [
+13,
+6005
+],
+"possess": [
+591,
+0
+],
+"post": [
+596,
+2680
+],
+"postmark": [
+10,
+325
+],
+"postpone": [
+25,
+0
+],
+"power": [
+10,
+5080
+],
+"practice": [
+16,
+1212
+],
+"precede": [
+60,
+0
+],
+"preclude": [
+572,
+0
+],
+"predominate": [
+14,
+16
+],
+"preempt": [
+8,
+0
+],
+"prejudice": [
+62,
+36
+],
+"prepare": [
+2305,
+1
+],
+"prepay": [
+34,
+0
+],
+"prescribe": [
+268,
+0
+],
+"present": [
+737,
+2671
+],
+"preserve": [
+197,
+32
+],
+"preside": [
+50,
+0
+],
+"presume": [
+93,
+0
+],
+"prevail": [
+72,
+0
+],
+"prevent": [
+563,
+0
+],
+"price": [
+9,
+3781
+],
+"print": [
+33,
+76
+],
+"prior": [
+9,
+7702
+],
+"prioritize": [
+30,
+0
+],
+"proceed": [
+783,
+3
+],
+"process": [
+399,
+12287
+],
+"procure": [
+76,
+0
+],
+"produce": [
+401,
+150
+],
+"progress": [
+7,
+655
+],
+"prohibit": [
+392,
+0
+],
+"project": [
+59,
+16257
+],
+"promote": [
+40,
+0
+],
+"promulgate": [
+57,
+0
+],
+"propagate": [
+10,
+0
+],
+"propose": [
+147,
+2
+],
+"propound": [
+19,
+0
+],
+"prorate": [
+36,
+0
+],
+"prosecute": [
+6,
+0
+],
+"protect": [
+364,
+2
+],
+"protrude": [
+13,
+0
+],
+"prove": [
+185,
+0
+],
+"provide": [
+22115,
+20
+],
+"publicize": [
+34,
+0
+],
+"publish": [
+1174,
+0
+],
+"pull": [
+12,
+91
+],
+"purchase": [
+194,
+5323
+],
+"pursue": [
+73,
+0
+],
+"put": [
+64,
+240
+],
+"qualify": [
+359,
+2
+],
+"quantify": [
+21,
+0
+],
+"quarantine": [
+7,
+465
+],
+"quash": [
+6,
+0
+],
+"query": [
+11,
+29
+],
+"question": [
+6,
+1451
+],
+"raise": [
+66,
+21
+],
+"ramp": [
+11,
+164
+],
+"range": [
+52,
+3163
+],
+"rank": [
+17,
+96
+],
+"rate": [
+5,
+9122
+],
+"rattle": [
+7,
+6
+],
+"reach": [
+92,
+67
+],
+"react": [
+34,
+0
+],
+"read": [
+138,
+71
+],
+"readjudicate": [
+5,
+0
+],
+"realize": [
+17,
+2
+],
+"reallocate": [
+21,
+0
+],
+"reassess": [
+38,
+0
+],
+"reassign": [
+17,
+0
+],
+"rebate": [
+5,
+457
+],
+"rebut": [
+7,
+0
+],
+"recalculate": [
+80,
+0
+],
+"recalibrate": [
+8,
+0
+],
+"recall": [
+8,
+346
+],
+"recapture": [
+48,
+550
+],
+"receive": [
+2520,
+75
+],
+"recertify": [
+78,
+0
+],
+"recite": [
+30,
+0
+],
+"reclaim": [
+16,
+5
+],
+"reclassify": [
+14,
+0
+],
+"recognize": [
+388,
+3
+],
+"recommence": [
+17,
+0
+],
+"recommend": [
+277,
+0
+],
+"recompute": [
+27,
+0
+],
+"reconcile": [
+42,
+0
+],
+"reconfirm": [
+11,
+0
+],
+"reconsider": [
+29,
+0
+],
+"record": [
+1457,
+21467
+],
+"records": [
+6,
+12185
+],
+"recoup": [
+6,
+0
+],
+"recover": [
+121,
+4
+],
+"recredit": [
+11,
+24
+],
+"recruit": [
+90,
+0
+],
+"recur": [
+31,
+0
+],
+"recuse": [
+21,
+0
+],
+"recycle": [
+5,
+16
+],
+"redact": [
+22,
+0
+],
+"redeem": [
+31,
+0
+],
+"redelegate": [
+7,
+0
+],
+"redeploy": [
+5,
+0
+],
+"redetermine": [
+71,
+0
+],
+"reduce": [
+813,
+4
+],
+"reenroll": [
+14,
+0
+],
+"reenter": [
+7,
+0
+],
+"reestablish": [
+16,
+0
+],
+"reevaluate": [
+51,
+0
+],
+"reexamine": [
+16,
+0
+],
+"reexport": [
+5,
+50
+],
+"refer": [
+841,
+1
+],
+"reference": [
+121,
+4290
+],
+"refile": [
+16,
+0
+],
+"refinance": [
+5,
+16
+],
+"reflect": [
+726,
+7
+],
+"refrain": [
+53,
+0
+],
+"refund": [
+308,
+2088
+],
+"refuse": [
+126,
+85
+],
+"regard": [
+10,
+246
+],
+"register": [
+543,
+368
+],
+"regulate": [
+53,
+0
+],
+"reimburse": [
+403,
+0
+],
+"reinstate": [
+86,
+0
+],
+"reinvest": [
+5,
+0
+],
+"reissue": [
+29,
+104
+],
+"reject": [
+89,
+38
+],
+"relabel": [
+6,
+0
+],
+"relate": [
+98,
+3
+],
+"relay": [
+5,
+51
+],
+"release": [
+341,
+3848
+],
+"relieve": [
+251,
+0
+],
+"relinquish": [
+17,
+0
+],
+"relocate": [
+77,
+0
+],
+"remain": [
+2270,
+4
+],
+"remand": [
+65,
+156
+],
+"remediate": [
+15,
+0
+],
+"remedy": [
+36,
+531
+],
+"remind": [
+10,
+0
+],
+"remit": [
+249,
+1
+],
+"remove": [
+893,
+0
+],
+"render": [
+353,
+0
+],
+"renegotiate": [
+6,
+0
+],
+"renew": [
+117,
+1
+],
+"rent": [
+13,
+702
+],
+"reopen": [
+24,
+0
+],
+"repack": [
+7,
+3
+],
+"repair": [
+232,
+1243
+],
+"repay": [
+264,
+0
+],
+"repeat": [
+187,
+153
+],
+"replace": [
+205,
+0
+],
+"replenish": [
+9,
+0
+],
+"replicate": [
+6,
+56
+],
+"report": [
+5097,
+13787
+],
+"reporting": [
+12,
+8031
+],
+"represent": [
+530,
+4
+],
+"reproduce": [
+15,
+0
+],
+"republish": [
+5,
+0
+],
+"repurchase": [
+29,
+498
+],
+"requalify": [
+6,
+0
+],
+"request": [
+1461,
+43633
+],
+"requests": [
+6,
+1391
+],
+"require": [
+3704,
+7
+],
+"rerepresent": [
+6,
+0
+],
+"reschedule": [
+16,
+0
+],
+"rescind": [
+20,
+0
+],
+"research": [
+19,
+4165
+],
+"reseat": [
+8,
+0
+],
+"resell": [
+11,
+1
+],
+"resemble": [
+8,
+0
+],
+"reserve": [
+85,
+2399
+],
+"reside": [
+52,
+0
+],
+"resist": [
+34,
+0
+],
+"resolve": [
+135,
+0
+],
+"respect": [
+10,
+208
+],
+"respond": [
+685,
+1
+],
+"rest": [
+94,
+534
+],
+"restart": [
+29,
+3
+],
+"restate": [
+8,
+0
+],
+"restore": [
+132,
+7
+],
+"restrain": [
+8,
+0
+],
+"restrict": [
+157,
+0
+],
+"resubmit": [
+101,
+0
+],
+"result": [
+1060,
+13893
+],
+"resume": [
+240,
+39
+],
+"retain": [
+2802,
+13
+],
+"retake": [
+5,
+2
+],
+"retaliate": [
+20,
+0
+],
+"retest": [
+15,
+200
+],
+"retire": [
+48,
+0
+],
+"retrain": [
+17,
+0
+],
+"retransmit": [
+9,
+0
+],
+"retrieve": [
+20,
+0
+],
+"return": [
+751,
+7246
+],
+"revalue": [
+13,
+0
+],
+"reveal": [
+70,
+0
+],
+"reverify": [
+10,
+0
+],
+"reverse": [
+17,
+634
+],
+"revert": [
+46,
+0
+],
+"review": [
+2144,
+7380
+],
+"revise": [
+217,
+0
+],
+"revoke": [
+112,
+0
+],
+"ride": [
+30,
+6
+],
+"rise": [
+15,
+83
+],
+"risk": [
+24,
+5726
+],
+"roll": [
+7,
+454
+],
+"rotate": [
+37,
+0
+],
+"round": [
+25,
+212
+],
+"route": [
+70,
+792
+],
+"rule": [
+144,
+6634
+],
+"run": [
+152,
+855
+],
+"rupture": [
+27,
+156
+],
+"safeguard": [
+33,
+49
+],
+"salvage": [
+5,
+272
+],
+"sample": [
+112,
+5501
+],
+"satisfy": [
+1177,
+7
+],
+"save": [
+11,
+9
+],
+"say": [
+32,
+1
+],
+"scan": [
+12,
+45
+],
+"schedule": [
+231,
+5029
+],
+"score": [
+11,
+370
+],
+"screen": [
+35,
+201
+],
+"seal": [
+49,
+1277
+],
+"search": [
+42,
+770
+],
+"seat": [
+8,
+1609
+],
+"secure": [
+165,
+569
+],
+"see": [
+42,
+21
+],
+"seek": [
+495,
+0
+],
+"segment": [
+14,
+883
+],
+"segregate": [
+65,
+0
+],
+"seize": [
+12,
+0
+],
+"select": [
+731,
+379
+],
+"sell": [
+216,
+16
+],
+"send": [
+1732,
+3
+],
+"separate": [
+124,
+10801
+],
+"serve": [
+1912,
+5
+],
+"service": [
+25,
+18721
+],
+"set": [
+2033,
+1861
+],
+"settle": [
+32,
+0
+],
+"sever": [
+5,
+2
+],
+"share": [
+155,
+2132
+],
+"shift": [
+34,
+474
+],
+"ship": [
+94,
+1386
+],
+"shoot": [
+12,
+7
+],
+"short": [
+7,
+2828
+],
+"show": [
+2362,
+210
+],
+"shower": [
+15,
+63
+],
+"shut": [
+61,
+105
+],
+"shutdown": [
+12,
+404
+],
+"sign": [
+1082,
+623
+],
+"signal": [
+24,
+1210
+],
+"signify": [
+25,
+0
+],
+"simulate": [
+23,
+0
+],
+"sit": [
+8,
+0
+],
+"site": [
+5,
+6812
+],
+"slide": [
+6,
+219
+],
+"slip": [
+10,
+55
+],
+"slope": [
+14,
+271
+],
+"slow": [
+17,
+79
+],
+"smoke": [
+12,
+226
+],
+"solicit": [
+196,
+0
+],
+"sort": [
+5,
+84
+],
+"sound": [
+41,
+751
+],
+"span": [
+5,
+423
+],
+"specify": [
+3172,
+0
+],
+"spend": [
+51,
+8
+],
+"spill": [
+5,
+315
+],
+"split": [
+10,
+574
+],
+"sponsor": [
+13,
+5421
+],
+"stabilize": [
+5,
+0
+],
+"stamp": [
+16,
+146
+],
+"stand": [
+57,
+299
+],
+"start": [
+130,
+2785
+],
+"state": [
+3935,
+88799
+],
+"station": [
+5,
+2400
+],
+"stay": [
+256,
+1148
+],
+"steer": [
+10,
+8
+],
+"stipulate": [
+27,
+0
+],
+"stock": [
+5,
+9260
+],
+"stop": [
+175,
+539
+],
+"store": [
+115,
+168
+],
+"stow": [
+5,
+9
+],
+"stress": [
+10,
+546
+],
+"strike": [
+27,
+360
+],
+"strive": [
+14,
+0
+],
+"structure": [
+18,
+2217
+],
+"study": [
+8,
+2973
+],
+"subcontract": [
+25,
+944
+],
+"subdivide": [
+13,
+0
+],
+"subject": [
+165,
+10853
+],
+"submit": [
+19027,
+24
+],
+"subordinate": [
+10,
+326
+],
+"subscribe": [
+15,
+0
+],
+"subsistence": [
+6,
+341
+],
+"substantiate": [
+75,
+0
+],
+"substitute": [
+133,
+1375
+],
+"subtract": [
+66,
+0
+],
+"succeed": [
+37,
+1
+],
+"suffer": [
+25,
+0
+],
+"suffice": [
+43,
+0
+],
+"suggest": [
+12,
+0
+],
+"sum": [
+20,
+8298
+],
+"summarize": [
+92,
+0
+],
+"supersede": [
+96,
+2
+],
+"supervise": [
+49,
+0
+],
+"supplant": [
+7,
+0
+],
+"supplement": [
+118,
+683
+],
+"support": [
+418,
+1312
+],
+"suppress": [
+6,
+0
+],
+"surrender": [
+87,
+166
+],
+"surround": [
+15,
+1
+],
+"survey": [
+22,
+1498
+],
+"survive": [
+35,
+0
+],
+"suspend": [
+275,
+3
+],
+"sustain": [
+22,
+2
+],
+"swear": [
+13,
+0
+],
+"switch": [
+29,
+415
+],
+"synopsize": [
+5,
+0
+],
+"tabulate": [
+12,
+0
+],
+"tag": [
+17,
+399
+],
+"tailor": [
+9,
+0
+],
+"take": [
+5179,
+321
+],
+"talk": [
+6,
+3
+],
+"target": [
+16,
+2132
+],
+"teach": [
+13,
+237
+],
+"telephone": [
+8,
+1245
+],
+"tell": [
+47,
+4
+],
+"tend": [
+26,
+0
+],
+"tender": [
+59,
+562
+],
+"terminate": [
+829,
+0
+],
+"test": [
+369,
+22052
+],
+"testify": [
+94,
+0
+],
+"thereupon": [
+108,
+0
+],
+"they": [
+32,
+1
+],
+"threaten": [
+9,
+0
+],
+"thus": [
+8,
+1
+],
+"tie": [
+7,
+158
+],
+"tip": [
+7,
+422
+],
+"tolerate": [
+9,
+0
+],
+"toll": [
+44,
+420
+],
+"total": [
+39,
+29557
+],
+"touch": [
+7,
+15
+],
+"track": [
+44,
+911
+],
+"trade": [
+6,
+5935
+],
+"train": [
+120,
+1494
+],
+"transact": [
+8,
+0
+],
+"transfer": [
+449,
+12746
+],
+"transit": [
+60,
+495
+],
+"transition": [
+15,
+2008
+],
+"translate": [
+20,
+0
+],
+"transmit": [
+761,
+46
+],
+"transport": [
+93,
+627
+],
+"trap": [
+7,
+237
+],
+"travel": [
+92,
+835
+],
+"treat": [
+1069,
+19
+],
+"trigger": [
+42,
+137
+],
+"truncate": [
+8,
+0
+],
+"try": [
+22,
+2
+],
+"turn": [
+39,
+111
+],
+"unbundle": [
+6,
+0
+],
+"undergo": [
+220,
+6
+],
+"undermine": [
+7,
+0
+],
+"understand": [
+13,
+0
+],
+"undertake": [
+194,
+0
+],
+"update": [
+463,
+372
+],
+"uphold": [
+14,
+0
+],
+"upload": [
+24,
+11
+],
+"use": [
+8261,
+22373
+],
+"utilize": [
+306,
+0
+],
+"vacate": [
+17,
+0
+],
+"validate": [
+221,
+0
+],
+"value": [
+73,
+12801
+],
+"vary": [
+114,
+1
+],
+"vent": [
+6,
+1462
+],
+"verify": [
+789,
+6
+],
+"vest": [
+63,
+11
+],
+"violate": [
+116,
+0
+],
+"visit": [
+46,
+323
+],
+"void": [
+22,
+53
+],
+"vote": [
+112,
+899
+],
+"wait": [
+82,
+46
+],
+"waive": [
+187,
+0
+],
+"walk": [
+6,
+54
+],
+"warn": [
+19,
+5
+],
+"warrant": [
+38,
+408
+],
+"wash": [
+13,
+124
+],
+"watch": [
+9,
+149
+],
+"wear": [
+208,
+20
+],
+"weigh": [
+60,
+111
+],
+"weld": [
+8,
+178
+],
+"withdraw": [
+205,
+1
+],
+"withhold": [
+395,
+13
+],
+"without": [
+11,
+18
+],
+"withstand": [
+127,
+15
+],
+"witness": [
+14,
+3600
+],
+"work": [
+251,
+8638
+],
+"write": [
+55,
+62
+],
+"yield": [
+116,
+731
+],
+"you": [
+9,
+10
+]
+}
+}

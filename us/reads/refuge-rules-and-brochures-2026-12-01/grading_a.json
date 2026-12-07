@@ -1,0 +1,473 @@
+{
+ "scores": {
+  "pages": {
+   "n": 380,
+   "unanswered": 0,
+   "nc_precision": [
+    34,
+    34,
+    100.0,
+    [
+     89.8,
+     100.0
+    ]
+   ],
+   "nc_miss": [
+    0,
+    220,
+    0.0,
+    [
+     0.0,
+     1.7
+    ]
+   ],
+   "relation": [
+    345,
+    380,
+    90.8,
+    [
+     87.5,
+     93.3
+    ]
+   ],
+   "binds": [
+    372,
+    380,
+    97.9,
+    [
+     95.9,
+     98.9
+    ]
+   ],
+   "reference_nc": 35
+  },
+  "all": {
+   "n": 380,
+   "unanswered": 0,
+   "nc_precision": [
+    34,
+    34,
+    100.0,
+    [
+     89.8,
+     100.0
+    ]
+   ],
+   "nc_miss": [
+    0,
+    220,
+    0.0,
+    [
+     0.0,
+     1.7
+    ]
+   ],
+   "relation": [
+    345,
+    380,
+    90.8,
+    [
+     87.5,
+     93.3
+    ]
+   ],
+   "binds": [
+    372,
+    380,
+    97.9,
+    [
+     95.9,
+     98.9
+    ]
+   ],
+   "reference_nc": 35
+  }
+ },
+ "disagreements": [
+  {
+   "id": "fwsdoc:09943c15627b:0005",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.5"
+  },
+  {
+   "id": "fwsdoc:09943c15627b:0018",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:53f123f64793:0006",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 26.32"
+  },
+  {
+   "id": "fwsdoc:53f123f64793:0012",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.41"
+  },
+  {
+   "id": "fwsdoc:fde92a09aa66:0020",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:fde92a09aa66:0021",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.95"
+  },
+  {
+   "id": "fwsdoc:e50f7b9f9b0e:0011",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "not a restriction",
+   "got_restriction": "no",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:e50f7b9f9b0e:0015",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:e50f7b9f9b0e:0017",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.21"
+  },
+  {
+   "id": "fwsdoc:e50f7b9f9b0e:0018",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 32.2"
+  },
+  {
+   "id": "fwsdoc:e50f7b9f9b0e:0028",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "not a restriction",
+   "got_restriction": "no",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.42"
+  },
+  {
+   "id": "fwsdoc:a6dd262a2ac2:0015",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:a6dd262a2ac2:0016",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:a6dd262a2ac2:0017",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:a6dd262a2ac2:0022",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.34"
+  },
+  {
+   "id": "fwsdoc:fb3282115b34:0007",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  },
+  {
+   "id": "fwsdoc:fb3282115b34:0008",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.61"
+  },
+  {
+   "id": "fwsdoc:fb3282115b34:0013",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:fb3282115b34:0016",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:fb3282115b34:0017",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:94c10df42cce:0009",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  },
+  {
+   "id": "fwsdoc:94c10df42cce:0011",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.62"
+  },
+  {
+   "id": "fwsdoc:506696fa4189:0004",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.62"
+  },
+  {
+   "id": "fwsdoc:506696fa4189:0005",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.94"
+  },
+  {
+   "id": "fwsdoc:7e49c07f1bf0:0007",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "",
+   "got": "not a restriction",
+   "got_restriction": "no",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.31"
+  },
+  {
+   "id": "fwsdoc:7e49c07f1bf0:0008",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "",
+   "got": "not a restriction",
+   "got_restriction": "no",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 26.34"
+  },
+  {
+   "id": "fwsdoc:7e49c07f1bf0:0023",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.94"
+  },
+  {
+   "id": "fwsdoc:7e49c07f1bf0:0024",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.95"
+  },
+  {
+   "id": "fwsdoc:7e49c07f1bf0:0031",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.52"
+  },
+  {
+   "id": "fwsdoc:050f3180e6a3:0057",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "advice on wildlife",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  },
+  {
+   "id": "fwsdoc:a087ce7f4c7d:0007",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "leaving property overnight; refuge-wide copy",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.93"
+  },
+  {
+   "id": "fwsdoc:7ae37d0b84d2:0017",
+   "src": "pages",
+   "ref": "new conduct",
+   "ref_note": "feeding on new conduct list",
+   "got": "not a restriction",
+   "got_restriction": "no",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 26.21"
+  },
+  {
+   "id": "fwsdoc:779009eab672:0016",
+   "src": "pages",
+   "ref": "applies",
+   "ref_note": "permit-related prohibited devices; weapon class",
+   "got": "restates",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.43"
+  },
+  {
+   "id": "fwsdoc:663b5c587af6:0006",
+   "src": "pages",
+   "ref": "restates",
+   "ref_note": "alcohol and drugs; refuge-wide copy",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.81"
+  },
+  {
+   "id": "fwsdoc:efab0bbbab35:0001",
+   "src": "pages",
+   "ref": "not a restriction",
+   "ref_note": "welcome and permitted uses",
+   "got": "applies",
+   "got_restriction": "yes",
+   "new_conduct": "",
+   "nc_check": "",
+   "cfr": "50 CFR 27.51"
+  }
+ ]
+}

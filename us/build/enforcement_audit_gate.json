@@ -1,0 +1,55 @@
+{
+ "1": {
+  "*": {
+   "outside_place": 0.0061,
+   "presidio_in_district_unverified": 0.7068
+  }
+ },
+ "2": {
+  "*": {
+   "other_agency_rule": 0.005,
+   "rule_agency_unknown": 0.0027
+  }
+ },
+ "3": {
+  "*": {
+   "msha_twin_part_vs_mine_type": 0.0043,
+   "place_twin_outside_place": 0.002,
+   "twin_of_own_agency_rule": 0.002
+  }
+ },
+ "4": {
+  "*": {
+   "after_removal_over_1y": 0.0022,
+   "after_removal_within_1y": 0.002,
+   "before_number_existed": 0.0027
+  }
+ },
+ "5": {
+  "*": {
+   "statute_does_not_reach": 0.0103
+  }
+ },
+ "7": {
+  "*": {
+   "fine_above_max": 0.0023,
+   "prison_above_max": 0.0188,
+   "prison_above_settled_rung": 0.0162,
+   "prison_coded_999": 0.0023,
+   "probation_above_limit": 0.0024
+  }
+ },
+ "8": {
+  "*": {
+   "above_cap_with_max_inflation": 0.0028,
+   "above_printed_cap_only": 0.0032,
+   "per_day_cap_only": 0.0066
+  }
+ },
+ "9": {
+  "*": {
+   "civil_route_not_settled": 0.002,
+   "no_civil_route": 0.0033
+  }
+ }
+}

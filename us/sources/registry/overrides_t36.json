@@ -1,0 +1,13 @@
+{
+ "_doc": "Corrections to automatic statutory classifications for title 36. The quoted U.S. Code text gives the reason for each correction.",
+ "statutes": {
+  "47 U.S.C. 255": {
+   "verdict": "no",
+   "reason": "Automated hit came from the same-chapter rule: 47 U.S.C. 502 punishes violation of a rule 'made or imposed by the Commission under authority of this chapter'. Access Board guidelines citing 47 U.S.C. 255 are not Commission (FCC) rules, so 502 does not reach them."
+  },
+  "18 U.S.C. 701": {
+   "verdict": "statutory-only",
+   "reason": "18 U.S.C. 701 punishes making or possessing agency insignia 'except as authorized under regulations made pursuant to law'. The offense is defined by the statute; regulations supply only the authorization exception, so violating a regulation is not itself the offense."
+  }
+ }
+}
