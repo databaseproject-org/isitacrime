@@ -283,7 +283,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for place rule items.
 
-The federal release contains 58,103 rows for this table.
+The federal release contains 58,221 rows for this table.
 
 Record keys: place_rule_id, read_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -448,7 +448,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per model read credited in the database.
 
-The federal release contains 12 rows for this table.
+The federal release contains 13 rows for this table.
 
 Record keys: read_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -532,7 +532,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Each row gives the reuse decision and restrictions for one source.
 
-The federal release contains 84 rows for this table.
+The federal release contains 85 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -636,7 +636,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for place rule counts.
 
-The federal release contains 20 rows for this table.
+The federal release contains 23 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -656,13 +656,13 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for place rule signer gaps.
 
-The federal release contains 1,415 rows for this table.
+The federal release contains 1,433 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `document_id` | VARCHAR | document id: doj:&lt;uuid&gt;, cl-opinion:<cluster id>, pacer-docket:&lt;hash&gt;, recap-doc:&lt;docket&gt;:&lt;entry&gt;. |
+| `document_id` | VARCHAR | document id: doj:&lt;uuid&gt;, cl-opinion:&lt;cluster id&gt;, pacer-docket:&lt;hash&gt;, recap-doc:&lt;docket&gt;:&lt;entry&gt;. |
 | `source_group` | VARCHAR | Source group, as recorded for this relation. |
 | `document_url` | VARCHAR | Document url, as recorded for this relation. |
 | `not_printed_reason` | VARCHAR | Not printed reason, as recorded for this relation. |
@@ -674,13 +674,13 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for place rule signers.
 
-The federal release contains 1,811 rows for this table.
+The federal release contains 1,844 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `document_id` | VARCHAR | document id: doj:&lt;uuid&gt;, cl-opinion:<cluster id>, pacer-docket:&lt;hash&gt;, recap-doc:&lt;docket&gt;:&lt;entry&gt;. |
+| `document_id` | VARCHAR | document id: doj:&lt;uuid&gt;, cl-opinion:&lt;cluster id&gt;, pacer-docket:&lt;hash&gt;, recap-doc:&lt;docket&gt;:&lt;entry&gt;. |
 | `source_group` | VARCHAR | Source group, as recorded for this relation. |
 | `document_url` | VARCHAR | Document url, as recorded for this relation. |
 | `signer_number` | INTEGER | Signer number, as recorded for this relation. |

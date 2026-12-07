@@ -427,7 +427,7 @@ See the table and field source registers for the recorded material and how it wa
 | `offense_group_id` | BIGINT | offense group: the charge rows that describe one offense (case, statute, CFR section) across sources share it. |
 | `link_level` | VARCHAR | how deep the charge reaches into the rules: act, part, section or paragraph (the calculation). |
 | `link_basis` | VARCHAR | what link_level rests on: the cite, a part or subpart code, an act column, a family code, other. |
-| `rule_version_id` | VARCHAR | CFR section version id, <section id>@&lt;YYYY-MM-DD&gt; (home: rules rule_versions). |
+| `rule_version_id` | VARCHAR | CFR section version id, &lt;section id&gt;@&lt;YYYY-MM-DD&gt; (home: rules rule_versions). |
 | `statute_printed` | VARCHAR | Statute printed, as recorded for this relation. |
 | `statute_method` | VARCHAR | how statute_raw was resolved to statute_id (method_def lists the values). |
 | `cfr_method` | VARCHAR | how cfr_raw was resolved to rule_node_id (method_def lists the values). |
@@ -460,7 +460,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per field and recorded source.
 
-The federal release contains 1,397 rows for this table.
+The federal release contains 1,401 rows for this table.
 
 Record keys: table_name, column_name. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -611,7 +611,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for enforcement tier rules.
 
-The federal release contains 918 rows for this table.
+The federal release contains 936 rows for this table.
 
 Record keys: source_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -628,7 +628,7 @@ See the table and field source registers for the recorded material and how it wa
 | `definition_fetched_date` | DATE | the definition fetched date. |
 | `record_table` | VARCHAR | Record table, as recorded for this relation. |
 | `record_type` | VARCHAR | Category from the source or the type of record reported by the source. |
-| `record_stage` | VARCHAR | Record stage, as recorded for this relation. |
+| `record_stage` | VARCHAR | For SNAP, match this to the decision status when looking up a rule for a case type. Other stages are as recorded. |
 | `enforcement_tier_with_penalty` | VARCHAR | Enforcement tier with penalty, as recorded for this relation. |
 | `tier_rule` | VARCHAR | Tier rule, as recorded for this relation. |
 | `tier_basis` | VARCHAR | Tier basis, as recorded for this relation. |
@@ -1622,7 +1622,7 @@ Record keys: cfr_section_id, tier_id. Keys are descriptive; uniqueness is checke
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes) |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers) |
+| `tier_id` | VARCHAR | penalty tier id, &lt;statute id&gt;!tier:&lt;n&gt; (home: rules penalty_tiers) |
 | `n_candidates` | INTEGER | number of candidates |
 | `reach_status` | VARCHAR | Reach status, as recorded by the source |
 
@@ -1725,10 +1725,10 @@ See the table and field source registers for the recorded material and how it wa
 | --- | --- | --- |
 | `conduct_statute_id` | VARCHAR | conduct: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt;. |
 | `civil_owner_id` | VARCHAR | Civil owner id, as recorded by the source. |
-| `target_id` | VARCHAR | penalty target id, <statute id>!target:&lt;n&gt; (home: rules penalty_targets). |
+| `target_id` | VARCHAR | penalty target id, &lt;statute id&gt;!target:&lt;n&gt; (home: rules penalty_targets). |
 | `penalty_statute_id` | VARCHAR | penalty: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt;. |
 | `match_basis` | VARCHAR | Match basis, as recorded by the source. |
-| `scope_id` | VARCHAR | scope decision id, <statute id>!scope:&lt;n&gt; (home: rules penalty_scopes). |
+| `scope_id` | VARCHAR | scope decision id, &lt;statute id&gt;!scope:&lt;n&gt; (home: rules penalty_scopes). |
 | `conduct_subsection` | VARCHAR | Conduct subsection, as recorded for this relation. |
 | `quote` | VARCHAR | Quote, as recorded for this relation. |
 
@@ -1776,7 +1776,7 @@ Record keys: statute_id, tier_id. Keys are descriptive; uniqueness is checked on
 | --- | --- | --- |
 | `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes) |
 | `statute_sub` | VARCHAR | subsection part of the cite, apart from the section |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers) |
+| `tier_id` | VARCHAR | penalty tier id, &lt;statute id&gt;!tier:&lt;n&gt; (home: rules penalty_tiers) |
 | `route` | VARCHAR | how the link was made |
 | `match_basis` | VARCHAR | Match basis, as recorded by the source |
 | `n_candidates` | INTEGER | number of candidates |
@@ -1798,9 +1798,9 @@ See the table and field source registers for the recorded material and how it wa
 | --- | --- | --- |
 | `conduct_statute_id` | VARCHAR | conduct: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt;. |
 | `owner_id` | VARCHAR | Owner id, as recorded by the source. |
-| `target_id` | VARCHAR | penalty target id, <statute id>!target:&lt;n&gt; (home: rules penalty_targets). |
+| `target_id` | VARCHAR | penalty target id, &lt;statute id&gt;!target:&lt;n&gt; (home: rules penalty_targets). |
 | `match_basis` | VARCHAR | Match basis, as recorded by the source. |
-| `scope_id` | VARCHAR | scope decision id, <statute id>!scope:&lt;n&gt; (home: rules penalty_scopes). |
+| `scope_id` | VARCHAR | scope decision id, &lt;statute id&gt;!scope:&lt;n&gt; (home: rules penalty_scopes). |
 | `conduct_subsection` | VARCHAR | Conduct subsection, as recorded for this relation. |
 | `scope_rule` | VARCHAR | Scope rule, as recorded for this relation. |
 | `quote` | VARCHAR | Quote, as recorded for this relation. |
@@ -1836,9 +1836,9 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers). |
+| `tier_id` | VARCHAR | penalty tier id, &lt;statute id&gt;!tier:&lt;n&gt; (home: rules penalty_tiers). |
 | `rung_step` | INTEGER | Rung step, as recorded by the source. |
-| `grade_id` | VARCHAR | penalty grade id, <statute id>!grade:&lt;n&gt; (home: rules penalty_grades). |
+| `grade_id` | VARCHAR | penalty grade id, &lt;statute id&gt;!grade:&lt;n&gt; (home: rules penalty_grades). |
 | `max_term` | VARCHAR | Max term, as recorded by the source. |
 | `offense_class` | VARCHAR | Offense class, as recorded by the source. |
 | `grade_level` | VARCHAR | Grade level, as recorded by the source. |
@@ -1958,7 +1958,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Each row gives the reuse decision and restrictions for one source.
 
-The federal release contains 84 rows for this table.
+The federal release contains 85 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2303,7 +2303,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `action_id` | VARCHAR | enforcement action id, &lt;agency&gt;:&lt;dataset&gt;:<native id>. |
+| `action_id` | VARCHAR | enforcement action id, &lt;agency&gt;:&lt;dataset&gt;:&lt;native id&gt;. |
 | `list_year` | BIGINT | List year, as recorded for this relation. |
 | `source_url` | VARCHAR | Public source locator when recorded. |
 | `is_fine_document` | BOOLEAN | Is fine document, as recorded for this relation. |
@@ -2645,7 +2645,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `action_id` | VARCHAR | enforcement action id, &lt;agency&gt;:&lt;dataset&gt;:<native id>. |
+| `action_id` | VARCHAR | enforcement action id, &lt;agency&gt;:&lt;dataset&gt;:&lt;native id&gt;. |
 | `file_number` | VARCHAR | File number, as recorded for this relation. |
 | `release_number` | VARCHAR | Release number, as recorded for this relation. |
 | `order_date` | DATE | Order date, as recorded for this relation. |
@@ -2713,6 +2713,8 @@ The federal release contains 3,101 rows for this table.
 | `outcome_raw_values` | VARCHAR[] | Outcomes as reported by the agency. An empty list means the source gave no outcome. |
 | `outcome` | VARCHAR | Standard form when the agency gave a single outcome. |
 | `has_conflicting_outcome` | BOOLEAN | Whether the agency reported different outcomes for the same decision. |
+| `decision_status` | VARCHAR | Sustained, reversed, modified or unresolved. A blank or conflicting outcome is unresolved. |
+| `is_resulting_action_unspecified` | BOOLEAN | The agency’s list leaves the resulting action unspecified after modification. |
 
 ## source_coverage_years
 
@@ -2815,7 +2817,7 @@ See the table and field source registers for the recorded material and how it wa
 
 ## tiered_agency_actions
 
-Records for tiered agency actions.
+Agency actions classified by enforcement tier. The SNAP tiers count sustained disqualifications and penalties as sanctions and show reversed, modified and unresolved decisions separately.
 
 The federal release contains 11,318,117 rows for this table.
 
@@ -2823,7 +2825,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `action_id` | VARCHAR | enforcement action id, &lt;agency&gt;:&lt;dataset&gt;:<native id>. |
+| `action_id` | VARCHAR | enforcement action id, &lt;agency&gt;:&lt;dataset&gt;:&lt;native id&gt;. |
 | `source_id` | VARCHAR | Source id, as recorded for this relation. |
 | `dataset` | VARCHAR | the agency's dataset the row came from. |
 | `action_type` | VARCHAR | Category from the source or the type of record reported by the source. |
@@ -2855,6 +2857,8 @@ See the table and field source registers for the recorded material and how it wa
 | `enforcement_tier_rule` | VARCHAR | Enforcement tier rule, as recorded for this relation. |
 | `instrument_key` | VARCHAR | Instrument key, as recorded for this relation. |
 | `respondent_type` | VARCHAR | Respondent type, as recorded for this relation. |
+| `decision_status` | VARCHAR | SNAP decision status. Blank for other sources. |
+| `is_resulting_action_unspecified` | BOOLEAN | The agency’s list leaves the resulting action unspecified after a SNAP decision was modified. Blank for other sources. |
 
 ## unresolved_case_candidates
 
@@ -2866,7 +2870,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `document_id` | VARCHAR | document id: doj:&lt;uuid&gt;, cl-opinion:<cluster id>, pacer-docket:&lt;hash&gt;, recap-doc:&lt;docket&gt;:&lt;entry&gt;. |
+| `document_id` | VARCHAR | document id: doj:&lt;uuid&gt;, cl-opinion:&lt;cluster id&gt;, pacer-docket:&lt;hash&gt;, recap-doc:&lt;docket&gt;:&lt;entry&gt;. |
 | `case_id` | VARCHAR | Case id, as recorded for this relation. |
 | `basis` | VARCHAR | Basis, as recorded for this relation. |
 

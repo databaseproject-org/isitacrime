@@ -53,11 +53,11 @@ Record locator: Bulk download | [Reuse terms](https://www.govinfo.gov/about/poli
 
 Publisher: [Bureau of Land Management](https://www.blm.gov)
 
-The release includes structured facts when the source permits republication and the required records were available.
+The release includes structured facts when the source permits republication and the required records were available. Since September 6, 2024, the bureau can post temporary closure or restriction orders locally and online in place of Federal Register publication. The release includes 51 verified orders the bureau posted online without a matching Federal Register notice in our records. They were in effect or recurring on December 6, 2026. The orders contain 200 entries. Of those, 118 are binding and apply or restate existing rules. We couldn't confirm whether 1,353 of the 3,641 addresses checked held orders in effect.
 
-Collected 2026-10-21. Coverage dates are unavailable.
+The earlier collection dates to 2026-10-21. The web order search ran through 2026-12-06.
 
-Record locator: No record link | [Reuse terms](https://www.govinfo.gov/about/policies) (read 2026-12-03)
+Record locator: Official order page when available | [GovInfo reuse policy](https://www.govinfo.gov/about/policies) (read 2026-12-03)
 
 ### CourtListener opinions and citations
 
@@ -438,7 +438,9 @@ The [Food and Nutrition Service](https://www.fns.usda.gov/snap/retailer/fads) is
 
 The agency supplied the Supplemental Nutrition Assistance Program retailer decision list in full in response to a Freedom of Information Act request. The response lists no reuse conditions. We include case numbers, decision dates, case types and reported outcomes. Retailer names and addresses are withheld.
 
-Received 2026-12-05. The agency dated 3,100 of the 3,101 decisions. The dates run from 2021-01-08 to 2024-01-31. The response covers final decisions on review. It gives no complete sanctions list, individual citations, penalty amounts or disqualification terms.
+Received 2026-12-05. The agency supplied 3,105 spreadsheet rows. We merged two rows into their matching decisions. One retained both conflicting outcomes. The other had a different spelling at the same address. We held out two rows with the same case number and different decisions while we wait for the agency to clarify them. That leaves 3,101 decisions.
+
+The agency dated 3,100 decisions, from 2021-01-08 to 2024-01-31. The response covers final decisions on review. It gives no complete sanctions list, individual citations, penalty amounts or disqualification terms.
 
 Records can be looked up by agency case number. [Agency decision list](https://www.fns.usda.gov/snap/retailer/fads) · [Reuse terms](https://www.govinfo.gov/about/policies) (read 2026-12-03)
 

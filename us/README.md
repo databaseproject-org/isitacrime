@@ -11,24 +11,24 @@ The three federal databases cover the U.S. Code, federal regulations, rules for 
 
 Statutes, regulations, prohibited acts and their penalty links. [Rules table guide](schema/federal_rules/README.md)
 
-- [Rules database](https://github.com/databaseproject-org/isitacrime/releases/latest/download/federal_rules.duckdb.zst) (356,434,419 bytes)
-  SHA-256 `062b0f811ca025e62ffec27fed103e20e06843c28c08a0b8866b3092d46ae1bb`
+- [Rules database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_rules.duckdb.zst) (358,040,454 bytes)
+  SHA-256 `ea141fd39b42ea08d1aa3766e4831ee4b588162c48623bc74bdbf1ac132a38d6`
 
 ### Reference
 
 Agencies and places, with federal land restrictions and dated summaries of federal designation lists. [Reference table descriptions](schema/federal_reference/README.md)
 
-- [Reference database](https://github.com/databaseproject-org/isitacrime/releases/latest/download/federal_reference.duckdb.zst) (8,950,188 bytes)
-  SHA-256 `68713e348f59b36d808146e2bd2e9615239045f52ab14fc81148a8c104ff0e49`
+- [Reference database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_reference.duckdb.zst) (9,038,864 bytes)
+  SHA-256 `3d6e337663429eabaa6359f9162d7fe3bd36793b51ae4bb14ba8d535a28ed9c4`
 
 ### Enforcement
 
 Court cases and charges, with citations for published and unpublished opinions, plus agency actions. [Enforcement schema](schema/federal_enforcement/README.md)
 
-- [Enforcement database](https://github.com/databaseproject-org/isitacrime/releases/latest/download/federal_enforcement.duckdb.zst) (679,906,016 bytes)
-  SHA-256 `5d17f33cc4076eab47864a5c0678a76e01749cd2215053cd036f98244e4ae7be`
+- [Enforcement database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_enforcement.duckdb.zst) (680,105,558 bytes)
+  SHA-256 `617ca2a57bbe90a729f8421546df3102a7e95cf9975b8270330b245f9514cf27`
 
-The [checksum list](https://github.com/databaseproject-org/isitacrime/releases/latest/download/SHA256SUMS) covers the three database downloads. Verify the hashes from the download folder with `sha256sum -c SHA256SUMS`. On macOS, use `shasum -a 256 -c SHA256SUMS`. On Windows, run `certutil -hashfile <file> SHA256` for each archive and compare it with the checksum list.
+The [checksum list](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/SHA256SUMS) covers the three database downloads. Verify the hashes from the download folder with `sha256sum -c SHA256SUMS`. On macOS, use `shasum -a 256 -c SHA256SUMS`. On Windows, run `certutil -hashfile <file> SHA256` for each archive and compare it with the checksum list.
 
 Unpack the verified archives in Bash. On Windows, use Git Bash or Windows Subsystem for Linux (WSL).
 
@@ -40,6 +40,8 @@ zstd -d federal_enforcement.duckdb.zst
 
 <!-- end-download-links -->
 
+[Earlier downloads (v1)](https://github.com/databaseproject-org/isitacrime/releases/tag/v1)
+
 [Worked queries](WORKED_QUERIES.md) show how to look up particular rules, readings and enforcement records.
 
 The [campfire walkthrough](../docs/campfire.md) starts with a regulation and traces its penalties. The [method](../docs/DESIGN.md) explains which records we include and why we withhold enforcement subjects' names.
@@ -48,7 +50,9 @@ Some federal cases charge a state law that federal law adopts (for example, traf
 
 ## SNAP retailer decisions
 
-The enforcement download now includes 3,101 final decisions from the Food and Nutrition Service. The dated decisions run from January 8, 2021 to January 31, 2024. They include 1,744 disqualification cases, 183 penalty cases and 1,174 eligibility cases. Each entry keeps the agency’s case number and case type. The outcome is recorded separately, including one decision with conflicting outcomes and two with no reported outcome.
+The Food and Nutrition Service supplied the SNAP retailer decisions. The agency supplied 3,105 spreadsheet rows. We merged two rows into their matching decisions. One retained both conflicting outcomes. The other had a different spelling at the same address. We held out two rows with the same case number and different decisions while we wait for the agency to clarify them. That leaves 3,101 decisions.
+
+The agency dated 3,100 decisions from January 8, 2021 to January 31, 2024. There were 1,744 disqualification cases, 183 penalty cases and 1,174 eligibility cases. Each entry keeps the agency’s case number and case type. On review, the agency sustained 2,701 actions, reversed 343 and modified 54. The source leaves three outcomes unresolved. Two are blank and one has conflicting outcomes. The sanction count includes 1,545 sustained disqualifications and 136 sustained penalties. The agency’s list leaves the resulting action unspecified for the 54 modifications.
 
 The source is the agency’s response to a Freedom of Information Act request. The records cover final decisions on review. General legal authority is given by case type. [Source terms](../docs/SOURCES.md#food-and-nutrition-service-retailer-decisions) · [Enforcement schema](schema/federal_enforcement/SCHEMA.md#snap_decision_outcomes)
 

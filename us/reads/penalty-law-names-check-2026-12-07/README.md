@@ -15,9 +15,9 @@ The site gives each penalty law a short plain name. 136 of those names were firs
 
 | Verdict | Names | Share | 95% range |
 | --- | --- | --- | --- |
-| Right | 135 | 99.3% | 95.9% to 99.9% |
-| Wrong | 0 | 0% | 0% to 2.8% |
-| Too vague | 1 | 0.7% | 0.1% to 4.1% |
+| Right | 135 | 99.3% | 96.0% to 99.9% |
+| Wrong | 0 | 0% | 0% to 2.7% |
+| Too vague | 1 | 0.7% | 0.1% to 4.0% |
 
 On November 27, 128 names were right and 8 were wrong. The site replaced the 8. Both readers judged 7 of the replacements right. The eighth, "Gila Box conservation area rules" for 16 U.S.C. 460ddd, was settled as too vague: the section is headed "Establishment", and "rules" alone doesn't say what the section covers. A fuller name would be "Gila Box conservation area establishment and use limits".
 

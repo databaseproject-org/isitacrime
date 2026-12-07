@@ -3,6 +3,7 @@
 ## December 7, 2026
 
 - Added 3,101 SNAP retailer decisions, carried forward corrections to enforcement records and federal land rules, and added four accuracy check records.
+- Counted SNAP sanctions by outcome, corrected Federal Energy Regulatory Commission findings and sanctions text, updated counts for two Federal Trade Commission orders the agency set aside, and added 51 Bureau of Land Management web orders.
 
 ## December 6, 2026
 - Changed the headline and chart to say “first known tally” and removed the estimate from the social preview.

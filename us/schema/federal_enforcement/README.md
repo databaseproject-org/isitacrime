@@ -29,4 +29,4 @@ Opinions keep the government side of the caption, the reporter citation, court a
 
 Query `agency_actions` and `charges` to follow enforcement records. Actions and documents use the source’s identifier where it can be shared. A neutral key takes the place of an identifier that contains a private name. The separate source locator keeps the publisher’s record number where available.
 
-SNAP retailer decisions use the agency’s case number and decision date. [Decision outcomes](SCHEMA.md#snap_decision_outcomes) record what the agency reported. [General legal authority](SCHEMA.md#snap_case_type_provisions) links case types to the law that governs them.
+SNAP retailer decisions use the agency’s case number and decision date. [Decision outcomes](SCHEMA.md#snap_decision_outcomes) record what the agency reported. [Enforcement tiers](SCHEMA.md#tiered_agency_actions) count sustained disqualifications and penalties as sanctions. The tiers show reversed, modified and unresolved decisions separately. [General legal authority](SCHEMA.md#snap_case_type_provisions) links case types to the law that governs them.

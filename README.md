@@ -35,7 +35,7 @@ We made 351 comparisons with agencies' published annual totals. The summary uses
 
 ## Try the campfire example
 
-Follow the [campfire walkthrough](docs/campfire.md) to query 36 CFR 2.13 and trace the penalties to the U.S. Code. The [federal downloads](us/README.md) include the databases, checksums and table guides.
+Follow the [campfire walkthrough](docs/campfire.md) to query 36 CFR 2.13 and trace the penalties to the U.S. Code. The [federal download guide](us/README.md) has the table guides and instructions. The [v1.1 release](https://github.com/databaseproject-org/isitacrime/releases/tag/v1.1) has the databases and checksums.
 
 For the download and test steps, install Zstandard, DuckDB, and `make`. The checksum command uses `sha256sum`. On macOS, use `shasum -a 256 -c SHA256SUMS`. On Windows, run `certutil -hashfile <file> SHA256` for each archive and compare the result with the checksum list. After checking the hashes, run the commands below in Bash. On Windows, use Git Bash or Windows Subsystem for Linux (WSL).
 

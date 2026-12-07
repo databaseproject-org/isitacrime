@@ -50,7 +50,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `law_id` | VARCHAR | law id: us:pl:&lt;congress_number&gt;-&lt;number&gt; for a Public Law, us:act:&lt;date&gt;:<chapter or section> for an older session law (home: rules acts). |
+| `law_id` | VARCHAR | law id: us:pl:&lt;congress_number&gt;-&lt;number&gt; for a Public Law, us:act:&lt;date&gt;:&lt;chapter or section&gt; for an older session law (home: rules acts). |
 | `law_kind_detail` | VARCHAR | for a session law, the loader's words for the type of law. |
 | `congress_number` | INTEGER | the Congress that passed a Public Law (NULL for a session law). |
 | `law_number` | INTEGER | the Public Law number within its Congress (NULL for a session law). |
@@ -271,7 +271,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `civil_penalty_id` | VARCHAR | <statute id>!civil:&lt;n&gt;, n in reading order and unique to this record. |
+| `civil_penalty_id` | VARCHAR | &lt;statute id&gt;!civil:&lt;n&gt;, n in reading order and unique to this record. |
 | `statute_id` | VARCHAR | the section stating it. |
 | `position` | INTEGER | n. |
 | `paragraph_id` | VARCHAR | the paragraph node the cite names, the finest the tree holds (script); null when the cite names none. |
@@ -318,7 +318,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `civil_pointer_id` | VARCHAR | <statute id>!civil_pointer:&lt;n&gt;. |
+| `civil_pointer_id` | VARCHAR | &lt;statute id&gt;!civil_pointer:&lt;n&gt;. |
 | `statute_id` | VARCHAR | the section holding the sentence. |
 | `position` | INTEGER | n. |
 | `penalty_statute_id` | VARCHAR | that section (script); null when the words name no Code section. |
@@ -470,7 +470,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers). |
+| `tier_id` | VARCHAR | penalty tier id, &lt;statute id&gt;!tier:&lt;n&gt; (home: rules penalty_tiers). |
 | `step` | INTEGER | the step number within the ladder. |
 | `max_term` | VARCHAR | the most prison time at this step, in words. |
 | `max_term_days` | INTEGER | the most prison time at this step, in days (NULL where not a number). |
@@ -483,8 +483,8 @@ See the table and field source registers for the recorded material and how it wa
 | `load_id` | VARCHAR | Identifier for a script load. Join to the load register. |
 | `offense_class` | VARCHAR | the offense class of 18 U.S.C. 3559(a) the step's maximum term falls in. |
 | `fine_basis` | VARCHAR | where the fine comes from: amount (the section states one), schedule (18 U.S.C. 3571 by class), as read, none stated. |
-| `grade_id` | VARCHAR | penalty grade id, <statute id>!grade:&lt;n&gt; (home: rules penalty_grades). |
-| `ladder_id` | VARCHAR | step ladder id, <statute id>!ladder:&lt;n&gt; (home: rules penalty_ladders). |
+| `grade_id` | VARCHAR | penalty grade id, &lt;statute id&gt;!grade:&lt;n&gt; (home: rules penalty_grades). |
+| `ladder_id` | VARCHAR | step ladder id, &lt;statute id&gt;!ladder:&lt;n&gt; (home: rules penalty_ladders). |
 | `quote` | VARCHAR | Quotation from the source. |
 | `circumstance` | VARCHAR | Circumstance, as recorded for this relation. |
 | `condition` | VARCHAR | Condition, as recorded for this relation. |
@@ -502,7 +502,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers). |
+| `tier_id` | VARCHAR | penalty tier id, &lt;statute id&gt;!tier:&lt;n&gt; (home: rules penalty_tiers). |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `position` | INTEGER | order within its parent, from 1. |
 | `max_term` | VARCHAR | the most prison time, in words (the grade's, else the offense's, else the section's). |
@@ -522,9 +522,9 @@ See the table and field source registers for the recorded material and how it wa
 | `load_id` | VARCHAR | Identifier for a script load. Join to the load register. |
 | `offense_class` | VARCHAR | the offense class of 18 U.S.C. 3559(a) the maximum term falls in. |
 | `fine_basis` | VARCHAR | where the fine comes from: amount, schedule, as read, none stated. |
-| `offense_id` | VARCHAR | penalty offense id, <statute id>!offense:&lt;n&gt; (home: rules penalty_offenses). |
+| `offense_id` | VARCHAR | penalty offense id, &lt;statute id&gt;!offense:&lt;n&gt; (home: rules penalty_offenses). |
 | `base_grade_id` | VARCHAR | the grade the tier's values come from (penalty_grades). |
-| `ladder_id` | VARCHAR | step ladder id, <statute id>!ladder:&lt;n&gt; (home: rules penalty_ladders). |
+| `ladder_id` | VARCHAR | step ladder id, &lt;statute id&gt;!ladder:&lt;n&gt; (home: rules penalty_ladders). |
 | `is_fact_keyed` | BOOLEAN | true when the tier's rungs are equal alternatives keyed to a fact (penalty_fact_rungs): max_term and offense_class are then the range over its rungs and max_term_days is NULL. |
 | `max_term_days_low` | INTEGER | the lowest maximum (days) over the tier's rungs (a fact-keyed tier) or its maximum. |
 | `max_term_days_high` | INTEGER | the highest maximum (days) likewise. |
@@ -646,7 +646,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `chain_id` | VARCHAR | <statute id>!chain:&lt;n&gt;. |
+| `chain_id` | VARCHAR | &lt;statute id&gt;!chain:&lt;n&gt;. |
 | `statute_id` | VARCHAR | the section that defines or grounds the violation (or the wrapper section). |
 | `prohibition_statute_id` | VARCHAR | the prohibition: a section a tier names as conduct, or a penalty section whose tier covers the paragraph. |
 | `penalty_statute_id` | VARCHAR | the penalty section. |
@@ -678,7 +678,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `enhancement_id` | VARCHAR | <statute id>!enhancement:&lt;n&gt;. |
+| `enhancement_id` | VARCHAR | &lt;statute id&gt;!enhancement:&lt;n&gt;. |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `position` | INTEGER | order within its parent, from 1. |
 | `provenance_kind` | VARCHAR | model read, model read + script, model read + model decision, model read + hand fix, hand fix, script, official source. |
@@ -745,7 +745,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `grade_id` | VARCHAR | <statute id>!grade:&lt;n&gt;. |
+| `grade_id` | VARCHAR | &lt;statute id&gt;!grade:&lt;n&gt;. |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `ladder_id` | VARCHAR | for a step: its ladder. |
 | `step` | INTEGER | for a step: its order in the ladder. |
@@ -780,7 +780,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `ladder_id` | VARCHAR | <statute id>!ladder:&lt;n&gt;. |
+| `ladder_id` | VARCHAR | &lt;statute id&gt;!ladder:&lt;n&gt;. |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `position` | INTEGER | order within its parent, from 1. |
 | `n_steps` | INTEGER | its steps (penalty_grades). |
@@ -802,7 +802,7 @@ See the table and field source registers for the recorded material and how it wa
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `limit_id` | VARCHAR | &lt;tier_id&gt;#limit:&lt;n&gt;. |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers). |
+| `tier_id` | VARCHAR | penalty tier id, &lt;statute id&gt;!tier:&lt;n&gt; (home: rules penalty_tiers). |
 | `is_authorization_restated` | BOOLEAN | true for an excludes row whose quote matches a quote the reach read gives the role authorization on the same tier ("except as authorized by this subchapter"): it only restates the permit or order the reach already carries; kept here, left out of the view penalty_limits (script). |
 | `read_date` | DATE | date of the read. |
 | `provenance_kind` | VARCHAR | model read, model read + script, model read + model decision, model read + hand fix, hand fix, script, official source. |
@@ -849,7 +849,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `offense_id` | VARCHAR | <statute id>!offense:&lt;n&gt;. |
+| `offense_id` | VARCHAR | &lt;statute id&gt;!offense:&lt;n&gt;. |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `position` | INTEGER | order within its parent, from 1. |
 | `n_tiers` | INTEGER | tiers of the offense. |
@@ -873,7 +873,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `enhancement_id` | VARCHAR | sentencing enhancement id, <statute id>!enhancement:&lt;n&gt; (home: rules penalty_enhancements). |
+| `enhancement_id` | VARCHAR | sentencing enhancement id, &lt;statute id&gt;!enhancement:&lt;n&gt; (home: rules penalty_enhancements). |
 | `tier_id` | VARCHAR | the tier raised; null for a scope row. |
 | `scope` | VARCHAR | a class of crimes not expanded ("all felony tiers"). |
 | `route` | VARCHAR | named (the enhancement names the section), reach (through the tiers that reach a named section), scope. |
@@ -895,7 +895,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `scope_id` | VARCHAR | scope decision id, <statute id>!scope:&lt;n&gt; (home: rules penalty_scopes). |
+| `scope_id` | VARCHAR | scope decision id, &lt;statute id&gt;!scope:&lt;n&gt; (home: rules penalty_scopes). |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `in_scope` | BOOLEAN | true: in the decided scope; false: named in the same words apart from the phrase, kept as the statute read resolved it. |
 | `provenance_kind` | VARCHAR | official source + script, script, model read + script, model read. |
@@ -914,7 +914,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `scope_id` | VARCHAR | <owner id>#scope:&lt;n&gt;. |
+| `scope_id` | VARCHAR | &lt;owner id&gt;#scope:&lt;n&gt;. |
 | `owner_id` | VARCHAR | the offense or section owning the targets. |
 | `statute_id` | VARCHAR | the section whose words carry the phrase. |
 | `target_ids` | VARCHAR[] | the penalty_targets rows the decision covers (an Act the read expanded into one row per section is one decision). |
@@ -996,7 +996,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `target_id` | VARCHAR | penalty target id, <statute id>!target:&lt;n&gt; (home: rules penalty_targets). |
+| `target_id` | VARCHAR | penalty target id, &lt;statute id&gt;!target:&lt;n&gt; (home: rules penalty_targets). |
 | `old_target_usc_node_id` | VARCHAR | the value the read gave. |
 | `new_target_usc_node_id` | VARCHAR | the value applied. |
 | `rule` | VARCHAR | Rule as recorded. |
@@ -1016,7 +1016,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `target_id` | VARCHAR | <owner id>#&lt;n&gt;. |
+| `target_id` | VARCHAR | &lt;owner id&gt;#&lt;n&gt;. |
 | `owner_level` | VARCHAR | offense or section; since also civil penalty or civil pointer (the civil read, folded in by us/build/civil_routing.py). |
 | `owner_id` | VARCHAR | the offense or section, or the civil penalty (&lt;statute&gt;!civil:&lt;n&gt;) or pointer (&lt;statute&gt;!civil_pointer:&lt;n&gt;). |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
@@ -1063,7 +1063,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `tier_id` | VARCHAR | the retired tier id (<statute id>!tier:&lt;n&gt;). |
+| `tier_id` | VARCHAR | the retired tier id (&lt;statute id&gt;!tier:&lt;n&gt;). |
 | `statute_id` | VARCHAR | its section. |
 | `now_id` | VARCHAR | the tier, enhancement or section id (null for none). |
 | `now_step` | INTEGER | for a step: its number in the tier. |
@@ -1091,7 +1091,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers). |
+| `tier_id` | VARCHAR | penalty tier id, &lt;statute id&gt;!tier:&lt;n&gt; (home: rules penalty_tiers). |
 | `rung_step` | INTEGER | Rung step, as recorded by the source. |
 | `fact_kind` | VARCHAR | Fact kind, as recorded by the source. |
 | `rule` | VARCHAR | Rule as recorded. |
@@ -1100,7 +1100,7 @@ See the table and field source registers for the recorded material and how it wa
 | `min_term` | VARCHAR | Min term, as recorded by the source. |
 | `offense_class` | VARCHAR | Offense class, as recorded by the source. |
 | `grade_level` | VARCHAR | Grade level, as recorded by the source. |
-| `grade_id` | VARCHAR | penalty grade id, <statute id>!grade:&lt;n&gt; (home: rules penalty_grades). |
+| `grade_id` | VARCHAR | penalty grade id, &lt;statute id&gt;!grade:&lt;n&gt; (home: rules penalty_grades). |
 | `quote` | VARCHAR | Quotation from the source. |
 | `deciding_fact` | VARCHAR | Deciding fact, as recorded for this relation. |
 | `fine` | VARCHAR | Fine, as recorded for this relation. |
@@ -1117,8 +1117,8 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers). |
-| `target_id` | VARCHAR | penalty target id, <statute id>!target:&lt;n&gt; (home: rules penalty_targets). |
+| `tier_id` | VARCHAR | penalty tier id, &lt;statute id&gt;!tier:&lt;n&gt; (home: rules penalty_tiers). |
+| `target_id` | VARCHAR | penalty target id, &lt;statute id&gt;!target:&lt;n&gt; (home: rules penalty_targets). |
 | `owner_level` | VARCHAR | offense or section: whether the target belongs to one offense of the tier or to the whole section. |
 | `owner_id` | VARCHAR | the offense (offense_id) or section (statute_id) that owns the target. |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
@@ -1165,7 +1165,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `tier_id` | VARCHAR | <statute id>!tier:&lt;n&gt; uses the section's reading order. For the 454 sections reread from longer excerpts, the penalty crosswalk keeps the number when the crime is the same and assigns new numbers above the highest one used. Numbers are never reused. The crosswalk is outside this release. |
+| `tier_id` | VARCHAR | &lt;statute id&gt;!tier:&lt;n&gt; uses the section's reading order. For the 454 sections reread from longer excerpts, the penalty crosswalk keeps the number when the crime is the same and assigns new numbers above the highest one used. Numbers are never reused. The crosswalk is outside this release. |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `position` | INTEGER | n. |
 | `offense_id` | VARCHAR | its offense. |
@@ -1387,12 +1387,12 @@ See the table and field source registers for the recorded material and how it wa
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
-| `target_id` | VARCHAR | penalty target id, <statute id>!target:&lt;n&gt; (home: rules penalty_targets). |
+| `target_id` | VARCHAR | penalty target id, &lt;statute id&gt;!target:&lt;n&gt; (home: rules penalty_targets). |
 | `owner_id` | VARCHAR | Owner id, as recorded by the source. |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `role` | VARCHAR | Role, as recorded by the source. |
 | `grant_statute_id` | VARCHAR | grant: United States Code section identifier, us:usc:&lt;title&gt;:&lt;section&gt;. |
-| `scope_id` | VARCHAR | scope decision id, <statute id>!scope:&lt;n&gt; (home: rules penalty_scopes). |
+| `scope_id` | VARCHAR | scope decision id, &lt;statute id&gt;!scope:&lt;n&gt; (home: rules penalty_scopes). |
 | `cfr_part_id` | VARCHAR | CFR part id, us:cfr:&lt;title&gt;:&lt;part&gt; (home: rules nodes). |
 | `precision_rank` | INTEGER | 1 (most exact) to 7: how exactly the CFR part's authority line cites the grant statute (an own note, a cite of the section, a parallel table, down to a chapter or "et seq." cite). |
 | `is_cite_within_grants` | BOOLEAN | see us/build/views.py. |
@@ -1459,7 +1459,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `rule_version_id` | VARCHAR | <section id>@&lt;valid_from_date&gt;. |
+| `rule_version_id` | VARCHAR | &lt;section id&gt;@<valid_from_date>. |
 | `valid_from_date` | DATE | first day in force. |
 | `valid_to_date` | DATE | last day in force. |
 | `is_valid_from_lower_bound` | BOOLEAN | true when the version may have started earlier. |
@@ -1584,7 +1584,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `definition_id` | VARCHAR | <statute id>!definition:&lt;n&gt;, n in the order the candidates were found and unique to this record. |
+| `definition_id` | VARCHAR | &lt;statute id&gt;!definition:&lt;n&gt;, n in the order the candidates were found and unique to this record. |
 | `statute_id` | VARCHAR | the defining section. |
 | `paragraph_id` | VARCHAR | the defining paragraph (the current tree's id). |
 | `term` | VARCHAR | Defined term. |
@@ -1683,7 +1683,7 @@ See the table and field source registers for the recorded material and how it wa
 | --- | --- | --- |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `paragraph_id` | VARCHAR | the unit of the section the note names, when it names one. |
-| `law_id` | VARCHAR | law id: us:pl:&lt;congress&gt;-&lt;number&gt; for a Public Law, us:act:&lt;date&gt;:<chapter or section> for an older session law (home: rules acts). |
+| `law_id` | VARCHAR | law id: us:pl:&lt;congress&gt;-&lt;number&gt; for a Public Law, us:act:&lt;date&gt;:&lt;chapter or section&gt; for an older session law (home: rules acts). |
 | `is_unit_unresolved` | BOOLEAN | flag: unit unresolved (true or false; NULL where unknown). |
 | `is_range` | BOOLEAN | flag: range (true or false; NULL where unknown). |
 | `law_section_printed` | VARCHAR | Section of the amending law as printed. |
@@ -1751,7 +1751,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Each row gives the reuse decision and restrictions for one source.
 
-The federal release contains 84 rows for this table.
+The federal release contains 85 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
