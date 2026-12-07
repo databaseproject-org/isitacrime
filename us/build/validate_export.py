@@ -122,6 +122,8 @@ def validate(root, work, metadata_dir=None):
                     'fr_documents': {'lookup_evidence', 'lookup_reason_evidence', 'split_documents_evidence',
                                      'lsa_issues', 'lsa_years'},
                     'place_rules': {'source_url_kind'},
+                    'place_rule_items': {'provenance_kind'},
+                    'place_rule_readings': {'provenance_kind'},
                 }
                 optional.update(additions.get(name,set()))
                 if name != 'designation_lists' and set(actual_columns) - optional != set(recorded) - optional:

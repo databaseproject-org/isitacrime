@@ -9,6 +9,9 @@ from us.build.provenance import effort_label, model_label
 EXPORT_SCRIPT = 'us/build/export_database.py'
 PROMPT_NOTE = 'prompt not available: the records used for this release did not include a copy.'
 DATABASES = ('federal_rules', 'federal_reference', 'federal_enforcement')
+BLM_WEB_CLASSIFIER = 'blm-web-orders-classifier-2026-12-06'
+BLM_WEB_SCRIPT = 'us/build/blm_web_order_classifier.py'
+BLM_WEB_CLASSIFICATION_TABLES = {'place_rule_items', 'place_rule_readings'}
 
 
 def quote(value):
@@ -67,6 +70,15 @@ def record_registries(connection, repo, sources, source_read_ids=None):
         for old, model, effort, date, items in connection.execute(
             f'SELECT read_id,model,effort,read_date,{item_count} FROM {db}.reads'
         ).fetchall():
+            if db == 'federal_reference' and old == BLM_WEB_CLASSIFIER:
+                digest, = connection.execute('SELECT prompt_sha256 FROM federal_reference.reads WHERE read_id = ?',
+                                             [old]).fetchone()
+                if digest != '418fb4b6d215f6cf238215ef8f4c4624c11c2be07a23c68ff907f3f2b61d58d3':
+                    raise ValueError('The Bureau of Land Management classifier does not match the recorded script')
+                source = sources_by_id['blm_web_orders']
+                load_rows[old] = (old, BLM_WEB_SCRIPT, source['publisher'], 'Bureau of Land Management web order classifications',
+                                  source['url'], date)
+                continue
             item = artifacts.get(sha256(old.encode()).hexdigest())
             if item:
                 read_id, folder, prompt, prompts, grades, builders, answers, guide_items = item
@@ -148,7 +160,8 @@ def publish(connection, db, public, lineage, records, export_date):
     for table,col,kind,load,read in c.execute(
         f'SELECT table_name,column_name,provenance_kind,load_id,read_id FROM {db}.column_sources').fetchall():
         old_cs[table,col].add((kind,load,read))
-    wanted_reads = {read_ids[row[0]] for row in c.execute(f'SELECT read_id FROM {db}.reads').fetchall()}
+    wanted_reads = {read_ids[row[0]] for row in c.execute(f'SELECT read_id FROM {db}.reads').fetchall()
+                    if db != 'federal_reference' or row[0] != BLM_WEB_CLASSIFIER}
     wanted_loads = set()
     export_id = f'{db.removeprefix("federal_")}-release-export-{export_date}'
     load_rows = dict(load_rows, **{export_id:(export_id, EXPORT_SCRIPT, None, None, None, None)})
@@ -163,6 +176,10 @@ def publish(connection, db, public, lineage, records, export_date):
                 f'SELECT DISTINCT {quote(col)} FROM {public}.{quote(table)} WHERE {quote(col)} IS NOT NULL'
             ).fetchall())
         kind, old_load, old_read = known or ('script',None,None)
+        web_classification = (db == 'federal_reference' and table in BLM_WEB_CLASSIFICATION_TABLES
+                              and BLM_WEB_CLASSIFIER in wanted_loads)
+        if web_classification:
+            kind = 'model read + script'
         load, read = uniform_loads.get(table) or load_ids.get(old_load), read_ids.get(old_read)
         if not load and not read and not per_row_keys:
             load = export_id
@@ -179,6 +196,10 @@ def publish(connection, db, public, lineage, records, export_date):
             traces = {(k,load_ids.get(l),read_ids.get(r)) for k,l,r in old}
             if not traces:
                 traces = {(kind,load,read)}
+            if web_classification and col != 'read_id':
+                traces.add(('script', BLM_WEB_CLASSIFIER, None))
+                if col in {'load_id', 'provenance_kind'}:
+                    traces = {('script', BLM_WEB_CLASSIFIER, None)}
             for k,l,r in sorted(traces, key=lambda row: tuple(part or '' for part in row)):
                 if l:
                     wanted_loads.add(l)

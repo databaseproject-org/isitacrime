@@ -3,7 +3,7 @@
 from collections import defaultdict
 import re
 
-from us.build.release_lineage import public_load_id, quote
+from us.build.release_lineage import BLM_WEB_CLASSIFIER, public_load_id, quote
 from us.build.source_load_catalog import identify_loaders
 
 ENFORCEMENT_SOURCES = {
@@ -123,8 +123,12 @@ def add_lineage(c,db,repo,source_policies):
                 precise_scripts=precise_scripts or [p for name in sorted(set(prec)) for p in scripts[name]]
                 default_dependencies=[k for k in ('usc-tree-2026-11-24','cfr-tree-2026-11-12') if k!=lid]
         elif db=='federal_reference':
-            main_input=REFERENCE_INPUTS.get(prefix)
-            if not main_input:
+            if lid == BLM_WEB_CLASSIFIER:
+                actual_source_ids = ['blm_web_orders']
+                precise_scripts = [repo_script]
+            else:
+                main_input=REFERENCE_INPUTS.get(prefix)
+            if not main_input and not actual_source_ids:
                 default_dependencies=['agency-lists-2026-12-03','places-loader-2026-12-03','place-lists-2026-12-03']
         else:
             category=prefix.split('-')[0]

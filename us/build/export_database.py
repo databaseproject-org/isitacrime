@@ -20,7 +20,9 @@ from us.build.release_opinions import (
 from us.build.register_locator_evidence import register_locator_columns
 from us.build.release_source_notes import install_source_notes, method_definition_source, source_note_projection
 from us.build.reviewed_enforcement_text import compile_read_review, prepare_read_review, reviewed_projection
-from us.build.release_lineage import install_id_macros, record_registries, publish
+from us.build.release_lineage import (
+ BLM_WEB_CLASSIFIER, BLM_WEB_CLASSIFICATION_TABLES, install_id_macros, record_registries, publish,
+)
 from us.build.release_fields import FRA_REPORT_URLS, install_text_functions, transform
 from us.build.privacy import (
  COLUMN_NAMES, FR_DOCKET, PRINTED_LOCATORS, WITHHELD, contact_only_places,
@@ -175,6 +177,49 @@ def confirm_disk(inputs, output_parent):
 
 RELEASE_BUILDER = 'us/build/export_database.py'
 ARCHIVE_COLLECTIONS = {'fmcsa_closed_cases', 'phmsa_hazmat_penalty'}
+FERC_PART_CITE = r'(?i)\bC\.?F\.?R\.?\s+parts?\b'
+NUMBERED_PART_CITE = r'(?i)[0-9]{1,2}\s+C\.?F\.?R\.?\s+part\s+[0-9]+[a-z]*'
+
+
+def check_ferc_part_citations(connection, catalog):
+ relations = {}
+ for table, column, data_type in connection.execute("""
+     SELECT table_name, column_name, data_type
+     FROM information_schema.columns
+     WHERE table_catalog = ? AND table_schema = 'main'
+     ORDER BY table_name, ordinal_position
+ """, [catalog]).fetchall():
+  relations.setdefault(table, {})[column] = data_type
+ public = q(catalog)
+ charge_ids = [row[0] for row in connection.execute(
+     f"SELECT charge_id FROM {public}.charges WHERE source_id = 'ferc'"
+ ).fetchall()]
+ charge_scope = 'FALSE'
+ if charge_ids:
+  ids = ', '.join(str(charge_id) for charge_id in charge_ids)
+  charge_scope = f'charge_id BETWEEN {min(charge_ids)} AND {max(charge_ids)} AND charge_id IN ({ids})'
+ for table, columns in relations.items():
+  if not any('VARCHAR' in data_type for data_type in columns.values()):
+   continue
+  if table.startswith('ferc_'):
+   scope = 'TRUE'
+  elif 'source_id' in columns:
+   scope = "source_id = 'ferc'"
+  elif 'action_id' in columns:
+   scope = "starts_with(action_id, 'ferc:')"
+  elif 'charge_id' in columns:
+   scope = charge_scope
+  else:
+   continue
+  if connection.execute(f"""
+      WITH commission_rows AS MATERIALIZED (
+       SELECT record AS fields FROM {public}.{q(table)} AS record WHERE {scope}
+      )
+      SELECT EXISTS (SELECT 1 FROM commission_rows WHERE regexp_matches(
+       regexp_replace(CAST(fields AS VARCHAR), ?, '', 'g'), ?
+      ))
+  """, [FERC_PART_CITE + r'\s+[0-9]+', FERC_PART_CITE]).fetchone()[0]:
+   raise ValueError(f'{table}: a Federal Energy Regulatory Commission part citation lacks its number.')
 
 
 def archive_collection_url(origin, urls):
@@ -526,9 +571,8 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
      ) ELSE {q(col)} END"""
     elif db=='federal_rules' and col=='reach_basis':
      expr=f'(SELECT public_text FROM prepared_reach_bases WHERE original_digest=sha256({qualified}.{q(col)}))'
-    elif table=='ferc_procedure_cites' and col=='cite_text':
-     part_cite = r'(?i)[0-9]{1,2} CFR Part [0-9]+[a-z]*'
-     expr=f"CASE WHEN regexp_full_match(trim({q(col)}), {lit(part_cite)}) THEN trim({q(col)}) ELSE legal_locator({q(col)}) END"
+    elif table in {'ferc_cite_bases', 'ferc_procedure_cites'} and col=='cite_text':
+     expr=f"CASE WHEN regexp_full_match(trim({q(col)}), {lit(NUMBERED_PART_CITE)}) THEN trim({q(col)}) ELSE legal_locator({q(col)}) END"
     elif restore.get(col) == 'docket':
      predicate=locator_predicate('entry' if types[col]=='VARCHAR[]' else q(col))
      expr=f'list_filter({q(col)}, lambda entry: {predicate})' if types[col]=='VARCHAR[]' else f'CASE WHEN {predicate} THEN {q(col)} END'
@@ -610,6 +654,12 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
    if table=='place_rules':
     url=next(expr.rsplit(' AS ',1)[0] for expr in expressions if expr.endswith(' AS "source_url"'))
     expressions.append(f"CASE WHEN regexp_matches(({url}),'^https?://[^/]+/?$') THEN 'Collection' WHEN ({url}) IS NOT NULL THEN 'Source page' END AS source_url_kind")
+   if db=='federal_reference' and table in BLM_WEB_CLASSIFICATION_TABLES:
+    is_web_classification = f'read_id = {lit(BLM_WEB_CLASSIFIER)}'
+    expressions.extend([
+     f'CASE WHEN {is_web_classification} THEN {lit(BLM_WEB_CLASSIFIER)} END AS load_id',
+     f"CASE WHEN {is_web_classification} THEN 'script' WHEN read_id IS NOT NULL THEN 'model read' END AS provenance_kind",
+    ])
    older=older_finding_projection(table)
    if older:
     expressions.append(older.replace('finding.',qualified+'.')+' AS is_unverified')
@@ -621,11 +671,6 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
    query=f'SELECT {", ".join(expressions)} FROM {source}'+(' WHERE '+' AND '.join(where) if where else '')
    relation=f'{public}.{q(table)}'
    c.execute(f'CREATE TABLE {relation} AS {query}')
-   if table=='ferc_procedure_cites' and c.execute(rf'''
-       SELECT EXISTS (SELECT 1 FROM {relation}
-       WHERE regexp_matches(cite_text, '(?i)\bC\.?F\.?R\.?\s+Part\s*([;,.]|$)'))
-   ''').fetchone()[0]:
-    raise ValueError('A Federal Energy Regulatory Commission part citation lacks its number.')
    n=c.execute(f'SELECT count(*) FROM {relation}').fetchone()[0]
    total=c.execute(f'SELECT count(*) FROM {qualified}').fetchone()[0]
    schema=[{'name':r[0],'type':r[1]} for r in c.execute(f'DESCRIBE {relation}').fetchall()]
@@ -662,6 +707,8 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
    release_tables.append({'table':'designation_lists', 'rows':c.execute(f'SELECT count(*) FROM {public}.designation_lists').fetchone()[0],
                           'source_column_names': {}, 'schema':[{'name':r[0],'type':r[1]} for r in c.execute(f'DESCRIBE {public}.designation_lists').fetchall()]})
   metadata[db]=database_metadata(c,db,public,HERE/'source_policy.json',release_tables,lineage)
+  if db=='federal_enforcement':
+   check_ferc_part_citations(c, alias)
   c.execute(f'CHECKPOINT {q(alias)}')
   c.execute(f'DETACH {q(alias)}')
 
