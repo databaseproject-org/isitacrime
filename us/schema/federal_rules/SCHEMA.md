@@ -1188,7 +1188,7 @@ See the table and field source registers for the recorded material and how it wa
 
 one row per place rule and the CFR section it rests on.
 
-The release contains 81,857 of 82,792 source rows.
+The release contains 82,078 of 82,995 source rows.
 
 Record keys: place_rule_id, cfr_section_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 

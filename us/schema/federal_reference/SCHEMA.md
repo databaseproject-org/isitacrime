@@ -40,7 +40,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for activity matches.
 
-The release contains 65,562 of 66,441 source rows.
+The release contains 65,675 of 66,565 source rows.
 
 Record keys: place_rule_id, restriction_type_id, activity_id, read_id, load_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -303,7 +303,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for place rule places.
 
-The release contains 86,379 of 87,343 source rows.
+The release contains 86,580 of 87,555 source rows.
 
 Record keys: place_rule_id, place_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -321,7 +321,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for place rule readings.
 
-The release contains 70,785 of 71,638 source rows.
+The release contains 70,971 of 71,836 source rows.
 
 Record keys: place_rule_id, read_cfr_section_id, read_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -389,7 +389,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for place rules.
 
-The release contains 75,175 of 76,099 source rows.
+The release contains 75,361 of 76,297 source rows.
 
 Record keys: place_rule_id, source_id, issuing_agency_id, cfr_section_id, read_id, load_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
