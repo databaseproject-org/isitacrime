@@ -226,7 +226,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per field and recorded source.
 
-The federal release contains 481 rows for this table.
+The federal release contains 482 rows for this table.
 
 Record keys: table_name, column_name. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -350,6 +350,7 @@ See the table and field source registers for the recorded material and how it wa
 | `repeats_cfr_entry` | VARCHAR | Repeats cfr entry, as recorded for this relation. |
 | `load_id` | VARCHAR | Source record for the rule-based classification of BLM web orders. |
 | `provenance_kind` | VARCHAR | How the passage was classified. |
+| `matched_cfr_section` | VARCHAR | Exact CFR citation used to classify the BLM web passage, including any subsection. |
 
 ## place_rule_type_methods
 

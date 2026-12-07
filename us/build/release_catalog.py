@@ -187,11 +187,12 @@ def add_lineage(c,db,repo,source_policies):
     if notes:
         c.executemany('UPDATE column_sources SET note=? WHERE table_name=? AND column_name=?',notes)
     c.execute("""
-        UPDATE column_sources AS cs SET note=CASE WHEN t.read_id IS NOT NULL
+        UPDATE column_sources AS cs SET note=CASE WHEN cs.load_id = ? THEN 'See the rule-based method.'
+          WHEN t.read_id IS NOT NULL
           THEN 'See the model read record.' WHEN t.load_id IS NOT NULL THEN 'See the source load record.'
           ELSE 'See the source recorded for each row.' END
         FROM table_sources t WHERE cs.table_name=t.table_name AND cs.note IS NULL
-    """)
+    """, [BLM_WEB_CLASSIFIER])
     for table in ('load_inputs',):
         load=c.execute("SELECT load_id FROM loads WHERE load_id LIKE '%release-export%'").fetchone()[0]
         c.execute('INSERT INTO table_sources VALUES (?,?,?,?,?,?)',

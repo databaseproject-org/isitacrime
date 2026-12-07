@@ -177,8 +177,16 @@ def confirm_disk(inputs, output_parent):
 
 RELEASE_BUILDER = 'us/build/export_database.py'
 ARCHIVE_COLLECTIONS = {'fmcsa_closed_cases', 'phmsa_hazmat_penalty'}
-FERC_PART_CITE = r'(?i)\bC\.?F\.?R\.?\s+parts?\b'
-NUMBERED_PART_CITE = r'(?i)[0-9]{1,2}\s+C\.?F\.?R\.?\s+part\s+[0-9]+[a-z]*'
+FERC_PART_CITE = r'(?i)\bCFR parts?\b'
+NUMBERED_PART_CITE = r'(?i)[0-9]{1,2} CFR parts? [0-9]+[a-z]*'
+UNICODE_SPACES = r'[\s\p{Z}\x{0085}\x{000B}\x{001C}-\x{001F}]+'
+CFR_ABBREVIATION = r'(?i)\bC\.? *F\.? *R\.? '
+MATCHED_CFR_SECTION = r'[0-9]{1,2} CFR [0-9]+\.[0-9]+(?:-[0-9]+)?(?:\([a-z0-9]+\))*'
+
+
+def normalized_citations(expression):
+ spaces = f"regexp_replace({expression}, {lit(UNICODE_SPACES)}, ' ', 'g')"
+ return f"regexp_replace({spaces}, {lit(CFR_ABBREVIATION)}, 'CFR ', 'g')"
 
 
 def check_ferc_part_citations(connection, catalog):
@@ -216,9 +224,9 @@ def check_ferc_part_citations(connection, catalog):
        SELECT record AS fields FROM {public}.{q(table)} AS record WHERE {scope}
       )
       SELECT EXISTS (SELECT 1 FROM commission_rows WHERE regexp_matches(
-       regexp_replace(CAST(fields AS VARCHAR), ?, '', 'g'), ?
+       regexp_replace({normalized_citations('CAST(fields AS VARCHAR)')}, ?, ' ', 'g'), ?
       ))
-  """, [FERC_PART_CITE + r'\s+[0-9]+', FERC_PART_CITE]).fetchone()[0]:
+  """, [FERC_PART_CITE + r' [0-9]+', FERC_PART_CITE]).fetchone()[0]:
    raise ValueError(f'{table}: a Federal Energy Regulatory Commission part citation lacks its number.')
 
 
@@ -298,7 +306,7 @@ def package(raw):
  raw.unlink()
 
 
-def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None):
+def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None,previous_enforcement=None):
  if duckdb.__version__ != '1.5.6':
   raise RuntimeError('The release export requires DuckDB 1.5.6')
  root=root.resolve(); scratch=root/'scratch';scratch.mkdir(parents=True,exist_ok=True)
@@ -322,6 +330,10 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
  replacements={}
  install_record_identifiers(c, inputs/'record_identifiers.tsv')
  if only in (None,'federal_enforcement'):
+  if previous_enforcement is not None:
+   if not previous_enforcement.is_file():
+    raise ValueError('Supply the previous enforcement DuckDB file.')
+   c.execute(f'ATTACH {lit(str(previous_enforcement.resolve()))} AS previous_enforcement (READ_ONLY)')
   install_opinion_functions(c, read_caption_spans(inputs/'opinion_caption_name_spans.tsv'),
                             read_verbatim_captions(inputs/'caption-no-private-party.tsv'))
   install_source_notes(c,sources)
@@ -572,7 +584,8 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
     elif db=='federal_rules' and col=='reach_basis':
      expr=f'(SELECT public_text FROM prepared_reach_bases WHERE original_digest=sha256({qualified}.{q(col)}))'
     elif table in {'ferc_cite_bases', 'ferc_procedure_cites'} and col=='cite_text':
-     expr=f"CASE WHEN regexp_full_match(trim({q(col)}), {lit(NUMBERED_PART_CITE)}) THEN trim({q(col)}) ELSE legal_locator({q(col)}) END"
+     normalized = normalized_citations(q(col))
+     expr=f"CASE WHEN regexp_full_match(trim({normalized}), {lit(NUMBERED_PART_CITE)}) THEN trim({q(col)}) ELSE legal_locator({q(col)}) END"
     elif restore.get(col) == 'docket':
      predicate=locator_predicate('entry' if types[col]=='VARCHAR[]' else q(col))
      expr=f'list_filter({q(col)}, lambda entry: {predicate})' if types[col]=='VARCHAR[]' else f'CASE WHEN {predicate} THEN {q(col)} END'
@@ -661,6 +674,13 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
      f'CASE WHEN {is_web_classification} THEN {lit(BLM_WEB_CLASSIFIER)} END AS load_id',
      f"CASE WHEN {is_web_classification} THEN 'script' WHEN read_id IS NOT NULL THEN 'model read' END AS provenance_kind",
     ])
+    if table == 'place_rule_readings':
+     matched = ("(SELECT json_extract_string(p.details, '$.matched_cfr_section') "
+                f"FROM federal_reference.place_rules p WHERE p.place_rule_id={qualified}.place_rule_id "
+                "AND p.source_id='blm_web_orders')")
+     citation_list = MATCHED_CFR_SECTION + f'(?:; {MATCHED_CFR_SECTION})*'
+     expressions.append(f"CASE WHEN {is_web_classification} AND regexp_full_match({matched}, "
+                        f"{lit(citation_list)} ) THEN {matched} END AS matched_cfr_section")
    older=older_finding_projection(table)
    if older:
     expressions.append(older.replace('finding.',qualified+'.')+' AS is_unverified')
@@ -687,7 +707,8 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
    print(db,table,n,flush=True)
   if db=='federal_enforcement':
    c.execute(f'USE {public}')
-   share_action_keys(c)
+   previous_actions = 'previous_enforcement.agency_action_records' if previous_enforcement is not None else None
+   share_action_keys(c, previous_actions)
    for item in release_tables:
     if item['table']=='agency_actions':
      item['schema']=[{'name':r[0],'type':r[1]} for r in c.execute('DESCRIBE agency_actions').fetchall()]
@@ -730,7 +751,7 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
   (metadata_dir/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
   (metadata_dir/'metadata_tables.json').write_text(json.dumps(metadata,indent=2)+'\n')
 
-def run(inputs, out, root, metadata_dir=None, public_reach_bases=None):
+def run(inputs, out, root, metadata_dir=None, public_reach_bases=None, previous_enforcement=None):
 
  out = out.resolve()
  if out == inputs or out in inputs.parents or inputs in out.parents or out == root:
@@ -746,7 +767,8 @@ def run(inputs, out, root, metadata_dir=None, public_reach_bases=None):
  print(f'Disk check: {free:,} bytes free, {needed:,} required including reserve',flush=True)
  with TemporaryDirectory(prefix='.export-', dir=out.parent) as work:
   stage = Path(work) / 'data'
-  project(inputs, stage, root, metadata_dir, public_reach_bases=public_reach_bases)
+  project(inputs, stage, root, metadata_dir, public_reach_bases=public_reach_bases,
+          previous_enforcement=previous_enforcement)
   prior = Path(work) / 'previous'
   if out.exists():
    out.rename(prior)
@@ -763,10 +785,12 @@ if __name__=='__main__':
  parser.add_argument('--out',type=Path,default=Path('downloads'))
  parser.add_argument('--metadata-dir',type=Path)
  parser.add_argument('--public-reach-bases',type=Path,required=True)
+ parser.add_argument('--previous-enforcement',type=Path,help='previous public enforcement DuckDB file')
  args=parser.parse_args()
  if not os.environ.get('RC_ROOT'):
   parser.error('Set RC_ROOT to an isolated working folder')
  try:
-  run(args.inputs.resolve(),args.out,Path(os.environ['RC_ROOT']),args.metadata_dir,args.public_reach_bases)
+  run(args.inputs.resolve(),args.out,Path(os.environ['RC_ROOT']),args.metadata_dir,args.public_reach_bases,
+      args.previous_enforcement)
  except InsufficientDisk as error:
   parser.exit(3,f'{error}\n')

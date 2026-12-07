@@ -123,7 +123,7 @@ def validate(root, work, metadata_dir=None):
                                      'lsa_issues', 'lsa_years'},
                     'place_rules': {'source_url_kind'},
                     'place_rule_items': {'provenance_kind'},
-                    'place_rule_readings': {'provenance_kind'},
+                    'place_rule_readings': {'provenance_kind', 'matched_cfr_section'},
                 }
                 optional.update(additions.get(name,set()))
                 if name != 'designation_lists' and set(actual_columns) - optional != set(recorded) - optional:

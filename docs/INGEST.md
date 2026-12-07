@@ -27,6 +27,8 @@ make standards-check DOWNLOADS=/path/to/downloads
 
 Install `zstd` for compression and decompression. Building the downloads needs room for fresh database files and at least 8 GB of free space beyond the build estimate.
 
+To keep the previous release’s enforcement action numbers, set `PREVIOUS_ENFORCEMENT` to the path of its unpacked enforcement database.
+
 Follow the [campfire walkthrough](campfire.md) to check and query the release. See [record identifiers and joins](SCHEMA.md) and [source terms](SOURCES.md).
 
 ## Rebuilding from original sources

@@ -198,7 +198,7 @@ def publish(connection, db, public, lineage, records, export_date):
                 traces = {(kind,load,read)}
             if web_classification and col != 'read_id':
                 traces.add(('script', BLM_WEB_CLASSIFIER, None))
-                if col in {'load_id', 'provenance_kind'}:
+                if col in {'load_id', 'provenance_kind', 'matched_cfr_section'}:
                     traces = {('script', BLM_WEB_CLASSIFIER, None)}
             for k,l,r in sorted(traces, key=lambda row: tuple(part or '' for part in row)):
                 if l:

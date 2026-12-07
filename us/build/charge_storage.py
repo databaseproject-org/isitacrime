@@ -11,7 +11,7 @@ def charge_links(connection):
     ''').fetchone()
 
 
-def share_action_keys(connection):
+def share_action_keys(connection, previous_actions=None):
     columns = [row[0] for row in connection.execute('DESCRIBE charges').fetchall()]
     before = charge_links(connection)
     action_columns = [row[0] for row in connection.execute('DESCRIBE agency_actions').fetchall()]
@@ -19,7 +19,30 @@ def share_action_keys(connection):
     connection.execute('BEGIN')
     try:
         connection.execute('ALTER TABLE agency_actions ADD COLUMN action_number INTEGER')
-        connection.execute('UPDATE agency_actions SET action_number=CAST(rowid+1 AS INTEGER)')
+        if previous_actions is None:
+            connection.execute('UPDATE agency_actions SET action_number=CAST(rowid+1 AS INTEGER)')
+        else:
+            rows, ids, numbers, minimum, maximum = connection.execute(f'''
+                SELECT count(*), count(DISTINCT action_id), count(DISTINCT action_number),
+                       min(action_number), coalesce(max(action_number), 0)
+                FROM {previous_actions}
+            ''').fetchone()
+            if rows != ids or rows != numbers or (rows and minimum <= 0):
+                raise ValueError('The previous enforcement download has invalid action numbers.')
+            connection.execute(f'''
+                UPDATE agency_actions AS current
+                SET action_number = previous.action_number
+                FROM {previous_actions} AS previous
+                WHERE current.action_id = previous.action_id
+            ''')
+            connection.execute('''
+                WITH new_actions AS (
+                    SELECT action_id, ? + row_number() OVER (ORDER BY action_id) AS action_number
+                    FROM agency_actions WHERE action_number IS NULL
+                )
+                UPDATE agency_actions AS current SET action_number = new_actions.action_number
+                FROM new_actions WHERE current.action_id = new_actions.action_id
+            ''', [maximum])
         connection.execute('''
             CREATE TABLE charge_records AS
             SELECT c.* EXCLUDE (action_id), a.action_number, c.action_id

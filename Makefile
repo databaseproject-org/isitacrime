@@ -23,7 +23,7 @@ test-unit:
 test-quick: guard test-unit
 export:
 	@test -n "$(INPUTS)" -a -n "$(REACH_EVIDENCE)" || (echo 'Set INPUTS to the snapshot folder and REACH_EVIDENCE to the approved evidence file'; exit 2)
-	$(PYTHON) -m us.build.export_database --inputs "$(INPUTS)" --out "$(OUT)" --public-reach-bases "$(REACH_EVIDENCE)" $(if $(METADATA),--metadata-dir "$(METADATA)",)
+	$(PYTHON) -m us.build.export_database --inputs "$(INPUTS)" --out "$(OUT)" --public-reach-bases "$(REACH_EVIDENCE)" $(if $(METADATA),--metadata-dir "$(METADATA)",) $(if $(PREVIOUS_ENFORCEMENT),--previous-enforcement "$(PREVIOUS_ENFORCEMENT)",)
 validate-export:
 	$(PYTHON) -m us.build.validate_export --export "$(DOWNLOADS)" $(if $(METADATA),--metadata-dir "$(METADATA)",)
 source-standards:
