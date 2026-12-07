@@ -51,3 +51,40 @@ def category_expression(source,raw):
             f"ELSE coalesce(CASE lower(trim({raw})) {metrics} END,"
             f"CASE {source} {choices} ELSE 'Agency action' END) END")
 
+
+
+
+def tiered_actions_query(connection):
+    outcomes = connection.execute("""
+        SELECT DISTINCT public_action_id(action_id), enforcement_tier
+        FROM federal_enforcement.tiered_agency_actions
+        WHERE source_id IN ('ferc', 'ftc')
+          AND enforcement_tier IN ('reversed_decision', 'no_sanction_imposed')
+        ORDER BY 1, 2
+    """).fetchall()
+    outcome_rows = "SELECT NULL::VARCHAR AS action_id, NULL::VARCHAR AS outcome_tier WHERE false"
+    if outcomes:
+        if len({action_id for action_id, _ in outcomes}) != len(outcomes):
+            raise ValueError('An action has conflicting enforcement tiers.')
+        values = ', '.join(f'({lit(action_id)}, {lit(tier)})' for action_id, tier in outcomes)
+        outcome_rows = f'SELECT * FROM (VALUES {values}) AS outcomes(action_id, outcome_tier)'
+    return f"""
+        WITH reviewed_outcomes AS ({outcome_rows})
+        SELECT a.* EXCLUDE (respondent_org),
+               coalesce(o.outcome_tier, CASE WHEN coalesce(a.penalty_assessed_usd, 0) > 0
+                 OR coalesce(a.penalty_paid_usd, 0) > 0
+                 OR (r.penalty_test LIKE '%penalty_proposed%' AND coalesce(a.penalty_proposed_usd, 0) > 0)
+                 THEN r.enforcement_tier_with_penalty ELSE r.enforcement_tier END) AS enforcement_tier,
+               CASE WHEN o.outcome_tier IS NOT NULL THEN 'R8' ELSE r.tier_rule END AS enforcement_tier_rule,
+               r.instrument_key,
+               CASE a.is_respondent_individual WHEN true THEN 'individual' WHEN false THEN 'organization'
+                 ELSE 'unknown' END AS respondent_type,
+               CASE WHEN a.source_id = 'fns_fad' THEN coalesce(s.decision_status, 'unresolved') END AS decision_status,
+               s.is_resulting_action_unspecified
+        FROM agency_actions a
+        LEFT JOIN snap_decision_outcomes s ON a.source_id = 'fns_fad' AND s.action_id = a.action_id
+        LEFT JOIN reviewed_outcomes o ON o.action_id = a.action_id
+        LEFT JOIN enforcement_tier_rules r ON r.record_table = 'agency_actions' AND r.source_id = a.source_id
+          AND r.dataset = a.dataset AND r.enforcement_classification_id = a.enforcement_classification_id
+          AND (a.source_id IS DISTINCT FROM 'fns_fad' OR r.record_stage = coalesce(s.decision_status, 'unresolved'))
+    """

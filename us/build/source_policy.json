@@ -72,6 +72,28 @@
     "released_actions_without_pointer": 0
   },
   {
+    "source_id": "blm_web_orders",
+    "publisher": "Bureau of Land Management",
+    "url": "https://www.blm.gov/public-room",
+    "reuse_status": "public_may_republish",
+    "use_restriction_kind": "none_found",
+    "use_restriction_text": "Structured facts from a U.S. government source. Source documents and third-party text are withheld.",
+    "use_restriction_cite": "https://www.govinfo.gov/about/policies",
+    "use_restriction_barred_uses": [],
+    "terms_checked_date": "2026-12-03",
+    "data_date": "2026-12-06",
+    "period_first_date": null,
+    "period_last_date": null,
+    "assessment_basis": "Publisher identified in the recorded collection documentation; structured government facts assessed under the government-work policy. This is not clearance for third-party text.",
+    "terms_url": "https://www.govinfo.gov/about/policies",
+    "terms_read_date": "2026-12-03",
+    "pointer_kind": "official publication or agency reference page",
+    "terms_evidence_kind": "terms page read; publisher from collection records",
+    "terms_reviewed_date": "2026-12-03",
+    "release_rows_by_table": {},
+    "released_actions_without_pointer": 0
+  },
+  {
     "source_id": "caselaw",
     "publisher": "Free Law Project",
     "url": "https://www.courtlistener.com/api/",
@@ -928,7 +950,7 @@
     "release_rows_by_table": {
       "agency_actions": 3101,
       "action_datasets": 1,
-      "enforcement_tier_rules": 6,
+      "enforcement_tier_rules": 24,
       "source_summaries": 1,
       "snap_decision_outcomes": 3101,
       "snap_case_type_provisions": 14

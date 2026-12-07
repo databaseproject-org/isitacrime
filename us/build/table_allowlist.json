@@ -4714,7 +4714,9 @@
         "action_id",
         "outcome_raw_values",
         "outcome",
-        "has_conflicting_outcome"
+        "has_conflicting_outcome",
+        "decision_status",
+        "is_resulting_action_unspecified"
       ]
     },
     "snap_case_type_provisions": {
@@ -4820,7 +4822,9 @@
         "enforcement_tier",
         "enforcement_tier_rule",
         "instrument_key",
-        "respondent_type"
+        "respondent_type",
+        "decision_status",
+        "is_resulting_action_unspecified"
       ],
       "source_type": "VIEW",
       "restore": {

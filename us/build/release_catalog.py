@@ -134,7 +134,7 @@ def add_lineage(c,db,repo,source_policies):
                 if category in {'opinion','opinions','dropped'}:
                     actual_source_ids=['caselaw','caselaw2','caselaw_key','courtlistener_bulk']
             if prefix in {'charges','agency-actions','sources','source-coverage-years','enforcement-benchmarks'}:
-                actual_source_ids=list(actual_sources)
+                actual_source_ids=[sid for sid in actual_sources if sid != 'blm_web_orders']
             if not actual_source_ids or prefix in {'action-case-links','charge-paragraphs','charge-wrapper-objects','case-relevances','case-relevance-reasons','document-agencies','statute-caseloads','opinion-links','opinion-links-dropped','event-group-members','enforcement-tier-rules'}:
                 default_dependencies=['agency-actions-2026-12-03','charges-2026-12-03','documents-2026-12-03']
         urls=[]

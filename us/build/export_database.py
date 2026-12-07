@@ -10,7 +10,7 @@ from us.build.older_findings import prepare_incorporation_evidence, projection a
 from us.build.designation_summary import build_designation_lists
 from us.build.release_catalog import add_lineage
 from us.build.charge_storage import share_action_keys
-from us.build.enforcement_release import COURT_LOCATOR, DASHED_LOCATOR, NEUTRAL_ACTION_NUMBERS, category_expression
+from us.build.enforcement_release import COURT_LOCATOR, DASHED_LOCATOR, NEUTRAL_ACTION_NUMBERS, category_expression, tiered_actions_query
 from us.build.release_identifiers import identifier_projection, install_record_identifiers, source_record_locator
 from us.build.release_letter_locators import install_letter_locators
 from us.build.release_opinions import (
@@ -118,7 +118,7 @@ def source_scope(c,db,table,cols,where,allowed):
  if db=='federal_rules':ids=['uscode','ecfr','govinfo','fedreg']
  elif db=='federal_reference':ids=['agency_reference','designations','nps_compendia','fws_pages','fs_orders','ecfr','fedreg']
  else:
-  ids=[x for x in allowed if x not in ['uscode','ecfr','govinfo','fedreg','agency_reference','designations','nps_compendia','fws_pages','fs_orders','cfr_place']]
+  ids=[x for x in allowed if x not in ['uscode','ecfr','govinfo','fedreg','agency_reference','designations','nps_compendia','fws_pages','fs_orders','cfr_place','blm_web_orders']]
   specific=[x for x in ids if table.startswith(x.split('_')[0]+'_')]
   if specific:ids=specific
  return ids,'Candidate publishers for this subject only; table and record attribution are not established'
@@ -336,6 +336,8 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
                                     'federal_reference.place_rule_items', 'contact_entries')
  c.execute(f"CREATE TEMP VIEW allowed_places AS SELECT place_rule_id FROM federal_reference.place_rules WHERE source_id IN {ins} AND ((source_id='feeds' AND {feed_test}) OR (source_id<>'feeds' AND regexp_matches(coalesce(source_url,''),'^https?://[^/]+\\.(gov|mil)(/|$)'))) AND NOT regexp_matches(lower(coalesce(source_url,'')),'municode|civicplus') AND place_rule_id NOT IN ({contact_only})")
  public_views=json.loads((HERE/'enforcement_views.json').read_text())
+ if only in (None,'federal_enforcement'):
+  public_views={'tiered_agency_actions': tiered_actions_query(c), **public_views}
  manifest=[]
  metadata={}
  for db,tables in policy.items():
@@ -524,6 +526,9 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
      ) ELSE {q(col)} END"""
     elif db=='federal_rules' and col=='reach_basis':
      expr=f'(SELECT public_text FROM prepared_reach_bases WHERE original_digest=sha256({qualified}.{q(col)}))'
+    elif table=='ferc_procedure_cites' and col=='cite_text':
+     part_cite = r'(?i)[0-9]{1,2} CFR Part [0-9]+[a-z]*'
+     expr=f"CASE WHEN regexp_full_match(trim({q(col)}), {lit(part_cite)}) THEN trim({q(col)}) ELSE legal_locator({q(col)}) END"
     elif restore.get(col) == 'docket':
      predicate=locator_predicate('entry' if types[col]=='VARCHAR[]' else q(col))
      expr=f'list_filter({q(col)}, lambda entry: {predicate})' if types[col]=='VARCHAR[]' else f'CASE WHEN {predicate} THEN {q(col)} END'
@@ -616,6 +621,11 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
    query=f'SELECT {", ".join(expressions)} FROM {source}'+(' WHERE '+' AND '.join(where) if where else '')
    relation=f'{public}.{q(table)}'
    c.execute(f'CREATE TABLE {relation} AS {query}')
+   if table=='ferc_procedure_cites' and c.execute(rf'''
+       SELECT EXISTS (SELECT 1 FROM {relation}
+       WHERE regexp_matches(cite_text, '(?i)\bC\.?F\.?R\.?\s+Part\s*([;,.]|$)'))
+   ''').fetchone()[0]:
+    raise ValueError('A Federal Energy Regulatory Commission part citation lacks its number.')
    n=c.execute(f'SELECT count(*) FROM {relation}').fetchone()[0]
    total=c.execute(f'SELECT count(*) FROM {qualified}').fetchone()[0]
    schema=[{'name':r[0],'type':r[1]} for r in c.execute(f'DESCRIBE {relation}').fetchall()]
