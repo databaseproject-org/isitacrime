@@ -55,7 +55,7 @@ Publisher: [Bureau of Land Management](https://www.blm.gov)
 
 The release includes structured facts when the source permits republication and the required records were available. Since September 6, 2024, the bureau can post temporary closure or restriction orders locally and online in place of Federal Register publication. The release includes 51 verified orders the bureau posted online without a matching Federal Register notice in our records. They were in effect or recurring on December 6, 2026. The orders contain 200 entries. Of those, 118 are binding and apply or restate existing rules. We couldn't confirm whether 1,353 of the 3,641 addresses checked held orders in effect.
 
-The earlier collection dates to 2026-10-21. The web order search ran through 2026-12-06.
+We collected the earlier records on 2026-10-21. The web order search ran through 2026-12-06.
 
 Record locator: Official order page when available | [GovInfo reuse policy](https://www.govinfo.gov/about/policies) (read 2026-12-03)
 
