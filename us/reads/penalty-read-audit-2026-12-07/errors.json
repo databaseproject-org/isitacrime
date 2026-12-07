@@ -1,0 +1,13 @@
+[
+ {
+  "n": 17,
+  "statute": "18 U.S.C. 2252A",
+  "tier": "18 U.S.C. 2252A(g)(1)",
+  "field": "reach",
+  "stored": "us:usc:18:1591, us:usc:18:1201, us:usc:18:ch:109A, us:usc:18:ch:110, us:usc:18:ch:117, all role predicate",
+  "text_says": "the enterprise crime is committed when the defendant himself violates these sections and chapters; under the key brief that is conduct ('the tier punishes violating it'), not predicate (proceeds or products of another violation)",
+  "quote": "if the person violates section 1591, section 1201 if the victim is a minor, or chapter 109A",
+  "cause": "other (role: the 11/27 target fix relabelled the rows conduct -> predicate)",
+  "fix": "Keep the five resolved targets but set role conduct; role predicate only where the text deals with proceeds or products of another's violation. Drop the self-target us:usc:18:2252A row."
+ }
+]

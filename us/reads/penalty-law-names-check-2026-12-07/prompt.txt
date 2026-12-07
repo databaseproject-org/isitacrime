@@ -1,0 +1,21 @@
+# Check 4 keyer brief: is the site's plain name for a criminal penalty law right?
+
+Each packet in `packets/` (n001.md to n136.md) is one U.S. Code section that makes breaking federal rules a crime. It shows the
+section's official heading, its title, chapter and subchapter headings, the Act names a script derives for it, short-title notes
+(the Office of the Law Revision Counsel's notes naming the Acts codified there), and the opening of the section text. At the end is
+the plain name a website shows for this law, written from general knowledge and never checked.
+
+For each packet in your range, FIRST write in your own words, from the packet, what the law is (`your_name`: the Act it belongs to
+where the packet shows it, plus what the section punishes, in 3 to 8 plain words). THEN judge the site's plain name:
+- `right`: it names the right Act or subject AND describes what this section does (a penalty section may be named for its Act's
+  penalties, e.g. "Clean Air Act enforcement" for the Clean Air Act's enforcement section);
+- `wrong`: it names the wrong Act, wrong subject or wrong kind of provision (e.g. calls a general penalty section a specific
+  offense, names an Act the section isn't part of, or says "civil" for a criminal provision);
+- `too vague`: not wrong, but a reader couldn't tell which law or what it covers (e.g. "Penalties", "Federal rules violations",
+  or a name that fits dozens of laws equally).
+Judge against the packet's sources (heading, chapter and subchapter titles, short-title notes, the text). Use general knowledge
+only to confirm, and say so in `note` when you do. When not `right`, give `fix`: a better plain name of 3 to 8 words.
+
+Write KEYFILE (path in your task) as JSON: {"n001": {"your_name": "...", "verdict": "right|wrong|too vague",
+"reason": "<under 30 words, naming the source line you relied on>", "fix": "", "note": ""}, ...} for every packet in your range.
+Read nothing outside `packets/` and this brief, run no commands, write only KEYFILE. Reply "done" and the count.

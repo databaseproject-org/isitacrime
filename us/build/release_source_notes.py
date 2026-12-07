@@ -6,7 +6,7 @@ from us.build.loaders.enforcement.source_catalog import SEED
 
 AGENCY_COVERAGE_NOTES = {
     row['source_id']: row['gaps'] for row in SEED
-    if row['source_id'] in {'fmcsa_closed_cases', 'phmsa_hazmat_penalty', 'nrc', 'fsis'}
+    if row['source_id'] in {'fmcsa_closed_cases', 'phmsa_hazmat_penalty', 'nrc', 'fsis', 'fns_fad'}
 }
 
 SUMMARY_FIELDS = {
@@ -23,9 +23,9 @@ SUMMARY_FIELDS = {
         f'WHEN source_id={literal(source)} THEN {literal(note)}'
         for source, note in AGENCY_COVERAGE_NOTES.items()
     ) + """ WHEN source_id='fra'
-        THEN 'The fiscal 2010 annual report contributes ' ||
-             (SELECT count(*) FROM federal_enforcement.fra_cases WHERE fiscal_year=2010)::VARCHAR ||
-             ' case records. Other years use the records listed by edition.'
+        THEN nullif(regexp_extract(gaps_left,
+             'The fiscal [0-9]{4} annual report contributes [0-9,]+ case records[.]'), '') ||
+             ' Other years use the records listed by edition.'
         WHEN status='aggregates only' THEN 'The source provides published totals.'
         WHEN status IN ('loaded','complete','partial')
              THEN 'Coverage reflects the records available for the dates shown.'

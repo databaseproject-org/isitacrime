@@ -1,0 +1,54 @@
+{
+ "audit_sample_100_sections__stated": {
+  "tiers": 298,
+  "sections": 100,
+  "respects": 247,
+  "understated": 30,
+  "not settled": 21,
+  "sections_with_understated": 17,
+  "respects_share_of_settled": 0.8917,
+  "respects_wilson": [
+   0.8496,
+   0.9231
+  ]
+ },
+ "audit_sample_100_sections__3571_column": {
+  "tiers": 298,
+  "sections": 100,
+  "respects": 269,
+  "understated": 8,
+  "not settled": 21,
+  "sections_with_understated": 6,
+  "respects_share_of_settled": 0.9711,
+  "respects_wilson": [
+   0.9441,
+   0.9853
+  ]
+ },
+ "all_criminal_tiers__stated": {
+  "tiers": 3210,
+  "sections": 1753,
+  "respects": 1925,
+  "understated": 918,
+  "not settled": 367,
+  "sections_with_understated": 586,
+  "respects_share_of_settled": 0.6771,
+  "respects_wilson": [
+   0.6597,
+   0.694
+  ]
+ },
+ "all_criminal_tiers__3571_column": {
+  "tiers": 3210,
+  "sections": 1753,
+  "respects": 2744,
+  "understated": 99,
+  "not settled": 367,
+  "sections_with_understated": 68,
+  "respects_share_of_settled": 0.9652,
+  "respects_wilson": [
+   0.9578,
+   0.9713
+  ]
+ }
+}

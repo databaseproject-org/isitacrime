@@ -6,6 +6,11 @@ Each guide gives the SHA-256 for the published prompt and preparation scripts. W
 
 ## Prompts and supporting files
 
+- [Crime class and mental state check (2026-12-07)](crime-class-and-mental-state-check-2026-12-07/README.md)
+- [Issuing agency check (2026-12-07)](issuing-agency-check-2026-12-07/README.md)
+- [Penalty read audit (2026-12-07)](penalty-read-audit-2026-12-07/README.md)
+- [Penalty law names check (2026-12-07)](penalty-law-names-check-2026-12-07/README.md)
+
 - [First court opinion review (2026-10-16)](caselaw-opinions-2026-10-16/README.md)
 - [Second court opinion review (2026-10-16)](caselaw-second-pass-2026-10-16/README.md)
 - [Agency enforcement proceedings (2026-11-08)](action-type-definitions-2026-11-08/README.md)

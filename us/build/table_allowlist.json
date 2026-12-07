@@ -4709,6 +4709,23 @@
         "kind": "text"
       }
     },
+    "snap_decision_outcomes": {
+      "columns": [
+        "action_id",
+        "outcome_raw_values",
+        "outcome",
+        "has_conflicting_outcome"
+      ]
+    },
+    "snap_case_type_provisions": {
+      "columns": [
+        "case_type_raw",
+        "statute_id",
+        "cfr_node_id",
+        "relation",
+        "source_url"
+      ]
+    },
     "source_summaries": {
       "columns": [
         "source_id",

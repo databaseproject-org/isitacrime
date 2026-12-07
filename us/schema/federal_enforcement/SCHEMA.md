@@ -15,7 +15,7 @@ See the table and field source registers for the recorded material and how it wa
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `action_id` | VARCHAR | Source identifier when it can be published. A neutral key replaces an identifier that could reveal a name. |
-| `case_id` | VARCHAR | court case id, <court>:<office>:<year>:<type>:<number>; office - when the case number names none (home: enforcement cases). |
+| `case_id` | VARCHAR | court case id, &lt;court&gt;:&lt;office&gt;:&lt;year&gt;:&lt;type&gt;:&lt;number&gt;; office - when the case number names none (home: enforcement cases). |
 | `confidence` | VARCHAR | high, medium or low. |
 | `link_method` | VARCHAR | Link method, as recorded for this relation. |
 | `evidence` | VARCHAR | quote or note that supports the row. |
@@ -24,7 +24,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per source record in action datasets.
 
-The release contains 54 of 54 source rows (0 withheld under the reuse policy).
+The release contains 55 of 55 source rows (0 withheld under the reuse policy).
 
 Record keys: source_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -42,7 +42,7 @@ Stored aggregate counts describe the source snapshot; they weren't recomputed af
 
 Records for agency actions.
 
-The federal release contains 11,315,016 rows for this table.
+The federal release contains 11,318,117 rows for this table.
 
 Record keys: action_id, source_id, case_id, entity_id, event_id, agency_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -56,7 +56,7 @@ See the table and field source registers for the recorded material and how it wa
 | `respondent_org` | VARCHAR | Withheld in full. |
 | `state` | VARCHAR | U.S. state or territory as printed (two-letter code where the source uses one). |
 | `docket_printed` | VARCHAR | Printed docket. We keep structured locators and withhold entries that can carry captions or notes. |
-| `case_id` | VARCHAR | court case id, <court>:<office>:<year>:<type>:<number>; office - when the case number names none (home: enforcement cases). |
+| `case_id` | VARCHAR | court case id, &lt;court&gt;:&lt;office&gt;:&lt;year&gt;:&lt;type&gt;:&lt;number&gt;; office - when the case number names none (home: enforcement cases). |
 | `opened_date` | DATE | the opened date. |
 | `opened_date_precision` | VARCHAR | how much of opened_date the source gives: day, month or year (a month or year is stored as its first day). |
 | `closed_date` | DATE | the closed date. |
@@ -170,7 +170,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `case_id` | VARCHAR | court case id, <court>:<office>:<year>:<type>:<number>; office - when the case number names none (home: enforcement cases). |
+| `case_id` | VARCHAR | court case id, &lt;court&gt;:&lt;office&gt;:&lt;year&gt;:&lt;type&gt;:&lt;number&gt;; office - when the case number names none (home: enforcement cases). |
 | `statute_ids` | VARCHAR[] | list of statute ids. |
 | `reason` | VARCHAR | Reason, as recorded for this relation. |
 
@@ -234,7 +234,7 @@ Record keys: case_id. Keys are descriptive; uniqueness is checked only where the
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `case_id` | VARCHAR | court case id, <court>:<office>:<year>:<type>:<number>; office - when the case number names none (home: enforcement cases) |
+| `case_id` | VARCHAR | court case id, &lt;court&gt;:&lt;office&gt;:&lt;year&gt;:&lt;type&gt;:&lt;number&gt;; office - when the case number names none (home: enforcement cases) |
 | `court` | VARCHAR | federal district court code (FJC district code, two or three characters) |
 | `office` | VARCHAR | court office (division) code |
 | `case_type` | VARCHAR | cr (criminal), mj (magistrate), cv (civil) .. |
@@ -261,8 +261,8 @@ Record keys: source_id, cfr_part_id, cfr_section_id. Keys are descriptive; uniqu
 | --- | --- | --- |
 | `cfr_printed` | VARCHAR | CFR as the source printed it (evidence, beside the id it resolves to where available) |
 | `source_id` | VARCHAR | the outside dataset the row came from (enforcement sources.source_id: msha, epa_icis_fec, fjc_criminal ...) |
-| `cfr_part_id` | VARCHAR | CFR part id, us:cfr:<title>:<part> (home: rules nodes) |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes) |
+| `cfr_part_id` | VARCHAR | CFR part id, us:cfr:&lt;title&gt;:&lt;part&gt; (home: rules nodes) |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes) |
 | `cfr_paragraph` | VARCHAR | paragraph designation after the section, as printed |
 | `method` | VARCHAR | how the record was derived |
 | `n_charges` | BIGINT | number of charges |
@@ -281,7 +281,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes). |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `cfr_successor_id` | BIGINT | Cfr successor id, as recorded by the source. |
 | `change_kind` | VARCHAR | Change kind, as recorded by the source. |
 | `successor_status` | VARCHAR | Successor status, as recorded by the source. |
@@ -308,12 +308,12 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `cfr_part_id` | VARCHAR | CFR part id, us:cfr:<title>:<part> (home: rules nodes). |
+| `cfr_part_id` | VARCHAR | CFR part id, us:cfr:&lt;title&gt;:&lt;part&gt; (home: rules nodes). |
 | `n_charges` | BIGINT | number of charges. |
 | `n_sections` | BIGINT | number of sections. |
 | `n_sections_read` | BIGINT | number of sections read. |
 | `n_duty_sections` | BIGINT | number of duty sections. |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes). |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `resolution` | VARCHAR | Resolution, as recorded for this relation. |
 
 ## charge_counts
@@ -329,8 +329,8 @@ See the table and field source registers for the recorded material and how it wa
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `cfr_printed` | VARCHAR | CFR as the source printed it (evidence, beside the id it resolves to where available). |
-| `cfr_part_id` | VARCHAR | CFR part id, us:cfr:<title>:<part> (home: rules nodes). |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes). |
+| `cfr_part_id` | VARCHAR | CFR part id, us:cfr:&lt;title&gt;:&lt;part&gt; (home: rules nodes). |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `calendar_year` | BIGINT | the calendar year. |
 | `n_violations` | BIGINT | number of violations. |
 | `n_out_of_service` | BIGINT | number of out of service. |
@@ -355,7 +355,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for charge paragraphs.
 
-The federal release contains 10,596,541 rows for this table.
+The federal release contains 10,596,540 rows for this table.
 
 Record keys: charge_id, paragraph_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -381,9 +381,9 @@ See the table and field source registers for the recorded material and how it wa
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `charge_id` | BIGINT | charge id (home: enforcement charges). |
-| `wrapper_statute_id` | VARCHAR | wrapper: U.S. Code section id, us:usc:<title>:<section>. |
+| `wrapper_statute_id` | VARCHAR | wrapper: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt;. |
 | `object_charge_id` | BIGINT | Object charge id, as recorded by the source. |
-| `object_statute_id` | VARCHAR | object: U.S. Code section id, us:usc:<title>:<section>. |
+| `object_statute_id` | VARCHAR | object: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt;. |
 | `is_same_stage` | BOOLEAN | flag: same stage (true or false; NULL where unknown). |
 | `is_object_felony` | BOOLEAN | Object is felony, as recorded by the source. |
 | `object_statute_sub` | VARCHAR | Object statute sub, as recorded for this relation. |
@@ -393,7 +393,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for charges.
 
-The federal release contains 21,386,012 rows for this table.
+The federal release contains 21,386,007 rows for this table.
 
 Record keys: charge_id, case_id, action_id, document_id, source_id, statute_id, cfr_part_id, cfr_section_id, count_group_id, offense_group_id, rule_version_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -403,17 +403,17 @@ See the table and field source registers for the recorded material and how it wa
 | --- | --- | --- |
 | `charge_id` | BIGINT | charge id (home: enforcement charges). |
 | `subject_kind` | VARCHAR | Subject kind, as recorded by the source. |
-| `case_id` | VARCHAR | court case id, <court>:<office>:<year>:<type>:<number>; office - when the case number names none (home: enforcement cases). |
+| `case_id` | VARCHAR | court case id, &lt;court&gt;:&lt;office&gt;:&lt;year&gt;:&lt;type&gt;:&lt;number&gt;; office - when the case number names none (home: enforcement cases). |
 | `action_id` | VARCHAR | Source identifier when it can be published. A neutral key replaces an identifier that could reveal a name. |
 | `document_id` | VARCHAR | Source identifier when it can be published. A neutral key replaces an identifier that could reveal a name. |
 | `source_id` | VARCHAR | the outside dataset the row came from (enforcement sources.source_id: msha, epa_icis_fec, fjc_criminal ...). |
 | `stage` | VARCHAR | Stage, as recorded by the source. |
 | `seq` | BIGINT | order within its parent, from 1. |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes). |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `statute_sub` | VARCHAR | subsection part of the cite, apart from the section. |
 | `cfr_printed` | VARCHAR | CFR as the source printed it (evidence, beside the id it resolves to where available). |
-| `cfr_part_id` | VARCHAR | CFR part id, us:cfr:<title>:<part> (home: rules nodes). |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes). |
+| `cfr_part_id` | VARCHAR | CFR part id, us:cfr:&lt;title&gt;:&lt;part&gt; (home: rules nodes). |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `cfr_paragraph` | VARCHAR | paragraph designation after the section, as printed. |
 | `offense_level` | VARCHAR | Offense level, as recorded by the source. |
 | `disposition_code` | VARCHAR | the FJC disposition code of the count (court charges). |
@@ -427,7 +427,7 @@ See the table and field source registers for the recorded material and how it wa
 | `offense_group_id` | BIGINT | offense group: the charge rows that describe one offense (case, statute, CFR section) across sources share it. |
 | `link_level` | VARCHAR | how deep the charge reaches into the rules: act, part, section or paragraph (the calculation). |
 | `link_basis` | VARCHAR | what link_level rests on: the cite, a part or subpart code, an act column, a family code, other. |
-| `rule_version_id` | VARCHAR | CFR section version id, <section id>@<YYYY-MM-DD> (home: rules rule_versions). |
+| `rule_version_id` | VARCHAR | CFR section version id, <section id>@&lt;YYYY-MM-DD&gt; (home: rules rule_versions). |
 | `statute_printed` | VARCHAR | Statute printed, as recorded for this relation. |
 | `statute_method` | VARCHAR | how statute_raw was resolved to statute_id (method_def lists the values). |
 | `cfr_method` | VARCHAR | how cfr_raw was resolved to rule_node_id (method_def lists the values). |
@@ -451,7 +451,7 @@ See the table and field source registers for the recorded material and how it wa
 | --- | --- | --- |
 | `source_id` | VARCHAR | the outside dataset the row came from (enforcement sources.source_id: msha, epa_icis_fec, fjc_criminal ...). |
 | `action_id` | VARCHAR | Source identifier when it can be published. A neutral key replaces an identifier that could reveal a name. |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes). |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `statute_sub` | VARCHAR | subsection part of the cite, apart from the section. |
 | `statute_printed` | VARCHAR | Statute printed, as recorded for this relation. |
 | `quote` | VARCHAR | Quote, as recorded for this relation. |
@@ -460,7 +460,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per field and recorded source.
 
-The federal release contains 1,388 rows for this table.
+The federal release contains 1,397 rows for this table.
 
 Record keys: table_name, column_name. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -557,7 +557,7 @@ Record keys: document_id, case_id. Keys are descriptive; uniqueness is checked o
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `document_id` | VARCHAR | Source identifier when it can be published. A neutral key replaces an identifier that could reveal a name |
-| `case_id` | VARCHAR | court case id, <court>:<office>:<year>:<type>:<number>; office - when the case number names none (home: enforcement cases) |
+| `case_id` | VARCHAR | court case id, &lt;court&gt;:&lt;office&gt;:&lt;year&gt;:&lt;type&gt;:&lt;number&gt;; office - when the case number names none (home: enforcement cases) |
 | `docket_printed` | VARCHAR | Docket locator kept without the caption or notes. |
 | `method` | VARCHAR | how the record was derived |
 | `confidence` | VARCHAR | high, medium or low |
@@ -611,7 +611,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for enforcement tier rules.
 
-The federal release contains 912 rows for this table.
+The federal release contains 918 rows for this table.
 
 Record keys: source_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -726,7 +726,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes). |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `cfr_part_printed` | VARCHAR | CFR part as the source printed it (evidence, beside the id it resolves to where available). |
 | `n_charges` | BIGINT | number of charges. |
 | `statute_code` | VARCHAR | Statute code, as recorded for this relation. |
@@ -870,7 +870,7 @@ See the table and field source registers for the recorded material and how it wa
 
 one row per (FERC action, cited rule or tariff): what the violation rests on.
 
-The federal release contains 322 rows for this table.
+The federal release contains 317 rows for this table.
 
 Record keys: charge_id, action_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -888,7 +888,7 @@ See the table and field source registers for the recorded material and how it wa
 
 one row per (FERC action, procedural cite): procedural citations.
 
-The federal release contains 28 rows for this table.
+The federal release contains 29 rows for this table.
 
 Record keys: action_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -1095,8 +1095,8 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `criminal_case_id` | VARCHAR | criminal: court case id, <court>:<office>:<year>:<type>:<number>; office - when the case number names none. |
-| `magistrate_case_id` | VARCHAR | magistrate: court case id, <court>:<office>:<year>:<type>:<number>; office - when the case number names none. |
+| `criminal_case_id` | VARCHAR | criminal: court case id, &lt;court&gt;:&lt;office&gt;:&lt;year&gt;:&lt;type&gt;:&lt;number&gt;; office - when the case number names none. |
+| `magistrate_case_id` | VARCHAR | magistrate: court case id, &lt;court&gt;:&lt;office&gt;:&lt;year&gt;:&lt;type&gt;:&lt;number&gt;; office - when the case number names none. |
 | `court` | VARCHAR | federal district court code (FJC district code, two or three characters). |
 | `office` | VARCHAR | court office (division) code. |
 | `magistrate_docket_printed` | VARCHAR | Magistrate docket printed, as recorded for this relation. |
@@ -1226,7 +1226,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes). |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `n_actions_naming_it` | BIGINT | number of actions naming it. |
 | `statute_named` | VARCHAR | Statute named, as recorded for this relation. |
 | `statute_printed` | VARCHAR | Statute printed, as recorded for this relation. |
@@ -1358,8 +1358,8 @@ See the table and field source registers for the recorded material and how it wa
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `document_id` | VARCHAR | Source identifier when it can be published. A neutral key replaces an identifier that could reveal a name. |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes). |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes). |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `link_route` | VARCHAR | which read made the link: caselaw_holding, caselaw_candidate, cited_in_criminal_opinion, site_panel. |
 | `link_kind` | VARCHAR | what the opinion does with the provision: crime, mental state, challenge, cited. |
 | `target_kind` | VARCHAR | statute or rule. |
@@ -1396,8 +1396,8 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes). |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes). |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `n_appellate_opinions` | INTEGER | number of appellate opinions. |
 | `n_criminal_opinions` | INTEGER | number of criminal opinions. |
 | `cite_printed` | VARCHAR | Cite printed, as recorded for this relation. |
@@ -1440,7 +1440,7 @@ Record keys: owner_id, penalty_statute_id. Keys are descriptive; uniqueness is c
 | --- | --- | --- |
 | `owner_id` | VARCHAR | the offense (offense_id) or section (statute_id) that owns a penalty target |
 | `owner_level` | VARCHAR | offense or section |
-| `penalty_statute_id` | VARCHAR | penalty: U.S. Code section id, us:usc:<title>:<section> |
+| `penalty_statute_id` | VARCHAR | penalty: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; |
 
 ## phmsa_cases
 
@@ -1604,7 +1604,7 @@ Record keys: cfr_section_id, civil_owner_id. Keys are descriptive; uniqueness is
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes) |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes) |
 | `civil_owner_id` | VARCHAR | Civil owner id, as recorded by the source |
 | `n_candidates` | BIGINT | number of candidates |
 | `reach_status` | VARCHAR | Reach status, as recorded by the source |
@@ -1621,8 +1621,8 @@ Record keys: cfr_section_id, tier_id. Keys are descriptive; uniqueness is checke
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes) |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:<n> (home: rules penalty_tiers) |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes) |
+| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers) |
 | `n_candidates` | INTEGER | number of candidates |
 | `reach_status` | VARCHAR | Reach status, as recorded by the source |
 
@@ -1685,7 +1685,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes). |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `source_id` | VARCHAR | the outside dataset the row came from (enforcement sources.source_id: msha, epa_icis_fec, fjc_criminal ...). |
 | `measure` | VARCHAR | the measure (caseload_measures). |
 | `fiscal_year` | INTEGER | the federal fiscal year (October to September) the source files the row under. |
@@ -1705,7 +1705,7 @@ See the table and field source registers for the recorded material and how it wa
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `source_id` | VARCHAR | the outside dataset the row came from (enforcement sources.source_id: msha, epa_icis_fec, fjc_criminal ...). |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes). |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `statute_sub` | VARCHAR | subsection part of the cite, apart from the section. |
 | `method` | VARCHAR | how the record was derived. |
 | `n_charges` | BIGINT | number of charges. |
@@ -1723,12 +1723,12 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `conduct_statute_id` | VARCHAR | conduct: U.S. Code section id, us:usc:<title>:<section>. |
+| `conduct_statute_id` | VARCHAR | conduct: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt;. |
 | `civil_owner_id` | VARCHAR | Civil owner id, as recorded by the source. |
-| `target_id` | VARCHAR | penalty target id, <statute id>!target:<n> (home: rules penalty_targets). |
-| `penalty_statute_id` | VARCHAR | penalty: U.S. Code section id, us:usc:<title>:<section>. |
+| `target_id` | VARCHAR | penalty target id, <statute id>!target:&lt;n&gt; (home: rules penalty_targets). |
+| `penalty_statute_id` | VARCHAR | penalty: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt;. |
 | `match_basis` | VARCHAR | Match basis, as recorded by the source. |
-| `scope_id` | VARCHAR | scope decision id, <statute id>!scope:<n> (home: rules penalty_scopes). |
+| `scope_id` | VARCHAR | scope decision id, <statute id>!scope:&lt;n&gt; (home: rules penalty_scopes). |
 | `conduct_subsection` | VARCHAR | Conduct subsection, as recorded for this relation. |
 | `quote` | VARCHAR | Quote, as recorded for this relation. |
 
@@ -1744,8 +1744,8 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `printed_statute_id` | VARCHAR | printed: U.S. Code section id, us:usc:<title>:<section>. |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes). |
+| `printed_statute_id` | VARCHAR | printed: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt;. |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `how` | VARCHAR | How, as recorded for this relation. |
 
 ## statute_key_penalties
@@ -1758,9 +1758,9 @@ Record keys: statute_id, penalty_statute_id. Keys are descriptive; uniqueness is
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes) |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes) |
 | `statute_sub` | VARCHAR | subsection part of the cite, apart from the section |
-| `penalty_statute_id` | VARCHAR | penalty: U.S. Code section id, us:usc:<title>:<section> |
+| `penalty_statute_id` | VARCHAR | penalty: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; |
 | `match_basis` | VARCHAR | Match basis, as recorded by the source |
 | `is_mental_state_needed` | BOOLEAN | flag: mental state needed (true or false; NULL where unknown) |
 
@@ -1774,9 +1774,9 @@ Record keys: statute_id, tier_id. Keys are descriptive; uniqueness is checked on
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `statute_id` | VARCHAR | U.S. Code section id, us:usc:<title>:<section> (home: rules nodes) |
+| `statute_id` | VARCHAR | U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt; (home: rules nodes) |
 | `statute_sub` | VARCHAR | subsection part of the cite, apart from the section |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:<n> (home: rules penalty_tiers) |
+| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers) |
 | `route` | VARCHAR | how the link was made |
 | `match_basis` | VARCHAR | Match basis, as recorded by the source |
 | `n_candidates` | INTEGER | number of candidates |
@@ -1796,11 +1796,11 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `conduct_statute_id` | VARCHAR | conduct: U.S. Code section id, us:usc:<title>:<section>. |
+| `conduct_statute_id` | VARCHAR | conduct: U.S. Code section id, us:usc:&lt;title&gt;:&lt;section&gt;. |
 | `owner_id` | VARCHAR | Owner id, as recorded by the source. |
-| `target_id` | VARCHAR | penalty target id, <statute id>!target:<n> (home: rules penalty_targets). |
+| `target_id` | VARCHAR | penalty target id, <statute id>!target:&lt;n&gt; (home: rules penalty_targets). |
 | `match_basis` | VARCHAR | Match basis, as recorded by the source. |
-| `scope_id` | VARCHAR | scope decision id, <statute id>!scope:<n> (home: rules penalty_scopes). |
+| `scope_id` | VARCHAR | scope decision id, <statute id>!scope:&lt;n&gt; (home: rules penalty_scopes). |
 | `conduct_subsection` | VARCHAR | Conduct subsection, as recorded for this relation. |
 | `scope_rule` | VARCHAR | Scope rule, as recorded for this relation. |
 | `quote` | VARCHAR | Quote, as recorded for this relation. |
@@ -1809,7 +1809,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per released table or view.
 
-The federal release contains 129 rows for this table.
+The federal release contains 131 rows for this table.
 
 Record keys: table_name. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -1836,9 +1836,9 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:<n> (home: rules penalty_tiers). |
+| `tier_id` | VARCHAR | penalty tier id, <statute id>!tier:&lt;n&gt; (home: rules penalty_tiers). |
 | `rung_step` | INTEGER | Rung step, as recorded by the source. |
-| `grade_id` | VARCHAR | penalty grade id, <statute id>!grade:<n> (home: rules penalty_grades). |
+| `grade_id` | VARCHAR | penalty grade id, <statute id>!grade:&lt;n&gt; (home: rules penalty_grades). |
 | `max_term` | VARCHAR | Max term, as recorded by the source. |
 | `offense_class` | VARCHAR | Offense class, as recorded by the source. |
 | `grade_level` | VARCHAR | Grade level, as recorded by the source. |
@@ -1861,7 +1861,7 @@ See the table and field source registers for the recorded material and how it wa
 | `action_id` | VARCHAR | Source identifier when it can be published. A neutral key replaces an identifier that could reveal a name. |
 | `report_year` | BIGINT | the year of the report the row was read from. |
 | `cfr_printed` | VARCHAR | CFR as the source printed it (evidence, beside the id it resolves to where available). |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes). |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `penalty_proposed_usd` | DOUBLE | penalty proposed, in U.S. dollars. |
 | `penalty_assessed_usd` | DOUBLE | penalty assessed, in U.S. dollars. |
 | `is_final_row` | BOOLEAN | flag: final row (true or false; NULL where unknown). |
@@ -1890,7 +1890,7 @@ See the table and field source registers for the recorded material and how it wa
 | `filed_date` | DATE | the filed date. |
 | `terminated_date` | DATE | the terminated date. |
 | `disposition_code` | VARCHAR | the FJC disposition code. |
-| `case_id` | VARCHAR | court case id, <court>:<office>:<year>:<type>:<number>; office - when the case number names none (home: enforcement cases). |
+| `case_id` | VARCHAR | court case id, &lt;court&gt;:&lt;office&gt;:&lt;year&gt;:&lt;type&gt;:&lt;number&gt;; office - when the case number names none (home: enforcement cases). |
 | `fjc_district` | VARCHAR | Fjc district, as recorded for this relation. |
 | `nature_of_suit` | VARCHAR | Nature of suit, as recorded for this relation. |
 | `amount_received_code` | VARCHAR | Amount received code, as recorded for this relation. |
@@ -2026,7 +2026,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for agency enforcement paths.
 
-The federal release contains 1,008 rows for this table.
+The federal release contains 1,009 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2095,7 +2095,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for charge branches.
 
-The federal release contains 20,368,426 rows for this table.
+The federal release contains 20,368,422 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2140,7 +2140,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for charge cites not in rules.
 
-The federal release contains 10,248 rows for this table.
+The federal release contains 10,242 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2185,7 +2185,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for charge penalty tiers.
 
-The federal release contains 26,235,183 rows for this table.
+The federal release contains 26,235,177 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2203,14 +2203,14 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for charge statutes.
 
-The federal release contains 27,591,574 rows for this table.
+The federal release contains 27,591,570 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `charge_id` | BIGINT | charge row id (charge.charge_id). |
-| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:<title>:<section>). |
+| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:&lt;title&gt;:&lt;section&gt;). |
 | `role` | VARCHAR | Role, as recorded for this relation. |
 | `method` | VARCHAR | how the row was made (method_def lists the values for each table). |
 
@@ -2250,7 +2250,7 @@ See the table and field source registers for the recorded material and how it wa
 | `count_group_id` | BIGINT | Count group id, as recorded for this relation. |
 | `offense_group_id` | BIGINT | Offense group id, as recorded for this relation. |
 | `case_id` | VARCHAR | Case id, as recorded for this relation. |
-| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:<title>:<section>). |
+| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:&lt;title&gt;:&lt;section&gt;). |
 | `cfr_section_id` | VARCHAR | Cfr section id, as recorded for this relation. |
 | `source_groups` | VARCHAR[] | Source groups, as recorded for this relation. |
 | `n_source_groups` | BIGINT | N source groups, as recorded for this relation. |
@@ -2267,7 +2267,7 @@ See the table and field source registers for the recorded material and how it wa
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `document_id` | VARCHAR | Opinion document identifier. CourtListener opinions use `cl-opinion:<opinion id>`. FindLaw opinions use `opinion:findlaw-<page id>`. |
-| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:<title>:<section>). |
+| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:&lt;title&gt;:&lt;section&gt;). |
 | `cfr_section_id` | VARCHAR | Cfr section id, as recorded for this relation. |
 | `link_route` | VARCHAR | Link route, as recorded for this relation. |
 | `link_kind` | VARCHAR | Link kind, as recorded for this relation. |
@@ -2303,7 +2303,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `action_id` | VARCHAR | enforcement action id, <agency>:<dataset>:<native id>. |
+| `action_id` | VARCHAR | enforcement action id, &lt;agency&gt;:&lt;dataset&gt;:<native id>. |
 | `list_year` | BIGINT | List year, as recorded for this relation. |
 | `source_url` | VARCHAR | Public source locator when recorded. |
 | `is_fine_document` | BOOLEAN | Is fine document, as recorded for this relation. |
@@ -2371,7 +2371,7 @@ See the table and field source registers for the recorded material and how it wa
 | `letter_id` | BIGINT | Letter id, as recorded for this relation. |
 | `action_ids` | VARCHAR[] | Action ids, as recorded for this relation. |
 | `statute_printed` | VARCHAR | Statute printed, as recorded for this relation. |
-| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:<title>:<section>). |
+| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:&lt;title&gt;:&lt;section&gt;). |
 | `product_class` | VARCHAR | Product class, as recorded for this relation. |
 
 ## fda_warning_letters
@@ -2423,7 +2423,7 @@ See the table and field source registers for the recorded material and how it wa
 | `cfr_part_printed` | VARCHAR | Cfr part printed, as recorded for this relation. |
 | `cfr_part_id` | VARCHAR | Cfr part id, as recorded for this relation. |
 | `statute_printed` | VARCHAR | Statute printed, as recorded for this relation. |
-| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:<title>:<section>). |
+| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:&lt;title&gt;:&lt;section&gt;). |
 | `confidence` | VARCHAR | high, medium or low. |
 | `why` | VARCHAR | Why, as recorded for this relation. |
 
@@ -2500,7 +2500,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per script load credited in the database.
 
-The federal release contains 104 rows for this table.
+The federal release contains 105 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2571,7 +2571,7 @@ See the table and field source registers for the recorded material and how it wa
 | --- | --- | --- |
 | `offense_group_id` | BIGINT | Offense group id, as recorded for this relation. |
 | `case_id` | VARCHAR | Case id, as recorded for this relation. |
-| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:<title>:<section>). |
+| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:&lt;title&gt;:&lt;section&gt;). |
 | `cfr_section_id` | VARCHAR | Cfr section id, as recorded for this relation. |
 | `n_counts` | BIGINT | N counts, as recorded for this relation. |
 | `source_groups` | VARCHAR[] | Source groups, as recorded for this relation. |
@@ -2645,7 +2645,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `action_id` | VARCHAR | enforcement action id, <agency>:<dataset>:<native id>. |
+| `action_id` | VARCHAR | enforcement action id, &lt;agency&gt;:&lt;dataset&gt;:<native id>. |
 | `file_number` | VARCHAR | File number, as recorded for this relation. |
 | `release_number` | VARCHAR | Release number, as recorded for this relation. |
 | `order_date` | DATE | Order date, as recorded for this relation. |
@@ -2687,11 +2687,38 @@ See the table and field source registers for the recorded material and how it wa
 | `first_year` | BIGINT | First year, as recorded for this relation. |
 | `last_year` | BIGINT | Last year, as recorded for this relation. |
 
+## snap_case_type_provisions
+
+Each provision supplies legal authority for a type of SNAP retailer decision. The agency’s decision list supplies no individual case citations.
+
+The federal release contains 14 rows for this table.
+
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `case_type_raw` | VARCHAR | Type of decision as reported by the agency. |
+| `statute_id` | VARCHAR | U.S. Code provision, when the row points to a statute. |
+| `cfr_node_id` | VARCHAR | CFR provision, when the row points to a regulation. |
+| `relation` | VARCHAR | How the provision governs the case type. |
+| `source_url` | VARCHAR | Official text of the provision. |
+
+## snap_decision_outcomes
+
+Each row records the outcome for one SNAP retailer decision. Join by action identifier to get the decision date and agency case number.
+
+The federal release contains 3,101 rows for this table.
+
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `action_id` | VARCHAR | Identifier of the agency action. |
+| `outcome_raw_values` | VARCHAR[] | Outcomes as reported by the agency. An empty list means the source gave no outcome. |
+| `outcome` | VARCHAR | Standard form when the agency gave a single outcome. |
+| `has_conflicting_outcome` | BOOLEAN | Whether the agency reported different outcomes for the same decision. |
+
 ## source_coverage_years
 
 Records for source coverage years.
 
-The federal release contains 1,794 rows for this table.
+The federal release contains 1,798 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2719,7 +2746,7 @@ See the table and field source registers for the recorded material and how it wa
 | `field` | VARCHAR | Field, as recorded for this relation. |
 | `source_a` | VARCHAR | Source a, as recorded for this relation. |
 | `source_b` | VARCHAR | Source b, as recorded for this relation. |
-| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:<title>:<section>). |
+| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:&lt;title&gt;:&lt;section&gt;). |
 | `n_defendants_a` | BIGINT | N defendants a, as recorded for this relation. |
 | `n_defendants_b` | BIGINT | N defendants b, as recorded for this relation. |
 | `kind` | VARCHAR | Kind, as recorded for this relation. |
@@ -2762,7 +2789,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:<title>:<section>). |
+| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:&lt;title&gt;:&lt;section&gt;). |
 | `caseload_status` | VARCHAR | Caseload status, as recorded for this relation. |
 | `scope_note` | VARCHAR | Scope note, as recorded for this relation. |
 | `status_date` | DATE | Status date, as recorded for this relation. |
@@ -2790,13 +2817,13 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for tiered agency actions.
 
-The federal release contains 11,315,016 rows for this table.
+The federal release contains 11,318,117 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `action_id` | VARCHAR | enforcement action id, <agency>:<dataset>:<native id>. |
+| `action_id` | VARCHAR | enforcement action id, &lt;agency&gt;:&lt;dataset&gt;:<native id>. |
 | `source_id` | VARCHAR | Source id, as recorded for this relation. |
 | `dataset` | VARCHAR | the agency's dataset the row came from. |
 | `action_type` | VARCHAR | Category from the source or the type of record reported by the source. |
@@ -2839,7 +2866,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `document_id` | VARCHAR | document id: doj:<uuid>, cl-opinion:<cluster id>, pacer-docket:<hash>, recap-doc:<docket>:<entry>. |
+| `document_id` | VARCHAR | document id: doj:&lt;uuid&gt;, cl-opinion:<cluster id>, pacer-docket:&lt;hash&gt;, recap-doc:&lt;docket&gt;:&lt;entry&gt;. |
 | `case_id` | VARCHAR | Case id, as recorded for this relation. |
 | `basis` | VARCHAR | Basis, as recorded for this relation. |
 
@@ -2847,7 +2874,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per public input used by a recorded load.
 
-The federal release contains 779 rows for this table.
+The federal release contains 780 rows for this table.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -2861,7 +2888,7 @@ The federal release contains 779 rows for this table.
 
 Records in the public download.
 
-The federal release contains 11,315,016 rows for this table.
+The federal release contains 11,318,117 rows for this table.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -2904,7 +2931,7 @@ The federal release contains 11,315,016 rows for this table.
 
 Records in the public download.
 
-The federal release contains 21,386,012 rows for this table.
+The federal release contains 21,386,007 rows for this table.
 
 | Column | Type | Meaning |
 | --- | --- | --- |

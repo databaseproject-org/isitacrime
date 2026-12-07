@@ -1,0 +1,21 @@
+You are Claude Opus acting as the scorer in a penalty-law accuracy audit (read-only task; no web, no commands beyond reading files and writing your two output files).
+
+Files:
+- prompt_compare.txt: the scoring rules (fields, right/minor/substantive, causes, output columns). Follow it exactly. The comment at its top describes an earlier run; for you: the keys are already settled (see below), so you don't settle A/B disagreements again unless a key field is silent.
+- prompt_key.txt: the rules the keys were written under (labels, grouping, reach roles).
+- One file per U.S. Code penalty section (eight sections). Each holds: `key_1115` (a frozen blind key) or `key_a_1127`/`key_b_1127` (two blind keys, whose disagreements were settled on 11/27 as recorded in `compare_row_1127.key_split` and `notes`); `compare_row_1127` (how the database's previous answer scored on every field on 11/27); `errors_1127` (the substantive errors logged then); `reach_diff_b62_to_b71` (exactly what changed in the stored reach rows since then: targets removed and added, as (target id, role, subsection)); `stored_b71` (the database's whole current stored answer for the section); `section_text` (the statute's text, unchanged since 11/27) and `texts_of_reach_targets` (opening text of sections the stored reach names).
+
+Context: on 11/27 each of these 8 sections had a substantive reach error. Since then only the stored REACH rows changed (terms, fines, steps, mental state and tier count are byte-for-byte the same as on 11/27). Your job: rescore each section on today's stored answer.
+
+For each section:
+1. Carry the 11/27 scores for tier_count, max_prison, fine, steps and mental_state unchanged (they were scored on identical stored values), unless the reach change itself alters one of them (it shouldn't; say so if it does).
+2. Rescore `reach` against the key and the statute text, applying the brief's reach rules: is every conduct, predicate or authorization target the key/text requires now present and right (right section or unit)? Is anything now wrong, invented, or a former right target lost? Was the 11/27 error fixed, partly fixed, or not? Note any new problem the change introduced (e.g. a target role changed from conduct to predicate: decide whether the new role is right under the key brief). Where the keys were wrong on 11/27 and the stored answer right, keep that ruling.
+3. Section result = worst field.
+
+Write two files:
+- `compare_b71.csv` (UTF-8, header row, quote fields with commas) with columns:
+  n,statute,key_tiers,stored_tiers,result,tier_count,max_prison,fine,steps,mental_state,reach,substantive_causes,key_was_wrong,key_split,notes,fix_status
+  where key_tiers/stored_tiers/key_split come from compare_row_1127 (copy them), `notes` says in one or two sentences what reach is now (quote the deciding words, under 25 words), and `fix_status` is one of: fixed / partly fixed / not fixed / new error.
+- `errors_b71.json`: a JSON list, one object per remaining substantive error: {"n","statute","tier","field","stored","text_says","quote","cause","fix"}. Empty list if none.
+
+Be strict and even-handed: the stored answer can be right where a key is wrong, and a fix can over-reach. Reply with a short summary: per section the old reach score, the new one and fix_status, and counts of fully right / minor / substantive among the 8.

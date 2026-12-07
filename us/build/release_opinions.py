@@ -174,9 +174,6 @@ def opinion_citation_docket(citation):
 def opinion_court(court, citation, url):
     if court:
         return court
-    if re.match(OPINION_URL + r'(?:/|$)', url or ''):
-        if re.match(r'^https?://(?:www[.])?courtlistener[.]com/opinion/2959747(?:/|$)', url):
-            return 'Supreme Court of the United States'
     if citation:
         match = re.search(r'\(((?:[0-9]{1,2}(?:st|d|th)|D[.]C[.]|Fed[.]) Cir[.]) ', citation)
         if match:

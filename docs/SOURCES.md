@@ -2,7 +2,7 @@
 
 Collection links open a group of records or the publisher’s site. Use the publisher’s record number, docket, accession number or report page to find a record when one is supplied.
 
-The December 4, 2026 snapshot draws on government downloads, court records, public listings and annual reports. The dates below describe the source material and when it was collected.
+The federal databases draw on government downloads, court records, public listings, annual reports and responses to records requests. The dates below describe the source material and when it was collected.
 
 U.S. government works and third-party material can carry different terms. We publish the structured information cleared for reuse. [GovInfo policy](https://www.govinfo.gov/about/policies)
 
@@ -22,6 +22,7 @@ Enforcement dates describe the event recorded by each source. For the national p
 | Comptroller of the Currency orders | Use the agency's printed order or docket number. A repeated number can identify more than one action. |
 | Animal and Plant Health Inspection Service actions | Use the row in the October 26, 2026 enforcement actions list. Counting includes the header row. |
 | EPA federal enforcement cases | Join `agency_actions` to `epa_case_details` on `action_id` for the case number and ICIS activity number. |
+| SNAP retailer decisions | Use the agency case number to look up a decision in the [Food and Nutrition Service list](https://www.fns.usda.gov/snap/retailer/fads). |
 | Railroad safety cases | Use `source_url` and `report_page` in `agency_actions` to find the report and page. Join `fra_cases` on `action_id` for the case number. |
 | Nuclear Regulatory Commission actions | Join `nrc_actions` or `nrc_search_actions` to `agency_actions` on `action_id` for the letter accession number. |
 | Securities and Exchange Commission administrative proceedings | Join `sec_admin_documents` to `sec_admin_proceedings` on `action_id` for the file number, release number, document type and publisher address. |
@@ -431,17 +432,15 @@ Collected 2026-10-21. Records date from 2023-01-01 to 2026-01-01.
 
 Record locator: No record link | [Reuse terms](https://www.govinfo.gov/about/policies) (read 2026-12-03)
 
-### Food and Nutrition Service retailer sanctions
+### Food and Nutrition Service retailer decisions
 
-Publisher: [U.S. Department of Agriculture, Food and Nutrition Service](https://fns-prod.azureedge.us/snap/retailer/fads)
+The [Food and Nutrition Service](https://www.fns.usda.gov/snap/retailer/fads) is part of the U.S. Department of Agriculture.
 
-The release includes structured facts when the source permits republication and the required records were available.
+The agency supplied the Supplemental Nutrition Assistance Program retailer decision list in full in response to a Freedom of Information Act request. The response lists no reuse conditions. We include case numbers, decision dates, case types and reported outcomes. Retailer names and addresses are withheld.
 
-The release contains no sanctions from this list.
+Received 2026-12-05. The agency dated 3,100 of the 3,101 decisions. The dates run from 2021-01-08 to 2024-01-31. The response covers final decisions on review. It gives no complete sanctions list, individual citations, penalty amounts or disqualification terms.
 
-Collected 2026-10-26. Coverage dates are unavailable.
-
-Record locator: agency list; no records held | [Reuse terms](https://www.govinfo.gov/about/policies) (read 2026-12-03)
+Records can be looked up by agency case number. [Agency decision list](https://www.fns.usda.gov/snap/retailer/fads) · [Reuse terms](https://www.govinfo.gov/about/policies) (read 2026-12-03)
 
 ### FRA annual enforcement reports
 

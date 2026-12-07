@@ -13,7 +13,7 @@ ACTIONS = {
     'fdic':'Bank enforcement order','fec_mur':'Election law proceeding','ferc':'Energy enforcement action',
     'fincen':'Financial crimes enforcement action','fmcsa_closed_cases':'Closed motor carrier case',
     'fra':'Railroad safety case','frb':'Federal Reserve enforcement action','fsis':'Food safety enforcement action',
-    'ftc':'Trade regulation enforcement action','msha':'Mine safety enforcement action',
+    'fns_fad':'SNAP retailer decision', 'ftc':'Trade regulation enforcement action','msha':'Mine safety enforcement action',
     'nhtsa':'Motor vehicle safety order','noaa':'Marine resource enforcement case',
     'nrc':'Nuclear safety enforcement action','occ':'Bank supervision enforcement action',
     'ofac':'Sanctions enforcement action','osha':'Workplace safety enforcement action',
@@ -30,6 +30,10 @@ CATEGORY_TYPES = {
     'cease and desist order':'Cease and desist order','prohibition order':'Prohibition order',
     'removal and prohibition':'Removal and prohibition','administrative proceeding':'Administrative proceeding',
 }
+SNAP_CASE_TYPES = {
+    'Permanent Disqualification', 'Term Disqualification', 'Civil Money Penalty',
+    'Unauthorized Acceptance Fine', 'Denial', 'Withdrawal',
+}
 NEUTRAL_ACTION_NUMBERS = {
     'msha','epa_air','epa_icis_fec','epa_rcra','epa_sdwa','dol_whd','osha',
     'fmcsa_closed_cases','cpsc','fdic','fec_mur','nrc','phmsa_pipeline','phmsa_hazmat_penalty',
@@ -42,5 +46,8 @@ COURT_LOCATOR = r'(?:[0-9]{1,2}:)?[0-9]{2,4}-(?:cr|cv|mj|mc|po|m|civ|cm|md|ap)-[
 def category_expression(source,raw):
     choices=' '.join(f'WHEN {lit(k)} THEN {lit(v)}' for k,v in ACTIONS.items())
     metrics=' '.join(f'WHEN {lit(k)} THEN {lit(v)}' for k,v in CATEGORY_TYPES.items())
-    return f"coalesce(CASE lower(trim({raw})) {metrics} END,CASE {source} {choices} ELSE 'Agency action' END)"
+    snap_types = ', '.join(map(lit, sorted(SNAP_CASE_TYPES)))
+    return (f"CASE WHEN {source}='fns_fad' AND {raw} IN ({snap_types}) THEN {raw} "
+            f"ELSE coalesce(CASE lower(trim({raw})) {metrics} END,"
+            f"CASE {source} {choices} ELSE 'Agency action' END) END")
 

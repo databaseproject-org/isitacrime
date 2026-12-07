@@ -649,7 +649,8 @@ class Check:
                     k, share = self.idkinds[(db, t, c)]
                     if k and share >= 0.8 and k not in ('graph_mixed',):
                         want = ID_KINDS[k][0]
-                        if k == 'penalty_part':
+                        is_reach_target = (db, t, lc) == ('rules', 'reach_decisions', 'target_id') and 'target_paragraph_id' in cols
+                        if k == 'penalty_part' or (k == 'paragraph' and is_reach_target):
                             want = None
                         mixed_cfr = k in {'cfr_section', 'cfr_part', 'cfr_level', 'paragraph'} and lc.endswith(('cfr_node_id', 'cfr_node_ids'))
                         mixed_usc = k in {'statute', 'usc_level', 'paragraph'} and lc.endswith(('usc_node_id', 'usc_node_ids'))

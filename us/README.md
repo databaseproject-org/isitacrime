@@ -2,7 +2,7 @@
 
 # United States
 
-The three federal databases cover the U.S. Code, federal regulations, rules for federal land and how the government enforces them. Each download identifies its sources and gives its publication date.
+The three federal databases cover the U.S. Code, federal regulations, rules for federal land and how the government enforces them. Each download identifies its sources and gives the date of the data snapshot.
 
 ## Downloads
 
@@ -11,24 +11,24 @@ The three federal databases cover the U.S. Code, federal regulations, rules for 
 
 Statutes, regulations, prohibited acts and their penalty links. [Rules table guide](schema/federal_rules/README.md)
 
-- [Rules database](https://github.com/databaseproject-org/isitacrime/releases/download/v1/federal_rules.duckdb.zst) (358,603,939 bytes)
-  SHA-256 `042b2a797051137e242f7190234015e16fd821f7da9060abf5a64d712f02830a`
+- [Rules database](https://github.com/databaseproject-org/isitacrime/releases/latest/download/federal_rules.duckdb.zst) (356,434,419 bytes)
+  SHA-256 `062b0f811ca025e62ffec27fed103e20e06843c28c08a0b8866b3092d46ae1bb`
 
 ### Reference
 
 Agencies and places, with federal land restrictions and dated summaries of federal designation lists. [Reference table descriptions](schema/federal_reference/README.md)
 
-- [Reference database](https://github.com/databaseproject-org/isitacrime/releases/download/v1/federal_reference.duckdb.zst) (9,026,048 bytes)
-  SHA-256 `9fa72f6632dc52614b167812027f95e0dc5e3a4649fafdd6cde997cf4ea660cf`
+- [Reference database](https://github.com/databaseproject-org/isitacrime/releases/latest/download/federal_reference.duckdb.zst) (8,950,188 bytes)
+  SHA-256 `68713e348f59b36d808146e2bd2e9615239045f52ab14fc81148a8c104ff0e49`
 
 ### Enforcement
 
 Court cases and charges, with citations for published and unpublished opinions, plus agency actions. [Enforcement schema](schema/federal_enforcement/README.md)
 
-- [Enforcement database](https://github.com/databaseproject-org/isitacrime/releases/download/v1/federal_enforcement.duckdb.zst) (684,038,818 bytes)
-  SHA-256 `feb1613d6fdef1c0f4e0f2f5b60a67d9d8b72012e09f088c8cdf6017cca6b62b`
+- [Enforcement database](https://github.com/databaseproject-org/isitacrime/releases/latest/download/federal_enforcement.duckdb.zst) (679,906,016 bytes)
+  SHA-256 `5d17f33cc4076eab47864a5c0678a76e01749cd2215053cd036f98244e4ae7be`
 
-The [checksum list](https://github.com/databaseproject-org/isitacrime/releases/download/v1/SHA256SUMS) covers the three database downloads. Verify the hashes from the download folder with `sha256sum -c SHA256SUMS`. On macOS, use `shasum -a 256 -c SHA256SUMS`. On Windows, run `certutil -hashfile <file> SHA256` for each archive and compare it with the checksum list.
+The [checksum list](https://github.com/databaseproject-org/isitacrime/releases/latest/download/SHA256SUMS) covers the three database downloads. Verify the hashes from the download folder with `sha256sum -c SHA256SUMS`. On macOS, use `shasum -a 256 -c SHA256SUMS`. On Windows, run `certutil -hashfile <file> SHA256` for each archive and compare it with the checksum list.
 
 Unpack the verified archives in Bash. On Windows, use Git Bash or Windows Subsystem for Linux (WSL).
 
@@ -45,6 +45,12 @@ zstd -d federal_enforcement.duckdb.zst
 The [campfire walkthrough](../docs/campfire.md) starts with a regulation and traces its penalties. The [method](../docs/DESIGN.md) explains which records we include and why we withhold enforcement subjects' names.
 
 Some federal cases charge a state law that federal law adopts (for example, traffic law in national parks), and those charges keep the state statute ID, which doesn't resolve in the federal rules database.
+
+## SNAP retailer decisions
+
+The enforcement download now includes 3,101 final decisions from the Food and Nutrition Service. The dated decisions run from January 8, 2021 to January 31, 2024. They include 1,744 disqualification cases, 183 penalty cases and 1,174 eligibility cases. Each entry keeps the agency’s case number and case type. The outcome is recorded separately, including one decision with conflicting outcomes and two with no reported outcome.
+
+The source is the agency’s response to a Freedom of Information Act request. The records cover final decisions on review. General legal authority is given by case type. [Source terms](../docs/SOURCES.md#food-and-nutrition-service-retailer-decisions) · [Enforcement schema](schema/federal_enforcement/SCHEMA.md#snap_decision_outcomes)
 
 ## Quick start
 

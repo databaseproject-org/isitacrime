@@ -1,0 +1,18 @@
+# Check 2 keyer brief: which agency issues a federal rule
+
+Each packet in `packets/` (a01.md to a60.md) shows one federal regulation (CFR section): its chapter heading, its part heading, and
+its part's authority and source lines from the eCFR. Answer from the packet only (no outside lookups, no web).
+
+For each packet, give:
+1. `agency`: the federal agency that issues the rule, as specifically as the packet supports: the agency the chapter heading names
+   (for example "Food and Drug Administration"), or, where the chapter heading names a department and the part heading, authority
+   or source line shows a narrower office or bureau issued the part, that office. If the chapter heading names two or more agencies
+   jointly, name the first-named and put the others in `co_issuers`.
+2. `department`: the cabinet department the agency belongs to, or `independent` if it is outside any department (an independent
+   agency or commission), or `Executive Office of the President`. Use the department the chapter heading names where it names one.
+3. `basis`: which line you relied on (chapter heading / part heading / authority / source) and a quote under 15 words.
+4. `note`: one line on any hard call, or empty.
+
+Write KEYFILE (path in your task) as JSON: {"a01": {"agency": "...", "co_issuers": [], "department": "...", "basis": "...",
+"note": ""}, ...} for all 60 packets. Read nothing outside `packets/` and this brief, run no commands, write only KEYFILE.
+Reply "done" and the count.

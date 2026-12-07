@@ -1,0 +1,227 @@
+{
+ "n": 60,
+ "db": {
+  "S": {
+   "n": 20,
+   "right": 20,
+   "right_wilson": [
+    0.8389,
+    1
+   ],
+   "issuer_named": 20,
+   "issuer_named_wilson": [
+    0.8389,
+    1
+   ],
+   "check": [],
+   "wrong": [],
+   "label": []
+  },
+  "M": {
+   "n": 20,
+   "right": 16,
+   "right_wilson": [
+    0.584,
+    0.9193
+   ],
+   "issuer_named": 20,
+   "issuer_named_wilson": [
+    0.8389,
+    1
+   ],
+   "check": [],
+   "wrong": [],
+   "label": [
+    "a37",
+    "a39",
+    "a44",
+    "a52"
+   ]
+  },
+  "R": {
+   "n": 20,
+   "right": 20,
+   "right_wilson": [
+    0.8389,
+    1
+   ],
+   "issuer_named": 20,
+   "issuer_named_wilson": [
+    0.8389,
+    1
+   ],
+   "check": [],
+   "wrong": [],
+   "label": []
+  },
+  "all": {
+   "n": 60,
+   "right": 56,
+   "right_wilson": [
+    0.8407,
+    0.9738
+   ],
+   "issuer_named": 60,
+   "issuer_named_wilson": [
+    0.9398,
+    1.0
+   ],
+   "check": [],
+   "wrong": [],
+   "label": [
+    "a37",
+    "a39",
+    "a44",
+    "a52"
+   ]
+  }
+ },
+ "row": {
+  "S": {
+   "n": 20,
+   "right": 20,
+   "right_wilson": [
+    0.8389,
+    1
+   ],
+   "issuer_named": 20,
+   "issuer_named_wilson": [
+    0.8389,
+    1
+   ],
+   "check": [],
+   "wrong": [],
+   "label": []
+  },
+  "M": {
+   "n": 20,
+   "right": 17,
+   "right_wilson": [
+    0.6396,
+    0.9476
+   ],
+   "issuer_named": 20,
+   "issuer_named_wilson": [
+    0.8389,
+    1
+   ],
+   "check": [],
+   "wrong": [],
+   "label": [
+    "a37",
+    "a39",
+    "a52"
+   ]
+  },
+  "R": {
+   "n": 20,
+   "right": 20,
+   "right_wilson": [
+    0.8389,
+    1
+   ],
+   "issuer_named": 20,
+   "issuer_named_wilson": [
+    0.8389,
+    1
+   ],
+   "check": [],
+   "wrong": [],
+   "label": []
+  },
+  "all": {
+   "n": 60,
+   "right": 57,
+   "right_wilson": [
+    0.863,
+    0.9829
+   ],
+   "issuer_named": 60,
+   "issuer_named_wilson": [
+    0.9398,
+    1.0
+   ],
+   "check": [],
+   "wrong": [],
+   "label": [
+    "a37",
+    "a39",
+    "a52"
+   ]
+  }
+ },
+ "part": {
+  "S": {
+   "n": 20,
+   "right": 20,
+   "right_wilson": [
+    0.8389,
+    1
+   ],
+   "issuer_named": 20,
+   "issuer_named_wilson": [
+    0.8389,
+    1
+   ],
+   "check": [],
+   "wrong": [],
+   "label": []
+  },
+  "M": {
+   "n": 20,
+   "right": 17,
+   "right_wilson": [
+    0.6396,
+    0.9476
+   ],
+   "issuer_named": 20,
+   "issuer_named_wilson": [
+    0.8389,
+    1
+   ],
+   "check": [],
+   "wrong": [],
+   "label": [
+    "a37",
+    "a39",
+    "a52"
+   ]
+  },
+  "R": {
+   "n": 20,
+   "right": 20,
+   "right_wilson": [
+    0.8389,
+    1
+   ],
+   "issuer_named": 20,
+   "issuer_named_wilson": [
+    0.8389,
+    1
+   ],
+   "check": [],
+   "wrong": [],
+   "label": []
+  },
+  "all": {
+   "n": 60,
+   "right": 57,
+   "right_wilson": [
+    0.863,
+    0.9829
+   ],
+   "issuer_named": 60,
+   "issuer_named_wilson": [
+    0.9398,
+    1.0
+   ],
+   "check": [],
+   "wrong": [],
+   "label": [
+    "a37",
+    "a39",
+    "a52"
+   ]
+  }
+ }
+}

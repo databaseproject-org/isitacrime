@@ -15,6 +15,10 @@ ACCURACY = (
     ("When the reader called a rule a crime", "85.5", "75.9", "91.7"),
     ("Crimes found in the sample", "91.5", "82.8", "96.1"),
     ("Local entry classified as new conduct", "92.4", "86.8", "95.7"),
+    ("Crime class for a first violation", "90", "79.9", "95.3"),
+    ("Penalty read without substantive error", "99", "94.6", "99.8"),
+    ("Mental state shown on the site", "98.3", "91.1", "99.7"),
+    ("Issuing agency named", "100", "94.0", "100"),
 )
 
 COUNT = (
@@ -65,7 +69,8 @@ def header(shadow):
 
 def accuracy_chart(palette):
     ground, ink, muted, line, accent, interval = palette
-    image = Image.new("RGB", (820, 395), ground)
+    chart_height = 395 + 72 * (len(ACCURACY) - 3)
+    image = Image.new("RGB", (820, chart_height), ground)
     draw = ImageDraw.Draw(image)
     draw.text((35, 30), "Accuracy varied by question", fill=ink, font=font(41, "display"))
     draw.text((37, 93), "Sample result and 95% range", fill=muted, font=font(20))
@@ -74,7 +79,7 @@ def accuracy_chart(palette):
     for value in (0, 50, 100):
         x = start + (end - start) * value / 100
         draw.text((x, 148), f"{value}%", fill=muted, font=font(19), anchor="mm")
-        draw.line((x, 170, x, 358), fill=line, width=1)
+        draw.line((x, 170, x, chart_height - 37), fill=line, width=1)
 
     for index, (label, score, low, high) in enumerate(ACCURACY):
         y = 193 + 72 * index

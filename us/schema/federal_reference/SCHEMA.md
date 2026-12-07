@@ -226,7 +226,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per field and recorded source.
 
-The federal release contains 456 rows for this table.
+The federal release contains 455 rows for this table.
 
 Record keys: table_name, column_name. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -274,7 +274,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `place_id` | VARCHAR | place id, us:place:<id> (home: federal_reference.places). |
+| `place_id` | VARCHAR | place id, us:place:&lt;id&gt; (home: federal_reference.places). |
 | `alias` | VARCHAR | Alias, as recorded by the source. |
 | `alias_kind` | VARCHAR | Alias kind, as recorded for this relation. |
 | `alias_source` | VARCHAR | Alias source, as recorded for this relation. |
@@ -312,7 +312,7 @@ See the table and field source registers for the recorded material and how it wa
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `place_rule_id` | VARCHAR | place rule id, us:pentry:... in the shapes it was loaded with (home: federal_reference.place_rules). |
-| `place_id` | VARCHAR | place id, us:place:<id> (home: federal_reference.places). |
+| `place_id` | VARCHAR | place id, us:place:&lt;id&gt; (home: federal_reference.places). |
 | `link_basis` | VARCHAR | Link basis, as recorded by the source. |
 | `matched_text` | VARCHAR | Matched text, as recorded for this relation. |
 | `link_source` | VARCHAR | Link source, as recorded for this relation. |
@@ -331,7 +331,7 @@ See the table and field source registers for the recorded material and how it wa
 | --- | --- | --- |
 | `place_rule_id` | VARCHAR | place rule id, us:pentry:... in the shapes it was loaded with (home: federal_reference.place_rules). |
 | `has_restriction` | BOOLEAN | flag: restriction (true or false; NULL where unknown). |
-| `read_cfr_section_id` | VARCHAR | read: CFR section id, us:cfr:<title>:<section>. |
+| `read_cfr_section_id` | VARCHAR | read: CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt;. |
 | `cfr_relation` | VARCHAR | Cfr relation, as recorded by the source. |
 | `n_counted_items` | BIGINT | number of counted items. |
 | `n_acts` | BIGINT | number of acts. |
@@ -402,7 +402,7 @@ See the table and field source registers for the recorded material and how it wa
 | `source_id` | VARCHAR | the outside dataset the row came from (enforcement sources.source_id: msha, epa_icis_fec, fjc_criminal ...). |
 | `fetched_date` | DATE | Date the source records were fetched, where recorded. |
 | `issuing_agency_id` | VARCHAR | issuing: agency id, the slug. |
-| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:<title>:<section> (home: rules nodes). |
+| `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `effective_start_date` | DATE | the effective start date. |
 | `effective_start_date_precision` | VARCHAR | how much of effective_start_date the source gives: day, month or year (a month or year is stored as its first day). |
 | `effective_end_date` | DATE | the effective end date. |
@@ -431,7 +431,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `place_id` | VARCHAR | place id, us:place:<id> (home: federal_reference.places). |
+| `place_id` | VARCHAR | place id, us:place:&lt;id&gt; (home: federal_reference.places). |
 | `name` | VARCHAR | the name as the source prints it. |
 | `place_category` | VARCHAR | Place category, as recorded by the source. |
 | `place_type` | VARCHAR | Place type, as recorded by the source. |
@@ -566,7 +566,7 @@ See the table and field source registers for the recorded material and how it wa
 | `new_value` | VARCHAR | New value, as recorded for this relation. |
 | `verdict` | VARCHAR | Verdict, as recorded for this relation. |
 | `basis_cite_printed` | VARCHAR | Basis cite printed, as recorded for this relation. |
-| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:<title>:<section>). |
+| `statute_id` | VARCHAR | U.S. Code section id in the rules database (us:usc:&lt;title&gt;:&lt;section&gt;). |
 | `cfr_section_id` | VARCHAR | Cfr section id, as recorded for this relation. |
 | `basis_quote` | VARCHAR | Basis quote, as recorded for this relation. |
 | `url` | VARCHAR | official URL. |
@@ -662,7 +662,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `document_id` | VARCHAR | document id: doj:<uuid>, cl-opinion:<cluster id>, pacer-docket:<hash>, recap-doc:<docket>:<entry>. |
+| `document_id` | VARCHAR | document id: doj:&lt;uuid&gt;, cl-opinion:<cluster id>, pacer-docket:&lt;hash&gt;, recap-doc:&lt;docket&gt;:&lt;entry&gt;. |
 | `source_group` | VARCHAR | Source group, as recorded for this relation. |
 | `document_url` | VARCHAR | Document url, as recorded for this relation. |
 | `not_printed_reason` | VARCHAR | Not printed reason, as recorded for this relation. |
@@ -680,7 +680,7 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `document_id` | VARCHAR | document id: doj:<uuid>, cl-opinion:<cluster id>, pacer-docket:<hash>, recap-doc:<docket>:<entry>. |
+| `document_id` | VARCHAR | document id: doj:&lt;uuid&gt;, cl-opinion:<cluster id>, pacer-docket:&lt;hash&gt;, recap-doc:&lt;docket&gt;:&lt;entry&gt;. |
 | `source_group` | VARCHAR | Source group, as recorded for this relation. |
 | `document_url` | VARCHAR | Document url, as recorded for this relation. |
 | `signer_number` | INTEGER | Signer number, as recorded for this relation. |

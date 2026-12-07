@@ -1,0 +1,71 @@
+{
+ "right": [
+  135,
+  136,
+  0.9595,
+  0.9987
+ ],
+ "wrong": [
+  0,
+  136,
+  0,
+  0.0275
+ ],
+ "too vague": [
+  1,
+  136,
+  0.0013,
+  0.0405
+ ],
+ "changed_names": {
+  "n023": [
+   "40 U.S.C. 3708",
+   "Construction work safety penalties",
+   "Federal contract work hours and safety violations",
+   "right"
+  ],
+  "n045": [
+   "15 U.S.C. 7202",
+   "Accounting oversight board rules",
+   "Sarbanes-Oxley Act rules and enforcement",
+   "right"
+  ],
+  "n050": [
+   "49 U.S.C. 46316",
+   "General aviation law penalty",
+   "Aviation law catch-all criminal penalty",
+   "right"
+  ],
+  "n104": [
+   "7 U.S.C. 282",
+   "Unlawful nursery stock imports",
+   "Unlawful honeybee imports",
+   "right"
+  ],
+  "n114": [
+   "16 U.S.C. 670j",
+   "Wildlife on military lands",
+   "Public land wildlife program violations",
+   "right"
+  ],
+  "n118": [
+   "46 U.S.C. 12309",
+   "Vessel documentation penalties",
+   "Undocumented vessel numbering penalties",
+   "right"
+  ],
+  "n126": [
+   "16 U.S.C. 460ddd",
+   "Smith River recreation area",
+   "Gila Box conservation area rules",
+   "too vague"
+  ],
+  "n132": [
+   "49 U.S.C. 522",
+   "Truck carrier records violations",
+   "Rail carrier record falsification",
+   "right"
+  ]
+ },
+ "keyer_agreement_new": 7
+}

@@ -28,3 +28,5 @@ A link marked Collection opens the agency's site or a group of records. Use the 
 Opinions keep the government side of the caption, the reporter citation, court and year. Private parties’ names are withheld from captions, citations, quotations and supporting evidence. Unpublished opinions give the court and docket where recorded and a neutral publisher address. The opinion links distinguish a citation near charging language from a holding identified in the opinion.
 
 Query `agency_actions` and `charges` to follow enforcement records. Actions and documents use the source’s identifier where it can be shared. A neutral key takes the place of an identifier that contains a private name. The separate source locator keeps the publisher’s record number where available.
+
+SNAP retailer decisions use the agency’s case number and decision date. [Decision outcomes](SCHEMA.md#snap_decision_outcomes) record what the agency reported. [General legal authority](SCHEMA.md#snap_case_type_provisions) links case types to the law that governs them.

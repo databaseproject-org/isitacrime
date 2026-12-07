@@ -1,0 +1,176 @@
+[
+ {
+  "n": 1,
+  "statute": "21 U.S.C. 333",
+  "kind": "penalty section",
+  "tiers": [
+   {
+    "id": "21 U.S.C. 333(a)(1)",
+    "paragraphs": "(a)(1), (a)(2) first clause",
+    "conduct": "violating any provision of section 331 (prohibited acts)",
+    "max_term": "1 year",
+    "min_term": "",
+    "fine": "$1,000",
+    "term_basis": "",
+    "fact_keyed": false,
+    "steps": [
+     {"condition": "violation committed after a conviction under this section has become final", "max_term": "3 years", "min_term": "", "fine": "$10,000"}
+    ],
+    "act": "none stated",
+    "alternatives": [],
+    "further_intent": "",
+    "knowledge_of_law": "none",
+    "reach": [
+     {"kind": "section", "target": "21 U.S.C. 331", "role": "conduct"}
+    ],
+    "reach_none": false,
+    "lower_rung_of": "",
+    "confidence": "high",
+    "doubt": "Mental state comes from section 331, which the pack does not show as stating one; from general knowledge, 331 states none and these are strict-liability misdemeanors (Dotterweich, Park). The prior-conviction clause is keyed as a step because it adds no mental element."
+   },
+   {
+    "id": "21 U.S.C. 333(a)(2)",
+    "paragraphs": "(a)(2) second clause",
+    "conduct": "violating section 331 with intent to defraud or mislead",
+    "max_term": "3 years",
+    "min_term": "",
+    "fine": "$10,000",
+    "term_basis": "",
+    "fact_keyed": false,
+    "steps": [],
+    "act": "none stated",
+    "alternatives": [],
+    "further_intent": "with the intent to defraud or mislead",
+    "knowledge_of_law": "none",
+    "reach": [
+     {"kind": "section", "target": "21 U.S.C. 331", "role": "conduct"}
+    ],
+    "reach_none": false,
+    "lower_rung_of": "",
+    "confidence": "medium",
+    "doubt": "Alternative reading: one tier with (a)(1) and three rungs (base, prior conviction, intent to defraud). Keyed separately because the intent to defraud or mislead is a further intent. The prior-conviction clause shares the same 3 year, $10,000 punishment and is recorded as a step on (a)(1)."
+   },
+   {
+    "id": "21 U.S.C. 333(b)(1)",
+    "paragraphs": "(b)(1)(A)-(D)",
+    "conduct": "violating 331(t) by knowingly importing a drug, selling/purchasing/trading a drug or drug sample, selling/purchasing/trading/counterfeiting a coupon, or distributing drugs, in violation of the cited drug-distribution sections",
+    "max_term": "10 years",
+    "min_term": "",
+    "fine": "$250,000",
+    "term_basis": "",
+    "fact_keyed": false,
+    "steps": [],
+    "act": "knowing",
+    "alternatives": [],
+    "further_intent": "",
+    "knowledge_of_law": "none",
+    "reach": [
+     {"kind": "section", "target": "21 U.S.C. 331(t)", "role": "conduct"},
+     {"kind": "section", "target": "21 U.S.C. 381(d)(1)", "role": "conduct"},
+     {"kind": "section", "target": "21 U.S.C. 353(c)(1)", "role": "conduct"},
+     {"kind": "section", "target": "21 U.S.C. 353(c)(2)", "role": "conduct"},
+     {"kind": "section", "target": "21 U.S.C. 353(e)(1)", "role": "conduct"}
+    ],
+    "reach_none": false,
+    "lower_rung_of": "",
+    "confidence": "high",
+    "doubt": ""
+   },
+   {
+    "id": "21 U.S.C. 333(b)(6)",
+    "paragraphs": "(b)(6)",
+    "conduct": "manufacturer or importer of a prescription drug knowingly failing to comply with a section 384(e) requirement",
+    "max_term": "10 years",
+    "min_term": "",
+    "fine": "$250,000",
+    "term_basis": "",
+    "fact_keyed": false,
+    "steps": [],
+    "act": "knowing",
+    "alternatives": [],
+    "further_intent": "",
+    "knowledge_of_law": "none",
+    "reach": [
+     {"kind": "section", "target": "21 U.S.C. 384(e)", "role": "conduct"}
+    ],
+    "reach_none": false,
+    "lower_rung_of": "",
+    "confidence": "high",
+    "doubt": "Applies to a person who is a manufacturer or importer of a prescription drug under 384(b)."
+   },
+   {
+    "id": "21 U.S.C. 333(b)(7)",
+    "paragraphs": "(b)(7)",
+    "conduct": "knowingly and intentionally adulterating a drug so it is adulterated under 351(a)(1), (b), (c) or (d) with reasonable probability of causing serious adverse health consequences or death",
+    "max_term": "20 years",
+    "min_term": "",
+    "fine": "$1,000,000",
+    "term_basis": "",
+    "fact_keyed": false,
+    "steps": [],
+    "act": "knowing",
+    "alternatives": [],
+    "further_intent": "",
+    "knowledge_of_law": "none",
+    "reach": [
+     {"kind": "section", "target": "21 U.S.C. 351(a)(1), (b), (c), (d)", "role": "conduct"}
+    ],
+    "reach_reason": "351 supplies the definition of adulterated drug; role could be read as definition only (not reach).",
+    "reach_none": false,
+    "lower_rung_of": "",
+    "confidence": "medium",
+    "doubt": "Rule: 'knowingly and intentionally' = knowing. The 351 reference is a definition of adulteration, so reach could be none; kept as a conduct-type section reference. The text says 'notwithstanding subsection (a)(2)', meaning it replaces the (a)(2) rung."
+   },
+   {
+    "id": "21 U.S.C. 333(b)(8)",
+    "paragraphs": "(b)(8)",
+    "conduct": "violating 331(i)(3) by knowingly making, selling, dispensing or holding for sale a counterfeit drug, or 331(fff)(3) the same for a counterfeit device",
+    "max_term": "10 years",
+    "min_term": "",
+    "fine": "under title 18",
+    "term_basis": "",
+    "fact_keyed": false,
+    "steps": [],
+    "act": "knowing",
+    "alternatives": [],
+    "further_intent": "",
+    "knowledge_of_law": "none",
+    "reach": [
+     {"kind": "section", "target": "21 U.S.C. 331(i)(3)", "role": "conduct"},
+     {"kind": "section", "target": "21 U.S.C. 331(fff)(3)", "role": "conduct"}
+    ],
+    "reach_none": false,
+    "lower_rung_of": "",
+    "confidence": "high",
+    "doubt": "Drug and device versions share punishment and mental state, so one tier."
+   },
+   {
+    "id": "21 U.S.C. 333(e)(1)",
+    "paragraphs": "(e)(1), (e)(2)",
+    "conduct": "knowingly distributing, or possessing with intent to distribute, human growth hormone for use in humans other than authorized treatment",
+    "max_term": "5 years",
+    "min_term": "",
+    "fine": "under title 18",
+    "term_basis": "",
+    "fact_keyed": false,
+    "steps": [
+     {"condition": "offense involves an individual under 18 years of age", "max_term": "10 years", "min_term": "", "fine": "under title 18"}
+    ],
+    "act": "knowing",
+    "alternatives": [],
+    "further_intent": "",
+    "knowledge_of_law": "none",
+    "reach": [
+     {"kind": "section", "target": "21 U.S.C. 355", "role": "authorization"}
+    ],
+    "reach_none": false,
+    "lower_rung_of": "",
+    "confidence": "high",
+    "doubt": "The possession alternative carries 'with intent to distribute', which is part of that act; recorded in the conduct, not as a separate further intent. Crime is excused only where use is authorized by the Secretary of HHS under 355 and ordered by a physician."
+   }
+  ],
+  "enhancements": [],
+  "conduct_punished_elsewhere": [],
+  "notes": "Subsection letters are not shown in the pack; assigned from general knowledge of 21 U.S.C. 333: (a) base penalty, (b) drug-distribution/adulteration/counterfeit crimes plus civil penalties in (b)(2)-(5), (c) good-faith defenses, (d) misbranded-food exemption, (e) human growth hormone, (f) civil penalties for devices/food/tobacco, (g) direct-to-consumer ad civil penalties. Not tiers: civil penalties ((b)(2)-(5), (f), (g)), defenses and exemptions ((c), (d)), forfeiture treatment and DEA investigation authority ((e)(3)-(5)). Organization fines were not stated in the pack; from general knowledge, 18 U.S.C. 3571 can raise fines for the $1,000 and $10,000 rungs, not checked here."
+ }
+]

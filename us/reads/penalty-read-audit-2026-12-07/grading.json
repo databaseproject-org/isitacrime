@@ -1,0 +1,234 @@
+{
+ "all": {
+  "fully right": [
+   60,
+   100,
+   0.502,
+   0.6906
+  ],
+  "minor": [
+   39,
+   100,
+   0.3002,
+   0.488
+  ],
+  "substantive": [
+   1,
+   100,
+   0.0018,
+   0.0545
+  ],
+  "without_substantive": [
+   99,
+   100,
+   0.9455,
+   0.9982
+  ],
+  "fines_terms_substantive": [
+   0,
+   100,
+   0,
+   0.037
+  ],
+  "substantive_outside_reach": [
+   0,
+   100,
+   0,
+   0.037
+  ]
+ },
+ "weighted": {
+  "fully right": [
+   24,
+   50,
+   0.348,
+   0.6149
+  ],
+  "minor": [
+   25,
+   50,
+   0.3664,
+   0.6336
+  ],
+  "substantive": [
+   1,
+   50,
+   0.0035,
+   0.105
+  ],
+  "without_substantive": [
+   49,
+   50,
+   0.895,
+   0.9965
+  ],
+  "fines_terms_substantive": [
+   0,
+   50,
+   0,
+   0.0714
+  ],
+  "substantive_outside_reach": [
+   0,
+   50,
+   0,
+   0.0714
+  ]
+ },
+ "uniform": {
+  "fully right": [
+   36,
+   50,
+   0.5833,
+   0.8253
+  ],
+  "minor": [
+   14,
+   50,
+   0.1747,
+   0.4167
+  ],
+  "substantive": [
+   0,
+   50,
+   0,
+   0.0714
+  ],
+  "without_substantive": [
+   50,
+   50,
+   0.9286,
+   1
+  ],
+  "fines_terms_substantive": [
+   0,
+   50,
+   0,
+   0.0714
+  ],
+  "substantive_outside_reach": [
+   0,
+   50,
+   0,
+   0.0714
+  ]
+ },
+ "changed8": {
+  "fully right": [
+   2,
+   8,
+   0.0715,
+   0.5907
+  ],
+  "minor": [
+   5,
+   8,
+   0.3057,
+   0.8632
+  ],
+  "substantive": [
+   1,
+   8,
+   0.0224,
+   0.4709
+  ],
+  "without_substantive": [
+   7,
+   8,
+   0.5291,
+   0.9776
+  ],
+  "fines_terms_substantive": [
+   0,
+   8,
+   0,
+   0.3244
+  ],
+  "substantive_outside_reach": [
+   0,
+   8,
+   0,
+   0.3244
+  ]
+ },
+ "by_field": {
+  "tier_count": {
+   "right": 92,
+   "minor": 8
+  },
+  "max_prison": {
+   "right": 99,
+   "minor": 1
+  },
+  "fine": {
+   "right": 99,
+   "minor": 1
+  },
+  "steps": {
+   "right": 92,
+   "minor": 8
+  },
+  "mental_state": {
+   "minor": 7,
+   "right": 93
+  },
+  "reach": {
+   "right": 72,
+   "minor": 27,
+   "substantive": 1
+  }
+ },
+ "substantive_sections": [
+  "18 U.S.C. 2252A"
+ ],
+ "moved": [
+  [
+   "21 U.S.C. 333",
+   "substantive",
+   "minor",
+   "fixed"
+  ],
+  [
+   "18 U.S.C. 371",
+   "substantive",
+   "minor",
+   "fixed"
+  ],
+  [
+   "18 U.S.C. 1956",
+   "substantive",
+   "minor",
+   "fixed"
+  ],
+  [
+   "18 U.S.C. 2252A",
+   "substantive",
+   "substantive",
+   "new error"
+  ],
+  [
+   "21 U.S.C. 861",
+   "substantive",
+   "minor",
+   "fixed"
+  ],
+  [
+   "18 U.S.C. 1019",
+   "substantive",
+   "fully right",
+   "fixed"
+  ],
+  [
+   "33 U.S.C. 928",
+   "substantive",
+   "fully right",
+   "fixed"
+  ],
+  [
+   "47 U.S.C. 13",
+   "substantive",
+   "minor",
+   "fixed"
+  ]
+ ]
+}

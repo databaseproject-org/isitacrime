@@ -1,0 +1,58 @@
+{
+ "n023": {
+  "your_name": "Contract Work Hours and Safety Standards criminal penalty",
+  "verdict": "right",
+  "reason": "Chapter 37 title 'Contract Work Hours and Safety Standards' and heading 'Criminal penalties' match the name.",
+  "fix": "",
+  "note": ""
+ },
+ "n045": {
+  "your_name": "Sarbanes-Oxley Act rules and enforcement",
+  "verdict": "right",
+  "reason": "Heading 'Commission rules and enforcement' in chapter 98 with short-title note naming Sarbanes-Oxley Act of 2002.",
+  "fix": "",
+  "note": ""
+ },
+ "n050": {
+  "your_name": "Transportation Secretary general criminal penalty (aviation)",
+  "verdict": "right",
+  "reason": "Heading 'General criminal penalty when specific penalty not provided' under Title 49 aviation provisions; text refers to Secretary of Transportation and FAA.",
+  "fix": "",
+  "note": ""
+ },
+ "n104": {
+  "your_name": "Honeybee Act unlawful import penalty",
+  "verdict": "right",
+  "reason": "Heading 'Punishment for unlawful importation' in Chapter 11 HONEYBEES.",
+  "fix": "",
+  "note": ""
+ },
+ "n114": {
+  "your_name": "Public land conservation program hunting and fishing penalties",
+  "verdict": "right",
+  "reason": "Heading 'Enforcement provisions'; text penalizes hunting without a stamp on public lands under conservation programs, matching the name.",
+  "fix": "",
+  "note": "Name is somewhat broad but fits subchapter II; no fix needed."
+ },
+ "n118": {
+  "your_name": "Undocumented vessel numbering penalties",
+  "verdict": "right",
+  "reason": "Chapter 123 'Numbering undocumented vessels' and heading 'Penalties' match the name.",
+  "fix": "",
+  "note": ""
+ },
+ "n126": {
+  "your_name": "Gila Box conservation area establishment",
+  "verdict": "wrong",
+  "reason": "Heading '\u00a7460ddd. Establishment' and text create the conservation area and map; it is not a rules or penalty provision.",
+  "fix": "Gila Box conservation area establishment (Arizona Desert Wilderness Act)",
+  "note": "Opening text shown is truncated; any penalty language is not visible, so 'rules' is unsupported by the packet."
+ },
+ "n132": {
+  "your_name": "Rail carrier false reports and records penalty",
+  "verdict": "right",
+  "reason": "Heading 'Reporting and record keeping violations' and text on rail carrier false entries and falsified records match.",
+  "fix": "",
+  "note": "Name covers falsification; section also covers failing to make or keep records."
+ }
+}

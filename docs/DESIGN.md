@@ -36,10 +36,14 @@ Other AI models read random samples without seeing each other's answers. A third
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/accuracy-dark.png">
-  <img src="images/accuracy-light.png" alt="Accuracy varied by question. When the reader called a rule a crime, 85.5% checked out (95% range 75.9% to 91.7%). Crimes found in the sample, 91.5% (82.8% to 96.1%). Local entry classified as new conduct, 92.4% (86.8% to 95.7%).">
+  <img src="images/accuracy-light.png" alt="Accuracy varied by question. When the reader called a rule a crime, 85.5% checked out (95% range 75.9% to 91.7%). Crimes found in the sample, 91.5% (82.8% to 96.1%). Local entry classified as new conduct, 92.4% (86.8% to 95.7%). Crime class for a first violation, 90% (79.9% to 95.3%). Penalty read without substantive error, 99% (94.6% to 99.8%). Mental state shown on the site, 98.3% (91.1% to 99.7%). Issuing agency named, 100% (94.0% to 100%).">
 </picture>
 
 When the reader called a rule a crime, 65 of 76 calls checked out (85.5%, with a 95% range of 75.9% to 91.7%). The reader found 65 of the 71 crimes in the sample (91.5%, 82.8% to 96.1%). For local entries the reader called new conduct, 133 of 144 calls checked out (92.4%, 86.8% to 95.7%). [Regulation sample](../us/reads/prohibition-read-sol-2026-11-20/README.md) · [Federal land sample](../us/reads/federal-land-rules-2026-12-01/README.md) · [Refuge sample](../us/reads/refuge-rules-and-brochures-2026-12-01/README.md)
+
+In a sample of 60 rules, the crime class for a plain first violation matched the answer in 54 cases (90%, 79.9% to 95.3%). The mental state shown on the site matched in 59 cases (98.3%, 91.1% to 99.7%). The database matched in 57. The issuing agency was named for all 60 rules in a separate sample (100%, 94.0% to 100%). [Crime class and mental state check](../us/reads/crime-class-and-mental-state-check-2026-12-07/README.md) · [Issuing agency check](../us/reads/issuing-agency-check-2026-12-07/README.md)
+
+The penalty reading had no substantive error in 99 of 100 U.S. Code sections (99%, 94.6% to 99.8%). [Penalty read audit](../us/reads/penalty-read-audit-2026-12-07/README.md)
 
 ## Some Criminal Exposure Escapes the Count.
 

@@ -1,7 +1,10 @@
 # Changelog
 
-## December 6, 2026
+## December 7, 2026
 
+- Added 3,101 SNAP retailer decisions, carried forward corrections to enforcement records and federal land rules, and added four accuracy check records.
+
+## December 6, 2026
 - Changed the headline and chart to say “first known tally” and removed the estimate from the social preview.
 
 ## December 5, 2026

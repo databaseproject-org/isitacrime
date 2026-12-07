@@ -35,7 +35,7 @@ def test_quarterly_benchmark_locators_and_notes_agree():
                                  ? AS table_or_page, ? AS unit_notes)
                 ''', [FSIS, year, f'FSIS Quarterly Enforcement Report, Q{quarter} FY{year} tables',
                       'administrative enforcement actions initiated',
-                      f'qer-q{quarter}-fy{year}-tables.txt, {table}, sum of the four quarters', '']).fetchone()
+                      f'qer-q{quarter}-fy{year}-tables.txt, {table}, sum of the {quarters}', '']).fetchone()
                 assert locator == f'{table}, sum of the {quarters}'
                 assert period in notes
                 if quarter == 3:
@@ -62,7 +62,7 @@ def test_benchmark_and_coverage_projections_preserve_report_links():
             for year in (2017, 2023, 2024):
                 report = reports[FRA, year]
                 assert report.endswith('.pdf') or '/elibrary/' in report
-                assert connection.execute(query, [FRA, year, 'https://railroads.dot.gov/ (source note)']).fetchone() == (report,)
+                assert connection.execute(query, [FRA, year, report]).fetchone() == (report,)
 
 
 def test_approved_spans_preserve_every_other_character():

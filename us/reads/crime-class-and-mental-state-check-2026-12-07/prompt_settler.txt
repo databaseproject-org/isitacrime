@@ -1,0 +1,14 @@
+You are Claude Opus settling disagreements between two blind keyers in a federal-crime accuracy check. Read-only: no web; read only the files named here and write only the output file.
+
+Files:
+- prompt_first_violation.txt: the rules for the FIRST-VIOLATION class question (a plain first violation counts tiers that add only a mental state about the act; it does NOT count tiers needing a further intent or purpose, a prior conviction, death or injury, a weapon, or knowing endangerment; grade the longest qualifying tier under 18 U.S.C. 3559(a); values include `needs more than the act`, `no term stated`, `no criminal path`).
+- prompt_class_and_mental_state.txt: the earlier brief; use ONLY its definition of `highest_class` ("the class of the most serious tier ANY violation of this regulation could reach (prior convictions, death or injury included)") and its 3559(a) grading table.
+- packets/pNN.md: each rule's text, its authority line, and the full text of every statute a database links to it on a criminal route.
+- splits_for_settler.json: `first_violation_splits` (9 rules; keyer_1 and keyer_2 answers to the first-violation brief) and `worst_case_splits` (6 rules; the two keyers' `highest_class` answers, with an earlier settler's ruling on that rule's first-violation question where one exists, for context only).
+
+For every rule listed, open its packet and decide from the text. Check the 3559(a) arithmetic carefully (for example 20 years is less than 25, so Class C; 10 years is Class C; 5 years Class D). Decide whether a statute on the packet actually reaches violating this regulation (a clause that punishes only acts the statute itself forbids, or a specific other section, does not reach an agency rule it doesn't cover; say which words decide it). Either keyer may be right, or neither.
+
+Write settled_first_violation_and_worst_case.json as:
+{"first_violation": {"pNN": {"class": "...", "statute": "...", "why": "<under 60 words, quoting the deciding words>"}, ...},
+ "worst_case": {"pNN": {"highest_class": "...", "statute": "...", "why": "<under 60 words>"}, ...}}
+covering all 9 and all 6. Reply with one line per rule: packet, your answer, which keyer it matches.

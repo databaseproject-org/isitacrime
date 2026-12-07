@@ -33,7 +33,6 @@ documents-2026-12-03	us/build/loaders/enforcement/wyoming_federal_cases.py	us/bu
 ed-clery-documents-2026-12-03	us/build/loaders/enforcement/fec_tsa_clery.py	
 enforcement-benchmarks-2026-12-03	us/build/loaders/enforcement/enforcement_benchmarks.py	
 enforcement-coverage-matches-2026-12-03	us/build/loaders/enforcement/enforcement_benchmarks.py	
-enforcement-release-export-2026-12-04	us/build/export_database.py	
 enforcement-tier-rules-2026-12-03	us/build/loaders/enforcement/table_shapes.py	
 entities-2026-12-03	us/build/loaders/enforcement/respondent_entities.py	
 entity-identifiers-2026-12-03	us/build/loaders/enforcement/respondent_entities.py	
@@ -50,6 +49,7 @@ ferc-cite-bases-2026-12-03	us/build/loaders/enforcement/ferc.py
 ferc-procedure-cites-2026-12-03	us/build/loaders/enforcement/ferc.py	
 fmcsa-cases-2026-12-03	us/build/loaders/enforcement/parsed_actions.py	
 fmcsa-closed-case-summaries-2026-12-03	us/build/loaders/enforcement/fmcsa_case_summary.py	
+fns-snap-decisions	us/build/export_database.py	us/build/enforcement_release.py,us/build/release_identifiers.py
 fra-case-links-2026-12-03	us/build/loaders/enforcement/fra.py	
 fra-cases-2026-12-03	us/build/loaders/enforcement/fra.py	
 fra-family-legends-2026-12-03	us/build/loaders/enforcement/fra.py	

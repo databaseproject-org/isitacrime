@@ -1,0 +1,32 @@
+# Check 1 keyer brief (first-violation class): penalty class of a plain first violation of a federal crime rule
+
+Each packet in `packets/` (pNN.md) shows one federal regulation (CFR section), its part's authority line, and the full text of each
+U.S. Code section a database links to it on a criminal route (the law the regulation implements and the section stating its penalty).
+Answer from the texts in the packet only (no outside lookups, no web).
+
+For each packet in your task's range, answer one question.
+
+**Class of the plain first violation.** Find the criminal penalty clauses that reach a violation of this regulation. Take the
+*plain first violation*: a first violation that needs nothing beyond the act itself and a mental state about the act.
+- A tier COUNTS when it adds only a mental state about the act: knowingly, willfully, intentionally, recklessly, negligently.
+- A tier does NOT count when it needs any of: a further intent or purpose beyond the act (for example "with intent to defraud or
+  mislead", "with intent to sell", "for the purpose of evading", "for commercial advantage or private financial gain"); a prior
+  conviction ("after a prior conviction", "second or subsequent offense"); a result such as death or bodily injury; a weapon; or
+  knowing endangerment (knowing that another is placed in imminent danger).
+If several clauses or statutes could reach the violation, use the one with the LONGEST maximum prison term among the tiers that
+count. Grade its maximum term under 18 U.S.C. 3559(a):
+- life or death: Class A felony; 25 years or more: Class B felony; less than 25 but 10 or more years: Class C felony;
+  less than 10 but 5 or more years: Class D felony; less than 5 years but more than 1 year: Class E felony;
+- 1 year or less but more than 6 months: Class A misdemeanor; 6 months or less but more than 30 days: Class B misdemeanor;
+  30 days or less but more than 5 days: Class C misdemeanor; 5 days or less, or no imprisonment authorized: infraction.
+Values: one of the nine classes above; `needs more than the act` (a criminal penalty reaches the violation, but every tier that
+reaches it needs one of the extra elements above); `no term stated` (a criminal penalty but the text gives no prison maximum and
+points elsewhere you can't see); or `no criminal path` (nothing shown makes violating this regulation a crime).
+
+Also give: `max_term` of the tier you used; `statute` (cite and paragraph); `quote` (under 25 words); `excluded` (one line naming
+any longer tier you set aside and the extra element it needs, or empty); `note` (one line on any hard call).
+
+Write your KEYFILE (path given in your task) as JSON:
+{"p01": {"class": "...", "max_term": "...", "statute": "...", "quote": "...", "excluded": "...", "note": "..."}, ...}
+covering every packet in your range. Read nothing outside `packets/` and this brief, run no commands except reading files, write
+only KEYFILE. Reply "done" and the count.

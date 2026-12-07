@@ -9,7 +9,7 @@ from us.build.source_load_catalog import identify_loaders
 ENFORCEMENT_SOURCES = {
     'bis':('bis',), 'cpsc':('cpsc',), 'epa':('epa_air','epa_icis_fec','epa_rcra','epa_sdwa','epa_npdes'), 'fda':('fda_dd_citations','fda_dd_classifications','fda_dd_compliance','fda_dd_refusals','fda_warning_letters_list'),
     'fdic':('fdic',), 'fec':('fec_mur',), 'ferc':('ferc',), 'fmcsa':('fmcsa_closed_cases','fmcsa_counts'),
-    'fra':('fra',), 'fsis':('fsis',), 'msha':('msha',),
+    'fns':('fns_fad',), 'fra':('fra',), 'fsis':('fsis',), 'msha':('msha',),
     'nhtsa':('nhtsa',), 'noaa':('noaa',), 'nrc':('nrc',), 'ofac':('ofac',),
     'phmsa':('phmsa_pipeline','phmsa_hazmat_penalty'), 'sec':('sec_admin_proceedings',), 'tsa':('tsa_enforcement',),
     'uscg':('uscg',), 'ed':('ed_clery',), 'court':('caselaw','caselaw2','caselaw_key','courtlistener_bulk','courtlistener_recap','fjc_civil','fjc_criminal','eousa_lions','pacer_wy'),

@@ -1,0 +1,9 @@
+You are Claude Opus settling one disagreement between two blind keyers. Read-only; no web; read only the two files named and write only the output file.
+
+Read the brief prompt.txt and the packet packets/n126.md. Apply the brief's definitions of right / wrong / too vague exactly as written, judging from the packet's sources.
+
+The two keyers split:
+- Keyer A: "wrong". Reason: "Heading 'Establishment' and text create the conservation area and map; it is not a rules or penalty provision." Fix: "Gila Box conservation area establishment (Arizona Desert Wilderness Act)". Note: "Opening text shown is truncated; any penalty language is not visible, so 'rules' is unsupported by the packet."
+- Keyer B: "too vague". Reason: "Heading 'Establishment' and text create the Gila Box Riparian National Conservation Area; it is not a rules or penalty section, so 'rules' misdescribes it." Fix: "Gila Box conservation area establishment".
+
+Write settled_changed_names.json as {"n126": {"verdict": "right|wrong|too vague", "fix": "<3 to 8 words, or empty if right>", "why": "<under 60 words, quoting the deciding words>"}}. Reply with the verdict and one line why.

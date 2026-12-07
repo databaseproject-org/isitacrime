@@ -4,7 +4,6 @@ from collections import defaultdict
 from csv import DictReader
 from hashlib import sha256
 
-from us.build.commission_findings import commission_charge_wording, commission_projection, unrelated_charge
 from us.build.release_lineage import literal, quote
 
 MASK = '[name withheld]'
@@ -105,14 +104,6 @@ def source_policy_filter(field, source_policy):
     return 'source_id IN (' + ', '.join(reviewed) + ')' if reviewed else 'false'
 
 
-def original_value(table, column, field):
-    if table == 'ferc_actions':
-        return commission_projection(column, 'ferc_actions')
-    if table == 'charges' and column == 'charge_text':
-        return commission_charge_wording('charges', field)
-    return field
-
-
 def review_query(table, column, source_policy, snapshot='federal_enforcement'):
     key, _ = REVIEW_FIELDS[table]
     policy = source_policy_filter(f'{table}.{column}', source_policy)
@@ -123,12 +114,9 @@ def review_query(table, column, source_policy, snapshot='federal_enforcement'):
                   'WHERE a.action_id=action_case_links.action_id)')
     elif table in ('opinion_links', 'dropped_opinion_links'):
         source = "coalesce(read_id, link_route, 'court opinions')"
-    raw = original_value(table, column, field)
-    if table == 'charges':
-        policy = f'({policy}) AND NOT {unrelated_charge()}'
     return f"""
         WITH records AS (
-            SELECT ({key}) AS source_record_id, ({raw}) AS value, {source} AS source_id
+            SELECT ({key}) AS source_record_id, {field} AS value, {source} AS source_id
             FROM {snapshot}.{table} WHERE {field} IS NOT NULL AND ({policy})
         ), distinct_records AS (
             SELECT DISTINCT source_record_id, value, source_id FROM records

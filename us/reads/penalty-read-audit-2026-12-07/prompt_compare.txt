@@ -1,0 +1,73 @@
+<!-- Check of November 27, 2026 (rerun of the 11/15/26 audit on rules build 62). Adapted: two blind Claude Sonnet keys (KEYFILE_A, KEYFILE_B) replace the single key; you, Claude Opus, first settle every point where the two keys disagree, reading the statute text in the pack, then score the stored answer against the settled key exactly as below. Add a column key_split (semicolon list of fields where keys A and B disagreed, and how you settled each, under 30 words) after key_was_wrong. STOREDFILE holds rules build 62's stored answers. -->
+# Compare brief: penalty audit of 11/15/26 (phase 2 of 2)
+
+Your key is written and frozen: do not edit `KEYFILE` now. The stored answers for your sections are in `STOREDFILE`
+(JSON keyed by cite: `section` row, `tiers` with their `steps`, `fact_rungs`, `reach` rows, and `enhancements`).
+Compare each section's stored answer with your key AND the statute text in the pack. Your key can be wrong: where the
+stored answer differs, reread the text and decide who is right before scoring. Read-only: write only your compare file.
+
+Stored field notes: `max_term` is the base rung (for a fact-keyed tier, `max_term` may be a range and the rungs are in
+`fact_rungs`); `steps` are the higher rungs; `mental_state` is the act label (labels as in the key brief; "intentional"
+carries purpose_required); reach rows: `target_kind` (statute, unit, regulation, instrument, body of law, treaty,
+whole title), `target` (tree id: us:usc:<title>:<section> or a unit id), `subsection`, `role`, `target_text` and
+`quote` (the reader's words). A section-owned reach row applies to every tier of the section. Reach rows were resolved
+by script from the reader's words; a unit phrase resolved to the wrong unit is a resolution error, not a reader error.
+
+## Scoring, per section
+
+Align stored tiers to key tiers by conduct and paragraphs. Score each field as `right`, `minor` or `substantive`:
+
+| field | substantive when | minor when |
+|---|---|---|
+| tier_count | a crime the section punishes is missing, or two crimes with different base punishment, act mental state or further intent are merged, or a non-crime (civil, enhancement, punishment-only paragraph) is a tier | a split or merge that loses no punishment or mental state; an extra tier duplicating another |
+| max_prison | any tier's base maximum or top-rung maximum is wrong (incl. "as provided in" left unresolved when the text was in the database; missing mandatory minimum counts here) | wording only, or a defensible base/step choice that keeps every number |
+| fine | a stated amount wrong or missing, or "under title 18" vs a stated amount confused | organization fine left out, wording |
+| steps | a rung missing, a rung with the wrong term or fine, a step that should be its own tier (or the reverse) changing the base | circumstance label, condition wording, fact-keyed flag only |
+| mental_state | act label wrong under the rules (e.g. knowing vs willful vs none stated), or a further intent missing that is an element | alternatives or further-intent wording, a defensible borderline call (say why) |
+| reach | a conduct, predicate or authorization target missing or wrong (wrong section, wrong unit, regulations reach missed or invented), or reach given where the conduct is fully in the tier's words, or none given where it points out | subsection precision, an extra non-conduct target (definition, punishment cite), a target right in substance but loosely named |
+
+Section result: `fully right` (every field right), `minor` (worst is minor), `substantive` (any substantive).
+Enhancements: note mismatches in the notes column; score them under tier_count only if an enhancement was stored as a
+tier or a tier as an enhancement.
+
+For every substantive error, give its cause, one of:
+- `ignored referenced text`: the text the reader needed was in the database (in your pack's referenced_text or cited
+  sections) but the stored answer did not use it;
+- `referenced text not in database`: the needed text is not in the database at all;
+- `misread own text`: the section's own words give a different term, fine, rung or mental state;
+- `grouping rule`: tier split or merge contrary to the rules;
+- `mental-state rule`: label contrary to the label rules;
+- `reach reader`: the reader named the wrong target or missed one;
+- `reach resolver`: the reader's words were right but the stored target id is wrong (script resolution);
+- `stale or changed text`: the stored answer matches an older version of the law;
+- `rule ambiguity`: the rules do not settle it; both readings defensible (then score minor, not substantive, unless
+  a number is wrong);
+- `other` (say what).
+
+## Output
+
+Write `COMPAREFILE` as CSV (UTF-8, header row, one row per section, quote fields with commas):
+
+`n,statute,key_tiers,stored_tiers,result,tier_count,max_prison,fine,steps,mental_state,reach,substantive_causes,key_was_wrong,notes`
+
+- each field column: right / minor / substantive;
+- `substantive_causes`: semicolon list "field: cause" for each substantive error;
+- `key_was_wrong`: fields where on reflection your key was wrong and the stored answer right (semicolon list), else "";
+- `notes`: one or two sentences: what is wrong, with the deciding words quoted (under 25 words) and the tier cite.
+
+Also write `ERRFILE` (JSON list), one object per substantive error: {"n", "statute", "tier", "field", "stored",
+"text_says", "quote", "cause", "fix": "what a targeted reread or script would need to get it right"}.
+
+Report when done: counts of fully right / minor / substantive, and the substantive errors grouped by cause.
+
+## Extra text for settling disputes
+
+`supplement.json` (same folder as this brief) holds whole text from the database for sections some packs lacked:
+21 U.S.C. 960, 962, 841; 16 U.S.C. 1857 to 1861; 18 U.S.C. 2340, 3559, 3571, 3581, 922 (whole), 670, 1581, 1584;
+54 U.S.C. 320102; 46 U.S.C. 30706. Use it where your key had to say "as provided in" or "can't tell from the pack",
+or used general knowledge. If the stored answer relied on text that is in the database (supplement or your pack), and
+your key lacked it, the stored answer is not wrong for that reason.
+
+Alignment notes: some packs printed the text without subsection letters; the stored reader saw labeled text, so its
+cites can differ from yours on lettering only: not an error. Stored readers may split paragraphs your key merged (or
+the reverse) where the rules would merge them: that is `minor` unless a punishment or mental state is lost.

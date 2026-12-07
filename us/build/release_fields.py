@@ -133,13 +133,11 @@ def benchmark_table_or_page(agency, year, title, original):
         locator = re.fullmatch(r'[\w./-]+\.(?:pdf|txt), ((?:[Tt]able|page) .+)', original)
         if locator:
             original = locator[1].removesuffix(' (read from the rendered page)')
-        if agency == FSIS and title and title.startswith(FSIS_Q3_2026):
-            return original.replace('sum of the four quarters', 'sum of the first three quarters')
     return original
 
 
 def benchmark_source_url(agency, year, original, *, include_archive=False):
-    if agency == FRA and year in FRA_REPORT_LOCATOR_YEARS and original:
+    if include_archive and agency == FRA and year in FRA_REPORT_LOCATOR_YEARS and original:
         if original.split(' ', 1)[0].rstrip('/') == 'https://railroads.dot.gov':
             return FRA_REPORT_URLS[year]
     if agency == FRA and original and original.startswith('https://railroads.dot.gov/ ('):

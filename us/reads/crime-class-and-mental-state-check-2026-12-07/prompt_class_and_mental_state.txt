@@ -1,0 +1,38 @@
+# Check 1 keyer brief: penalty class and mental state of a federal crime rule
+
+Each packet in `packets/` (pNN.md) shows one federal regulation (CFR section), its part's authority line, and the full text of each
+U.S. Code section a database links to it on a criminal route (the law the regulation implements and the section stating its penalty).
+Answer from the texts in the packet only (no outside lookups, no web).
+
+For each packet in your task's range, answer three questions.
+
+**1. Class of the plain first violation.** Find the criminal penalty clause that reaches a violation of this regulation. Take the
+*plain first violation*: a first violation with no aggravating element. A tier that adds only a mental state (knowingly, willfully,
+or with intent to defraud or mislead) COUNTS as a plain-first-violation tier; a tier that needs a prior conviction, a result such as
+death or injury, a weapon, or knowing endangerment does NOT. If several clauses or statutes could reach the violation, use the one
+with the LONGEST maximum prison term among the plain-first-violation tiers. Grade its maximum term under 18 U.S.C. 3559(a):
+- life or death: Class A felony; 25 years or more: Class B felony; less than 25 but 10 or more years: Class C felony;
+  less than 10 but 5 or more years: Class D felony; less than 5 years but more than 1 year: Class E felony;
+- 1 year or less but more than 6 months: Class A misdemeanor; 6 months or less but more than 30 days: Class B misdemeanor;
+  30 days or less but more than 5 days: Class C misdemeanor; 5 days or less, or no imprisonment authorized: infraction.
+Values: one of the nine classes above, `no term stated` (a criminal penalty but the text gives no prison maximum and points elsewhere
+you can't see), or `no criminal path` (nothing shown makes violating this regulation a crime).
+Also give `highest_class`: the class of the most serious tier ANY violation of this regulation could reach (prior convictions,
+death or injury included).
+
+**2. Least mental state.** The least demanding mental state the government must prove on ANY criminal path to this regulation
+(the easiest criminal path among all clauses that reach the violation). One of:
+`none stated` (the clause states no mental-state word; "any person who violates" with no such word), `negligent`, `reckless`,
+`knowing`, `intentional` (intentionally, or a purpose / further-intent element such as "with intent to defraud"), `willful`,
+`malicious`, `corrupt`, or `no criminal path`.
+Order, least to most demanding: none stated < negligent < reckless < knowing < intentional < willful < malicious < corrupt.
+"Knowingly and willfully" in one clause counts as willful. A clause whose act states no mental state but which requires a further
+intent ("with intent to defraud") counts as intentional.
+
+**3. Your reasons**: the statute cite and paragraph you relied on, a quote under 25 words, and one line on any hard call.
+
+Write your KEYFILE (path given in your task) as JSON:
+{"p01": {"class": "...", "max_term": "<e.g. 1 year>", "highest_class": "...", "mental_state": "...",
+ "statute": "<U.S.C. cite and paragraph>", "quote": "...", "note": "..."}, ...}
+covering every packet in your range. Read nothing outside `packets/` and this brief, run no commands except reading files, write
+only KEYFILE. Reply "done" and the count.

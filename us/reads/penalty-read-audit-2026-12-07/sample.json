@@ -1,0 +1,802 @@
+[
+ {
+  "n": 1,
+  "draw": "weighted",
+  "statute_id": "us:usc:21:333",
+  "cite": "21 U.S.C. 333",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 6993
+ },
+ {
+  "n": 2,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:924",
+  "cite": "18 U.S.C. 924",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 902331
+ },
+ {
+  "n": 3,
+  "draw": "weighted",
+  "statute_id": "us:usc:42:1320d-6",
+  "cite": "42 U.S.C. 1320d-6",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 82
+ },
+ {
+  "n": 4,
+  "draw": "weighted",
+  "statute_id": "us:usc:8:1325",
+  "cite": "8 U.S.C. 1325",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 305178
+ },
+ {
+  "n": 5,
+  "draw": "weighted",
+  "statute_id": "us:usc:21:960",
+  "cite": "21 U.S.C. 960",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 183659
+ },
+ {
+  "n": 6,
+  "draw": "weighted",
+  "statute_id": "us:usc:8:1326",
+  "cite": "8 U.S.C. 1326",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 1258040
+ },
+ {
+  "n": 7,
+  "draw": "weighted",
+  "statute_id": "us:usc:7:2024",
+  "cite": "7 U.S.C. 2024",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 3270
+ },
+ {
+  "n": 8,
+  "draw": "weighted",
+  "statute_id": "us:usc:8:1324",
+  "cite": "8 U.S.C. 1324",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 105749
+ },
+ {
+  "n": 9,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:371",
+  "cite": "18 U.S.C. 371",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 156114
+ },
+ {
+  "n": 10,
+  "draw": "weighted",
+  "statute_id": "us:usc:21:843",
+  "cite": "21 U.S.C. 843",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 86110
+ },
+ {
+  "n": 11,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:36",
+  "cite": "18 U.S.C. 36",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 300
+ },
+ {
+  "n": 12,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1343",
+  "cite": "18 U.S.C. 1343",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 125655
+ },
+ {
+  "n": 13,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1865",
+  "cite": "18 U.S.C. 1865",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 30356
+ },
+ {
+  "n": 14,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1001",
+  "cite": "18 U.S.C. 1001",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 45787
+ },
+ {
+  "n": 15,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1956",
+  "cite": "18 U.S.C. 1956",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 35315
+ },
+ {
+  "n": 16,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:111",
+  "cite": "18 U.S.C. 111",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 12096
+ },
+ {
+  "n": 17,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:2252A",
+  "cite": "18 U.S.C. 2252A",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 20724
+ },
+ {
+  "n": 18,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:2252",
+  "cite": "18 U.S.C. 2252",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 33761
+ },
+ {
+  "n": 19,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:117",
+  "cite": "18 U.S.C. 117",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 1614
+ },
+ {
+  "n": 20,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:2119",
+  "cite": "18 U.S.C. 2119",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 15326
+ },
+ {
+  "n": 21,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:751",
+  "cite": "18 U.S.C. 751",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 17403
+ },
+ {
+  "n": 22,
+  "draw": "weighted",
+  "statute_id": "us:usc:26:7202",
+  "cite": "26 U.S.C. 7202",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 4315
+ },
+ {
+  "n": 23,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:2113",
+  "cite": "18 U.S.C. 2113",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 46907
+ },
+ {
+  "n": 24,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1952",
+  "cite": "18 U.S.C. 1952",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 3421
+ },
+ {
+  "n": 25,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1344",
+  "cite": "18 U.S.C. 1344",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 4455
+ },
+ {
+  "n": 26,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1594",
+  "cite": "18 U.S.C. 1594",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 4927
+ },
+ {
+  "n": 27,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:286",
+  "cite": "18 U.S.C. 286",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 7084
+ },
+ {
+  "n": 28,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1963",
+  "cite": "18 U.S.C. 1963",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 31177
+ },
+ {
+  "n": 29,
+  "draw": "weighted",
+  "statute_id": "us:usc:42:408",
+  "cite": "42 U.S.C. 408",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 5916
+ },
+ {
+  "n": 30,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1866",
+  "cite": "18 U.S.C. 1866",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 30357
+ },
+ {
+  "n": 31,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:153",
+  "cite": "18 U.S.C. 153",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 118
+ },
+ {
+  "n": 32,
+  "draw": "weighted",
+  "statute_id": "us:usc:21:844",
+  "cite": "21 U.S.C. 844",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 21122
+ },
+ {
+  "n": 33,
+  "draw": "weighted",
+  "statute_id": "us:usc:46:70506",
+  "cite": "46 U.S.C. 70506",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 26018
+ },
+ {
+  "n": 34,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:113",
+  "cite": "18 U.S.C. 113",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 25560
+ },
+ {
+  "n": 35,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1957",
+  "cite": "18 U.S.C. 1957",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 23796
+ },
+ {
+  "n": 36,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:3",
+  "cite": "18 U.S.C. 3",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 5766
+ },
+ {
+  "n": 37,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1029",
+  "cite": "18 U.S.C. 1029",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 49770
+ },
+ {
+  "n": 38,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1072",
+  "cite": "18 U.S.C. 1072",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 86
+ },
+ {
+  "n": 39,
+  "draw": "weighted",
+  "statute_id": "us:usc:50:797",
+  "cite": "50 U.S.C. 797",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 17054
+ },
+ {
+  "n": 40,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1014",
+  "cite": "18 U.S.C. 1014",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 7684
+ },
+ {
+  "n": 41,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:2313",
+  "cite": "18 U.S.C. 2313",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 1027
+ },
+ {
+  "n": 42,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:4",
+  "cite": "18 U.S.C. 4",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 12857
+ },
+ {
+  "n": 43,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1512",
+  "cite": "18 U.S.C. 1512",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 17155
+ },
+ {
+  "n": 44,
+  "draw": "weighted",
+  "statute_id": "us:usc:21:861",
+  "cite": "21 U.S.C. 861",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 909
+ },
+ {
+  "n": 45,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:1035",
+  "cite": "18 U.S.C. 1035",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 3783
+ },
+ {
+  "n": 46,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:2244",
+  "cite": "18 U.S.C. 2244",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 5818
+ },
+ {
+  "n": 47,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:514",
+  "cite": "18 U.S.C. 514",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 1194
+ },
+ {
+  "n": 48,
+  "draw": "weighted",
+  "statute_id": "us:usc:31:5332",
+  "cite": "31 U.S.C. 5332",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 3815
+ },
+ {
+  "n": 49,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:661",
+  "cite": "18 U.S.C. 661",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 5641
+ },
+ {
+  "n": 50,
+  "draw": "weighted",
+  "statute_id": "us:usc:18:2251",
+  "cite": "18 U.S.C. 2251",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 12149
+ },
+ {
+  "n": 51,
+  "draw": "uniform",
+  "statute_id": "us:usc:13:305",
+  "cite": "13 U.S.C. 305",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 29
+ },
+ {
+  "n": 52,
+  "draw": "uniform",
+  "statute_id": "us:usc:22:8142",
+  "cite": "22 U.S.C. 8142",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 53,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1694",
+  "cite": "18 U.S.C. 1694",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 54,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1721",
+  "cite": "18 U.S.C. 1721",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 45
+ },
+ {
+  "n": 55,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:336",
+  "cite": "18 U.S.C. 336",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 3
+ },
+ {
+  "n": 56,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1505",
+  "cite": "18 U.S.C. 1505",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 57,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:799",
+  "cite": "18 U.S.C. 799",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 28
+ },
+ {
+  "n": 58,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1019",
+  "cite": "18 U.S.C. 1019",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 59,
+  "draw": "uniform",
+  "statute_id": "us:usc:42:2000h",
+  "cite": "42 U.S.C. 2000h",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 60,
+  "draw": "uniform",
+  "statute_id": "us:usc:31:329",
+  "cite": "31 U.S.C. 329",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 61,
+  "draw": "uniform",
+  "statute_id": "us:usc:52:20511",
+  "cite": "52 U.S.C. 20511",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 40
+ },
+ {
+  "n": 62,
+  "draw": "uniform",
+  "statute_id": "us:usc:15:2615",
+  "cite": "15 U.S.C. 2615",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 14
+ },
+ {
+  "n": 63,
+  "draw": "uniform",
+  "statute_id": "us:usc:16:1174",
+  "cite": "16 U.S.C. 1174",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 27
+ },
+ {
+  "n": 64,
+  "draw": "uniform",
+  "statute_id": "us:usc:26:5671",
+  "cite": "26 U.S.C. 5671",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 0
+ },
+ {
+  "n": 65,
+  "draw": "uniform",
+  "statute_id": "us:usc:16:1417",
+  "cite": "16 U.S.C. 1417",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 0
+ },
+ {
+  "n": 66,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1468",
+  "cite": "18 U.S.C. 1468",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 67,
+  "draw": "uniform",
+  "statute_id": "us:usc:33:1415",
+  "cite": "33 U.S.C. 1415",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 48
+ },
+ {
+  "n": 68,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:2340A",
+  "cite": "18 U.S.C. 2340A",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 2
+ },
+ {
+  "n": 69,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:228",
+  "cite": "18 U.S.C. 228",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 527
+ },
+ {
+  "n": 70,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:599",
+  "cite": "18 U.S.C. 599",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 71,
+  "draw": "uniform",
+  "statute_id": "us:usc:42:6991d",
+  "cite": "42 U.S.C. 6991d",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 0
+ },
+ {
+  "n": 72,
+  "draw": "uniform",
+  "statute_id": "us:usc:12:1715z-19",
+  "cite": "12 U.S.C. 1715z-19",
+  "read_id": "excerpt-reread-2026-11-08",
+  "criminal_charges": 0
+ },
+ {
+  "n": 73,
+  "draw": "uniform",
+  "statute_id": "us:usc:33:928",
+  "cite": "33 U.S.C. 928",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 74,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:2118",
+  "cite": "18 U.S.C. 2118",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 2449
+ },
+ {
+  "n": 75,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1731",
+  "cite": "18 U.S.C. 1731",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 5
+ },
+ {
+  "n": 76,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1167",
+  "cite": "18 U.S.C. 1167",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 494
+ },
+ {
+  "n": 77,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1470",
+  "cite": "18 U.S.C. 1470",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 4429
+ },
+ {
+  "n": 78,
+  "draw": "uniform",
+  "statute_id": "us:usc:10:911",
+  "cite": "10 U.S.C. 911",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 79,
+  "draw": "uniform",
+  "statute_id": "us:usc:46:30707",
+  "cite": "46 U.S.C. 30707",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 80,
+  "draw": "uniform",
+  "statute_id": "us:usc:40:15306",
+  "cite": "40 U.S.C. 15306",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 81,
+  "draw": "uniform",
+  "statute_id": "us:usc:49:14905",
+  "cite": "49 U.S.C. 14905",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 82,
+  "draw": "uniform",
+  "statute_id": "us:usc:50:1881h",
+  "cite": "50 U.S.C. 1881h",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 83,
+  "draw": "uniform",
+  "statute_id": "us:usc:16:7705",
+  "cite": "16 U.S.C. 7705",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 84,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:431",
+  "cite": "18 U.S.C. 431",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 85,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:916",
+  "cite": "18 U.S.C. 916",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 86,
+  "draw": "uniform",
+  "statute_id": "us:usc:22:4202",
+  "cite": "22 U.S.C. 4202",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 87,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:798B",
+  "cite": "18 U.S.C. 798B",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 88,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:494",
+  "cite": "18 U.S.C. 494",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 89,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1700",
+  "cite": "18 U.S.C. 1700",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 362
+ },
+ {
+  "n": 90,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:506",
+  "cite": "18 U.S.C. 506",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 43
+ },
+ {
+  "n": 91,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1502",
+  "cite": "18 U.S.C. 1502",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 7
+ },
+ {
+  "n": 92,
+  "draw": "uniform",
+  "statute_id": "us:usc:10:928b",
+  "cite": "10 U.S.C. 928b",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 93,
+  "draw": "uniform",
+  "statute_id": "us:usc:50:3958",
+  "cite": "50 U.S.C. 3958",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 94,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:1832",
+  "cite": "18 U.S.C. 1832",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 1080
+ },
+ {
+  "n": 95,
+  "draw": "uniform",
+  "statute_id": "us:usc:18:597",
+  "cite": "18 U.S.C. 597",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 96,
+  "draw": "uniform",
+  "statute_id": "us:usc:15:2610",
+  "cite": "15 U.S.C. 2610",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 97,
+  "draw": "uniform",
+  "statute_id": "us:usc:31:1350",
+  "cite": "31 U.S.C. 1350",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 3
+ },
+ {
+  "n": 98,
+  "draw": "uniform",
+  "statute_id": "us:usc:47:13",
+  "cite": "47 U.S.C. 13",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 99,
+  "draw": "uniform",
+  "statute_id": "us:usc:33:421",
+  "cite": "33 U.S.C. 421",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 0
+ },
+ {
+  "n": 100,
+  "draw": "uniform",
+  "statute_id": "us:usc:16:460d",
+  "cite": "16 U.S.C. 460d",
+  "read_id": "statute-read-2026-11-06",
+  "criminal_charges": 366
+ }
+]

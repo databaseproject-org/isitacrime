@@ -6,7 +6,7 @@ import re
 
 from us.build.validate_export import inventory
 
-RELEASE_BASE = 'https://github.com/databaseproject-org/isitacrime/releases/download/v1/'
+RELEASE_BASE = 'https://github.com/databaseproject-org/isitacrime/releases/latest/download/'
 DATABASES = (
     ('federal_rules', 'Rules', 'Statutes, regulations, prohibited acts and their penalty links.'),
     ('federal_reference', 'Reference', 'Agencies and places, with federal land restrictions and dated summaries of federal designation lists.'),

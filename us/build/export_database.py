@@ -11,10 +11,6 @@ from us.build.designation_summary import build_designation_lists
 from us.build.release_catalog import add_lineage
 from us.build.charge_storage import share_action_keys
 from us.build.enforcement_release import COURT_LOCATOR, DASHED_LOCATOR, NEUTRAL_ACTION_NUMBERS, category_expression
-from us.build.commission_findings import (
-    commission_action_amounts, commission_projection, install_commission_findings,
-    unrelated_charge,
-)
 from us.build.release_identifiers import identifier_projection, install_record_identifiers, source_record_locator
 from us.build.release_letter_locators import install_letter_locators
 from us.build.release_opinions import (
@@ -101,6 +97,8 @@ def public_dataset(dataset):
 
 def source_scope(c,db,table,cols,where,allowed):
  base=f'(SELECT * FROM {q(db)}.{q(table)}'+(' WHERE '+' AND '.join(where) if where else '')+')'
+ if table=='snap_case_type_provisions':
+  return ['ecfr', 'fns_fad', 'uscode'], 'General authority by case type, with links to the law'
  if 'source_id' in cols:
   return sorted(r[0] for r in c.execute(f'SELECT DISTINCT source_id FROM {base} WHERE source_id IS NOT NULL').fetchall()),'Recorded row source identifiers'
  queries=[]
@@ -136,11 +134,21 @@ def snapshot_policy(c, databases, metadata):
    continue
   if source_id is None or status is None or actual.setdefault(source_id, status) != status:
    raise ValueError('Missing or inconsistent source reuse status in the snapshot')
- expected = {r['source_id']:r['reuse_status'] for r in metadata}
+ expected = {row['source_id']: row.get('snapshot_reuse_status', row['reuse_status']) for row in metadata}
  if actual != expected:
   mismatch = set(actual) ^ set(expected) | {k for k in actual.keys() & expected.keys() if actual[k]!=expected[k]}
   raise ValueError(f'Source reuse status differs from the release policy for {len(mismatch)} registered sources')
- return actual
+ for row in metadata:
+  dataset = row.get('approved_action_dataset')
+  if dataset:
+   source_id = row['source_id']
+   other = c.execute('''
+    SELECT count(*) FROM federal_enforcement.agency_actions
+    WHERE source_id = ? AND dataset IS DISTINCT FROM ?
+   ''', [source_id, dataset]).fetchone()[0]
+   if other:
+    raise ValueError(f'Unreviewed dataset for {source_id}')
+ return {row['source_id']: row['reuse_status'] for row in metadata}
 
 def snapshot_date(c):
  build, date = c.execute("SELECT build_number, try_cast(built_at AS DATE) FROM federal_rules.build_log ORDER BY build_number DESC LIMIT 1").fetchall()[0]
@@ -272,7 +280,6 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
   install_opinion_functions(c, read_caption_spans(inputs/'opinion_caption_name_spans.tsv'),
                             read_verbatim_captions(inputs/'caption-no-private-party.tsv'))
   install_source_notes(c,sources)
-  install_commission_findings(c)
   install_letter_locators(c, inputs/'fda_warning_letter_locators.tsv')
   decisions, text_sources = prepare_read_review(c, inputs/'enforcement_text_review')
   c.execute(f"""
@@ -312,10 +319,13 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
  feed_test='('+' OR '.join('starts_with(coalesce(source_url,\'\'),'+lit(prefix)+')' for prefix in approved_feed_urls)+')'
  c.execute('CREATE TEMP TABLE railroad_reports(fiscal_year BIGINT, report_url VARCHAR)')
  c.executemany('INSERT INTO railroad_reports VALUES (?,?)', list(FRA_REPORT_URLS.items()))
- c.execute("CREATE TEMP VIEW railroad_pointers AS SELECT action_id, report_url AS source_url, report_page FROM federal_enforcement.fra_cases JOIN railroad_reports USING(fiscal_year)")
+ c.execute('''CREATE TEMP TABLE railroad_pointers(
+     railroad_action_id VARCHAR PRIMARY KEY, railroad_report_url VARCHAR, railroad_report_page BIGINT)''')
+ c.execute('''INSERT INTO railroad_pointers
+     SELECT action_id, report_url, report_page
+     FROM federal_enforcement.fra_cases JOIN railroad_reports USING(fiscal_year)''')
  c.execute(f'CREATE TEMP VIEW allowed_actions AS SELECT action_id FROM federal_enforcement.agency_actions WHERE source_id IN {ins}')
- charge_condition = f' AND NOT {unrelated_charge()}' if only in (None, 'federal_enforcement') else ''
- c.execute(f'CREATE TEMP VIEW allowed_charges AS SELECT charge_id FROM federal_enforcement.charges WHERE source_id IN {ins}{charge_condition}')
+ c.execute(f'CREATE TEMP VIEW allowed_charges AS SELECT charge_id FROM federal_enforcement.charges WHERE source_id IN {ins}')
  c.execute(f'CREATE TEMP VIEW allowed_documents AS SELECT document_id FROM federal_enforcement.documents JOIN federal_enforcement.document_kinds USING(document_kind) WHERE source_id IN {ins}')
  c.create_function('withhold_private_email', withhold_private_email, ['VARCHAR'], 'VARCHAR')
  c.execute('CREATE TEMP TABLE contact_entries(place_rule_id VARCHAR PRIMARY KEY)')
@@ -346,8 +356,6 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
     replacements.update({'.'.join(key): value for key,value in review_counts.items()})
    if 'source_id' in cols:where.append(f'source_id IN {ins}')
    if db=='federal_enforcement':
-    if table=='charges':
-     where.append(f'NOT {unrelated_charge()}')
     for parent_col in cols:
      if parent_col.endswith('_action_id') or parent_col=='action_id' and table!='agency_actions':where.append(f'({q(parent_col)} IS NULL OR {q(parent_col)} IN (SELECT action_id FROM allowed_actions))')
      if parent_col.endswith('_charge_id'):where.append(f'({q(parent_col)} IS NULL OR {q(parent_col)} IN (SELECT charge_id FROM allowed_charges))')
@@ -364,12 +372,8 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
 
    expressions=[]
    wording_joins=[]
-   if db=='federal_enforcement' and table=='charges':
-    wording_joins.append("""LEFT JOIN (
-        SELECT 'ferc:civil_penalty:' || docket AS finding_action_id,
-               left(sanctions_text, 300) AS finding_charge_text
-        FROM commission_findings
-    ) AS finding ON finding.finding_action_id=federal_enforcement.charges.action_id""")
+   if table=='agency_actions':
+    wording_joins.append(f'LEFT JOIN railroad_pointers ON railroad_action_id={qualified}.action_id')
    types={r[0]:r[1] for r in c.execute(f'DESCRIBE SELECT * FROM {qualified}').fetchall()}
    names=COLUMN_NAMES.get(f'{db}.{table}', {})
    withheld=WITHHELD.get(f'{db}.{table}', set())
@@ -384,12 +388,7 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
       uniform_load_id=lineage[2].get(load_values[0][0])
    for col in cols:
     id_expr=identifier_projection(col,types[col]) if db=='federal_enforcement' else None
-    corrected=commission_projection(col,qualified) if table=='ferc_actions' else None
-    if table=='charges' and col=='charge_text':
-     corrected=f'coalesce(finding.finding_charge_text, {qualified}.{q(col)})'
-    elif table=='agency_actions':
-     corrected=commission_action_amounts(col,qualified)
-    reviewed=reviewed_projection(table,col,qualified,corrected) if db=='federal_enforcement' else None
+    reviewed=reviewed_projection(table,col,qualified) if db=='federal_enforcement' else None
     source_note=source_note_projection(table,col) if db=='federal_enforcement' else None
     expr=q(col)
     if col in withheld:
@@ -408,8 +407,6 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
      else:
       expr=wording
      transformations[col]='Source wording retained where available. Private-party names are withheld.'
-    elif corrected is not None:
-     expr=corrected
     elif db=='federal_reference' and table=='place_rules' and col in {'title', 'text'}:
      expr=f"CASE WHEN contains({q(col)}, '@') THEN withhold_private_email({q(col)}) ELSE {q(col)} END"
      transformations[col]='Private email addresses withheld. Government contact lines retained.'
@@ -525,10 +522,6 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
         SELECT v.evidence FROM verified_incorporations v WHERE
         v.cfr_section_id={qualified}.cfr_section_id AND v.standard_id={qualified}.standard_id
      ) ELSE {q(col)} END"""
-    elif db=='federal_enforcement' and table=='charges' and col=='statute_id':
-     expr="CASE WHEN source_id='fjc_criminal' AND statute_id='us:usc:99:42' THEN NULL ELSE statute_id END"
-    elif db=='federal_enforcement' and table=='charges' and col=='statute_method':
-     expr="CASE WHEN source_id='fjc_criminal' AND statute_id='us:usc:99:42' THEN 'unresolved' ELSE statute_method END"
     elif db=='federal_rules' and col=='reach_basis':
      expr=f'(SELECT public_text FROM prepared_reach_bases WHERE original_digest=sha256({qualified}.{q(col)}))'
     elif restore.get(col) == 'docket':
@@ -542,6 +535,14 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
      expr=f'{col}_label({q(col)})'
     elif table in {'case_source_methods','case_sources'} and col=='method':
      expr=f"CASE WHEN starts_with({q(col)}, 'Case Locator page bought') THEN 'PACER Case Locator' ELSE {q(col)} END"
+    elif table=='snap_decision_outcomes' and col=='outcome_raw_values':
+     expr="list_filter(outcome_raw_values, lambda value: value IN ('Sustained', 'Reversed', 'Modified'))"
+    elif table=='snap_decision_outcomes' and col=='outcome':
+     expr="CASE WHEN outcome IN ('sustained', 'reversed', 'modified') THEN outcome END"
+    elif table=='snap_case_type_provisions' and col=='source_url':
+     legal_url = (r'https://(?:uscode[.]house[.]gov/us/usc/[0-9-]+/t7/s[0-9]+/'
+                  r'|www[.]ecfr[.]gov/current/title-7/[A-Za-z0-9./-]+)')
+     expr=f"CASE WHEN regexp_full_match({q(col)}, {lit(legal_url)}) THEN {q(col)} END"
     elif col in ['url','source_url','access_url']:
 
      url=federal_reserve_url(q(col)) if table=='agency_actions' and col=='source_url' else q(col)
@@ -556,7 +557,11 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
        expr=f"CASE WHEN regexp_full_match(lower({q(col)}), {lit(official_release)}) THEN {q(col)} ELSE {origin} END"
       if table=='agency_actions' and col=='source_url':
        expr=archive_collection_url(expr, urls)
-       expr=f"CASE WHEN source_id='fra' THEN (SELECT p.source_url FROM railroad_pointers p WHERE p.action_id={qualified}.action_id) ELSE {expr} END"
+       approved_collections = ' '.join(
+        f"WHEN source_id={lit(row['source_id'])} AND {q(col)}={lit(row['url'])} THEN {q(col)}"
+        for row in sources if row.get('approved_action_dataset')
+       )
+       expr=f"CASE WHEN source_id='fra' THEN railroad_report_url {approved_collections} ELSE {expr} END"
      else:
       safe_route = (r'^https://(www\.)?(ecfr\.gov/(current/)?title-[0-9]+[-a-z0-9/.:]+|'
        r'govinfo\.gov/(content/pkg|app/details)/[A-Z0-9-]+([/][A-Z0-9.-]+)*|'
@@ -572,13 +577,12 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
     expressions.append(f'{expr} AS {q(names.get(col,col))}')
    if table=='agency_actions':
     category_code=f"public_classification_id(to_json(['agency_actions',source_id,{public_dataset(q('dataset'))},action_type])::VARCHAR)"
-    report_page=f"(SELECT p.report_page FROM railroad_pointers p WHERE p.action_id={qualified}.action_id)"
     url=next(expr.rsplit(' AS ',1)[0] for expr in expressions if expr.endswith(' AS "source_url"'))
     expressions.extend([
      f'{category_code} AS enforcement_classification_id',
      f"coalesce({source_record_locator(NEUTRAL_ACTION_NUMBERS,DASHED_LOCATOR)}, "
      "public_locator_id(action_id)) AS source_record_locator",
-     f"CASE WHEN source_id='fra' THEN {report_page} END::BIGINT AS report_page",
+     f"CASE WHEN source_id='fra' THEN railroad_report_page END AS report_page",
      f"CASE WHEN ({url}) IS NULL THEN NULL WHEN source_id='fra' THEN 'Report edition' ELSE 'Collection' END AS source_url_kind",
     ])
    if table=='enforcement_tier_rules':

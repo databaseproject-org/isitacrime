@@ -56,6 +56,13 @@ def identify_enforcement_loaders(connection, repository):
     with mapping_file.open(newline='') as handle:
         loads = list(DictReader(handle, delimiter='\t'))
     published = {row[0] for row in connection.execute('SELECT load_id FROM loads').fetchall()}
+    export_ids = connection.execute("""
+        SELECT load_id FROM loads
+        WHERE regexp_full_match(load_id, 'enforcement-release-export-[0-9]{4}-[0-9]{2}-[0-9]{2}')
+    """).fetchall()
+    if len(export_ids) != 1:
+        raise ValueError('Expected one enforcement release export load')
+    loads.append({'load_id': export_ids[0][0], 'script': 'us/build/export_database.py', 'related_scripts': ''})
     mapped = {row['load_id'] for row in loads}
     if len(mapped) != len(loads) or published != mapped:
         raise ValueError(f'Enforcement loader mapping differs from the load catalog ({len(published - mapped)} missing, {len(mapped - published)} extra)')

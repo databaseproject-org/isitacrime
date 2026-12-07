@@ -1,0 +1,11 @@
+{
+ "p61": {
+  "class": "infraction",
+  "max_term": "none (fine only)",
+  "highest_class": "infraction",
+  "mental_state": "intentional",
+  "statute": "49 U.S.C. 46310(a); also 46316(a)",
+  "quote": "shall be fined under title 18 for intentionally\u2014 (1) failing to make a report or keep a record under this part",
+  "note": "Both routes (46310(a) intentionally, 46316(a) knowingly and willfully) authorize a fine only, no prison. 46310(b) 5-year tier reaches only reports under sections 44701-44716, not this rule. Least mental state is intentional (46310(a))."
+ }
+}
