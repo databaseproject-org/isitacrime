@@ -654,7 +654,8 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None)
    if table=='place_rules':
     url=next(expr.rsplit(' AS ',1)[0] for expr in expressions if expr.endswith(' AS "source_url"'))
     expressions.append(f"CASE WHEN regexp_matches(({url}),'^https?://[^/]+/?$') THEN 'Collection' WHEN ({url}) IS NOT NULL THEN 'Source page' END AS source_url_kind")
-   if db=='federal_reference' and table in BLM_WEB_CLASSIFICATION_TABLES:
+   if (db=='federal_reference' and table in BLM_WEB_CLASSIFICATION_TABLES
+       and BLM_WEB_CLASSIFIER in lineage[3]):
     is_web_classification = f'read_id = {lit(BLM_WEB_CLASSIFIER)}'
     expressions.extend([
      f'CASE WHEN {is_web_classification} THEN {lit(BLM_WEB_CLASSIFIER)} END AS load_id',
