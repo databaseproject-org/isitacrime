@@ -4,6 +4,7 @@
 
 - Added 3,101 SNAP retailer decisions, carried forward corrections to enforcement records and federal land rules, and added four accuracy check records.
 - Counted SNAP sanctions by outcome, corrected Federal Energy Regulatory Commission findings and sanctions text, and added 51 Bureau of Land Management web orders. The sanction counts exclude the reversed order in IN07-26-004, IN18-7-000 where the Commission imposed no sanction, and two Federal Trade Commission orders the agency set aside.
+- The schema guides now display example placeholders in angle brackets.
 
 ## December 6, 2026
 - Changed the headline and chart to say “first known tally” and removed the estimate from the social preview.
