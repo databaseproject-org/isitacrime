@@ -226,7 +226,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per field and recorded source.
 
-The federal release contains 455 rows for this table.
+The federal release contains 481 rows for this table.
 
 Record keys: table_name, column_name. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -285,7 +285,7 @@ Records for place rule items.
 
 The federal release contains 58,221 rows for this table.
 
-Record keys: place_rule_id, read_id. Keys are descriptive; uniqueness is checked only where the validation record states it
+Record keys: place_rule_id and the classification source (read_id or load_id). Keys are descriptive; uniqueness is checked only where the validation record states it
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -295,9 +295,11 @@ See the table and field source registers for the recorded material and how it wa
 | `line_printed` | VARCHAR | line as the source printed it (evidence, beside the id it resolves to where available). |
 | `item_kind` | VARCHAR | Item kind, as recorded by the source. |
 | `is_counted` | BOOLEAN | flag: counted (true or false; NULL where unknown). |
-| `read_id` | VARCHAR | Identifier for the model read. When the prompt is available this is the read directory name. |
+| `read_id` | VARCHAR | Identifier for the model read, when used. When the prompt is available this is the read directory name. |
 | `quote` | VARCHAR | Quotation from the source. |
 | `subject` | VARCHAR | Subject, as recorded for this relation. |
+| `load_id` | VARCHAR | Source record for the rule-based classification of BLM web orders. |
+| `provenance_kind` | VARCHAR | How the passage was classified. |
 
 ## place_rule_places
 
@@ -323,7 +325,7 @@ Records for place rule readings.
 
 The release contains 70,971 of 71,836 source rows.
 
-Record keys: place_rule_id, read_cfr_section_id, read_id. Keys are descriptive; uniqueness is checked only where the validation record states it
+Record keys: place_rule_id, read_cfr_section_id and the classification source (read_id or load_id). Keys are descriptive; uniqueness is checked only where the validation record states it
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -337,7 +339,7 @@ See the table and field source registers for the recorded material and how it wa
 | `n_acts` | BIGINT | number of acts. |
 | `n_acts_listed` | BIGINT | number of acts listed. |
 | `n_new_conduct_acts` | BIGINT | number of new conduct acts. |
-| `read_id` | VARCHAR | Identifier for the model read. When the prompt is available this is the read directory name. |
+| `read_id` | VARCHAR | Identifier for the model read, when used. When the prompt is available this is the read directory name. |
 | `is_cfr_text` | BOOLEAN | flag: CFR text (true or false; NULL where unknown). |
 | `in_headline_section` | BOOLEAN | flag: in headline section (true or false; NULL where unknown). |
 | `binds` | VARCHAR | Who must comply as described in the reading. |
@@ -346,6 +348,8 @@ See the table and field source registers for the recorded material and how it wa
 | `cite_fit` | VARCHAR | Cite fit, as recorded for this relation. |
 | `new_conduct_text` | VARCHAR | New conduct text, as recorded for this relation. |
 | `repeats_cfr_entry` | VARCHAR | Repeats cfr entry, as recorded for this relation. |
+| `load_id` | VARCHAR | Source record for the rule-based classification of BLM web orders. |
+| `provenance_kind` | VARCHAR | How the passage was classified. |
 
 ## place_rule_type_methods
 
@@ -448,7 +452,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per model read credited in the database.
 
-The federal release contains 13 rows for this table.
+The federal release contains 12 rows for this table.
 
 Record keys: read_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -597,7 +601,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per script load credited in the database.
 
-The federal release contains 8 rows for this table.
+The federal release contains 9 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -764,7 +768,7 @@ When the original prompt is unavailable, we check the official quotation or a lo
 
 One row per public input used by a recorded load.
 
-The federal release contains 12 rows for this table.
+The federal release contains 13 rows for this table.
 
 | Column | Type | Meaning |
 | --- | --- | --- |

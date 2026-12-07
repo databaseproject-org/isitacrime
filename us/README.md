@@ -18,15 +18,15 @@ Statutes, regulations, prohibited acts and their penalty links. [Rules table gui
 
 Agencies and places, with federal land restrictions and dated summaries of federal designation lists. [Reference table descriptions](schema/federal_reference/README.md)
 
-- [Reference database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_reference.duckdb.zst) (9,038,864 bytes)
-  SHA-256 `3d6e337663429eabaa6359f9162d7fe3bd36793b51ae4bb14ba8d535a28ed9c4`
+- [Reference database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_reference.duckdb.zst) (8,993,561 bytes)
+  SHA-256 `fd26f65b598d82b7e5f7be19f96332e7b7eb8160f4a728f2299ea3d345cb8f1f`
 
 ### Enforcement
 
 Court cases and charges, with citations for published and unpublished opinions, plus agency actions. [Enforcement schema](schema/federal_enforcement/README.md)
 
-- [Enforcement database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_enforcement.duckdb.zst) (680,105,558 bytes)
-  SHA-256 `617ca2a57bbe90a729f8421546df3102a7e95cf9975b8270330b245f9514cf27`
+- [Enforcement database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_enforcement.duckdb.zst) (679,231,278 bytes)
+  SHA-256 `bac3d147ca493a548bcc802b85f8aaea7e2b696401740114152491c2b113f0b9`
 
 The [checksum list](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/SHA256SUMS) covers the three database downloads. Verify the hashes from the download folder with `sha256sum -c SHA256SUMS`. On macOS, use `shasum -a 256 -c SHA256SUMS`. On Windows, run `certutil -hashfile <file> SHA256` for each archive and compare it with the checksum list.
 

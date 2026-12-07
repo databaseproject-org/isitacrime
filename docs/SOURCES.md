@@ -59,6 +59,14 @@ We collected the earlier records on 2026-10-21. The web order search ran through
 
 Record locator: Official order page when available | [GovInfo reuse policy](https://www.govinfo.gov/about/policies) (read 2026-12-03)
 
+The bureau's Federal Register notices went through the [model review of federal land rules](../us/reads/federal-land-rules-2026-12-01/README.md). We used a rule-based check for its website orders.
+
+#### How we classified the web orders
+
+For each passage, we used its heading, wording and matched CFR section to decide whether it applied an existing rule, repeated one or gave information such as dates and exceptions. For example, a fire order can apply the CFR to campfires outside designated sites or repeat its standing ban on tracer ammunition.
+
+The check reproduced all ten classifications prepared from the CFR before it ran. [Classification rules](../us/build/blm_web_order_classifier.py) · [Coverage and test limits](GAPS.md#bureau-of-land-management-web-orders)
+
 ### CourtListener opinions and citations
 
 Publisher: [Free Law Project](https://www.courtlistener.com/api/)
