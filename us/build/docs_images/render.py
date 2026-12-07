@@ -26,29 +26,29 @@ COUNT = (
 
 
 @lru_cache
-def font(size, family="mono"):
+def font(size, family="mono", layout_engine=None):
     paths = {
         "display": "libre-franklin-black-italic.ttf",
         "mono": "ibm-plex-mono-regular.ttf",
         "medium": "ibm-plex-mono-medium.ttf",
     }
-    return ImageFont.truetype(HERE / "fonts" / paths[family], size)
+    return ImageFont.truetype(HERE / "fonts" / paths[family], size, layout_engine=layout_engine)
 
 
-def wordmark():
+def wordmark(layout_engine=None):
     base = Image.new("RGBA", (560, 170))
     draw = ImageDraw.Draw(base)
     draw.rectangle((24, 23, 526, 140), fill="#f3f3f3", outline=INK, width=2)
-    draw.text((55, 81), "IS IT A", font=font(58, "display"), fill=INK, anchor="lm")
+    draw.text((55, 81), "IS IT A", font=font(58, "display", layout_engine), fill=INK, anchor="lm")
     tag = Image.new("RGBA", (252, 88), YELLOW)
-    ImageDraw.Draw(tag).text((126, 45), "CRIME?", font=font(58, "display"),
+    ImageDraw.Draw(tag).text((126, 45), "CRIME?", font=font(58, "display", layout_engine),
                              fill="#111111", anchor="mm")
     base.alpha_composite(tag.rotate(-2.5, Image.Resampling.BICUBIC, expand=True), (262, 33))
     return base.rotate(1.5, Image.Resampling.BICUBIC, expand=True)
 
 
-def place_wordmark(image, position, size, shadow):
-    mark = wordmark().resize(size, Image.Resampling.LANCZOS)
+def place_wordmark(image, position, size, shadow, layout_engine=None):
+    mark = wordmark(layout_engine).resize(size, Image.Resampling.LANCZOS)
     x, y = position
     offset = round(size[0] / 68)
     tint = Image.new("RGBA", mark.size, shadow)
@@ -91,7 +91,7 @@ def count_chart(palette):
     ground, ink, muted, line, accent, _ = palette
     image = Image.new("RGB", (820, 398), ground)
     draw = ImageDraw.Draw(image)
-    draw.text((35, 27), "The First Known Count", fill=ink, font=font(44, "display"))
+    draw.text((35, 27), "The First Known Tally", fill=ink, font=font(44, "display"))
 
     for index, (operator, value, label) in enumerate(COUNT):
         y = 109 + index * 60
@@ -112,11 +112,14 @@ def count_chart(palette):
 
 def social_preview():
     image = Image.new("RGB", (1280, 640), NIGHT)
-    place_wordmark(image, (65, 49), (405, 130), YELLOW)
+    layout_engine = ImageFont.Layout.BASIC
+    place_wordmark(image, (65, 49), (405, 130), YELLOW, layout_engine)
     draw = ImageDraw.Draw(image)
-    draw.text((96, 183), COUNT[-1][1], fill=YELLOW, font=font(164, "display"))
-    draw.text((101, 382), "Ways to Commit a Federal Crime", fill=PAPER, font=font(52, "display"))
-    draw.text((103, 497), "A rough count. Federal law only.", fill="#c5c5c5", font=font(29))
+    headline = font(88, "display", layout_engine)
+    draw.text((96, 228), "The First Known Tally", fill=YELLOW, font=headline)
+    draw.text((98, 342), "of Federal Crimes", fill=PAPER, font=headline)
+    draw.text((103, 497), "Open data and code. Federal law only.", fill="#c5c5c5",
+              font=font(29, layout_engine=layout_engine))
     return image
 
 

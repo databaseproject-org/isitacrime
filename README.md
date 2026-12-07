@@ -18,7 +18,7 @@ We focus on government conduct and policy, so we withhold the names of people an
 
 We wanted to see what conduct can carry a federal criminal penalty and how the government uses those laws. To decide whether to count a regulation, we follow the authority from the rule to the statute that supplies the penalty and check whether that penalty reaches the conduct.
 
-AI made this first known count of federal crimes possible. The code and data are here so you can check the work and adapt the approach.
+AI made this first known tally of federal crimes possible. The code and data are here so you can check the work and adapt the approach.
 
 ## How it works
 
@@ -26,7 +26,7 @@ We start with official legal text and build maps of statutes, regulations, agenc
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/federal-count-dark.png">
-  <img src="docs/images/federal-count-light.png" alt="The first known count. 8,866 crimes in the U.S. Code, plus 372,795 criminal acts in the CFR, plus an estimated 1,403 federal land entries that cover conduct absent from the CFR, for ~383,064 federal crimes.">
+  <img src="docs/images/federal-count-light.png" alt="The first known tally. 8,866 crimes in the U.S. Code, plus 372,795 criminal acts in the CFR, plus an estimated 1,403 federal land entries that cover conduct absent from the CFR, for ~383,064 federal crimes.">
 </picture>
 
 About 1,403 entries in rules posted on federal land cover conduct the CFR doesn't. [How we count](docs/DESIGN.md#each-rule-had-to-pass-three-tests)

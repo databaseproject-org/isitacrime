@@ -22,7 +22,7 @@ A paragraph item marks a counted prohibition at its place in the text. It can co
 2. Did it require or forbid an act by a person or a business?
 3. Did a criminal law reach it?
 
-Definitions and agency procedures count only when the text also imposes a duty. A local entry adds to the count only if it requires or forbids conduct the CFR doesn't cover. We use the share of calls that checked out in each sample to estimate how many local entries add new conduct. This first known count puts the national estimate at ~383,064 federal crimes.
+Definitions and agency procedures count only when the text also imposes a duty. A local entry adds to the count only if it requires or forbids conduct the CFR doesn't cover. We use the share of calls that checked out in each sample to estimate how many local entries add new conduct. This first known tally puts the national estimate at ~383,064 federal crimes.
 
 ## First Violations Can Carry a Lower Penalty.
 

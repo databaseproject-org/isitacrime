@@ -1,5 +1,9 @@
 # Changelog
 
+## December 6, 2026
+
+- Changed the headline and chart to say “first known tally” and removed the estimate from the social preview.
+
 ## December 5, 2026
 
 - Restored the legal basis for reach decisions, the conditions that change penalty tiers and more recorded enforcement outcomes.
