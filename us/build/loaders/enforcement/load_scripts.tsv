@@ -30,6 +30,7 @@ document-agency-codes-2026-12-03	us/build/loaders/enforcement/document_agencies.
 document-cases-2026-12-03	us/build/loaders/enforcement/opinion_charges.py	us/build/loaders/enforcement/justice_releases.py, us/build/loaders/enforcement/release_links.py
 document-kinds-2026-12-03	us/build/loaders/enforcement/table_shapes.py	
 documents-2026-12-03	us/build/loaders/enforcement/wyoming_federal_cases.py	us/build/loaders/enforcement/opinion_charges.py, us/build/loaders/enforcement/justice_releases.py, us/build/loaders/enforcement/document_agencies.py, us/build/loaders/enforcement/opinions_and_caseload.py
+dropped-opinion-links-2026-12-07	us/build/loaders/enforcement/check_opinion_links.py
 ed-clery-documents-2026-12-03	us/build/loaders/enforcement/fec_tsa_clery.py	
 enforcement-benchmarks-2026-12-03	us/build/loaders/enforcement/enforcement_benchmarks.py	
 enforcement-coverage-matches-2026-12-03	us/build/loaders/enforcement/enforcement_benchmarks.py	

@@ -58,8 +58,10 @@ def tiered_actions_query(connection):
     outcomes = connection.execute("""
         SELECT DISTINCT public_action_id(action_id), enforcement_tier
         FROM federal_enforcement.tiered_agency_actions
-        WHERE source_id IN ('ferc', 'ftc')
-          AND enforcement_tier IN ('reversed_decision', 'no_sanction_imposed')
+        WHERE (source_id IN ('ferc', 'ftc')
+               AND enforcement_tier IN ('reversed_decision', 'no_sanction_imposed'))
+           OR (source_id = 'msha' AND enforcement_tier = 'reversed_decision')
+           OR (source_id = 'phmsa_pipeline' AND enforcement_tier = 'unresolved_decision')
         ORDER BY 1, 2
     """).fetchall()
     outcome_rows = "SELECT NULL::VARCHAR AS action_id, NULL::VARCHAR AS outcome_tier WHERE false"

@@ -14,7 +14,7 @@ For each rule, we looked for a law from Congress that makes breaking it a crime.
 
 Scripts split the two codes into sections and matched each CFR part to the laws it cites. AI read the penalty laws for the conduct they cover, the intent they require and the penalties they allow. Scripts and AI traced which CFR provisions each law reaches. AI read those provisions for acts the text requires or forbids, and scripts counted the separate acts.
 
-A paragraph item marks a counted prohibition at its place in the text. It can contain several acts, and one section can contain several paragraph items. We also report how many sections contain a prohibition. Enforcement records help us see whether a link finds the law charged in a real case. They cover the records we obtained.
+A CFR item marks a counted prohibition at its place in the text. In the U.S. Code, we use one item per penalty offense where the penalty reading identifies offenses. We keep the original items for sections without a penalty offense. An item can contain several acts, and a section can contain several items. We also report how many sections contain a prohibition. Enforcement records help us see whether a link finds the law charged in a real case. They cover the records we obtained.
 
 ## Each Rule Had to Pass Three Tests.
 
@@ -22,13 +22,13 @@ A paragraph item marks a counted prohibition at its place in the text. It can co
 2. Did it require or forbid an act by a person or a business?
 3. Did a criminal law reach it?
 
-Definitions and agency procedures count only when the text also imposes a duty. A local entry adds to the count only if it requires or forbids conduct the CFR doesn't cover. We use the share of calls that checked out in each sample to estimate how many local entries add new conduct. This first known tally puts the national estimate at ~383,064 federal crimes.
+Definitions and agency procedures count only when the text also imposes a duty. We estimate 381,289 criminal acts in 44,678 sections of the U.S. Code and CFR. We count federal land entries separately when they require or forbid conduct the CFR doesn't cover. We use the share of calls that checked out in each sample to estimate how many local entries add new conduct.
 
 ## First Violations Can Carry a Lower Penalty.
 
 When several laws cover a rule, the entry shows the most severe penalty and the easiest mental state to prove. The maximum prison term determines the grade. A felony can bring more than a year in prison, and a misdemeanor can bring up to a year.
 
-The first-violation grade leaves out added facts such as further intent, injury or death. If every penalty requires an added fact, the entry gives the worst case. A fine is shown at the maximum for an individual. The general federal fine statute can raise a lower stated fine. [Classification of offenses](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/pdf/USCODE-2024-title18-partII-chap227-subchapA-sec3559.pdf) · [Sentence of fine](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/pdf/USCODE-2024-title18-partII-chap227-subchapC-sec3571.pdf)
+The first-violation grade leaves out added facts such as further intent, injury or death. If every penalty requires an added fact, the entry gives the worst case. A fine is shown at the maximum for an individual. We show the amount under 18 U.S.C. 3571 for each offense class where it applies. It supplies a maximum where the statute gives no amount and can raise a lower stated fine. [Classification of offenses](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/pdf/USCODE-2024-title18-partII-chap227-subchapA-sec3559.pdf) · [Sentence of fine](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/pdf/USCODE-2024-title18-partII-chap227-subchapC-sec3571.pdf)
 
 ## Independent Readings Checked the Calls.
 

@@ -20,6 +20,7 @@ Use the shared identifiers in the two tables. A regulation section looks like `u
 | Opinion links or document case links to documents | `document_id` |
 | Agency actions to agencies or enforcement records to entities | `agency_id` or `entity_id` |
 | Place rule links to rules and places | `place_rule_id` and `place_id` |
+| U.S. Code crime items to the offenses that supply their penalties | `offense_id` |
 | Penalty tiers to statutes or regulations | `tier_id`, `statute_id` and `cfr_section_id`, as applicable |
 
 CFR paragraph identifiers start with the section or section version identifier, followed by `#` and the paragraph path. Flat, unaddressed or repeated paths can end in `~t` and eight hexadecimal characters from a BLAKE2b digest of the section identifier and normalized paragraph text. Identical text on the same path can add a suffix such as `-2`.

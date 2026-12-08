@@ -9,7 +9,9 @@ from us.build.provenance import effort_label, model_label
 EXPORT_SCRIPT = 'us/build/export_database.py'
 PROMPT_NOTE = 'prompt not available: the records used for this release did not include a copy.'
 DATABASES = ('federal_rules', 'federal_reference', 'federal_enforcement')
-BLM_WEB_CLASSIFIER = 'blm-web-orders-classifier-2026-12-06'
+BLM_WEB_READ = 'blm-web-orders-classifier-2026-12-06'
+BLM_WEB_LOAD = 'blm-web-orders-classifier-2026-12-07'
+BLM_WEB_CLASSIFIERS = (BLM_WEB_LOAD, BLM_WEB_READ)
 BLM_WEB_SCRIPT = 'us/build/blm_web_order_classifier.py'
 BLM_WEB_CLASSIFICATION_TABLES = {'place_rule_items', 'place_rule_readings'}
 
@@ -70,7 +72,7 @@ def record_registries(connection, repo, sources, source_read_ids=None):
         for old, model, effort, date, items in connection.execute(
             f'SELECT read_id,model,effort,read_date,{item_count} FROM {db}.reads'
         ).fetchall():
-            if db == 'federal_reference' and old == BLM_WEB_CLASSIFIER:
+            if db == 'federal_reference' and old == BLM_WEB_READ:
                 digest, = connection.execute('SELECT prompt_sha256 FROM federal_reference.reads WHERE read_id = ?',
                                              [old]).fetchone()
                 if digest != '418fb4b6d215f6cf238215ef8f4c4624c11c2be07a23c68ff907f3f2b61d58d3':
@@ -100,6 +102,13 @@ def record_registries(connection, repo, sources, source_read_ids=None):
         for index, (old, script) in enumerate(connection.execute(
             f'SELECT load_id,script FROM {db}.loads ORDER BY load_id'
         ).fetchall(), 1):
+            if db == 'federal_reference' and old == BLM_WEB_LOAD:
+                source = sources_by_id['blm_web_orders']
+                load_ids[old] = old
+                load_rows[old] = (old, BLM_WEB_SCRIPT, source['publisher'],
+                                  'Bureau of Land Management web order classifications',
+                                  source['url'], old[-10:])
+                continue
             public_id = public_load_id(old, db.removeprefix('federal_'), index)
             if old in load_ids:
                 continue
@@ -161,7 +170,7 @@ def publish(connection, db, public, lineage, records, export_date):
         f'SELECT table_name,column_name,provenance_kind,load_id,read_id FROM {db}.column_sources').fetchall():
         old_cs[table,col].add((kind,load,read))
     wanted_reads = {read_ids[row[0]] for row in c.execute(f'SELECT read_id FROM {db}.reads').fetchall()
-                    if db != 'federal_reference' or row[0] != BLM_WEB_CLASSIFIER}
+                    if db != 'federal_reference' or row[0] != BLM_WEB_READ}
     wanted_loads = set()
     export_id = f'{db.removeprefix("federal_")}-release-export-{export_date}'
     load_rows = dict(load_rows, **{export_id:(export_id, EXPORT_SCRIPT, None, None, None, None)})
@@ -176,8 +185,9 @@ def publish(connection, db, public, lineage, records, export_date):
                 f'SELECT DISTINCT {quote(col)} FROM {public}.{quote(table)} WHERE {quote(col)} IS NOT NULL'
             ).fetchall())
         kind, old_load, old_read = known or ('script',None,None)
-        web_classification = (db == 'federal_reference' and table in BLM_WEB_CLASSIFICATION_TABLES
-                              and BLM_WEB_CLASSIFIER in wanted_loads)
+        web_classification = None
+        if db == 'federal_reference' and table in BLM_WEB_CLASSIFICATION_TABLES:
+            web_classification = next((key for key in BLM_WEB_CLASSIFIERS if key in wanted_loads), None)
         if web_classification:
             kind = 'model read + script'
         load, read = uniform_loads.get(table) or load_ids.get(old_load), read_ids.get(old_read)
@@ -197,9 +207,9 @@ def publish(connection, db, public, lineage, records, export_date):
             if not traces:
                 traces = {(kind,load,read)}
             if web_classification and col != 'read_id':
-                traces.add(('script', BLM_WEB_CLASSIFIER, None))
+                traces.add(('script', web_classification, None))
                 if col in {'load_id', 'provenance_kind', 'matched_cfr_section'}:
-                    traces = {('script', BLM_WEB_CLASSIFIER, None)}
+                    traces = {('script', web_classification, None)}
             for k,l,r in sorted(traces, key=lambda row: tuple(part or '' for part in row)):
                 if l:
                     wanted_loads.add(l)

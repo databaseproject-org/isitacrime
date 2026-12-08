@@ -26,7 +26,7 @@ We start with official legal text and build maps of statutes, regulations, agenc
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/federal-count-dark.png">
-  <img src="docs/images/federal-count-light.png" alt="The first known tally. 8,866 crimes in the U.S. Code, plus 372,795 criminal acts in the CFR, plus an estimated 1,403 federal land entries that cover conduct absent from the CFR, for ~383,064 federal crimes.">
+  <img src="docs/images/federal-count-light.png" alt="The first known tally. 8,866 criminal acts in the U.S. Code and 372,423 in the CFR, for a total of 381,289. About 1,403 federal land entries cover conduct absent from the CFR.">
 </picture>
 
 About 1,403 entries in rules posted on federal land cover conduct the CFR doesn't. [How we count](docs/DESIGN.md#each-rule-had-to-pass-three-tests)
@@ -35,7 +35,7 @@ We made 351 comparisons with agencies' published annual totals. The summary uses
 
 ## Try the campfire example
 
-Follow the [campfire walkthrough](docs/campfire.md) to query 36 CFR 2.13 and trace the penalties to the U.S. Code. The [federal download guide](us/README.md) has the table guides and instructions. The [v1.1 release](https://github.com/databaseproject-org/isitacrime/releases/tag/v1.1) has the databases and checksums.
+Follow the [campfire walkthrough](docs/campfire.md) to query 36 CFR 2.13 and trace the penalties to the U.S. Code. The [federal download guide](us/README.md) has the table guides and instructions. The [v1.2 release](https://github.com/databaseproject-org/isitacrime/releases/tag/v1.2) has the databases and checksums.
 
 For the download and test steps, install Zstandard, DuckDB, and `make`. The checksum command uses `sha256sum`. On macOS, use `shasum -a 256 -c SHA256SUMS`. On Windows, run `certutil -hashfile <file> SHA256` for each archive and compare the result with the checksum list. After checking the hashes, run the commands below in Bash. On Windows, use Git Bash or Windows Subsystem for Linux (WSL).
 
@@ -73,7 +73,7 @@ us/
 
 ## Conventions
 
-A paragraph item marks a prohibition at its place in the text. It may contain several prohibited acts. A section may contain several paragraph items. We count civil penalties separately from crimes. The largest penalty shown can depend on intent, a repeat offense or another condition.
+A CFR item marks a prohibition at its place in the text. A U.S. Code item follows a penalty offense where one is recorded. An item can contain several acts, and a section can contain several items. We count civil penalties separately from crimes. The largest penalty shown can depend on intent, a repeat offense or another condition.
 
 Downloadable data comes with checksums and a description of each file. Alex Rienzie holds the rights in the original contributions. The code uses Apache 2.0 and the compilation uses CC BY 4.0. Source material keeps its own terms. [Code license](LICENSE) · [Data license](LICENSE-DATA) · [Notice](NOTICE)
 

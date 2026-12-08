@@ -59,7 +59,7 @@ We collected the earlier records on 2026-10-21. The web order search ran through
 
 Record locator: Official order page when available | [GovInfo reuse policy](https://www.govinfo.gov/about/policies) (read 2026-12-03)
 
-The bureau's Federal Register notices went through the [model review of federal land rules](../us/reads/federal-land-rules-2026-12-01/README.md). We used a rule-based check for its website orders.
+The bureau's Federal Register notices went through the [model review of federal land rules](../us/reads/federal-land-rules-2026-12-01/README.md). A script classified its website orders. The reference download links all 200 classifications to the script.
 
 #### How we classified the web orders
 

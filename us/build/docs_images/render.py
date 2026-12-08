@@ -22,10 +22,10 @@ ACCURACY = (
 )
 
 COUNT = (
-    ("", "8,866", "crimes in the U.S. Code"),
-    ("+", "372,795", "criminal acts in the CFR"),
-    ("+", "1,403", "federal land entries\nestimated new conduct"),
-    ("=", "~383,064", "federal crimes"),
+    ("", "8,866", "U.S. Code criminal acts"),
+    ("+", "372,423", "criminal acts in the CFR"),
+    ("=", "381,289", "criminal acts"),
+    ("", "1,403", "federal land entries\nestimated new conduct"),
 )
 
 

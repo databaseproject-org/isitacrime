@@ -346,7 +346,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per field and recorded source.
 
-The federal release contains 1,116 rows for this table.
+The federal release contains 1,129 rows for this table.
 
 Record keys: table_name, column_name. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -384,7 +384,7 @@ See the table and field source registers for the recorded material and how it wa
 
 ## federal_crime_counts
 
-One row per source record in federal crime counts.
+Counts for the U.S. Code and CFR, together and separately. The Baker-style U.S. Code count has its own row.
 
 The release contains 4 of 4 source rows (0 withheld under the reuse policy).
 
@@ -394,25 +394,25 @@ Record keys: Source grain; no unique key asserted. Keys are descriptive; uniquen
 | --- | --- | --- |
 | `reach_group` | VARCHAR | Reach group, as recorded by the source |
 | `sort_order` | INTEGER | Sort order, as recorded by the source |
-| `law_source` | VARCHAR | who or what produced the row (a pipeline step, a model, a ruling, a dataset) |
+| `law_source` | VARCHAR | The body of law counted. Values are `USC and CFR`, `USC` and `CFR`. |
 | `n_sections` | BIGINT | number of sections |
-| `n_paragraph_items` | HUGEINT | number of paragraph items |
+| `n_paragraph_items` | HUGEINT | Number of counted items. A CFR item marks a prohibition in the regulation. A U.S. Code item follows a penalty offense where one is recorded. |
 | `n_acts` | HUGEINT | number of acts |
-| `n_crimes_baker` | HUGEINT | number of crimes baker |
+| `n_crimes_baker` | HUGEINT | U.S. Code crimes counted using the Baker method, which counts variants listed together once. |
 
 Stored aggregate counts describe the source snapshot; they weren't recomputed after release exclusions.
 
 ## federal_crime_items
 
-One row per source record in federal crime items.
+One row per counted crime item. A CFR item marks a prohibition in the regulation. A U.S. Code item follows a penalty offense when the penalty reading identifies one. Otherwise the item comes from the original crime reading.
 
-The release contains 304,511 of 304,511 source rows (0 withheld under the reuse policy).
+The release contains 303,974 of 303,974 source rows (0 withheld under the reuse policy).
 
-Record keys: statute_id, cfr_section_id, paragraph_id, agency_id. Keys are descriptive; uniqueness is checked only where the validation record states it
+Record keys: statute_id, offense_id, cfr_section_id, paragraph_id, item_number, agency_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `law_source` | VARCHAR | who or what produced the row (a pipeline step, a model, a ruling, a dataset) |
+| `law_source` | VARCHAR | The body of law that supplies the item, `USC` or `CFR`. |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001 |
 | `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes) |
 | `item_number` | INTEGER | Item number, as recorded by the source |
@@ -423,12 +423,13 @@ Record keys: statute_id, cfr_section_id, paragraph_id, agency_id. Keys are descr
 | `offense_class` | VARCHAR | Offense class, as recorded by the source |
 | `mental_state` | VARCHAR | Mental state, as recorded by the source |
 | `conduct_quote` | VARCHAR | Words describing the conduct |
+| `offense_id` | VARCHAR | Penalty offense for a U.S. Code item where one is recorded. Blank for CFR items and items from the original U.S. Code reading. |
 
 ## federal_crime_sections
 
 Records for federal crime sections.
 
-The federal release contains 44,696 rows for this table.
+The federal release contains 44,678 rows for this table.
 
 Record keys: statute_id, cfr_section_id, cfr_part_id, agency_id, top_tier_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -436,27 +437,28 @@ See the table and field source registers for the recorded material and how it wa
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `law_source` | VARCHAR | who or what produced the row (a pipeline step, a model, a ruling, a dataset). |
+| `law_source` | VARCHAR | The body of law that supplies the section, `USC` or `CFR`. |
 | `statute_id` | VARCHAR | United States Code section identifier, such as us:usc:18:1001. |
 | `cfr_section_id` | VARCHAR | CFR section id, us:cfr:&lt;title&gt;:&lt;section&gt; (home: rules nodes). |
 | `title_number` | INTEGER | Title number, as recorded by the source. |
 | `cfr_part_id` | VARCHAR | CFR part id, us:cfr:&lt;title&gt;:&lt;part&gt; (home: rules nodes). |
 | `agency_id` | VARCHAR | agency id, the slug (home: federal_reference.agencies). |
-| `n_items` | BIGINT | Number of items read, when recorded. Items and grading samples may have different units. |
+| `n_items` | BIGINT | Number of items counted in the section. Items and grading samples may have different units. |
 | `n_acts` | HUGEINT | number of acts. |
 | `n_crimes_baker` | BIGINT | number of crimes baker. |
-| `offense_class` | VARCHAR | worst case: the class the rule's laws allow at most, over every reaching tier, including tiers that add an intent, knowing endangerment or a death or injury (21 U.S.C. 333(a)(2) reaches what 333(a)(1) reaches); USC rows: the crime read's class, else the class printed in the law, else the penalty pointer followed (offense_class_basis). |
-| `max_term_days` | INTEGER | Max term days, as recorded by the source. |
-| `is_life_term` | BOOLEAN | flag: life term (true or false; NULL where unknown). |
-| `mental_state` | VARCHAR | Mental state, as recorded by the source. |
+| `offense_class` | VARCHAR | For CFR sections, the highest class across reaching penalties, including those that depend on intent, knowing endangerment, death or injury. For example, 21 U.S.C. 333(a)(2) reaches what 333(a)(1) reaches. For U.S. Code sections, the range from lowest to highest across applicable penalty tiers and grades, leaving out steps that require a prior conviction. Where the penalty reading supplies no class, the recorded basis explains the fallback. |
+| `max_term_days` | INTEGER | Maximum term in days. For U.S. Code sections with penalty grades, this is the longest fixed term among the applicable grades, leaving out steps that require a prior conviction. |
+| `is_life_term` | BOOLEAN | Whether the section can carry a life term, or blank if unknown. In the U.S. Code tally, this also covers grades that allow death. |
+| `mental_state` | VARCHAR | Mental state as recorded for the section. The U.S. Code tally shows the least demanding state recorded for the counted items in the section. |
 | `penalty_statute_ids` | VARCHAR[] | penalty: list of United States Code section identifier, us:usc:&lt;title&gt;:&lt;section&gt;. |
-| `top_tier_id` | VARCHAR | the reaching tier with the heaviest base term: life first, then the longest term, then the largest fine (; null on USC rows). |
+| `top_tier_id` | VARCHAR | The tier with the heaviest base term. Life comes first, then the longest term, then the largest fine where applicable. |
 | `top_step_max_term_days` | INTEGER | the longest term after a prior conviction among the reaching tiers, in days. |
 | `max_term_days_first_violation` | INTEGER | the longest term among those plain first-violation tiers, in days. |
 | `mental_states` | VARCHAR[] | Mental states, as recorded for this relation. |
 | `offense_class_basis` | VARCHAR | Offense class basis, as recorded for this relation. |
 | `class_first_violation` | VARCHAR | Class first violation, as recorded for this relation. |
 | `first_violation_note` | VARCHAR | First violation note, as recorded for this relation. |
+| `offense_class_top` | VARCHAR | Highest class in the range, or the only class where one is recorded. |
 
 ## flat_penalty_steps
 
@@ -737,7 +739,7 @@ See the table and field source registers for the recorded material and how it wa
 
 one row per punishment rung (level 3): a base grade (a tier's base punishment, shared by the tiers of a section with the same one) or a step of a ladder.
 
-The federal release contains 3,733 rows for this table.
+The federal release contains 3,734 rows for this table.
 
 Record keys: grade_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -772,7 +774,7 @@ See the table and field source registers for the recorded material and how it wa
 
 one row per distinct ladder of graded steps in a section, shared by every tier whose steps read the same.
 
-The federal release contains 544 rows for this table.
+The federal release contains 545 rows for this table.
 
 Record keys: ladder_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -1277,7 +1279,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per recorded decision about a regulation and the legal provision it reaches. Decisions are applied in priority order.
 
-The federal release contains 76,078 rows for this table.
+The federal release contains 76,099 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -1378,7 +1380,7 @@ See the table and field source registers for the recorded material and how it wa
 
 one row per (CFR section, regulation target, grant statute) reached through an authorizes link; stored and sorted by cfr_section_id.
 
-The federal release contains 14,155,218 rows for this table.
+The federal release contains 14,155,136 rows for this table.
 
 Record keys: cfr_section_id, target_id, grant_statute_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -1507,7 +1509,7 @@ See the table and field source registers for the recorded material and how it wa
 
 ## statute_crime_items
 
-one row per crime item the read found in a section that defines a crime (the read's offenses: one per crime, with its paragraph).
+These are the items found in the original U.S. Code reading. The tally uses them where the penalty reading supplies no offense.
 
 The federal release contains 3,497 rows for this table.
 
@@ -1572,6 +1574,29 @@ See the table and field source registers for the recorded material and how it wa
 | `screen_route` | VARCHAR | Penalty wording, a citation by a penalty section, or a new section in the cited U.S. Code edition. |
 | `reader_notes` | VARCHAR | the reader's note on a hard call. |
 
+## statute_offense_items
+
+Each row is a penalty offense from a U.S. Code section the crime reading counted. An offense that only punishes breaking a regulation is kept for reference. The CFR tally covers violations of those regulations. The section retains the original act total.
+
+The federal release contains 2,649 rows for this table.
+
+Record key: `offense_id`. The source register shows how the penalty offenses and tiers link to the words of the statute.
+
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `statute_id` | VARCHAR | Section that defines the offense. |
+| `offense_id` | VARCHAR | Identifier of the penalty offense. |
+| `item_number` | INTEGER | The item's position in the section. |
+| `paragraph_printed` | VARCHAR | Paragraph labels from the offense's penalty tiers. |
+| `quote_paragraph_ids` | VARCHAR[] | Identifiers for the quoted paragraphs, including subordinate text and relevant lead-ins. |
+| `conduct_quote` | VARCHAR | Words describing the offense. |
+| `quote_basis` | VARCHAR | Whether the quote came from the listed paragraphs, the whole section or the words quoted in the penalty tiers. |
+| `n_acts` | BIGINT | Acts carried over from the original screening of the section. |
+| `acts_from` | INTEGER[] | Original screening items that supplied those acts. |
+| `is_counted` | BOOLEAN | Whether the offense counts as a statutory item. |
+| `not_counted_reason` | VARCHAR | Reason the item was excluded from the statutory tally, where recorded. |
+| `provenance_kind` | VARCHAR | How the offense item was made. |
+
 ## statute_definitions
 
 one row per U.S. Code definition the definition-chain read judged (the primary candidates: a defined term that appears, inside the definition's scope, in the conduct a penalty tier punishes; generic terms and broad tiers left out).
@@ -1635,7 +1660,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per released table or view.
 
-The federal release contains 93 rows for this table.
+The federal release contains 94 rows for this table.
 
 Record keys: table_name. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -1874,7 +1899,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per script load credited in the database.
 
-The federal release contains 777 rows for this table.
+The federal release contains 812 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -1942,7 +1967,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for penalty section ranges.
 
-The federal release contains 1,624 rows for this table.
+The federal release contains 1,626 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -1976,8 +2001,8 @@ See the table and field source registers for the recorded material and how it wa
 | `organization_max_if_death_usd` | BIGINT | Organization max if death usd, as recorded for this relation. |
 | `alternative` | VARCHAR | Alternative, as recorded for this relation. |
 | `fine_stated_usd` | DOUBLE | Fine stated usd, as recorded for this relation. |
-| `fine_3571_individual_usd` | DOUBLE | Fine 3571 individual usd, as recorded for this relation. |
-| `fine_3571_organization_usd` | DOUBLE | Fine 3571 organization usd, as recorded for this relation. |
+| `fine_3571_individual_usd` | DOUBLE | The higher of the stated fine and the class amount under 18 U.S.C. 3571. Keeps the stated fine where that statute doesn't apply. |
+| `fine_3571_organization_usd` | DOUBLE | The higher of the stated fine and the organization class amount under 18 U.S.C. 3571. Blank where that statute doesn't apply. |
 | `fine_3571_rule` | VARCHAR | Fine 3571 rule, as recorded for this relation. |
 
 ## penalty_tier_first_violations
@@ -2062,7 +2087,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for reviewed statute penalty links.
 
-The federal release contains 528 rows for this table.
+The federal release contains 529 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 

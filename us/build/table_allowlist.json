@@ -289,6 +289,7 @@
       "source_type": "VIEW"
     },
     "federal_crime_items": {
+      "columns_since_rules_build": {"offense_id": 73},
       "columns": [
         "source",
         "statute_id",
@@ -300,11 +301,13 @@
         "agency_id",
         "offense_class",
         "mental_state",
-        "conduct_quote"
+        "conduct_quote",
+        "offense_id"
       ],
       "source_type": "VIEW"
     },
     "federal_crime_sections": {
+      "columns_since_rules_build": {"offense_class_top": 73},
       "columns": [
         "source",
         "statute_id",
@@ -326,7 +329,8 @@
         "mental_states",
         "offense_class_basis",
         "class_first_violation",
-        "first_violation_note"
+        "first_violation_note",
+        "offense_class_top"
       ],
       "source_type": "VIEW"
     },
@@ -1180,6 +1184,25 @@
         "mental_state_words": "text",
         "not_counted_reason": "text"
       }
+    },
+    "statute_offense_items": {
+      "since_rules_build": 73,
+      "columns": [
+        "statute_id",
+        "offense_id",
+        "item_number",
+        "paragraph_printed",
+        "quote_paragraph_ids",
+        "conduct_quote",
+        "quote_basis",
+        "n_acts",
+        "acts_from",
+        "is_counted",
+        "not_counted_reason",
+        "provenance_kind",
+        "load_id"
+      ],
+      "source_type": "BASE TABLE"
     },
     "statute_crime_sections": {
       "columns": [

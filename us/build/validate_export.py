@@ -9,7 +9,7 @@ import subprocess
 import shutil
 from tempfile import TemporaryDirectory
 
-from us.build.export_database import HERE, RELEASE_LIMIT, SOURCE_FILES, lit, q, release_count, sha
+from us.build.export_database import HERE, RELEASE_LIMIT, SOURCE_FILES, lit, q, release_count, release_policy, sha
 from us.build.privacy import COLUMN_NAMES, FR_DOCKET, PRINTED_LOCATORS, WITHHELD, locator_predicate
 from us.build.resources import connect
 from us.build.release_opinions import docket_locator, install_opinion_functions
@@ -70,7 +70,6 @@ def database_file(root, database, files, work):
 def validate(root, work, metadata_dir=None):
     files = inventory(root)
     observed_files = set()
-    policy = json.loads((HERE / 'table_allowlist.json').read_text())
     source_rows = json.loads((HERE / 'source_policy.json').read_text())
     source_statuses = {row['source_id']: row['reuse_status'] for row in source_rows}
     allowed = {source for source, status in source_statuses.items()
@@ -79,13 +78,16 @@ def validate(root, work, metadata_dir=None):
     if metadata_dir:
         rows = json.loads((metadata_dir / 'manifest.json').read_text())
         manifest = {(r['database'], r['table']): r for r in rows}
-        if set(manifest) != {(db, t) for db, tables in policy.items() for t in tables}:
-            raise ValueError('Projection metadata inventory differs from release policy')
 
     errors = []
     total = 0
     for db in SOURCE_FILES:
         with database_file(root, db, files, work / 'scratch') as (path, used), connect(str(path), read_only=True) as c:
+            if db == 'federal_rules':
+                rules_build = c.execute('SELECT max(build_number) FROM build_log').fetchone()[0]
+                policy = release_policy(rules_build)
+                if manifest and manifest.keys() != {(db, t) for db, tables in policy.items() for t in tables}:
+                    raise ValueError('Projection metadata inventory differs from release policy')
             if db == "federal_enforcement":
                 install_opinion_functions(c)
             observed_files.update(used)

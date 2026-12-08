@@ -11,24 +11,24 @@ The three federal databases cover the U.S. Code, federal regulations, rules for 
 
 Statutes, regulations, prohibited acts and their penalty links. [Rules table guide](schema/federal_rules/README.md)
 
-- [Rules database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_rules.duckdb.zst) (358,040,454 bytes)
-  SHA-256 `ea141fd39b42ea08d1aa3766e4831ee4b588162c48623bc74bdbf1ac132a38d6`
+- [Rules database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.2/federal_rules.duckdb.zst) (355,949,885 bytes)
+  SHA-256 `41e9bcbbf72531a3fa009cf7d8d821179584014b364223f1717f0418045597ed`
 
 ### Reference
 
 Agencies and places, with federal land restrictions and dated summaries of federal designation lists. [Reference table descriptions](schema/federal_reference/README.md)
 
-- [Reference database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_reference.duckdb.zst) (9,038,429 bytes)
-  SHA-256 `f7a268c7df0e30cc522d2b8443bdd64e4b9c2c8d7d072fe2113ab324ecbb63bf`
+- [Reference database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.2/federal_reference.duckdb.zst) (9,008,255 bytes)
+  SHA-256 `1c4ee22e8d8eb6d44dc476b9841f283bf498c76d4b5536a34d430bfb0fe62d35`
 
 ### Enforcement
 
 Court cases and charges, with citations for published and unpublished opinions, plus agency actions. [Enforcement schema](schema/federal_enforcement/README.md)
 
-- [Enforcement database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/federal_enforcement.duckdb.zst) (679,173,650 bytes)
-  SHA-256 `6e28f5bc52a92f736f998757c47addcefd6ca054171a7e1646c8d39ab84c9116`
+- [Enforcement database](https://github.com/databaseproject-org/isitacrime/releases/download/v1.2/federal_enforcement.duckdb.zst) (681,419,772 bytes)
+  SHA-256 `734ba6e33e7f24b3b03229e5e22319a796def62652fdb8d10dcef6d7c303d218`
 
-The [checksum list](https://github.com/databaseproject-org/isitacrime/releases/download/v1.1/SHA256SUMS) covers the three database downloads. Verify the hashes from the download folder with `sha256sum -c SHA256SUMS`. On macOS, use `shasum -a 256 -c SHA256SUMS`. On Windows, run `certutil -hashfile <file> SHA256` for each archive and compare it with the checksum list.
+The [checksum list](https://github.com/databaseproject-org/isitacrime/releases/download/v1.2/SHA256SUMS) covers the three database downloads. Verify the hashes from the download folder with `sha256sum -c SHA256SUMS`. On macOS, use `shasum -a 256 -c SHA256SUMS`. On Windows, run `certutil -hashfile <file> SHA256` for each archive and compare it with the checksum list.
 
 Unpack the verified archives in Bash. On Windows, use Git Bash or Windows Subsystem for Linux (WSL).
 
@@ -40,7 +40,7 @@ zstd -d federal_enforcement.duckdb.zst
 
 <!-- end-download-links -->
 
-[Earlier downloads (v1)](https://github.com/databaseproject-org/isitacrime/releases/tag/v1)
+[Earlier downloads (v1.1)](https://github.com/databaseproject-org/isitacrime/releases/tag/v1.1) · [v1](https://github.com/databaseproject-org/isitacrime/releases/tag/v1)
 
 [Worked queries](WORKED_QUERIES.md) show how to look up particular rules, readings and enforcement records.
 

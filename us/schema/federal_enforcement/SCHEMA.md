@@ -1432,7 +1432,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per source record in penalty owners.
 
-The release contains 634 of 634 source rows (0 withheld under the reuse policy).
+The release contains 635 of 635 source rows (0 withheld under the reuse policy).
 
 Record keys: owner_id, penalty_statute_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -1615,7 +1615,7 @@ Stored aggregate counts describe the source snapshot; they weren't recomputed af
 
 One row per source record in rule penalty tiers.
 
-The release contains 194,110 of 194,110 source rows (0 withheld under the reuse policy).
+The release contains 193,899 of 193,899 source rows (0 withheld under the reuse policy).
 
 Record keys: cfr_section_id, tier_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -1736,7 +1736,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for statute id respellings.
 
-The federal release contains 3,347 rows for this table.
+The federal release contains 3,346 rows for this table.
 
 Record keys: printed_statute_id, statute_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -1752,7 +1752,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per source record in statute key penalties.
 
-The release contains 5,825 of 5,825 source rows (0 withheld under the reuse policy).
+The release contains 5,831 of 5,831 source rows (0 withheld under the reuse policy).
 
 Record keys: statute_id, penalty_statute_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -1788,7 +1788,7 @@ Stored aggregate counts describe the source snapshot; they weren't recomputed af
 
 Records for statute punishing sections.
 
-The federal release contains 20,562 rows for this table.
+The federal release contains 20,596 rows for this table.
 
 Record keys: conduct_statute_id, owner_id, target_id, scope_id. Keys are descriptive; uniqueness is checked only where the validation record states it
 
@@ -2095,7 +2095,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for charge branches.
 
-The federal release contains 20,368,422 rows for this table.
+The federal release contains 20,370,970 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2203,7 +2203,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for charge statutes.
 
-The federal release contains 27,591,570 rows for this table.
+The federal release contains 27,629,336 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2218,7 +2218,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for cited ids not in rules.
 
-The federal release contains 2,398 rows for this table.
+The federal release contains 2,397 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2241,7 +2241,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for count groups.
 
-The federal release contains 3,186,707 rows for this table.
+The federal release contains 3,186,704 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2500,7 +2500,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per script load credited in the database.
 
-The federal release contains 105 rows for this table.
+The federal release contains 106 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2563,7 +2563,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for offense groups.
 
-The federal release contains 1,697,080 rows for this table.
+The federal release contains 1,697,078 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2616,7 +2616,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for rule statute chains.
 
-The federal release contains 6,499,419 rows for this table.
+The federal release contains 6,499,337 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2658,7 +2658,7 @@ See the table and field source registers for the recorded material and how it wa
 
 Records for section penalty regimes.
 
-The federal release contains 122,486 rows for this table.
+The federal release contains 122,276 rows for this table.
 
 See the table and field source registers for the recorded material and how it was used.
 
@@ -2853,7 +2853,7 @@ See the table and field source registers for the recorded material and how it wa
 | `event_id` | VARCHAR | Event id, as recorded for this relation. |
 | `is_event_primary` | BOOLEAN | Is event primary, as recorded for this relation. |
 | `agency_id` | VARCHAR | agency id (federal_reference.agencies; the agency views of the rules and enforcement databases). |
-| `enforcement_tier` | VARCHAR | Enforcement tier, as recorded for this relation. |
+| `enforcement_tier` | VARCHAR | Enforcement category for the action. Vacated mine safety decisions are `reversed_decision`. Pipeline reconsideration decisions without a reported result are `unresolved_decision` unless a penalty was collected on or after the decision. Both categories are outside the sanction count. |
 | `enforcement_tier_rule` | VARCHAR | Enforcement tier rule, as recorded for this relation. |
 | `instrument_key` | VARCHAR | Instrument key, as recorded for this relation. |
 | `respondent_type` | VARCHAR | Respondent type, as recorded for this relation. |
@@ -2878,7 +2878,7 @@ See the table and field source registers for the recorded material and how it wa
 
 One row per public input used by a recorded load.
 
-The federal release contains 780 rows for this table.
+The federal release contains 784 rows for this table.
 
 | Column | Type | Meaning |
 | --- | --- | --- |

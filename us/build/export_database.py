@@ -21,7 +21,8 @@ from us.build.register_locator_evidence import register_locator_columns
 from us.build.release_source_notes import install_source_notes, method_definition_source, source_note_projection
 from us.build.reviewed_enforcement_text import compile_read_review, prepare_read_review, reviewed_projection
 from us.build.release_lineage import (
- BLM_WEB_CLASSIFIER, BLM_WEB_CLASSIFICATION_TABLES, install_id_macros, record_registries, publish,
+ BLM_WEB_CLASSIFIERS, BLM_WEB_LOAD, BLM_WEB_READ, BLM_WEB_CLASSIFICATION_TABLES,
+ install_id_macros, record_registries, publish,
 )
 from us.build.release_fields import FRA_REPORT_URLS, install_text_functions, transform
 from us.build.privacy import (
@@ -267,7 +268,7 @@ def database_metadata(c, db, public, source_file, tables, lineage):
             json.dumps({m['table']:m['rows'] for m in tables})])
  publish(c, db, public, lineage, tables, str(release[1]))
  c.execute(f'USE {public}')
- add_lineage(c,db,HERE.parents[1],json.loads(source_file.read_text()))
+ add_lineage(c,db,HERE.parents[1],json.loads(source_file.read_text()),lineage[2])
  c.execute('USE memory')
  counts = {table:c.execute(f'SELECT count(*) FROM {public}.{table}').fetchone()[0]
            for table in ('build_log', 'sources', 'table_sources', 'column_sources', 'reads', 'loads', 'load_inputs')}
@@ -306,6 +307,17 @@ def package(raw):
  raw.unlink()
 
 
+def release_policy(rules_build):
+ policy=json.loads((HERE/'table_allowlist.json').read_text())
+ for name, table in list(policy['federal_rules'].items()):
+  if rules_build < table.get('since_rules_build', 0):
+   del policy['federal_rules'][name]
+   continue
+  column_builds=table.get('columns_since_rules_build', {})
+  table['columns']=[col for col in table['columns'] if rules_build >= column_builds.get(col, 0)]
+ return policy
+
+
 def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None,previous_enforcement=None):
  if duckdb.__version__ != '1.5.6':
   raise RuntimeError('The release export requires DuckDB 1.5.6')
@@ -318,13 +330,16 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None,
   expected[name]=digest
  for name in ['federal_rules.duckdb','federal_reference.duckdb','federal_enforcement.duckdb']:
   if name not in expected or sha(inputs/name)!=expected[name]:raise ValueError('Snapshot checksum failed: '+name)
- policy=json.loads((HERE/'table_allowlist.json').read_text()); sources=json.loads((HERE/'source_policy.json').read_text())
+ sources=json.loads((HERE/'source_policy.json').read_text())
  c=duckdb.connect(':memory:',config={'temp_directory':str(scratch),'memory_limit':'6GB','max_temp_directory_size':'4GB','threads':'2','preserve_insertion_order':'false'})
  urls={row['source_id']:row['url'] for row in sources if row['source_id'] in ARCHIVE_COLLECTIONS}
- for db in policy:c.execute(f'ATTACH {lit(str(inputs/(db+".duckdb")))} AS {q(db)} (READ_ONLY)')
+ for db in SOURCE_FILES:c.execute(f'ATTACH {lit(str(inputs/(db+".duckdb")))} AS {q(db)} (READ_ONLY)')
+ build,date=snapshot_date(c)
+ policy=release_policy(build)
  source_read_ids=inputs/'source_read_ids.json'
  lineage=record_registries(c,HERE.parents[1],sources,
                            json.loads(source_read_ids.read_text()) if source_read_ids.is_file() else None)
+ blm_classifier=next((key for key in BLM_WEB_CLASSIFIERS if key in lineage[3]), None)
  install_id_macros(c,lineage[0],lineage[2])
  install_text_functions(c)
  replacements={}
@@ -368,7 +383,6 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None,
  actual=snapshot_policy(c,policy,sources)
  allowed=sorted(k for k,v in actual.items() if v in {'public_may_republish','public_attribution_required'})
  ins='('+','.join(map(lit,allowed))+')'
- build,date=snapshot_date(c)
  c.create_function('model_label',model_label,['VARCHAR'],'VARCHAR')
 
  feed=next(r for r in sources if r['source_id']=='feeds')
@@ -667,11 +681,14 @@ def project(inputs,out,root,metadata_dir=None,only=None,public_reach_bases=None,
    if table=='place_rules':
     url=next(expr.rsplit(' AS ',1)[0] for expr in expressions if expr.endswith(' AS "source_url"'))
     expressions.append(f"CASE WHEN regexp_matches(({url}),'^https?://[^/]+/?$') THEN 'Collection' WHEN ({url}) IS NOT NULL THEN 'Source page' END AS source_url_kind")
-   if (db=='federal_reference' and table in BLM_WEB_CLASSIFICATION_TABLES
-       and BLM_WEB_CLASSIFIER in lineage[3]):
-    is_web_classification = f'read_id = {lit(BLM_WEB_CLASSIFIER)}'
+   if db=='federal_reference' and table in BLM_WEB_CLASSIFICATION_TABLES and blm_classifier:
+    is_web_classification = f'read_id = {lit(BLM_WEB_READ)}'
+    if blm_classifier == BLM_WEB_LOAD:
+     is_web_classification = ("EXISTS (SELECT 1 FROM federal_reference.place_rules p "
+                              f"WHERE p.place_rule_id={qualified}.place_rule_id "
+                              "AND p.source_id='blm_web_orders')")
     expressions.extend([
-     f'CASE WHEN {is_web_classification} THEN {lit(BLM_WEB_CLASSIFIER)} END AS load_id',
+     f'CASE WHEN {is_web_classification} THEN {lit(blm_classifier)} END AS load_id',
      f"CASE WHEN {is_web_classification} THEN 'script' WHEN read_id IS NOT NULL THEN 'model read' END AS provenance_kind",
     ])
     if table == 'place_rule_readings':

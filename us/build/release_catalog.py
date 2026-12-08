@@ -3,7 +3,7 @@
 from collections import defaultdict
 import re
 
-from us.build.release_lineage import BLM_WEB_CLASSIFIER, public_load_id, quote
+from us.build.release_lineage import BLM_WEB_CLASSIFIERS, quote
 from us.build.source_load_catalog import identify_loaders
 
 ENFORCEMENT_SOURCES = {
@@ -76,7 +76,7 @@ def read_status(c):
                ELSE 'Model and effort recorded' END
     """)
 
-def add_lineage(c,db,repo,source_policies):
+def add_lineage(c,db,repo,source_policies,load_ids):
     source_database=quote(db)
     scripts=defaultdict(list)
     for path in sorted((repo/'us').rglob('*.py')):
@@ -92,8 +92,8 @@ def add_lineage(c,db,repo,source_policies):
     c.execute("CREATE TABLE load_inputs(load_id VARCHAR, source_id VARCHAR, publisher VARCHAR, dataset VARCHAR, source_url VARCHAR)")
     table_loads = dict(c.execute('SELECT table_name,load_id FROM table_sources').fetchall())
     original = {}
-    for i,(old,script) in enumerate(c.execute(f'SELECT load_id,script FROM {source_database}.loads ORDER BY load_id').fetchall(),1):
-        original[public_load_id(old,db.removeprefix('federal_'),i)]=(old,script)
+    for old,script in c.execute(f'SELECT load_id,script FROM {source_database}.loads ORDER BY load_id').fetchall():
+        original[load_ids[old]]=(old,script)
     source_tables=defaultdict(set)
     for t,k in table_loads.items():
         if k: source_tables[k].add(t)
@@ -102,6 +102,7 @@ def add_lineage(c,db,repo,source_policies):
     reads={x[0] for x in c.execute('SELECT read_id FROM reads').fetchall()}
     load_rows=c.execute('SELECT load_id,script,publisher,dataset,source_url FROM loads ORDER BY load_id').fetchall()
     ids={r[0] for r in load_rows}
+    dated_loads = {re.sub(r'-\d{4}-\d\d-\d\d$', '', lid): lid for lid in sorted(ids)}
     inputs=[]
     load_updates=[]
     for lid,repo_script,publisher,dataset,url in load_rows:
@@ -123,13 +124,14 @@ def add_lineage(c,db,repo,source_policies):
                 precise_scripts=precise_scripts or [p for name in sorted(set(prec)) for p in scripts[name]]
                 default_dependencies=[k for k in ('usc-tree-2026-11-24','cfr-tree-2026-11-12') if k!=lid]
         elif db=='federal_reference':
-            if lid == BLM_WEB_CLASSIFIER:
+            if lid in BLM_WEB_CLASSIFIERS:
                 actual_source_ids = ['blm_web_orders']
                 precise_scripts = [repo_script]
             else:
                 main_input=REFERENCE_INPUTS.get(prefix)
             if not main_input and not actual_source_ids:
-                default_dependencies=['agency-lists-2026-12-03','places-loader-2026-12-03','place-lists-2026-12-03']
+                default_dependencies=[dated_loads[k] for k in ('agency-lists','places-loader','place-lists')
+                                      if k in dated_loads]
         else:
             category=prefix.split('-')[0]
             actual_source_ids=list(ENFORCEMENT_SOURCES.get(category,()))
@@ -140,7 +142,8 @@ def add_lineage(c,db,repo,source_policies):
             if prefix in {'charges','agency-actions','sources','source-coverage-years','enforcement-benchmarks'}:
                 actual_source_ids=[sid for sid in actual_sources if sid != 'blm_web_orders']
             if not actual_source_ids or prefix in {'action-case-links','charge-paragraphs','charge-wrapper-objects','case-relevances','case-relevance-reasons','document-agencies','statute-caseloads','opinion-links','opinion-links-dropped','event-group-members','enforcement-tier-rules'}:
-                default_dependencies=['agency-actions-2026-12-03','charges-2026-12-03','documents-2026-12-03']
+                default_dependencies=[dated_loads[k] for k in ('agency-actions','charges','documents')
+                                      if k in dated_loads]
         urls=[]
         input_rows=[]
         if main_input:
@@ -163,7 +166,7 @@ def add_lineage(c,db,repo,source_policies):
         inputs.extend(input_rows)
         deps=sorted(set(default_dependencies) & ids - {lid})
         if not urls and not deps:
-            deps=sorted(k for k in ids if k!=lid and (k.startswith(('usc-tree-','cfr-tree-','agency-lists-','places-loader-')) or k=='sources-2026-12-03'))
+            deps=sorted(k for k in ids if k!=lid and (k.startswith(('usc-tree-','cfr-tree-','agency-lists-','places-loader-')) or k==dated_loads.get('sources')))
         if 'release-export' in lid:
             precise_scripts=[EXPORT]
         status='Original script linked' if precise_scripts else 'Public export script linked. Original ingestion script unavailable in this release.'
@@ -176,7 +179,7 @@ def add_lineage(c,db,repo,source_policies):
     c.executemany('UPDATE loads SET script=?,publisher=?,dataset=?,source_url=?,source_urls=?,input_load_ids=?,input_read_ids=?,input_edition=?,loader_status=?,loader_scripts=? WHERE load_id=?',load_updates)
     if inputs:
         c.executemany('INSERT INTO load_inputs VALUES (?,?,?,?,?)',inputs)
-    identify_loaders(c,db,repo)
+    identify_loaders(c,db,repo,original)
     c.execute('UPDATE table_sources t SET script=l.script FROM loads l WHERE l.load_id=t.load_id')
     c.execute('UPDATE column_sources t SET script=l.script FROM loads l WHERE l.load_id=t.load_id')
     notes=[]
@@ -187,12 +190,12 @@ def add_lineage(c,db,repo,source_policies):
     if notes:
         c.executemany('UPDATE column_sources SET note=? WHERE table_name=? AND column_name=?',notes)
     c.execute("""
-        UPDATE column_sources AS cs SET note=CASE WHEN cs.load_id = ? THEN 'See the rule-based method.'
+        UPDATE column_sources AS cs SET note=CASE WHEN cs.load_id IN (SELECT unnest(?)) THEN 'See the rule-based method.'
           WHEN t.read_id IS NOT NULL
           THEN 'See the model read record.' WHEN t.load_id IS NOT NULL THEN 'See the source load record.'
           ELSE 'See the source recorded for each row.' END
         FROM table_sources t WHERE cs.table_name=t.table_name AND cs.note IS NULL
-    """, [BLM_WEB_CLASSIFIER])
+    """, [list(BLM_WEB_CLASSIFIERS)])
     for table in ('load_inputs',):
         load=c.execute("SELECT load_id FROM loads WHERE load_id LIKE '%release-export%'").fetchone()[0]
         c.execute('INSERT INTO table_sources VALUES (?,?,?,?,?,?)',
