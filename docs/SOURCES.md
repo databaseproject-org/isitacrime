@@ -812,6 +812,8 @@ The collection date and coverage dates aren't recorded.
 
 Record locator: official publication or agency reference page | [Reuse terms](https://www.govinfo.gov/about/policies) (read 2026-12-03)
 
+We derive offense items from the penalty reading and the text of the U.S. Code. They carry forward act counts from the original crime reading. The release copies the resulting records. [How we build the offense items](../us/schema/federal_rules/SCHEMA.md#building-offense-items)
+
 ### Code of Federal Regulations
 
 Publisher: [Office of the Federal Register and Government Publishing Office](https://www.ecfr.gov/)

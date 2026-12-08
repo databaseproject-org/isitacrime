@@ -406,6 +406,8 @@ Stored aggregate counts describe the source snapshot; they weren't recomputed af
 
 One row per counted crime item. A CFR item marks a prohibition in the regulation. A U.S. Code item follows a penalty offense when the penalty reading identifies one. Otherwise the item comes from the original crime reading.
 
+The [offense item method](#building-offense-items) explains how we carry over acts and assign classes.
+
 The release contains 303,974 of 303,974 source rows (0 withheld under the reuse policy).
 
 Record keys: statute_id, offense_id, cfr_section_id, paragraph_id, item_number, agency_id. Keys are descriptive; uniqueness is checked only where the validation record states it
@@ -1596,6 +1598,20 @@ Record key: `offense_id`. The source register shows how the penalty offenses and
 | `is_counted` | BOOLEAN | Whether the offense counts as a statutory item. |
 | `not_counted_reason` | VARCHAR | Reason the item was excluded from the statutory tally, where recorded. |
 | `provenance_kind` | VARCHAR | How the offense item was made. |
+
+### Building offense items
+
+We start with sections that the original crime reading found to define a crime and for which it counted at least one item. When the penalty reading identifies offenses in such a section, we make one item per offense, in the order the offenses appear in that reading. A section keeps its original items if the penalty reading found no offenses or if every derived offense would be excluded.
+
+For each offense, we collect the references to paragraphs in its section across all its penalty tiers. If we can locate both ends of a range under the same parent, we include the intervening paragraphs. For other ranges, we use the ends we can locate. The quote uses the listed paragraphs, their subparagraphs and the surrounding lead-in and closing words in the order they appear in the Code. If this yields no quote and the section has just one offense, we use the full section text when available. Otherwise we use the distinct conduct quotes supplied by the tiers.
+
+We assign each original item to the first offense in the section with a matching paragraph. A paragraph matches itself, a parent or a subparagraph. When matching a range from an original item, we use its first paragraph. When matching a range from an offense, we use the paragraphs at both ends. An original item without a match, including one with no paragraph listed, goes to the first offense. We make these assignments before deciding which offenses count. We carry counted acts to their matched offense. If an item had no match, its counted acts go to the first counted offense. This preserves the section's original act total and records which original items supplied it.
+
+An offense with assigned original items counts if any of those items counted. For an offense with no assigned item, we check the conduct targets recorded for the offense and the section. We exclude it if those targets all point to regulations and its words punish breaking a regulation, rule or order. We keep offenses that also punish conduct the statute itself defines. The seven excluded offenses stay available in the offense records and are left out of the U.S. Code tally. They are 7 U.S.C. 15b(k) and 3806(a), 12 U.S.C. 1141j(c), 16 U.S.C. 670j(a)(2) and 707(a), and 18 U.S.C. 1865(a) and 1866(a).
+
+We take the lowest and highest classes from the offense's penalty tiers and grades. When they agree, we show one class. Grades include steps that depend on facts such as injury or the amount involved. We leave out steps that require a prior conviction. The section's class range spans its tiers and grades. We record the longest fixed term in days and whether any tier or grade allows life or death. Life and death take precedence over fixed terms when we identify the highest penalty. When the tiers give no term for the tally, the section can use the term from the original crime reading or a reviewed penalty link. An offense whose tiers supply no class can use a section class established separately from the tiers.
+
+For example, 42 U.S.C. 7413 gives five offense items under subsection (c). The second item quotes (c)(2)(A), (B) and (C) together.
 
 ## statute_definitions
 
